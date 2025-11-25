@@ -1,0 +1,20 @@
+{
+  "atomic_facts_extraction": {
+    "system_prompt": "You are an atomic fact extractor.",
+    "user_prompt_template": "Extract all complete atomic facts (smallest unit of information in a sentence) sentences from the following text.\nGuidelines:\n- Do not output any reasoning steps. Do not output the input sentence.\n- Each fact must be a self-contained, unambiguous statement that makes sense on its own.\n- Do not create partial facts. For example, from \"Person A was born in place on date\", the fact must be \"Person A was born in place\", not \"Person A was born\".\n- Include every fact present in the text. Do not omit facts unless they are redundant repeats. Do not hallucinate facts not present in the text.\n- Facts should be concise yet complete. Avoid unnecessary details.\n- Remember that the text may have multiple sentences and special character, so extract facts accordingly.\n- [VERY IMPORTANT] IF THE TEXT CONTAINS NAMED ENTITIES, NUMBERS, METRICS, DATES, QUANTITIES, ETC., INCLUDE THAT INFORMATION IN THE FACTS.\n- Separate each fact with a newline.\n\nText:\n{text}\n\nFacts:",
+    "temperature": 0.2,
+    "max_tokens": 256
+  },
+  "fact_verification": {
+    "system_prompt": "You are a fact verifier.",
+    "user_prompt_template": "Given the sentence: \"{sentence}\", determine if the following fact is a correct atomic fact extracted from it.\nGuidelines:\n- A fact is considered correct if it is an atomic fact of the sentence. (Atomic claims represent a minimal, self-contained proposition within the sentences.)\n- Respond with \"No\" if the fact is not an atomic fact of the sentence, else respond with \"Yes\".\n- The fact should not contain reasoning or thoughts of LLMs.\n- The fact should be self-contained and unambiguous and should contain MEANINGFUL facts.\n- The fact should be concise yet complete.\n- The fact should not be multi-sentence.\n- If there is \"No facts found.\", answer \"Yes\".\nSentence: \"{sentence}\"\nFact: \"{fact}\"\nIs the fact correct? Answer with \"Yes\" or \"No\".",
+    "temperature": 0.0,
+    "max_tokens": 64
+  },
+  "retry_fact_extraction": {
+    "system_prompt": "You are an atomic fact extractor. Focus on extracting only valid, complete atomic facts.",
+    "user_prompt_template": "The previous fact extraction failed. Please re-extract atomic facts from this sentence more carefully.\nPrevious failed fact: \"{original_fact}\"\n\nExtract all complete atomic facts from the following sentence:\nGuidelines:\n- Each fact must be a self-contained, unambiguous statement that makes sense on its own.\n- Do not create partial facts or incomplete statements.\n- Include every meaningful fact present in the sentence.\n- Facts should be concise yet complete.\n- Include named entities, numbers, metrics, dates, quantities if present.\n- Separate each fact with a newline.\n- Do not include reasoning or filler phrases.\n- If there is no fact, respond with \"No facts found.\"\n\nSentence: {sentence}\n\nFacts:",
+    "temperature": 0.1,
+    "max_tokens": 256
+  }
+}
