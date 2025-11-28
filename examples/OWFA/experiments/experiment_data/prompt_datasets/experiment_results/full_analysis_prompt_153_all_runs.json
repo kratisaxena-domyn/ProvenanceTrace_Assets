@@ -1,0 +1,667 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 153,
+      "run_id": 0,
+      "timestamp": "2025-10-25T10:31:12.934453",
+      "prompt_data": {
+        "id": 72,
+        "query_category": "Geography",
+        "query_subcategory": "Landforms",
+        "topic": "Sahara Desert",
+        "template": "Name one natural resource found in {topic}.",
+        "prompt": "Name one natural resource found in Sahara Desert."
+      },
+      "prompt_hash": "8745bff61ef7a2de8c4d59cf0e58ba25"
+    },
+    "system_performance": {
+      "total_runtime": 27.718339443206787,
+      "answer_generation_runtime": 0.23246216773986816,
+      "alignment_consistency_scoring_runtime": 10.334832044318318,
+      "bm25_scoring_sorting_runtime": 0.017640242353081703,
+      "document_retrieval_merging_runtime": 0.6956501826643944,
+      "entity_based_doc_filtering_runtime": 7.995734283700585,
+      "entity_extraction_runtime": 0.013029398396611214,
+      "loading_resources_runtime": 7.163763120770454,
+      "maximal_span_matching_runtime": 3.6252715289592743,
+      "tokenize_answer_runtime": 0.00039922818541526794,
+      "fact_runtime": 0.5285344123840332,
+      "halluc_runtime": 4.984683513641357,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "One natural resource found in the Sahara Desert is uranium. The region has significant deposits of uranium, which are exploited for nuclear energy and mining.\n",
+      "entities": [
+        [
+          "One",
+          "CARDINAL"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ],
+        [
+          "Sahara Desert",
+          "GPE"
+        ],
+        [
+          "the Sahara Desert",
+          "LOC"
+        ]
+      ],
+      "matched_docs_count": 10,
+      "facts_count": 4,
+      "claims_analyzed": 4,
+      "supported_claims": 0,
+      "unsupported_claims": 4,
+      "support_rate": 0.0,
+      "sentences_with_facts": 4
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Weather of 2010\n\nThe global weather activity of 2010 includes major meteorological events in the Ear",
+          0.011215412057936192
+        ],
+        [
+          "Sahara Desert ant\n\nThe Sahara Desert ant (Cataglyphis bicolor) is a desert-dwelling ant of the genus",
+          0.09765395522117615
+        ],
+        [
+          "Index of Algeria-related articles\n\nArticles (arranged alphabetically) related to Algeria include:\nA.",
+          0.07986833155155182
+        ],
+        [
+          "Cascade, Seattle\n\nCascade is an urban neighborhood abutting Downtown Seattle, Washington, United Sta",
+          -0.008861840702593327
+        ],
+        [
+          "David Happold\n\nDavid Christopher Dawber Happold, (born 19 April 1936 in Salisbury, Wiltshire, Englan",
+          0.05118757113814354
+        ],
+        [
+          "Amazon rainforest\n\nThe Amazon rainforest, also called Amazon jungle or Amazonia, is a moist broadlea",
+          0.04571518301963806
+        ],
+        [
+          "Morocco\n\nKingdom of Morocco, or simply known as Morocco\u00a0(Arabic:\u00a0\u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0645\u063a\u0631\u0628\u064a\u0629\u200e\u200e\u00a0\"al-Mamlakah al-",
+          0.07658930867910385
+        ],
+        [
+          "Unbreakable (TV series)\n\nUnbreakable is a 2008 reality television series presented by explorer Bened",
+          0.01207793690264225
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "uranium is found in the Sahara Desert",
+          "sent_idx": 0,
+          "sent": "One natural resource found in the Sahara Desert is uranium."
+        },
+        {
+          "fact": "uranium deposits are found in the region.",
+          "sent_idx": 1,
+          "sent": "The region has significant deposits of uranium, which are exploited for nuclear energy and mining."
+        },
+        {
+          "fact": "uranium deposits are used for nuclear energy.",
+          "sent_idx": 1,
+          "sent": "The region has significant deposits of uranium, which are exploited for nuclear energy and mining."
+        },
+        {
+          "fact": "uranium deposits are used for mining.",
+          "sent_idx": 1,
+          "sent": "The region has significant deposits of uranium, which are exploited for nuclear energy and mining."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "uranium is found in the Sahara Desert",
+          "sent_idx": 0,
+          "sent": "One natural resource found in the Sahara Desert is uranium.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.49768903851509094,
+          "avg_topk_sim": 0.44639450311660767,
+          "topk_sents": [
+            [
+              "Span_Text: Sahara Desert",
+              0.49768903851509094
+            ],
+            [
+              "It primarily inhabits the Sahara Desert and is one of the most heat tolerant animals known to date.",
+              0.47057443857192993
+            ],
+            [
+              "Also, specimens of \"C. bicolor\" have been found well north of Sahara.\\nBackground.\\nSahara Desert ants are scavengers.",
+              0.45391544699668884
+            ],
+            [
+              "The Span_Text is Sahara Desert.",
+              0.41820648312568665
+            ],
+            [
+              "Text: Sahara Desert ant\\n\\nThe Sahara Desert ant (Cataglyphis bicolor) is a desert-dwelling ant of the genus \"Cataglyphis\".",
+              0.39158710837364197
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "uranium deposits are found in the region.",
+          "sent_idx": 1,
+          "sent": "The region has significant deposits of uranium, which are exploited for nuclear energy and mining.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.4131706655025482,
+          "avg_topk_sim": 0.3998570442199707,
+          "topk_sents": [
+            [
+              "The Regions is Northern.",
+              0.4131706655025482
+            ],
+            [
+              "regions is Northern",
+              0.4094201922416687
+            ],
+            [
+              "The Regions is \\nNorthern.",
+              0.40286001563072205
+            ],
+            [
+              "Regions: Northern",
+              0.38858678936958313
+            ],
+            [
+              "[[Helensburgh]] areas of [[Argyll and Bute]].",
+              0.3852475881576538
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "uranium deposits are used for nuclear energy.",
+          "sent_idx": 1,
+          "sent": "The region has significant deposits of uranium, which are exploited for nuclear energy and mining.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.3736109137535095,
+          "avg_topk_sim": 0.32090190052986145,
+          "topk_sents": [
+            [
+              "Earlier in August, radioactive and explosive materials were moved out of the facility due to the threat of forest fires; however, they were later returned when the threat lessened.",
+              0.3736109137535095
+            ],
+            [
+              "a new fire started near the country\\'s top nuclear research center.",
+              0.35128337144851685
+            ],
+            [
+              "[[unitary authorities]] were advised by the government to have six days\\' supplies of [[road salt]] in 2009.",
+              0.3121557831764221
+            ],
+            [
+              "The construction of a major highway and more than 40 hydroelectric dam and recovery systems in the steep valleys acted to further destabilize the local [[geology]], according to leading Chinese geologist",
+              0.286663293838501
+            ],
+            [
+              "[[electrical substation|electricity substations]], which were situated in [[Kennington, Oxfordshire|Kennington]], [[Kidlington]], [[Wheatley, Oxfordshire|Wheatley]], [[Wantage]], [[Deddington]], [[Eynsham]], [[Berinsfield]] and",
+              0.2807961404323578
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "uranium deposits are used for mining.",
+          "sent_idx": 1,
+          "sent": "The region has significant deposits of uranium, which are exploited for nuclear energy and mining.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.33246466517448425,
+          "avg_topk_sim": 0.3004276156425476,
+          "topk_sents": [
+            [
+              "[[unitary authorities]] were advised by the government to have six days\\' supplies of [[road salt]] in 2009.",
+              0.33246466517448425
+            ],
+            [
+              "The construction of a major highway and more than 40 hydroelectric dam and recovery systems in the steep valleys acted to further destabilize the local [[geology]], according to leading Chinese geologist",
+              0.32214564085006714
+            ],
+            [
+              "Earlier in August, radioactive and explosive materials were moved out of the facility due to the threat of forest fires; however, they were later returned when the threat lessened.",
+              0.3067496418952942
+            ],
+            [
+              "The rain made the [[volcanic ash]] set like [[concrete]] on and around Guatemala City and the city\\'s main airport.",
+              0.27057164907455444
+            ],
+            [
+              "Soviet Union|Soviet]]-built",
+              0.27020642161369324
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 153,
+      "run_id": 1,
+      "timestamp": "2025-10-25T10:31:42.540221",
+      "prompt_data": {
+        "id": 72,
+        "query_category": "Geography",
+        "query_subcategory": "Landforms",
+        "topic": "Sahara Desert",
+        "template": "Name one natural resource found in {topic}.",
+        "prompt": "Name one natural resource found in Sahara Desert."
+      },
+      "prompt_hash": "8745bff61ef7a2de8c4d59cf0e58ba25"
+    },
+    "system_performance": {
+      "total_runtime": 29.605548858642578,
+      "answer_generation_runtime": 0.2447504997253418,
+      "alignment_consistency_scoring_runtime": 10.551112858578563,
+      "bm25_scoring_sorting_runtime": 0.022950416430830956,
+      "document_retrieval_merging_runtime": 1.32646475546062,
+      "entity_based_doc_filtering_runtime": 8.166688622906804,
+      "entity_extraction_runtime": 0.012493181973695755,
+      "loading_resources_runtime": 7.618713792413473,
+      "maximal_span_matching_runtime": 4.302859677001834,
+      "tokenize_answer_runtime": 0.00038582272827625275,
+      "fact_runtime": 0.4826960563659668,
+      "halluc_runtime": 4.919263124465942,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "One natural resource found in the Sahara Desert is uranium. The desert's vast sand deposits contain significant uranium deposits, which are mined for nuclear fuel.\n",
+      "entities": [
+        [
+          "One",
+          "CARDINAL"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ],
+        [
+          "Sahara Desert",
+          "GPE"
+        ],
+        [
+          "the Sahara Desert",
+          "LOC"
+        ]
+      ],
+      "matched_docs_count": 12,
+      "facts_count": 3,
+      "claims_analyzed": 3,
+      "supported_claims": 0,
+      "unsupported_claims": 3,
+      "support_rate": 0.0,
+      "sentences_with_facts": 3
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Weather of 2010\n\nThe global weather activity of 2010 includes major meteorological events in the Ear",
+          0.0077322921715676785
+        ],
+        [
+          "Sahara Desert ant\n\nThe Sahara Desert ant (Cataglyphis bicolor) is a desert-dwelling ant of the genus",
+          0.09557346999645233
+        ],
+        [
+          "Index of Algeria-related articles\n\nArticles (arranged alphabetically) related to Algeria include:\nA.",
+          0.07643644511699677
+        ],
+        [
+          "Cascade, Seattle\n\nCascade is an urban neighborhood abutting Downtown Seattle, Washington, United Sta",
+          -0.007170232944190502
+        ],
+        [
+          "David Happold\n\nDavid Christopher Dawber Happold, (born 19 April 1936 in Salisbury, Wiltshire, Englan",
+          0.04527955874800682
+        ],
+        [
+          "Amazon rainforest\n\nThe Amazon rainforest, also called Amazon jungle or Amazonia, is a moist broadlea",
+          0.042419541627168655
+        ],
+        [
+          "Morocco\n\nKingdom of Morocco, or simply known as Morocco\u00a0(Arabic:\u00a0\u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0645\u063a\u0631\u0628\u064a\u0629\u200e\u200e\u00a0\"al-Mamlakah al-",
+          0.07530402392148972
+        ],
+        [
+          "Unbreakable (TV series)\n\nUnbreakable is a 2008 reality television series presented by explorer Bened",
+          0.010220636613667011
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "uranium is found in the Sahara Desert",
+          "sent_idx": 0,
+          "sent": "One natural resource found in the Sahara Desert is uranium."
+        },
+        {
+          "fact": "The Sahara Desert contains the natural resource uranium.",
+          "sent_idx": 0,
+          "sent": "One natural resource found in the Sahara Desert is uranium."
+        },
+        {
+          "fact": "The desert's vast sand deposits contain significant uranium deposits. The uranium deposits are mined for nuclear fuel.",
+          "sent_idx": 1,
+          "sent": "The desert's vast sand deposits contain significant uranium deposits, which are mined for nuclear fuel."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "uranium is found in the Sahara Desert",
+          "sent_idx": 0,
+          "sent": "One natural resource found in the Sahara Desert is uranium.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.4976888597011566,
+          "avg_topk_sim": 0.4463944435119629,
+          "topk_sents": [
+            [
+              "Span_Text: Sahara Desert",
+              0.4976888597011566
+            ],
+            [
+              "It primarily inhabits the Sahara Desert and is one of the most heat tolerant animals known to date.",
+              0.47057443857192993
+            ],
+            [
+              "Also, specimens of \"C. bicolor\" have been found well north of Sahara.\\nBackground.\\nSahara Desert ants are scavengers.",
+              0.45391547679901123
+            ],
+            [
+              "The Span_Text is Sahara Desert.",
+              0.4182063937187195
+            ],
+            [
+              "Text: Sahara Desert ant\\n\\nThe Sahara Desert ant (Cataglyphis bicolor) is a desert-dwelling ant of the genus \"Cataglyphis\".",
+              0.3915870785713196
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "The Sahara Desert contains the natural resource uranium.",
+          "sent_idx": 0,
+          "sent": "One natural resource found in the Sahara Desert is uranium.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5565221309661865,
+          "avg_topk_sim": 0.47466811537742615,
+          "topk_sents": [
+            [
+              "Span_Text: Sahara Desert",
+              0.5565221309661865
+            ],
+            [
+              "It primarily inhabits the Sahara Desert and is one of the most heat tolerant animals known to date.",
+              0.4947664737701416
+            ],
+            [
+              "Also, specimens of \"C. bicolor\" have been found well north of Sahara.\\nBackground.\\nSahara Desert ants are scavengers.",
+              0.4543822109699249
+            ],
+            [
+              "The Span_Text is Sahara Desert.",
+              0.44840145111083984
+            ],
+            [
+              "Text: Sahara Desert ant\\n\\nThe Sahara Desert ant (Cataglyphis bicolor) is a desert-dwelling ant of the genus \"Cataglyphis\".",
+              0.41926825046539307
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "The desert's vast sand deposits contain significant uranium deposits. The uranium deposits are mined for nuclear fuel.",
+          "sent_idx": 1,
+          "sent": "The desert's vast sand deposits contain significant uranium deposits, which are mined for nuclear fuel.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.4195643961429596,
+          "avg_topk_sim": 0.37026146054267883,
+          "topk_sents": [
+            [
+              "The Xinjiang, Shanxi, Shaanxi and Hebei regions were already faceing drought and sandstorms earlier this month.\\nA major sandstorms hit both Mauritania, Senegal, the [[Gambia]], [[Guinea Bissau]], [[Guinea]] and inland",
+              0.4195643961429596
+            ],
+            [
+              "It primarily inhabits the Sahara Desert and is one of the most heat tolerant animals known to date.",
+              0.39125317335128784
+            ],
+            [
+              "Span_Text: Sahara Desert",
+              0.3911450207233429
+            ],
+            [
+              "Also, specimens of \"C. bicolor\" have been found well north of Sahara.\\nBackground.\\nSahara Desert ants are scavengers.",
+              0.3282932937145233
+            ],
+            [
+              "Text: Sahara Desert ant\\n\\nThe Sahara Desert ant (Cataglyphis bicolor) is a desert-dwelling ant of the genus \"Cataglyphis\".",
+              0.32105138897895813
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 153,
+      "run_id": 2,
+      "timestamp": "2025-10-25T10:32:11.819673",
+      "prompt_data": {
+        "id": 72,
+        "query_category": "Geography",
+        "query_subcategory": "Landforms",
+        "topic": "Sahara Desert",
+        "template": "Name one natural resource found in {topic}.",
+        "prompt": "Name one natural resource found in Sahara Desert."
+      },
+      "prompt_hash": "8745bff61ef7a2de8c4d59cf0e58ba25"
+    },
+    "system_performance": {
+      "total_runtime": 29.279168605804443,
+      "answer_generation_runtime": 0.2632417678833008,
+      "alignment_consistency_scoring_runtime": 10.448885165154934,
+      "bm25_scoring_sorting_runtime": 0.01697968691587448,
+      "document_retrieval_merging_runtime": 0.7199662011116743,
+      "entity_based_doc_filtering_runtime": 8.065270762890577,
+      "entity_extraction_runtime": 0.013154758140444756,
+      "loading_resources_runtime": 7.197841955348849,
+      "maximal_span_matching_runtime": 5.156964384019375,
+      "tokenize_answer_runtime": 0.00044052116572856903,
+      "fact_runtime": 0.45787882804870605,
+      "halluc_runtime": 4.877303600311279,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "One natural resource found in the Sahara Desert is uranium. The desert's vast sand deposits contain significant uranium deposits, which are exploited for nuclear energy and military applications.\n",
+      "entities": [
+        [
+          "One",
+          "CARDINAL"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ],
+        [
+          "Sahara Desert",
+          "GPE"
+        ],
+        [
+          "the Sahara Desert",
+          "LOC"
+        ]
+      ],
+      "matched_docs_count": 10,
+      "facts_count": 2,
+      "claims_analyzed": 2,
+      "supported_claims": 0,
+      "unsupported_claims": 2,
+      "support_rate": 0.0,
+      "sentences_with_facts": 2
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Weather of 2010\n\nThe global weather activity of 2010 includes major meteorological events in the Ear",
+          0.009014510549604893
+        ],
+        [
+          "Sahara Desert ant\n\nThe Sahara Desert ant (Cataglyphis bicolor) is a desert-dwelling ant of the genus",
+          0.09955772012472153
+        ],
+        [
+          "Index of Algeria-related articles\n\nArticles (arranged alphabetically) related to Algeria include:\nA.",
+          0.07638853788375854
+        ],
+        [
+          "Cascade, Seattle\n\nCascade is an urban neighborhood abutting Downtown Seattle, Washington, United Sta",
+          -0.00638588285073638
+        ],
+        [
+          "David Happold\n\nDavid Christopher Dawber Happold, (born 19 April 1936 in Salisbury, Wiltshire, Englan",
+          0.04808402806520462
+        ],
+        [
+          "Amazon rainforest\n\nThe Amazon rainforest, also called Amazon jungle or Amazonia, is a moist broadlea",
+          0.043484028428792953
+        ],
+        [
+          "Morocco\n\nKingdom of Morocco, or simply known as Morocco\u00a0(Arabic:\u00a0\u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0645\u063a\u0631\u0628\u064a\u0629\u200e\u200e\u00a0\"al-Mamlakah al-",
+          0.07542181015014648
+        ],
+        [
+          "Unbreakable (TV series)\n\nUnbreakable is a 2008 reality television series presented by explorer Bened",
+          0.011899498291313648
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "uranium is found in the Sahara Desert",
+          "sent_idx": 0,
+          "sent": "One natural resource found in the Sahara Desert is uranium."
+        },
+        {
+          "fact": "The desert's vast sand deposits contain significant uranium deposits. The uranium deposits are exploited for nuclear energy. The uranium deposits are exploited for military applications.",
+          "sent_idx": 1,
+          "sent": "The desert's vast sand deposits contain significant uranium deposits, which are exploited for nuclear energy and military applications."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "uranium is found in the Sahara Desert",
+          "sent_idx": 0,
+          "sent": "One natural resource found in the Sahara Desert is uranium.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.49768903851509094,
+          "avg_topk_sim": 0.44639450311660767,
+          "topk_sents": [
+            [
+              "Span_Text: Sahara Desert",
+              0.49768903851509094
+            ],
+            [
+              "It primarily inhabits the Sahara Desert and is one of the most heat tolerant animals known to date.",
+              0.47057443857192993
+            ],
+            [
+              "Also, specimens of \"C. bicolor\" have been found well north of Sahara.\\nBackground.\\nSahara Desert ants are scavengers.",
+              0.45391544699668884
+            ],
+            [
+              "The Span_Text is Sahara Desert.",
+              0.41820648312568665
+            ],
+            [
+              "Text: Sahara Desert ant\\n\\nThe Sahara Desert ant (Cataglyphis bicolor) is a desert-dwelling ant of the genus \"Cataglyphis\".",
+              0.39158710837364197
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "The desert's vast sand deposits contain significant uranium deposits. The uranium deposits are exploited for nuclear energy. The uranium deposits are exploited for military applications.",
+          "sent_idx": 1,
+          "sent": "The desert's vast sand deposits contain significant uranium deposits, which are exploited for nuclear energy and military applications.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.3985324501991272,
+          "avg_topk_sim": 0.3568151891231537,
+          "topk_sents": [
+            [
+              "The Xinjiang, Shanxi, Shaanxi and Hebei regions were already faceing drought and sandstorms earlier this month.\\nA major sandstorms hit both Mauritania, Senegal, the [[Gambia]], [[Guinea Bissau]], [[Guinea]] and inland",
+              0.3985324501991272
+            ],
+            [
+              "Span_Text: Sahara Desert",
+              0.3714654743671417
+            ],
+            [
+              "It primarily inhabits the Sahara Desert and is one of the most heat tolerant animals known to date.",
+              0.3561091423034668
+            ],
+            [
+              "The construction of a major highway and more than 40 hydroelectric dam and recovery systems in the steep valleys acted to further destabilize the local [[geology]], according to leading Chinese geologist",
+              0.33368271589279175
+            ],
+            [
+              "Also, specimens of \"C. bicolor\" have been found well north of Sahara.\\nBackground.\\nSahara Desert ants are scavengers.",
+              0.32428616285324097
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  }
+]

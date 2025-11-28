@@ -1,0 +1,4639 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 167,
+      "run_id": 0,
+      "timestamp": "2025-10-25T12:05:04.504724",
+      "prompt_data": {
+        "id": 98,
+        "query_category": "Arts",
+        "query_subcategory": "Music",
+        "topic": "Beethoven",
+        "template": "In what year was {topic} born?",
+        "prompt": "In what year was Beethoven born?"
+      },
+      "prompt_hash": "f48056ba5e925bc0b4bb60490c928e73"
+    },
+    "system_performance": {
+      "total_runtime": 80.19872260093689,
+      "answer_generation_runtime": 0.1257796287536621,
+      "alignment_consistency_scoring_runtime": 47.67732296511531,
+      "bm25_scoring_sorting_runtime": 0.014212487265467644,
+      "document_retrieval_merging_runtime": 0.6472176592797041,
+      "entity_based_doc_filtering_runtime": 37.44648571498692,
+      "entity_extraction_runtime": 0.010013287886977196,
+      "loading_resources_runtime": 7.095133692026138,
+      "maximal_span_matching_runtime": 0.1307193972170353,
+      "tokenize_answer_runtime": 0.00036303140223026276,
+      "fact_runtime": 0.19441866874694824,
+      "halluc_runtime": 24.070195198059082,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Beethoven was born in 1770.\n",
+      "entities": [
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "1770",
+          "DATE"
+        ],
+        [
+          "Beethoven",
+          "PERSON"
+        ]
+      ],
+      "matched_docs_count": 332,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 1,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Michael V.\n\nBeethoven Del Valle Bunagan (born December 17, 1969), known professionally as Michael V.",
+          0.0841909795999527
+        ],
+        [
+          "William Gray McNaught\n\nWilliam Gray McNaught (30 March 1849 \u2013 13 October 1918) was an English music ",
+          0.054337576031684875
+        ],
+        [
+          "Hilda Anthony\n\nHilda Anthony (born Hilda Madeline Elizabeth Antonietti; 13 July 1886 \u2013 17 April 1962",
+          0.029004346579313278
+        ],
+        [
+          "High-explosive anti-tank\n\nHigh-explosive anti-tank (HEAT) is the effect of a shaped charge explosive",
+          0.022816963493824005
+        ],
+        [
+          "Quintet for Piano and Winds (Beethoven)\n\nQuintet in E-flat for Piano and Winds, Op. 16, was written ",
+          0.08496571332216263
+        ],
+        [
+          "Violin Sonata No. 1 (Beethoven)\n\nLudwig van Beethoven's Violin Sonata No. 1 in D major is a violin s",
+          0.09073600172996521
+        ],
+        [
+          "Piano Sonata No. 2 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 2 in A major, Op. 2, No. 2, ",
+          0.0867721289396286
+        ],
+        [
+          "Violin Sonata in A major (Beethoven)\n\nThe Violin Sonata in A major, Hess 46, is a fragmentary and po",
+          0.09750542789697647
+        ],
+        [
+          "Violin Sonata No. 3 (Beethoven)\n\nThe Violin Sonata No. 3 of Ludwig van Beethoven in E-flat major, th",
+          0.08628104627132416
+        ],
+        [
+          "Piano Sonata No. 32 (Beethoven)\n\nThe Piano Sonata No. 32 in C minor, Op. 111, is the last of Ludwig ",
+          0.07270730286836624
+        ],
+        [
+          "Piano Sonata No. 11 (Beethoven)\n\nBeethoven's Piano Sonata No. 11 in B major, Op. 22, was composed in",
+          0.0658421516418457
+        ],
+        [
+          "Clemens August of Bavaria\n\nClemens August of Bavaria () (17 August 1700 \u2013 6 February 1761) was a mem",
+          0.06253954023122787
+        ],
+        [
+          "List of compositions by Ludwig van Beethoven\n\nThe compositions of Ludwig van Beethoven consist of 72",
+          0.11615803837776184
+        ],
+        [
+          "Gryphon Trio\n\nThe Gryphon Trio is a Canadian classical music ensemble that has been nominated for se",
+          0.04693415015935898
+        ],
+        [
+          "Charlotte W. Hawes\n\nCharlotte White Hawes (7 February 1840 \u2013 5 September 1926) was an American compo",
+          0.05328954756259918
+        ],
+        [
+          "Morrissey\n\nSteven Patrick Morrissey ( ; born 22 May 1959), known mononymously as Morrissey, is an En",
+          0.0235283263027668
+        ],
+        [
+          "Columbo (character)\n\nColumbo or Lieutenant Columbo is the main character in the American detective c",
+          0.0064687347039580345
+        ],
+        [
+          "Josette H\u00e9bert-Co\u00ebffin\n\nJosette H\u00e9bert-Co\u00ebffin (16 December 1906 Rouen \u2013 3 June 1973 Neuilly-sur-Sei",
+          0.047831349074840546
+        ],
+        [
+          "Muzio Clementi\n\nMuzio Filippo Vincenzo Francesco Saverio Clementi (23 January 1752 \u2013 10 March 1832) ",
+          0.08150922507047653
+        ],
+        [
+          "Egmont (Beethoven)\n\nEgmont, Op. 84 by Ludwig van Beethoven, is a set of incidental music pieces for ",
+          0.10392089188098907
+        ],
+        [
+          "Triple Concerto (Beethoven)\n\nLudwig van Beethoven's Concerto for Violin, Cello, and Piano in C major",
+          0.10917620360851288
+        ],
+        [
+          "Bagatelles, Op. 33 (Beethoven)\n\nThe Bagatelles, Op. 33, for solo piano were composed by Ludwig van B",
+          0.09573549032211304
+        ],
+        [
+          "Romance for violin and orchestra no. 2 Op. 50 (Beethoven)\n\nThe Romance for violin and orchestra No. ",
+          0.08657179027795792
+        ],
+        [
+          "Symphony No. 10 (Beethoven/Cooper)\n\nLudwig van Beethoven's Symphony No. 10 in E\u266d major is a hypothet",
+          0.08258341997861862
+        ],
+        [
+          "Yonty Solomon\n\nJonathan \"Yonty\" Solomon (6 May 193726 September 2008) was a South African pianist. H",
+          0.07324843108654022
+        ],
+        [
+          "Westchester Philharmonic\n\nThe Westchester Philharmonic is a professional symphony orchestra based in",
+          0.06188610941171646
+        ],
+        [
+          "Piano Sonata No. 5 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 5 in C minor, Op. 10, No. 1 ",
+          0.08606208115816116
+        ],
+        [
+          "Piano Sonata No. 13 (Beethoven)\n\nPiano Sonata No. 13 in E-flat major, Op. 27 No. 1, \"\", is a sonata ",
+          0.0937206894159317
+        ],
+        [
+          "King Stephen (Beethoven)\n\nKing Stephen, Op. 117 (\"K\u00f6nig Stephan\") is a commemorative work composed b",
+          0.07184966653585434
+        ],
+        [
+          "Bagatelles, Op. 119 (Beethoven)\n\nThe Eleven Bagatelles, Op. 119 were written by Ludwig van Beethoven",
+          0.0743173211812973
+        ],
+        [
+          "String Quartet No. 16 (Beethoven)\n\nThe String Quartet No. 16 in F major, Op. 135, by Ludwig van Beet",
+          0.0783437043428421
+        ],
+        [
+          "Symphony No. 7 (Shostakovich)\n\nDmitri Shostakovich's Symphony No. 7 in C major, Op. 60, nicknamed th",
+          0.04823102802038193
+        ],
+        [
+          "Music Theory/Romantic\n\nBasic Understanding.\nThe 'Romantic' Period of music's history begins roughly ",
+          0.1050155907869339
+        ],
+        [
+          "Horst F\u00f6rster (conductor, 1920)\n\nHorst F\u00f6rster (13 March 1920 \u2013 30 June 1986) was a German conductor",
+          0.06270040571689606
+        ],
+        [
+          "Beethoven in film\n\nThe composer Ludwig van Beethoven has been the subject of a number of biographica",
+          0.12522275745868683
+        ],
+        [
+          "George Richard Marek\n\nGeorge Richard Marek (13 July 1902 \u2013 7 January 1987) was an Austrian-born Amer",
+          0.07778685539960861
+        ],
+        [
+          "Nicholle Tom\n\nNicholle Marie Tom is an American actress. She is best known for her roles as Ryce New",
+          0.027174212038517
+        ],
+        [
+          "Dean Jones (actor)\n\nDean Carroll Jones (January 25, 1931\u00a0\u2013 September 1, 2015) was an American actor.",
+          0.04588419571518898
+        ],
+        [
+          "Violin Concerto (Beethoven)\n\nThe Violin Concerto in D major, Op. 61 is a work for solo violin and or",
+          0.10811291635036469
+        ],
+        [
+          "String Quartet No. 14 (Beethoven)\n\nThe String Quartet No. 14 in C minor, Op. 131, was completed by L",
+          0.07522660493850708
+        ],
+        [
+          "String quartet\n\nThe term string quartet can refer to either a type of musical composition or a group",
+          0.06024346500635147
+        ],
+        [
+          "Tchaikovsky &amp; Beethoven Violin Concertos (album)\n\nTchaikovsky &amp; Beethoven Violin Concertos i",
+          0.08536241203546524
+        ],
+        [
+          "Domenico Dragonetti\n\nDomenico Carlo Maria Dragonetti (7 April 1763 \u2013 16 April 1846) was an Italian d",
+          0.0774739533662796
+        ],
+        [
+          "Botanic Garden of Casimir the Great University, Bydgoszcz\n\nThe Botanic Garden of Casimir the Great U",
+          0.029720157384872437
+        ],
+        [
+          "Idalia Albertini\n\nIdalia Albertini (born Genoa) was an Italian sculptor, active between the 1890s an",
+          0.0322355292737484
+        ],
+        [
+          "Beethoven Orchester Bonn\n\nThe Beethoven Orchester Bonn is a German symphony orchestra based in Bonn,",
+          0.11396874487400055
+        ],
+        [
+          "Moravsk\u00e9 zemsk\u00e9 muzeum\n\nMoravsk\u00e9 zemsk\u00e9 muzeum (English: \"Moravian Museum\") is a museum in Brno in t",
+          0.07733120024204254
+        ],
+        [
+          "Hungarian folk music\n\nHungarian folk music () includes a broad array of Central European styles, inc",
+          0.04242183640599251
+        ],
+        [
+          "Beethoven-Haus (Krems an der Donau)\n\nThe Beethoven House (\"Beethoven-Haus\") is a museum in the villa",
+          0.10856733471155167
+        ],
+        [
+          "Minuet WoO 10, No. 2 (Beethoven)\n\nLudwig van Beethoven's Minuet in G major, WoO 10, No. 2 is a compo",
+          0.047334570437669754
+        ],
+        [
+          "32 Variations in C minor (Beethoven)\n\n32 Variations on an Original Theme in C minor, WoO 80 (), is a",
+          0.08149413764476776
+        ],
+        [
+          "Violin Concerto in C (Beethoven)\n\nThe Violin Concerto in C major, WoO 5 is a concerto by Ludwig van ",
+          0.0998486876487732
+        ],
+        [
+          "Beethoven's 2nd (film)\n\nBeethoven's 2nd is a 1993 American family film directed by Rod Daniel, and s",
+          0.0964297354221344
+        ],
+        [
+          "Joel Murray\n\nJoel Murray (born April 17, 1963) is an American comedy actor. He is well known for his",
+          0.013410812243819237
+        ],
+        [
+          "Burton Raffel\n\nBurton Nathan Raffel (April 27, 1928 \u2013 September 29, 2015) was an American writer, tr",
+          0.03561893105506897
+        ],
+        [
+          "Highland Laddie\n\n\"Highland Laddie\", also known as \"Hielan' Laddie\", is the name of a Scottish popula",
+          0.023347288370132446
+        ],
+        [
+          "Fugue\n\nIn music, a fugue () is a contrapuntal compositional technique in two or more voices, built o",
+          0.01076810248196125
+        ],
+        [
+          "Anthony Heinrich\n\nAnthony Philip Heinrich (March 11, 1781 \u2013 May 3, 1861) was the first \"full-time\" A",
+          0.0934356302022934
+        ],
+        [
+          "Jonathan Del Mar\n\nJonathan Del Mar (born 7 January 1951) is a British music editor and conductor.\nBi",
+          0.0984029620885849
+        ],
+        [
+          "Horatio Sanz\n\nHoracio Sanz (born June 4, 1969), better known by his stage name Horatio Sanz, is a Ch",
+          0.00024252943694591522
+        ],
+        [
+          "Judge Reinhold\n\nEdward Ernest \"Judge\" Reinhold Jr. (born May 21, 1957) is an American actor who has ",
+          0.013452213257551193
+        ],
+        [
+          "Evolution (2001 film)\n\nEvolution is a 2001 American comic science fiction film directed by Ivan Reit",
+          -0.015607340261340141
+        ],
+        [
+          "I Need a Man (Eurythmics song)\n\n\"I Need a Man\" is a song recorded by British pop music duo Eurythmic",
+          0.033784009516239166
+        ],
+        [
+          "String Quartet No. 12 (Beethoven)\n\nLudwig van Beethoven completed his String Quartet No. 12 in E maj",
+          0.08455532789230347
+        ],
+        [
+          "String Quartet No. 4 (Beethoven)\n\nLudwig van Beethoven composed his String Quartet No. 4 in C minor,",
+          0.0756414458155632
+        ],
+        [
+          "Symphony No. 5 (Beethoven)\n\nThe Symphony No. 5 in C minor of Ludwig van Beethoven, Op. 67, was writt",
+          0.0900370255112648
+        ],
+        [
+          "Choral Fantasy (Beethoven)\n\nThe Fantasy for piano, vocal soloists, mixed chorus, and orchestra, Op.\u00a0",
+          0.09060584008693695
+        ],
+        [
+          "Severin Anton Averdonk\n\nSeverin Anton Averdonk, real name Anton Clemens Averdonk, (1768 \u2013 1817) was ",
+          0.11908845603466034
+        ],
+        [
+          "Chris Mosdell\n\nChristopher John Mosdell (born 9 November 1949) is a British lyricist, poet, author, ",
+          0.01778998412191868
+        ],
+        [
+          "Juno Awards of 2006\n\nThe Juno Awards of 2006 were held in Halifax, Nova Scotia, Canada on the weeken",
+          0.030574683099985123
+        ],
+        [
+          "Deutscher Dirigentenpreis\n\nThe Deutscher Dirigentenpreis (DDP) is an international competition for c",
+          0.0643753930926323
+        ],
+        [
+          "Cello Sonata No. 3 (Beethoven)\n\nThe Cello Sonata No. 3 in A major, Op. 69, is the third of five cell",
+          0.09497664868831635
+        ],
+        [
+          "Symphony No. 9 (Beethoven)\n\nThe Symphony No. 9 in D minor, Op. 125, is a choral symphony, the final ",
+          0.08896917849779129
+        ],
+        [
+          "Piano Sonata No. 14 (Beethoven)\n\nThe Piano Sonata No. 14 in C-sharp minor, marked Quasi una fantasia",
+          0.08698422461748123
+        ],
+        [
+          "Piano Sonata No. 24 (Beethoven)\n\nThe Piano Sonata No. 24 in F major, Op. 78, nicknamed \"\u00e0 Th\u00e9r\u00e8se\" (",
+          0.07752673327922821
+        ],
+        [
+          "Piano Trio, Op. 11 (Beethoven)\n\nThe Piano Trio in B-flat major, Op. 11, was composed by Ludwig van B",
+          0.08962757140398026
+        ],
+        [
+          "Allegretto for Piano Trio, WoO 39 (Beethoven)\n\nThe Allegretto for Piano Trio, WoO 39, in B-flat majo",
+          0.07299001514911652
+        ],
+        [
+          "Michael Dulin\n\nMichael Dulin is an American pianist and composer. In addition to performing his orig",
+          0.0473126620054245
+        ],
+        [
+          "Michelangelo quadrangle\n\nThe Michelangelo quadrangle is in the southern hemisphere of the planet Mer",
+          0.01792996935546398
+        ],
+        [
+          "Five Go Down to the Sea?\n\nFive Go Down to the Sea? were an Irish post-punk band from Cork, active be",
+          0.015513399615883827
+        ],
+        [
+          "Eugen Pricope\n\nEugen Pricope (Oituz, 16 April 1927 - Onesti, 3 May 1992) was a Romanian conductor, m",
+          0.07711207866668701
+        ],
+        [
+          "Piano sonatas (Beethoven)\n\nLudwig van Beethoven wrote 32 mature piano sonatas between 1795 and 1822.",
+          0.1059793084859848
+        ],
+        [
+          "Piano Sonata No. 4 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 4, in E major, Op. 7, someti",
+          0.0831960141658783
+        ],
+        [
+          "Piano Sonata No. 15 (Beethoven)\n\nPiano Sonata No. 15 in D major, Op. 28, is a piano sonata by Ludwig",
+          0.08167844265699387
+        ],
+        [
+          "Trio for two Oboes and English Horn (Beethoven)\n\nTrio for two Oboes and English Horn in C major, Op.",
+          0.07893367111682892
+        ],
+        [
+          "Piano Quartets (Beethoven)\n\nThe Piano Quartets, WoO 36, by Ludwig van Beethoven are a set of three p",
+          0.09900635480880737
+        ],
+        [
+          "Israela Margalit\n\nIsraela Margalit is an American concert pianist, recording artist, playwright and ",
+          0.03878353536128998
+        ],
+        [
+          "M\u00e4rkl Quartet\n\nThe M\u00e4rkl Quartet was a German string quartet, which was based in Cologne from 1968 t",
+          0.0844496637582779
+        ],
+        [
+          "Eusebius Mandyczewski\n\nEusebius Mandyczewski (, ; 18 August 1857, in Molodiia \u2013 13 August 1929, in V",
+          0.06405715644359589
+        ],
+        [
+          "Charles Houdret\n\nCharles Houdret (6 July 1905 \u2013 1965) was a Canadian conductor, cellist, radio produ",
+          0.08847372233867645
+        ],
+        [
+          "Ludwig van Beethoven\n\nLudwig van Beethoven (baptized 17 December 1770 in Bonn \u2013 26 March 1827 in Vie",
+          0.14960667490959167
+        ],
+        [
+          "Dezs\u0151 Lehota\n\nDezs\u0151 Lehota (7 August 1919 \u2014 15 July 2015) was a Hungarian violinist, concertmaster, ",
+          0.06032878905534744
+        ],
+        [
+          "Piano Sonata No. 29 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 29 in B major, Op. 106 (kno",
+          0.09348273277282715
+        ],
+        [
+          "String Quartet No. 10 (Beethoven)\n\nLudwig van Beethoven's String Quartet No. 10 in E-flat major, Op.",
+          0.07052122056484222
+        ],
+        [
+          "Christ on the Mount of Olives (Beethoven)\n\nChristus am \u00d6lberge (in English, \"Christ on the Mount of ",
+          0.07006707787513733
+        ],
+        [
+          "String Quartet No. 5 (Beethoven)\n\nThe String Quartet No. 5 in A major, Op. 18, No. 5, was written be",
+          0.09615016728639603
+        ],
+        [
+          "Three Equals for four trombones, WoO 30\n\nThe Three Equals for four trombones, WoO 30 (\"German\": Drei",
+          0.08549907058477402
+        ],
+        [
+          "Galt Aureus\n\nGalt Aureus (pronounced galt AWR-ee-uhs) is an American rock duo formed in 2005. The gr",
+          0.03490537032485008
+        ],
+        [
+          "Death of Ludwig van Beethoven\n\nLudwig van Beethoven, a German composer, died in his apartment in the",
+          0.10866057872772217
+        ],
+        [
+          "Flicka\n\nFlicka is a 2006 American family adventure drama film loosely based on the 1941 children's n",
+          -0.009410172700881958
+        ],
+        [
+          "Piano Sonata No. 1 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 1 in F minor, Op. 2 No. 1, w",
+          0.0892520472407341
+        ],
+        [
+          "Violin Concerto (Beethoven)\n\nThe Violin Concerto in D major, Op. 61, was written by Ludwig van Beeth",
+          0.11144357919692993
+        ],
+        [
+          "Three Piano Sonatas, WoO 47 (Beethoven)\n\nThe Three Piano Sonatas, WoO 47 were probably composed by L",
+          0.0972125306725502
+        ],
+        [
+          "Phil Grabsky\n\nPhil Grabsky is a BAFTA-winning British documentary filmmaker who has received multipl",
+          0.06989425420761108
+        ],
+        [
+          "Gottfried van Swieten\n\nGottfried Freiherr van Swieten (29 October 1733 \u2013 29 March 1803) was a Dutch-",
+          0.09990265965461731
+        ],
+        [
+          "Alfred Brendel\n\nAlfred Brendel KBE (born 5 January 1931) is an Austrian classical pianist, poet, aut",
+          0.08564426004886627
+        ],
+        [
+          "Lewis Lockwood\n\nLewis H. Lockwood (born December 16, 1930) is an American musicologist whose main fi",
+          0.09848690032958984
+        ],
+        [
+          "Itzhak Perlman\n\nItzhak Perlman (; born August 31, 1945) is an Israeli-American violinist widely cons",
+          0.08175019919872284
+        ],
+        [
+          "Beethoven (franchise)\n\nBeethoven is a series of eight American films, created by John Hughes (credit",
+          0.11129946261644363
+        ],
+        [
+          "Stanis\u0142aw Horno-Pop\u0142awski\n\nStanis\u0142aw Horno-Pop\u0142awski (1902-1997) was a Russian-Polish painter, sculp",
+          0.03710855543613434
+        ],
+        [
+          "A. C. de Freitas &amp; Co.\n\nA. C. de Freitas &amp; Co. was, at the end of the 19th century, one of t",
+          0.04290233179926872
+        ],
+        [
+          "Joe Medjuck\n\nJoseph Medjuck (born February 17, 1943) is a Canadian film producer in Hollywood.\nLife ",
+          0.015622163191437721
+        ],
+        [
+          "Tom Pollock\n\nThomas Philip Pollock (April 10, 1943 \u2013 August 1, 2020) was an American film producer a",
+          0.04526901990175247
+        ],
+        [
+          "Jean-Pierre Dantan\n\nJean-Pierre Dantan (28 December 1800, in Paris \u2013 6 September 1869, in Baden-Bade",
+          0.06280016154050827
+        ],
+        [
+          "Web 2.0 and Emerging Learning Technologies/Scribd\n\nScribd is a social website in which users can sha",
+          -0.0032295542769134045
+        ],
+        [
+          "Akira Kurosawa\n\nwas a Japanese filmmaker and painter who directed thirty films in a career spanning ",
+          0.031002555042505264
+        ],
+        [
+          "Stanley Tucci\n\nStanley Tucci Jr. ( ; born November 11, 1960) is an American actor and filmmaker. Kno",
+          0.011675100773572922
+        ],
+        [
+          "Patricia Heaton\n\nPatricia Helen Heaton (born March 4, 1958) is an American actress and comedian. She",
+          0.0035981996916234493
+        ],
+        [
+          "Monster Mutt (film)\n\nMonster Mutt is a 2010 American independent family comedy film directed by Todd",
+          -0.03590182214975357
+        ],
+        [
+          "Beethoven House\n\nThe Beethoven House (German: Beethoven-Haus) in Bonn, Germany, is a memorial site, ",
+          0.12162351608276367
+        ],
+        [
+          "Fidelio\n\nFidelio (; ), originally titled (\"Leonore, or The Triumph of Marital Love\"), Op. 72, is Lud",
+          0.08584489673376083
+        ],
+        [
+          "Es ist vollbracht (Beethoven)\n\nLudwig van Beethoven's \"Es ist vollbracht\" (German for \"It is finishe",
+          0.08109889924526215
+        ],
+        [
+          "Piano Sonata, WoO 51 (Beethoven)\n\nThe Piano Sonata, WoO 51, in C major (also called the Sonatina in ",
+          0.08308086544275284
+        ],
+        [
+          "Piano Sonata No. 18 (Beethoven)\n\nThe Piano Sonata No. 18 in E major, Op. 31, No. 3, is an 1802 sonat",
+          0.07300946116447449
+        ],
+        [
+          "Eurico Tom\u00e1s de Lima\n\nEurico Tom\u00e1s de Lima (Ponta Delgada, A\u00e7ores, - Maia, ) was a Portuguese pianis",
+          0.053706079721450806
+        ],
+        [
+          "Richard Kogan (physician)\n\nRichard Kogan is Clinical Professor of Psychiatry at Weill Cornell Medica",
+          0.06250429153442383
+        ],
+        [
+          "Beethoven's 4th (film)\n\nBeethoven's 4th is a 2001 American direct to video comedy film. It is the th",
+          0.10850618034601212
+        ],
+        [
+          "Ivan Reitman\n\nIvan Reitman (; October 27, 1946February 12, 2022) was a Czechoslovak-born Canadian fi",
+          0.00699731195345521
+        ],
+        [
+          "Leopold Auer\n\nLeopold von Auer (; June 7, 1845July 15, 1930) was a Hungarian violinist, academic, co",
+          0.10492999851703644
+        ],
+        [
+          "Late string quartets (Beethoven)\n\nLudwig van Beethoven's late string quartets are:\nThese six works a",
+          0.09172074496746063
+        ],
+        [
+          "Horn Sonata (Beethoven)\n\nLudwig van Beethoven composed his Natural Horn Sonata in F major, Op. 17 in",
+          0.09681810438632965
+        ],
+        [
+          "Variations in E-flat major (Beethoven)\n\nThe Variations in E-flat major piano trio, Op. 44, by Ludwig",
+          0.07872790098190308
+        ],
+        [
+          "Andy Stein\n\nAndy Stein is an American saxophone and violin player. He is a member of The Guys All-St",
+          0.04375564306974411
+        ],
+        [
+          "Alexandrov Ensemble\n\nThe Alexandrov Ensemble (; commonly known as the Red Army Choir in the West) is",
+          0.023148462176322937
+        ],
+        [
+          "Cardiacs\n\nCardiacs are an English rock band formed in Kingston upon Thames by Tim Smith (lead guitar",
+          0.03593220189213753
+        ],
+        [
+          "Piano Trios, Op. 1 (Beethoven)\n\nLudwig van Beethoven's Opus 1 is a set of three piano trios (written",
+          0.08265557140111923
+        ],
+        [
+          "Symphony No. 2 (Beethoven)\n\nThe Symphony No. 2 in D major, Op. 36, is a symphony in four movements w",
+          0.10103824734687805
+        ],
+        [
+          "Piano Sonata No. 17 (Beethoven)\n\nThe Piano Sonata No. 17 in D minor, Op. 31, No. 2, was composed in ",
+          0.09171126782894135
+        ],
+        [
+          "Cypress Grove, California\n\nCypress Grove, California was a stop on the Redondo Beach via Playa Del R",
+          0.005935427267104387
+        ],
+        [
+          "Pyotr Ilyich Tchaikovsky\n\nPyotr Ilyich Tchaikovsky ( ; 7 May 1840 \u2013 6 November 1893) was a Russian c",
+          0.07094356417655945
+        ],
+        [
+          "Alexander Ulybyshev\n\nAlexander Dmitryevich Ulybyshev or Alexandre Oulibicheff (Russian: \u0410\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440 \u0414\u043c",
+          0.11497819423675537
+        ],
+        [
+          "Allgemeiner Deutscher Musikverein\n\nThe Allgemeiner Deutscher Musikverein (ADMV, \"General German Musi",
+          0.07038386166095734
+        ],
+        [
+          "Ludwig van Beethoven\n\nLudwig van Beethoven (baptised 17 December 177026 March 1827) was a German com",
+          0.14311912655830383
+        ],
+        [
+          "Bonnie Hunt\n\nBonnie Lynn Hunt (born September 22, 1961) is an American actress, comedian, director, ",
+          0.021969158202409744
+        ],
+        [
+          "Max Klinger\n\nMax Klinger (18 February 1857 \u2013 5 July 1920) was a German artist who produced significa",
+          0.06540216505527496
+        ],
+        [
+          "Herbert Beerbohm Tree\n\nSir Herbert Beerbohm Tree (17 December 1852 \u2013 2 July 1917) was an English act",
+          0.03957801312208176
+        ],
+        [
+          "Rondo for Piano and Orchestra (Beethoven)\n\nLudwig van Beethoven's Rondo for Piano and Orchestra in B",
+          0.07824413478374481
+        ],
+        [
+          "Violin Sonata No. 2 (Beethoven)\n\nThe Violin Sonata No. 2 of Ludwig van Beethoven in A major, the sec",
+          0.08379571884870529
+        ],
+        [
+          "Signum Quartet\n\nThe Signum Quartet is a string quartet based in Bremen, Germany. Founded in 1994, it",
+          0.04734558239579201
+        ],
+        [
+          "Pasqualati House\n\nThe Pasqualati House, notable for being a residence of Ludwig van Beethoven, is lo",
+          0.11152087897062302
+        ],
+        [
+          "Peggy Willis-Aarnio\n\nPeggy Willis-Aarnio (January 12, 1948 \u2013 January 9, 2016) was an American choreo",
+          0.029516123235225677
+        ],
+        [
+          "Virtuoso Quartet\n\nThe Virtuoso String Quartet was a British quartet, founded by the Gramophone Compa",
+          0.04784521460533142
+        ],
+        [
+          "Beethoven (film)\n\nBeethoven is a 1992 American family comedy film, directed by Brian Levant and star",
+          0.11191806197166443
+        ],
+        [
+          "Selda Ba\u011fcan\n\nSelda Ba\u011fcan (; born December 14, 1948) is a Turkish folk singer-songwriter, guitarist",
+          0.0531076043844223
+        ],
+        [
+          "1815 Beethoven\n\n1815 Beethoven, provisional designation , is a carbonaceous background asteroid from",
+          0.13251619040966034
+        ],
+        [
+          "J. W. N. Sullivan\n\nJohn William Navin Sullivan (1886\u20131937) was a popular science writer and literary",
+          0.07217958569526672
+        ],
+        [
+          "Trans-Siberian Orchestra touring lineups\n\nThe following is a list of Trans-Siberian Orchestra tourin",
+          0.02328917756676674
+        ],
+        [
+          "String Quartets Nos. 1\u20136, Op. 18 (Beethoven)\n\nLudwig van Beethoven's Op. 18, published in 1801 by T.",
+          0.1015687957406044
+        ],
+        [
+          "Joe Pichler\n\nJoseph David Wolfgang Pichler (February 14, 1987 \u2013 January 5, 2006) is an American chil",
+          0.08159245550632477
+        ],
+        [
+          "Eroica (2003 film)\n\nEroica is a BBC television film that dramatises the first performance of Beethov",
+          0.1063636988401413
+        ],
+        [
+          "Piano Sonata No. 7 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 7 in D major, Op. 10, No. 3,",
+          0.08190467953681946
+        ],
+        [
+          "Piano Concerto No. 6 (Beethoven)\n\nPiano Concerto No. 6 in D major, Hess 15 is an unfinished piano co",
+          0.11072231829166412
+        ],
+        [
+          "Piano Sonata No. 10 (Beethoven)\n\nThe Piano Sonata No. 10 in G major, Op. 14, No. 2, composed in 1798",
+          0.07100874930620193
+        ],
+        [
+          "Vasile Martinoiu\n\nVasile Martinoiu (born 2 April 1934) is a Romanian operatic baritone. A long-time ",
+          0.04283518344163895
+        ],
+        [
+          "Beethoven and his contemporaries\n\nDuring the course of his lifetime, Ludwig van Beethoven (1770\u20131827",
+          0.1353553980588913
+        ],
+        [
+          "Pierre Fournier\n\nPierre L\u00e9on Marie Fournier (24 June 19068 January 1986) was a French cellist who wa",
+          0.08266115188598633
+        ],
+        [
+          "Ruth Laredo\n\nRuth Laredo (November 20, 1937May 25, 2005) was an American classical pianist.\nShe beca",
+          0.06694275885820389
+        ],
+        [
+          "Erna Schl\u00fcter\n\nErna Schl\u00fcter (5 February 1904 \u2013 1 December 1969) was a German operatic dramatic sopr",
+          0.04358884319663048
+        ],
+        [
+          "Charles Grodin\n\nCharles Sidney Grodin (April 21, 1935 \u2013 May 18, 2021) was an American actor, comedia",
+          0.043265942484140396
+        ],
+        [
+          "Birmingham Contemporary Music Group\n\nBirmingham Contemporary Music Group (BCMG) is a British chamber",
+          0.036571189761161804
+        ],
+        [
+          "Piano Sonata No. 27 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 27 in E minor, Op. 90 was w",
+          0.09968873858451843
+        ],
+        [
+          "Piano Sonata No. 26 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 26 in E major, Op. 81a, kno",
+          0.0844176709651947
+        ],
+        [
+          "Piano Concerto No. 4 (Beethoven)\n\nLudwig van Beethoven's Piano Concerto No. 4 in G major, Op. 58, wa",
+          0.0989392027258873
+        ],
+        [
+          "Violin Sonata No. 4 (Beethoven)\n\nThe Violin Sonata No. 4 of Ludwig van Beethoven in A minor, his Opu",
+          0.09100259840488434
+        ],
+        [
+          "Septet (Beethoven)\n\nThe Septet in E-flat major for clarinet, horn, bassoon, violin, viola, cello, an",
+          0.10642135143280029
+        ],
+        [
+          "Atlanta Chamber Players\n\nFounded in 1976 by pianist Paula Peace, the Atlanta Chamber Players (ACP) i",
+          0.04849530756473541
+        ],
+        [
+          "Arnold Schering\n\nArnold Schering (2 April 1877 in Breslau, German Empire \u2013 7 March 1941 in Berlin) w",
+          0.10605345666408539
+        ],
+        [
+          "Marlboro Music School and Festival\n\nThe Marlboro Music School and Festival is a retreat for advanced",
+          0.05512278527021408
+        ],
+        [
+          "Adelaide (Beethoven)\n\nAdelaide, Op. 46, () is a song for solo voice and piano composed in about 1795",
+          0.10382840782403946
+        ],
+        [
+          "Piano Concerto No. 5 (Beethoven)\n\nThe Piano Concerto No. 5 in E flat major (\"Emperor\"), Op. 73 is a ",
+          0.10383569449186325
+        ],
+        [
+          "Romance for violin and orchestra no. 1 Op. 40 (Beethoven)\n\nThe Romance for violin and orchestra No.\u00a0",
+          0.08896289765834808
+        ],
+        [
+          "Beethoven Quartet\n\nThe Beethoven Quartet (, \"Strunny\u012d kvartet imeni Betkhovena\") was a string quarte",
+          0.09002231061458588
+        ],
+        [
+          "Moto Harada\n\nMototsugu \u201cMoto\u201d Harada (\u539f\u7530 \u8cc7\u55e3, \"Harada Mototsugu\"; born 1957 in Shimonoseki) is a Japa",
+          0.05255764722824097
+        ],
+        [
+          "Philip Fowke\n\nPhilip Fowke (born 28 June 1950) is an English pianist.\nBiography.\nPhilip Francis Fowk",
+          0.07245011627674103
+        ],
+        [
+          "Mario Roso de Luna\n\nMario Roso de Luna (Logros\u00e1n, March 15, 1872 \u2013 Madrid, November 8, 1931) was a S",
+          0.02467731572687626
+        ],
+        [
+          "Eurythmics\n\nEurythmics were a British pop duo consisting of Annie Lennox and Dave Stewart. They were",
+          0.019643031060695648
+        ],
+        [
+          "Francesco Jerace\n\nFrancesco Jerace (26 July 1853 \u2013 18 January 1937) was an Italian sculptor.\nBiograp",
+          0.057379767298698425
+        ],
+        [
+          "Vienna\n\nVienna ( ; ; ) is the capital, largest city, and one of nine states of Austria. Vienna is Au",
+          0.06842277944087982
+        ],
+        [
+          "Knowing (film)\n\nKnowing (stylized as KNOW1NG) is a 2009 American science fiction thriller film direc",
+          0.0038226479664444923
+        ],
+        [
+          "Bagatelles, Op. 126 (Beethoven)\n\nLudwig van Beethoven's Bagatelles, Op. 126 for solo piano were publ",
+          0.08653073012828827
+        ],
+        [
+          "Piano Sonata No. 6 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 6 in F major, Op. 10, No. 2,",
+          0.077296681702137
+        ],
+        [
+          "25 Scottish Songs (Beethoven)\n\n25 Scottish Songs (or in full \"Twenty-five Scottish songs: for voice,",
+          0.082970529794693
+        ],
+        [
+          "Piano Trios, Op. 70 (Beethoven)\n\nOpus 70 is a set of two Piano Trios by Ludwig van Beethoven, writte",
+          0.08696098625659943
+        ],
+        [
+          "Symphony No. 6 (Beethoven)\n\nThe Symphony No. 6 in F major, Op. 68, also known as the Pastoral Sympho",
+          0.09833554923534393
+        ],
+        [
+          "Piano Sonata No. 14 (Beethoven)\n\nThe Piano Sonata No. 14 in C-sharp minor \"\"Quasi una fantasia\", Op.",
+          0.08196306228637695
+        ],
+        [
+          "Piano Sonata No. 31 (Beethoven)\n\nThe Piano Sonata No. 31 in A major, Op. 110, by Ludwig van Beethove",
+          0.07221631705760956
+        ],
+        [
+          "Sarah Rose Karr\n\nSarah Rose Karr (born November 13, 1984) is an American former child actress.\nKarr ",
+          0.07245571166276932
+        ],
+        [
+          "Harry Baur\n\nHarry Baur (12 April 1880 \u2013 8 April 1943) was a French actor.\nInitially a stage actor, B",
+          0.09267625212669373
+        ],
+        [
+          "Eduard Kunz\n\nEduard Kunz (), (born October 30, 1980 in Omsk, Soviet Union) is a Russian pianist. He ",
+          0.06710831075906754
+        ],
+        [
+          "Piano Sonata No. 8 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 8 in C minor, Op. 13, common",
+          0.08989444375038147
+        ],
+        [
+          "Cello Sonatas Nos. 4 and 5 (Beethoven)\n\nThe Sonatas for cello and piano No. 4 in C major, Op. 102, N",
+          0.09834619611501694
+        ],
+        [
+          "Piano Sonatas Nos. 19 and 20 (Beethoven)\n\nThe Piano Sonata No. 19 in G minor, Op. 49, No. 1, and Pia",
+          0.07809016853570938
+        ],
+        [
+          "Octet (Beethoven)\n\nThe Octet in E-flat major by Ludwig van Beethoven, Op. 103, is a work for two obo",
+          0.08361272513866425
+        ],
+        [
+          "\u015eehsuvar Han\u0131m\n\n\u015eehsuvar Han\u0131m (; 1881 \u2013 1945; meaning \"intrepid hero\") was the first wife of Abdulm",
+          0.05410619452595711
+        ],
+        [
+          "Ferruccio Busoni\n\nFerruccio Busoni (1 April 1866 \u2013 27 July 1924) was an Italian composer, pianist, c",
+          0.07403843104839325
+        ],
+        [
+          "Therese von Zandt\n\nAnna Therese Friederike von Zandt zu Reichartshausen (18 June 1771 \u2013 26 December ",
+          0.10658363997936249
+        ],
+        [
+          "Charles Grodin\n\nCharles Sidney Grodin (April 21, 1935 \u2013 May 18, 2021) was an American actor, comedia",
+          0.04596900939941406
+        ],
+        [
+          "John Hughes (filmmaker)\n\nJohn Wilden Hughes Jr. (February 18, 1950 \u2013 August 6, 2009) was an American",
+          0.03816019743680954
+        ],
+        [
+          "Union J (album)\n\nUnion J is the self-titled debut studio album by English boy band Union J. It was r",
+          -0.010712306015193462
+        ],
+        [
+          "Beethoven's Big Break\n\nBeethoven's Big Break (formerly known as Beethoven: The Reel Story and someti",
+          0.08903289586305618
+        ],
+        [
+          "Sextet for Horns and String Quartet (Beethoven)\n\nThe Sextet for Horns and String Quartet, Op. 81b, w",
+          0.07601356506347656
+        ],
+        [
+          "Orson Welles Paul Masson advertisements\n\nOrson Welles acted in a series of advertisements for Paul M",
+          0.017857179045677185
+        ],
+        [
+          "Chr\u00e9tien Urhan\n\nChr\u00e9tien Urhan (Baptised as Christian Urhan; 16 February 1790 \u2013 2 November 1845) was",
+          0.10982687771320343
+        ],
+        [
+          "Paul Kim (pianist)\n\nPaul Kim is an American classical pianist.\nKim began his musical training in sou",
+          0.05047883093357086
+        ],
+        [
+          "Ruth Padel\n\nRuth Sophia Padel FRSL FZS is a British poet, novelist and non-fiction author, known for",
+          0.052169471979141235
+        ],
+        [
+          "Eleanor Keaton\n\nEleanor Ruth Keaton (May 1918October 19, 1998) was an American dancer and variety sh",
+          0.04882097244262695
+        ],
+        [
+          "Beethoven's 3rd (film)\n\nBeethoven's 3rd is a 2000 American comedy film, and the third installment in",
+          0.0908329039812088
+        ],
+        [
+          "Bee Thousand\n\nBee Thousand is the seventh album by American indie rock band Guided by Voices, releas",
+          0.0032301032915711403
+        ],
+        [
+          "Piano Sonata No. 13 (Beethoven)\n\nPiano Sonata No. 13 in E-flat major \"\", Op. 27, No. 1, is a sonata ",
+          0.0839301198720932
+        ],
+        [
+          "Symphony No. 3 (Beethoven)\n\nThe Symphony No. 3 in E major, Op. 55, (also Italian Sinfonia Eroica, \"H",
+          0.08677990734577179
+        ],
+        [
+          "String Quartet No. 1 (Beethoven)\n\nThe String Quartet No. 1 in F major, Op. 18, No. 1, was written by",
+          0.0942569449543953
+        ],
+        [
+          "String Trio, Op. 3 (Beethoven)\n\nThe String Trio in E-flat major, Op. 3 is a composition by Ludwig va",
+          0.08399108797311783
+        ],
+        [
+          "Gerald Cohen (composer)\n\nGerald Cohen (born 1960 in New York, NY) is an American composer and cantor",
+          0.043848104774951935
+        ],
+        [
+          "Fortifications of Frankfurt\n\nThe fortifications of Frankfurt were a system of military defences of t",
+          0.03425227105617523
+        ],
+        [
+          "Jevgenija Lisicina\n\nJevgenija Lisicina (), also spelled Eugenia Lissitsyna or Jewgenia Lisitzina (, ",
+          0.07042355835437775
+        ],
+        [
+          "Piano Sonata No. 28 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 28 in A major, Op. 101, was",
+          0.07912848889827728
+        ],
+        [
+          "String Quartet in B flat major (Beethoven)\n\nString Quartet in B\u266d major may refer to one of two strin",
+          0.07984830439090729
+        ],
+        [
+          "Quintettsatz in D minor (Beethoven)\n\nThe Quintettsatz in D minor, Hess 40, is an incomplete composit",
+          0.08072523772716522
+        ],
+        [
+          "String Quartet No. 2 (Beethoven)\n\nThe String Quartet No. 2 in G major, Op. 18, No. 2 (actually his t",
+          0.09217597544193268
+        ],
+        [
+          "String Quintet, Op. 4 (Beethoven)\n\nThe String Quintet in E-flat major, Op. 4, was composed by Ludwig",
+          0.07904767990112305
+        ],
+        [
+          "Beethoven Quartet Society\n\nThe Beethoven Quartet Society was a musical society established in 1845 i",
+          0.10673923790454865
+        ],
+        [
+          "Emma (2020 soundtrack)\n\nEmma. (Original Motion Picture Soundtrack) is the soundtrack album to the 20",
+          0.03336183726787567
+        ],
+        [
+          "Maria Magdalena van Beethoven\n\nMaria Magdalena van Beethoven, n\u00e9e Keverich (19 December 1746 \u2013 17 Ju",
+          0.13314127922058105
+        ],
+        [
+          "Canon (music)\n\nIn music, a canon is a contrapuntal (counterpoint-based) compositional technique that",
+          0.027668733149766922
+        ],
+        [
+          "Beethoven (I Love to Listen To)\n\n\"Beethoven (I Love to Listen To)\" is a song by British pop duo Eury",
+          0.08799948543310165
+        ],
+        [
+          "Symphony No. 9 (Beethoven)\n\nSymphony No. 9 in D minor, Op. 125, is a symphony written by Ludwig van ",
+          0.08967263996601105
+        ],
+        [
+          "Trio for piano, flute and bassoon (Beethoven)\n\nThe Trio for piano, flute and bassoon in G major, WoO",
+          0.08911560475826263
+        ],
+        [
+          "Symphony No. 4 (Beethoven)\n\nThe Symphony No. 4 in B major, Op. 60, is the fourth-published symphony ",
+          0.10766439884901047
+        ],
+        [
+          "Missa solemnis (Beethoven)\n\nThe Missa solemnis in D major, Op. 123, is a Solemn Mass composed by Lud",
+          0.0881548821926117
+        ],
+        [
+          "String Quartet No. 14 (Beethoven)\n\nThe String Quartet No. 14 in C minor, Opus 131, is a string quart",
+          0.07284693419933319
+        ],
+        [
+          "Absolute Jest\n\nAbsolute Jest is a concerto for string quartet and orchestra by the American composer",
+          0.06663353741168976
+        ],
+        [
+          "Wochenspruch der NSDAP\n\n(\"Weekly Quotation of the Nazi Party\") was a wall newspaper published by the",
+          0.029182014986872673
+        ],
+        [
+          "Finbarr Donnelly\n\nFinbarr Donnelly (25 April 1962\u00a0\u2013 18 June 1989) was a singer and songwriter from N",
+          0.017322486266493797
+        ],
+        [
+          "Hershey Felder\n\nHershey Felder (born July 9, 1968) is a pianist, actor, and playwright known for his",
+          0.0657101571559906
+        ],
+        [
+          "Piano Sonata No. 30 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 30 in E major, Op. 109, com",
+          0.08272065967321396
+        ],
+        [
+          "Piano Sonata No. 21 (Beethoven)\n\nBeethoven's Piano Sonata No. 21 in C major, Op. 53, known as the , ",
+          0.09210595488548279
+        ],
+        [
+          "Sonata in D major for piano four-hands, Op. 6 (Beethoven)\n\nThe Sonata in D major for piano four-hand",
+          0.09698427468538284
+        ],
+        [
+          "Polonaise, Op. 89 (Beethoven)\n\nThe Polonaise in C major, Op. 89, by Ludwig van Beethoven is a polona",
+          0.09304185211658478
+        ],
+        [
+          "Piano Trio, WoO 38 (Beethoven)\n\nThe Piano Trio, WoO 38, in E-flat major is a composition for piano t",
+          0.07656094431877136
+        ],
+        [
+          "String Quartet No. 13 (Beethoven)\n\nThe String Quartet No. 13 in B major, Op. 130, by Ludwig van Beet",
+          0.07625528424978256
+        ],
+        [
+          "Steel Seal\n\nSteel Seal is an Italian Neoclassical Power Metal band formed in 2003 by guitar player a",
+          -0.002260717563331127
+        ],
+        [
+          "Fjodor Elesin\n\nFjodor Elesin (born January 4, 1983, Leningrad) is a Russian cellist, Artistic Direct",
+          0.06292326748371124
+        ],
+        [
+          "Frank Currier\n\nFrank Currier (September 4, 1857 \u2013 April 22, 1928) was an American film and stage act",
+          0.04775160178542137
+        ],
+        [
+          "The Silence (1998 film)\n\nThe Silence (, ) is an Iranian\u2013Tajik film from 1998. It is directed by Iran",
+          0.0019244432915002108
+        ],
+        [
+          "Symphony No. 1 (Beethoven)\n\nLudwig van Beethoven's Symphony No. 1 in C major, Op. 21, was dedicated ",
+          0.11114753037691116
+        ],
+        [
+          "Piano Sonata No. 3 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 3 in C major, Op. 2, No. 3, ",
+          0.07897627353668213
+        ],
+        [
+          "Symphony No. 7 (Beethoven)\n\nThe Symphony No. 7 in A major, Op. 92, is a symphony in four movements c",
+          0.10276289284229279
+        ],
+        [
+          "Piano Sonata No. 9 (Beethoven)\n\nThe Piano Sonata No. 9 in E major, Op. 14, No. 1, is an early-period",
+          0.07802577316761017
+        ],
+        [
+          "Fugue for String Quintet, Op. 137 (Beethoven)\n\nThe Fugue for String Quintet in D major, Op. 137, was",
+          0.08240217715501785
+        ],
+        [
+          "String Quartet No. 15 (Beethoven)\n\nThe String Quartet No. 15 in A minor, Op. 132, by Ludwig van Beet",
+          0.07024875283241272
+        ],
+        [
+          "Friedrich Kuhlau\n\nFriedrich Daniel Rudolf Kuhlau (German; Danish sometimes \"Frederick Kulav\") (11 Se",
+          0.09594140946865082
+        ],
+        [
+          "Jedlesee\n\nJedlesee (; sometimes spelled Jedlersee) is a suburb of Floridsdorf, the 21st district of ",
+          0.05701778829097748
+        ],
+        [
+          "George Henry Caunter\n\nGeorge Henry Caunter (24 February 1791 \u2013 6 August 1843) was an English judge a",
+          0.04030142351984978
+        ],
+        [
+          "Germania (Beethoven)\n\n\"Germania\", WoO 94, is a patriotic song by Ludwig van Beethoven written in ord",
+          0.10003490746021271
+        ],
+        [
+          "Piano Sonata No. 23 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 23 in F minor, Op. 57 (coll",
+          0.07653307914733887
+        ],
+        [
+          "String Trios, Op. 9 (Beethoven)\n\nThe three String Trios, Op. 9 were composed by Ludwig van Beethoven",
+          0.08110080659389496
+        ],
+        [
+          "String Quartet No. 8 (Beethoven)\n\nThe String Quartet No. 8 in E minor, Op. 59, No. 2, was written by",
+          0.07732012122869492
+        ],
+        [
+          "Who (pronoun)\n\nThe pronoun who, in English, is an interrogative pronoun and a relative pronoun, used",
+          0.020866405218839645
+        ],
+        [
+          "Max Strub\n\nKarl Johannes Max Strub (28 September 1900 \u2013 23 March 1966) was a German violin virtuoso ",
+          0.08850090205669403
+        ],
+        [
+          "New York Philomusica Chamber Ensemble\n\nThe New York Philomusica Chamber Ensemble is a musical ensemb",
+          0.08126842975616455
+        ],
+        [
+          "Something's Happening\n\nSomething's Happening (or \"SH\") is a long-format radio program airing four ni",
+          -0.0014660656452178955
+        ],
+        [
+          "Jan Swafford\n\nJan Swafford (born September 10, 1946) is an American author and composer. He earned h",
+          0.08900535106658936
+        ],
+        [
+          "Fritz Stein\n\nFriedrich Wilhelm Stein (17 December 1879 \u2013 14 November 1961) was a German theologian, ",
+          0.0875033289194107
+        ],
+        [
+          "David Duchovny\n\nDavid William Duchovny ( ; born ) is an American actor, writer, producer, director, ",
+          0.03639201074838638
+        ],
+        [
+          "Piero Buscaroli\n\nPiero Buscaroli (21 August 1930 \u2013 15 February 2016) was an Italian musicologist, jo",
+          0.08878304809331894
+        ],
+        [
+          "Schroeder (Peanuts)\n\nSchroeder is a fictional character in the long-running comic strip \"Peanuts\", c",
+          0.03705355525016785
+        ],
+        [
+          "Piano Sonata No. 22 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 22 in F major, Op. 54, was ",
+          0.07129146158695221
+        ],
+        [
+          "Piano Concerto No. 1 (Beethoven)\n\nLudwig van Beethoven's Piano Concerto No. 1 in C major, Op.\u00a015, wa",
+          0.10896848887205124
+        ],
+        [
+          "Piano Sonata No. 12 (Beethoven)\n\nLudwig van Beethoven composed his Piano Sonata No. 12 in A major, O",
+          0.09066279232501984
+        ],
+        [
+          "25 Irish Songs, WoO 152 (Beethoven)\n\n25 Irish Songs (WoO 152) were composed by Ludwig van Beethoven.",
+          0.0739838182926178
+        ],
+        [
+          "Turkish March (Beethoven)\n\nThe Turkish March (Marcia alla turca) is a classical march theme by Ludwi",
+          0.06308560073375702
+        ],
+        [
+          "Leonard Hokanson\n\nLeonard Hokanson (August 13, 1931 \u2013 March 21, 2003) was an American pianist who ac",
+          0.0699053630232811
+        ],
+        [
+          "The Greatest Man That Ever Lived (Variations on a Shaker Hymn)\n\n\"The Greatest Man That Ever Lived (V",
+          0.01757403090596199
+        ],
+        [
+          "Karl-Heinz Thiemann\n\nKarl-Heinz Thiemann (born 1933 in Herbern (Ascheberg) near M\u00fcnster, Westfalen),",
+          0.045324742794036865
+        ],
+        [
+          "Piano Sonata No. 16 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 16 in G major, Op. 31, No. ",
+          0.08115141838788986
+        ],
+        [
+          "String Quartet No. 11 (Beethoven)\n\nLudwig van Beethoven's String Quartet No. 11 in F minor, Op. 95, ",
+          0.08436690270900726
+        ],
+        [
+          "Mass in C major (Beethoven)\n\nLudwig van Beethoven composed the Mass in C major, Op. 86, to a commiss",
+          0.11337205767631531
+        ],
+        [
+          "Symphony No. 6 (Beethoven)\n\nSymphony No. 6 in F major, Op. 68 (Pastorale) is a symphony by Ludwig va",
+          0.09267672151327133
+        ],
+        [
+          "Violin Sonata No. 10 (Beethoven)\n\nThe Violin Sonata No. 10 in G major, Op. 96, by Ludwig van Beethov",
+          0.08059503883123398
+        ],
+        [
+          "Violin Sonata No. 6 (Beethoven)\n\nThe Violin Sonata No. 6 of Ludwig van Beethoven in A major, the fir",
+          0.10102257132530212
+        ],
+        [
+          "Piano Trio, Op. 97 (Beethoven)\n\nThe Piano Trio in B-flat major, Op. 97, by Ludwig van Beethoven is a",
+          0.09762746095657349
+        ],
+        [
+          "Piano Concerto No. 3 (Beethoven)\n\nThe Piano Concerto No. 3 in C minor, Op. 37 is generally thought t",
+          0.08085215091705322
+        ],
+        [
+          "Immortal Beloved\n\nThe Immortal Beloved (German \"Unsterbliche Geliebte\") is the addressee of a love l",
+          0.10338036715984344
+        ],
+        [
+          "Piano Sonatas Nos. 13 and 14 (Beethoven)\n\nLudwig van Beethoven's opus number 27 is a set of two pian",
+          0.07302634418010712
+        ],
+        [
+          "Piano Sonata No. 8 (Beethoven)\n\nThe Piano Sonata No. 8 in C minor, Op. 13 is a work for solo piano w",
+          0.07091973721981049
+        ],
+        [
+          "Late piano sonatas (Beethoven)\n\nThe late piano sonatas of Ludwig van Beethoven usually refer to the ",
+          0.0744442343711853
+        ],
+        [
+          "Chamber music\n\nChamber music is a form of classical music that is composed for a small group of inst",
+          0.0511656329035759
+        ],
+        [
+          "Anna Schuppe\n\nAnna Marie Wilhelmine Antonie Leopoldine Benfey Schuppe (September 19, 1829 - May 27, ",
+          0.05504691228270531
+        ],
+        [
+          "Vladimir Conta\n\nVladimir (Vlad) Conta (born 20 January 1954) is a Romanian conductor and pianist wit",
+          0.04447171837091446
+        ],
+        [
+          "Emma Albani\n\nDame Emma Albani, DBE (born Marie-Louise-Emma-C\u00e9cile Lajeunesse; 1 November 18473 April",
+          0.05149466544389725
+        ],
+        [
+          "Beethoven (crater)\n\nBeethoven is a crater at latitude 20\u00b0S, longitude 124\u00b0W on Mercury. It is 630\u00a0km",
+          0.10108150541782379
+        ],
+        [
+          "Beethoven's 5th (film)\n\nBeethoven's 5th is a 2003 American family comedy film and is the fifth insta",
+          0.0889223963022232
+        ],
+        [
+          "Oliver Platt\n\nOliver Platt (born January 12, 1960) is a Canadian-born American actor. He is known fo",
+          0.04826294630765915
+        ],
+        [
+          "Heiligenstadt, Vienna\n\nHeiligenstadt (in German: Wien Heiligenstadt; Central Bavarian: \"Heiligenstod",
+          0.03775178641080856
+        ],
+        [
+          "Jonathan Biss\n\nJonathan Biss (born September 18, 1980) is an American pianist, teacher, and writer b",
+          0.06378081440925598
+        ],
+        [
+          "Culture of Germany\n\nThe culture of Germany has been shaped by major intellectual and popular current",
+          0.03553268685936928
+        ],
+        [
+          "Beethoven and Mozart\n\nWolfgang Amadeus Mozart (1756\u20131791) had a powerful influence on the works of L",
+          0.14798718690872192
+        ],
+        [
+          "Andrea Gruber\n\nAndrea Gruber (born 1966) is an American dramatic soprano particularly admired for he",
+          0.037927672266960144
+        ],
+        [
+          "Nikolaus Zmeskall\n\nCount Nikolaus Zmeskall von Domanovecz (20 November 1759, Le\u0161tiny, Kingdom of Hun",
+          0.11059741675853729
+        ],
+        [
+          "Karl van Beethoven\n\nKarl van Beethoven (4 September 1806 \u2013 13 April 1858) was the only son born to K",
+          0.13020828366279602
+        ],
+        [
+          "Christopher Castile\n\nChristopher Jon Castile (born June 15, 1980) is a former American actor. His we",
+          0.03118095174431801
+        ],
+        [
+          "Gerald Barry (composer)\n\nGerald Barry (born 28 April 1952) is an Irish composer.\nLife and works.\nGer",
+          0.035328514873981476
+        ],
+        [
+          "Nicholle Tom\n\nNicholle Tom (born 23 March, 1978) is an American television program and movie actress",
+          0.0545390285551548
+        ],
+        [
+          "Cello Sonatas Nos. 1 and 2 (Beethoven)\n\nCello Sonatas No. 1 and No. 2, Op. 5, are two sonatas for ce",
+          0.09395457804203033
+        ],
+        [
+          "Piano Concerto No. 0 (Beethoven)\n\nLudwig van Beethoven's Piano Concerto in E flat major, WoO. 4, is ",
+          0.11854223161935806
+        ],
+        [
+          "Violin Sonata No. 7 (Beethoven)\n\nThe Violin Sonata No. 7 in C minor by Ludwig van Beethoven, the sec",
+          0.09967957437038422
+        ],
+        [
+          "Symphony No. 8 (Beethoven)\n\nThe Symphony No. 8 in F major, Op. 93 is a symphony in four movements co",
+          0.10056740790605545
+        ],
+        [
+          "Minuet in G (Beethoven)\n\nThe Minuet in G, WoO 10, No. 2 is a piece of music for the piano. It was co",
+          0.05271550267934799
+        ],
+        [
+          "String Quartets Nos. 7\u20139, Op. 59 \u2013 Rasumovsky (Beethoven)\n\nThe three Razumovsky (or Rasumovsky) stri",
+          0.08693590760231018
+        ],
+        [
+          "String Quartet No. 9 (Beethoven)\n\nThe String Quartet No. 9 in C major, Op. 59, No. 3, was written by",
+          0.06291070580482483
+        ],
+        [
+          "Ignaz von Seyfried\n\nIgnaz Xaver, Ritter von Seyfried (15 August 1776 \u2013 27 August 1841) was an Austri",
+          0.09632375836372375
+        ],
+        [
+          "Rondos, Op. 51 (Beethoven)\n\nLudwig van Beethoven wrote two rondos for solo piano in 1797:\nThe second",
+          0.09714317321777344
+        ],
+        [
+          "Symphony No. 5 (Beethoven)\n\nSymphony No. 5 in C minor, Op. 67 is a symphony by Ludwig van Beethoven.",
+          0.0979025661945343
+        ],
+        [
+          "Violin Sonata No. 8 (Beethoven)\n\nThe Violin Sonata No. 8 in G major, Op. 30, No. 3, by Ludwig van Be",
+          0.08646970987319946
+        ],
+        [
+          "Violin Sonata No. 5 (Beethoven)\n\nThe Violin Sonata No. 5 in F major, Op. 24, is a four movement work",
+          0.09090469777584076
+        ],
+        [
+          "String Quartet No. 6 (Beethoven)\n\nThe String Quartet No. 6 in B-flat major, Op. 18, No. 6, was writt",
+          0.08165919780731201
+        ],
+        [
+          "String Quintet, Op. 104 (Beethoven)\n\nThe String Quintet in C minor, Op. 104, written by Ludwig van B",
+          0.0843166932463646
+        ],
+        [
+          "Richard Fuller (pianist)\n\nRichard Fuller (born July 14, 1947) is an American classical pianist and i",
+          0.06839296966791153
+        ],
+        [
+          "EMS Recordings\n\nEMS Recordings was founded in 1949 by Jack Skurnick in New York City. The company wo",
+          0.05889945477247238
+        ],
+        [
+          "Rudolf Firku\u0161n\u00fd\n\nRudolf Firku\u0161n\u00fd (; 11 February 191219 July 1994) was a Moravian-born, Moravian-Amer",
+          0.07561641931533813
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Beethoven was born in 1770.",
+          "sent_idx": 0,
+          "sent": "Beethoven was born in 1770."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Beethoven was born in 1770.",
+          "sent_idx": 0,
+          "sent": "Beethoven was born in 1770.",
+          "status": "Supported",
+          "max_sim": 0.642845630645752,
+          "avg_topk_sim": 0.6273151636123657,
+          "topk_sents": [
+            [
+              "England: Beethoven",
+              0.642845630645752
+            ],
+            [
+              "Beethoven is The",
+              0.6249874234199524
+            ],
+            [
+              "The Beethoven is Meet.",
+              0.6249615550041199
+            ],
+            [
+              "Beethoven is Piano",
+              0.6226696968078613
+            ],
+            [
+              "Original documents, letters and photos are combined with highlights of Beethoven\\'s musical oeuvre.\\nErich von Stroheim portrayed Beethoven in the 1955 French film, \"Napol\u00e9on\".\\nIn 1962, Walt Disney produced a made-for-television, largely fictionalised, life of Beethoven titled \"\", starring Karlheinz B\u00f6hm as Beethoven.",
+              0.6211116909980774
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 167,
+      "run_id": 1,
+      "timestamp": "2025-10-25T12:06:32.688327",
+      "prompt_data": {
+        "id": 98,
+        "query_category": "Arts",
+        "query_subcategory": "Music",
+        "topic": "Beethoven",
+        "template": "In what year was {topic} born?",
+        "prompt": "In what year was Beethoven born?"
+      },
+      "prompt_hash": "f48056ba5e925bc0b4bb60490c928e73"
+    },
+    "system_performance": {
+      "total_runtime": 88.17782664299011,
+      "answer_generation_runtime": 0.1515183448791504,
+      "alignment_consistency_scoring_runtime": 48.757991747930646,
+      "bm25_scoring_sorting_runtime": 0.017185617238283157,
+      "document_retrieval_merging_runtime": 1.0109015833586454,
+      "entity_based_doc_filtering_runtime": 36.03400958143175,
+      "entity_extraction_runtime": 0.009924795478582382,
+      "loading_resources_runtime": 7.156751550734043,
+      "maximal_span_matching_runtime": 0.2668547797948122,
+      "tokenize_answer_runtime": 0.00025598518550395966,
+      "fact_runtime": 0.19555187225341797,
+      "halluc_runtime": 30.408895254135132,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Ludwig van Beethoven was born in 1770.\n",
+      "entities": [
+        [
+          "Ludwig van Beethoven",
+          "ORG"
+        ],
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "1770",
+          "DATE"
+        ],
+        [
+          "Beethoven",
+          "PERSON"
+        ]
+      ],
+      "matched_docs_count": 417,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 0,
+      "unsupported_claims": 1,
+      "support_rate": 0.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Michael V.\n\nBeethoven Del Valle Bunagan (born December 17, 1969), known professionally as Michael V.",
+          0.08701438456773758
+        ],
+        [
+          "William Gray McNaught\n\nWilliam Gray McNaught (30 March 1849 \u2013 13 October 1918) was an English music ",
+          0.053731177002191544
+        ],
+        [
+          "Hilda Anthony\n\nHilda Anthony (born Hilda Madeline Elizabeth Antonietti; 13 July 1886 \u2013 17 April 1962",
+          0.027585865929722786
+        ],
+        [
+          "High-explosive anti-tank\n\nHigh-explosive anti-tank (HEAT) is the effect of a shaped charge explosive",
+          0.025592930614948273
+        ],
+        [
+          "Quintet for Piano and Winds (Beethoven)\n\nQuintet in E-flat for Piano and Winds, Op. 16, was written ",
+          0.07570291310548782
+        ],
+        [
+          "Violin Sonata in A major (Beethoven)\n\nThe Violin Sonata in A major, Hess 46, is a fragmentary and po",
+          0.0858030617237091
+        ],
+        [
+          "Violin Sonata No. 3 (Beethoven)\n\nThe Violin Sonata No. 3 of Ludwig van Beethoven in E-flat major, th",
+          0.0820852667093277
+        ],
+        [
+          "Piano Sonata No. 32 (Beethoven)\n\nThe Piano Sonata No. 32 in C minor, Op. 111, is the last of Ludwig ",
+          0.058176666498184204
+        ],
+        [
+          "Piano Sonata No. 11 (Beethoven)\n\nBeethoven's Piano Sonata No. 11 in B major, Op. 22, was composed in",
+          0.045735836029052734
+        ],
+        [
+          "Clemens August of Bavaria\n\nClemens August of Bavaria () (17 August 1700 \u2013 6 February 1761) was a mem",
+          0.04924766719341278
+        ],
+        [
+          "List of compositions by Ludwig van Beethoven\n\nThe compositions of Ludwig van Beethoven consist of 72",
+          0.11307179927825928
+        ],
+        [
+          "Gryphon Trio\n\nThe Gryphon Trio is a Canadian classical music ensemble that has been nominated for se",
+          0.04282429814338684
+        ],
+        [
+          "Charlotte W. Hawes\n\nCharlotte White Hawes (7 February 1840 \u2013 5 September 1926) was an American compo",
+          0.04705487936735153
+        ],
+        [
+          "Morrissey\n\nSteven Patrick Morrissey ( ; born 22 May 1959), known mononymously as Morrissey, is an En",
+          0.02322777733206749
+        ],
+        [
+          "Columbo (character)\n\nColumbo or Lieutenant Columbo is the main character in the American detective c",
+          -0.0016578417271375656
+        ],
+        [
+          "Josette H\u00e9bert-Co\u00ebffin\n\nJosette H\u00e9bert-Co\u00ebffin (16 December 1906 Rouen \u2013 3 June 1973 Neuilly-sur-Sei",
+          0.053299419581890106
+        ],
+        [
+          "Muzio Clementi\n\nMuzio Filippo Vincenzo Francesco Saverio Clementi (23 January 1752 \u2013 10 March 1832) ",
+          0.07087890058755875
+        ],
+        [
+          "Egmont (Beethoven)\n\nEgmont, Op. 84 by Ludwig van Beethoven, is a set of incidental music pieces for ",
+          0.093455471098423
+        ],
+        [
+          "Bagatelles, Op. 33 (Beethoven)\n\nThe Bagatelles, Op. 33, for solo piano were composed by Ludwig van B",
+          0.09306830912828445
+        ],
+        [
+          "Romance for violin and orchestra no. 2 Op. 50 (Beethoven)\n\nThe Romance for violin and orchestra No. ",
+          0.07529693841934204
+        ],
+        [
+          "Yonty Solomon\n\nJonathan \"Yonty\" Solomon (6 May 193726 September 2008) was a South African pianist. H",
+          0.07022123038768768
+        ],
+        [
+          "Westchester Philharmonic\n\nThe Westchester Philharmonic is a professional symphony orchestra based in",
+          0.051283951848745346
+        ],
+        [
+          "Piano Sonata No. 13 (Beethoven)\n\nPiano Sonata No. 13 in E-flat major, Op. 27 No. 1, \"\", is a sonata ",
+          0.08333850651979446
+        ],
+        [
+          "King Stephen (Beethoven)\n\nKing Stephen, Op. 117 (\"K\u00f6nig Stephan\") is a commemorative work composed b",
+          0.07209797203540802
+        ],
+        [
+          "Bagatelles, Op. 119 (Beethoven)\n\nThe Eleven Bagatelles, Op. 119 were written by Ludwig van Beethoven",
+          0.06808988749980927
+        ],
+        [
+          "String Quartet No. 16 (Beethoven)\n\nThe String Quartet No. 16 in F major, Op. 135, by Ludwig van Beet",
+          0.07003282010555267
+        ],
+        [
+          "Symphony No. 7 (Shostakovich)\n\nDmitri Shostakovich's Symphony No. 7 in C major, Op. 60, nicknamed th",
+          0.035691507160663605
+        ],
+        [
+          "Horst F\u00f6rster (conductor, 1920)\n\nHorst F\u00f6rster (13 March 1920 \u2013 30 June 1986) was a German conductor",
+          0.05387594923377037
+        ],
+        [
+          "George Richard Marek\n\nGeorge Richard Marek (13 July 1902 \u2013 7 January 1987) was an Austrian-born Amer",
+          0.07770101726055145
+        ],
+        [
+          "Nicholle Tom\n\nNicholle Marie Tom is an American actress. She is best known for her roles as Ryce New",
+          0.023702820762991905
+        ],
+        [
+          "Dean Jones (actor)\n\nDean Carroll Jones (January 25, 1931\u00a0\u2013 September 1, 2015) was an American actor.",
+          0.04555376619100571
+        ],
+        [
+          "Violin Concerto (Beethoven)\n\nThe Violin Concerto in D major, Op. 61 is a work for solo violin and or",
+          0.0977361872792244
+        ],
+        [
+          "String Quartet No. 14 (Beethoven)\n\nThe String Quartet No. 14 in C minor, Op. 131, was completed by L",
+          0.06317728757858276
+        ],
+        [
+          "String quartet\n\nThe term string quartet can refer to either a type of musical composition or a group",
+          0.05565644055604935
+        ],
+        [
+          "Tchaikovsky &amp; Beethoven Violin Concertos (album)\n\nTchaikovsky &amp; Beethoven Violin Concertos i",
+          0.0780121386051178
+        ],
+        [
+          "Domenico Dragonetti\n\nDomenico Carlo Maria Dragonetti (7 April 1763 \u2013 16 April 1846) was an Italian d",
+          0.06790491938591003
+        ],
+        [
+          "Botanic Garden of Casimir the Great University, Bydgoszcz\n\nThe Botanic Garden of Casimir the Great U",
+          0.028582504019141197
+        ],
+        [
+          "Idalia Albertini\n\nIdalia Albertini (born Genoa) was an Italian sculptor, active between the 1890s an",
+          0.030550865456461906
+        ],
+        [
+          "Beethoven Orchester Bonn\n\nThe Beethoven Orchester Bonn is a German symphony orchestra based in Bonn,",
+          0.11075136065483093
+        ],
+        [
+          "Moravsk\u00e9 zemsk\u00e9 muzeum\n\nMoravsk\u00e9 zemsk\u00e9 muzeum (English: \"Moravian Museum\") is a museum in Brno in t",
+          0.07191973924636841
+        ],
+        [
+          "Hungarian folk music\n\nHungarian folk music () includes a broad array of Central European styles, inc",
+          0.040525954216718674
+        ],
+        [
+          "Beethoven-Haus (Krems an der Donau)\n\nThe Beethoven House (\"Beethoven-Haus\") is a museum in the villa",
+          0.11049677431583405
+        ],
+        [
+          "32 Variations in C minor (Beethoven)\n\n32 Variations on an Original Theme in C minor, WoO 80 (), is a",
+          0.07491549849510193
+        ],
+        [
+          "Violin Concerto in C (Beethoven)\n\nThe Violin Concerto in C major, WoO 5 is a concerto by Ludwig van ",
+          0.09211547672748566
+        ],
+        [
+          "Beethoven's 2nd (film)\n\nBeethoven's 2nd is a 1993 American family film directed by Rod Daniel, and s",
+          0.08421295881271362
+        ],
+        [
+          "Joel Murray\n\nJoel Murray (born April 17, 1963) is an American comedy actor. He is well known for his",
+          0.01119386125355959
+        ],
+        [
+          "Burton Raffel\n\nBurton Nathan Raffel (April 27, 1928 \u2013 September 29, 2015) was an American writer, tr",
+          0.03511790931224823
+        ],
+        [
+          "Highland Laddie\n\n\"Highland Laddie\", also known as \"Hielan' Laddie\", is the name of a Scottish popula",
+          0.014289546757936478
+        ],
+        [
+          "Anthony Heinrich\n\nAnthony Philip Heinrich (March 11, 1781 \u2013 May 3, 1861) was the first \"full-time\" A",
+          0.08560317754745483
+        ],
+        [
+          "Jonathan Del Mar\n\nJonathan Del Mar (born 7 January 1951) is a British music editor and conductor.\nBi",
+          0.08504819869995117
+        ],
+        [
+          "Horatio Sanz\n\nHoracio Sanz (born June 4, 1969), better known by his stage name Horatio Sanz, is a Ch",
+          -0.008159799501299858
+        ],
+        [
+          "Judge Reinhold\n\nEdward Ernest \"Judge\" Reinhold Jr. (born May 21, 1957) is an American actor who has ",
+          0.013539168983697891
+        ],
+        [
+          "Evolution (2001 film)\n\nEvolution is a 2001 American comic science fiction film directed by Ivan Reit",
+          -0.01605919748544693
+        ],
+        [
+          "I Need a Man (Eurythmics song)\n\n\"I Need a Man\" is a song recorded by British pop music duo Eurythmic",
+          0.03371176868677139
+        ],
+        [
+          "Symphony No. 5 (Beethoven)\n\nThe Symphony No. 5 in C minor of Ludwig van Beethoven, Op. 67, was writt",
+          0.08468034863471985
+        ],
+        [
+          "Choral Fantasy (Beethoven)\n\nThe Fantasy for piano, vocal soloists, mixed chorus, and orchestra, Op.\u00a0",
+          0.08296743035316467
+        ],
+        [
+          "Severin Anton Averdonk\n\nSeverin Anton Averdonk, real name Anton Clemens Averdonk, (1768 \u2013 1817) was ",
+          0.11254601180553436
+        ],
+        [
+          "Chris Mosdell\n\nChristopher John Mosdell (born 9 November 1949) is a British lyricist, poet, author, ",
+          0.019941791892051697
+        ],
+        [
+          "Juno Awards of 2006\n\nThe Juno Awards of 2006 were held in Halifax, Nova Scotia, Canada on the weeken",
+          0.031016184017062187
+        ],
+        [
+          "Deutscher Dirigentenpreis\n\nThe Deutscher Dirigentenpreis (DDP) is an international competition for c",
+          0.05598413944244385
+        ],
+        [
+          "Cello Sonata No. 3 (Beethoven)\n\nThe Cello Sonata No. 3 in A major, Op. 69, is the third of five cell",
+          0.09022738039493561
+        ],
+        [
+          "Symphony No. 9 (Beethoven)\n\nThe Symphony No. 9 in D minor, Op. 125, is a choral symphony, the final ",
+          0.08413681387901306
+        ],
+        [
+          "Piano Sonata No. 14 (Beethoven)\n\nThe Piano Sonata No. 14 in C-sharp minor, marked Quasi una fantasia",
+          0.07333751022815704
+        ],
+        [
+          "Piano Sonata No. 24 (Beethoven)\n\nThe Piano Sonata No. 24 in F major, Op. 78, nicknamed \"\u00e0 Th\u00e9r\u00e8se\" (",
+          0.07442305982112885
+        ],
+        [
+          "Piano Trio, Op. 11 (Beethoven)\n\nThe Piano Trio in B-flat major, Op. 11, was composed by Ludwig van B",
+          0.08368285000324249
+        ],
+        [
+          "Allegretto for Piano Trio, WoO 39 (Beethoven)\n\nThe Allegretto for Piano Trio, WoO 39, in B-flat majo",
+          0.064726322889328
+        ],
+        [
+          "Michael Dulin\n\nMichael Dulin is an American pianist and composer. In addition to performing his orig",
+          0.04294733330607414
+        ],
+        [
+          "Michelangelo quadrangle\n\nThe Michelangelo quadrangle is in the southern hemisphere of the planet Mer",
+          0.02292977087199688
+        ],
+        [
+          "Five Go Down to the Sea?\n\nFive Go Down to the Sea? were an Irish post-punk band from Cork, active be",
+          0.015410633757710457
+        ],
+        [
+          "Eugen Pricope\n\nEugen Pricope (Oituz, 16 April 1927 - Onesti, 3 May 1992) was a Romanian conductor, m",
+          0.06931796669960022
+        ],
+        [
+          "Piano Sonata No. 15 (Beethoven)\n\nPiano Sonata No. 15 in D major, Op. 28, is a piano sonata by Ludwig",
+          0.06942853331565857
+        ],
+        [
+          "Trio for two Oboes and English Horn (Beethoven)\n\nTrio for two Oboes and English Horn in C major, Op.",
+          0.07700684666633606
+        ],
+        [
+          "Piano Quartets (Beethoven)\n\nThe Piano Quartets, WoO 36, by Ludwig van Beethoven are a set of three p",
+          0.08938474208116531
+        ],
+        [
+          "Israela Margalit\n\nIsraela Margalit is an American concert pianist, recording artist, playwright and ",
+          0.03002667799592018
+        ],
+        [
+          "M\u00e4rkl Quartet\n\nThe M\u00e4rkl Quartet was a German string quartet, which was based in Cologne from 1968 t",
+          0.07360517978668213
+        ],
+        [
+          "Eusebius Mandyczewski\n\nEusebius Mandyczewski (, ; 18 August 1857, in Molodiia \u2013 13 August 1929, in V",
+          0.05675031989812851
+        ],
+        [
+          "Charles Houdret\n\nCharles Houdret (6 July 1905 \u2013 1965) was a Canadian conductor, cellist, radio produ",
+          0.08302003890275955
+        ],
+        [
+          "Dezs\u0151 Lehota\n\nDezs\u0151 Lehota (7 August 1919 \u2014 15 July 2015) was a Hungarian violinist, concertmaster, ",
+          0.04794105887413025
+        ],
+        [
+          "Christ on the Mount of Olives (Beethoven)\n\nChristus am \u00d6lberge (in English, \"Christ on the Mount of ",
+          0.05817171186208725
+        ],
+        [
+          "String Quartet No. 5 (Beethoven)\n\nThe String Quartet No. 5 in A major, Op. 18, No. 5, was written be",
+          0.09194087237119675
+        ],
+        [
+          "Three Equals for four trombones, WoO 30\n\nThe Three Equals for four trombones, WoO 30 (\"German\": Drei",
+          0.0777541995048523
+        ],
+        [
+          "Galt Aureus\n\nGalt Aureus (pronounced galt AWR-ee-uhs) is an American rock duo formed in 2005. The gr",
+          0.033284276723861694
+        ],
+        [
+          "Flicka\n\nFlicka is a 2006 American family adventure drama film loosely based on the 1941 children's n",
+          -0.015823157504200935
+        ],
+        [
+          "Violin Concerto (Beethoven)\n\nThe Violin Concerto in D major, Op. 61, was written by Ludwig van Beeth",
+          0.0996515229344368
+        ],
+        [
+          "Three Piano Sonatas, WoO 47 (Beethoven)\n\nThe Three Piano Sonatas, WoO 47 were probably composed by L",
+          0.0858430415391922
+        ],
+        [
+          "Phil Grabsky\n\nPhil Grabsky is a BAFTA-winning British documentary filmmaker who has received multipl",
+          0.06564705818891525
+        ],
+        [
+          "Gottfried van Swieten\n\nGottfried Freiherr van Swieten (29 October 1733 \u2013 29 March 1803) was a Dutch-",
+          0.10958942770957947
+        ],
+        [
+          "Alfred Brendel\n\nAlfred Brendel KBE (born 5 January 1931) is an Austrian classical pianist, poet, aut",
+          0.07944011688232422
+        ],
+        [
+          "Lewis Lockwood\n\nLewis H. Lockwood (born December 16, 1930) is an American musicologist whose main fi",
+          0.09430806338787079
+        ],
+        [
+          "Itzhak Perlman\n\nItzhak Perlman (; born August 31, 1945) is an Israeli-American violinist widely cons",
+          0.06953802704811096
+        ],
+        [
+          "Beethoven (franchise)\n\nBeethoven is a series of eight American films, created by John Hughes (credit",
+          0.10062932968139648
+        ],
+        [
+          "Stanis\u0142aw Horno-Pop\u0142awski\n\nStanis\u0142aw Horno-Pop\u0142awski (1902-1997) was a Russian-Polish painter, sculp",
+          0.03814009577035904
+        ],
+        [
+          "A. C. de Freitas &amp; Co.\n\nA. C. de Freitas &amp; Co. was, at the end of the 19th century, one of t",
+          0.03256082534790039
+        ],
+        [
+          "Joe Medjuck\n\nJoseph Medjuck (born February 17, 1943) is a Canadian film producer in Hollywood.\nLife ",
+          0.016322150826454163
+        ],
+        [
+          "Tom Pollock\n\nThomas Philip Pollock (April 10, 1943 \u2013 August 1, 2020) was an American film producer a",
+          0.047350406646728516
+        ],
+        [
+          "Jean-Pierre Dantan\n\nJean-Pierre Dantan (28 December 1800, in Paris \u2013 6 September 1869, in Baden-Bade",
+          0.06238962709903717
+        ],
+        [
+          "Web 2.0 and Emerging Learning Technologies/Scribd\n\nScribd is a social website in which users can sha",
+          -0.0033790762536227703
+        ],
+        [
+          "Akira Kurosawa\n\nwas a Japanese filmmaker and painter who directed thirty films in a career spanning ",
+          0.028039082884788513
+        ],
+        [
+          "Stanley Tucci\n\nStanley Tucci Jr. ( ; born November 11, 1960) is an American actor and filmmaker. Kno",
+          0.005812831223011017
+        ],
+        [
+          "Patricia Heaton\n\nPatricia Helen Heaton (born March 4, 1958) is an American actress and comedian. She",
+          -0.004388360772281885
+        ],
+        [
+          "Monster Mutt (film)\n\nMonster Mutt is a 2010 American independent family comedy film directed by Todd",
+          -0.02812221273779869
+        ],
+        [
+          "Beethoven House\n\nThe Beethoven House (German: Beethoven-Haus) in Bonn, Germany, is a memorial site, ",
+          0.11984056234359741
+        ],
+        [
+          "Fidelio\n\nFidelio (; ), originally titled (\"Leonore, or The Triumph of Marital Love\"), Op. 72, is Lud",
+          0.07399792969226837
+        ],
+        [
+          "Piano Sonata, WoO 51 (Beethoven)\n\nThe Piano Sonata, WoO 51, in C major (also called the Sonatina in ",
+          0.07541713863611221
+        ],
+        [
+          "Piano Sonata No. 18 (Beethoven)\n\nThe Piano Sonata No. 18 in E major, Op. 31, No. 3, is an 1802 sonat",
+          0.062218841165304184
+        ],
+        [
+          "Eurico Tom\u00e1s de Lima\n\nEurico Tom\u00e1s de Lima (Ponta Delgada, A\u00e7ores, - Maia, ) was a Portuguese pianis",
+          0.046871379017829895
+        ],
+        [
+          "Beethoven's 4th (film)\n\nBeethoven's 4th is a 2001 American direct to video comedy film. It is the th",
+          0.09503765404224396
+        ],
+        [
+          "Ivan Reitman\n\nIvan Reitman (; October 27, 1946February 12, 2022) was a Czechoslovak-born Canadian fi",
+          0.010256717912852764
+        ],
+        [
+          "Leopold Auer\n\nLeopold von Auer (; June 7, 1845July 15, 1930) was a Hungarian violinist, academic, co",
+          0.0972737967967987
+        ],
+        [
+          "Variations in E-flat major (Beethoven)\n\nThe Variations in E-flat major piano trio, Op. 44, by Ludwig",
+          0.07068844139575958
+        ],
+        [
+          "Andy Stein\n\nAndy Stein is an American saxophone and violin player. He is a member of The Guys All-St",
+          0.04188614338636398
+        ],
+        [
+          "Alexandrov Ensemble\n\nThe Alexandrov Ensemble (; commonly known as the Red Army Choir in the West) is",
+          0.023193873465061188
+        ],
+        [
+          "Cardiacs\n\nCardiacs are an English rock band formed in Kingston upon Thames by Tim Smith (lead guitar",
+          0.04093339294195175
+        ],
+        [
+          "Symphony No. 2 (Beethoven)\n\nThe Symphony No. 2 in D major, Op. 36, is a symphony in four movements w",
+          0.08960219472646713
+        ],
+        [
+          "Piano Sonata No. 17 (Beethoven)\n\nThe Piano Sonata No. 17 in D minor, Op. 31, No. 2, was composed in ",
+          0.07538121938705444
+        ],
+        [
+          "Cypress Grove, California\n\nCypress Grove, California was a stop on the Redondo Beach via Playa Del R",
+          0.0021109438966959715
+        ],
+        [
+          "Pyotr Ilyich Tchaikovsky\n\nPyotr Ilyich Tchaikovsky ( ; 7 May 1840 \u2013 6 November 1893) was a Russian c",
+          0.06324470043182373
+        ],
+        [
+          "Alexander Ulybyshev\n\nAlexander Dmitryevich Ulybyshev or Alexandre Oulibicheff (Russian: \u0410\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440 \u0414\u043c",
+          0.10257239639759064
+        ],
+        [
+          "Allgemeiner Deutscher Musikverein\n\nThe Allgemeiner Deutscher Musikverein (ADMV, \"General German Musi",
+          0.06707926094532013
+        ],
+        [
+          "Bonnie Hunt\n\nBonnie Lynn Hunt (born September 22, 1961) is an American actress, comedian, director, ",
+          0.01824052259325981
+        ],
+        [
+          "Max Klinger\n\nMax Klinger (18 February 1857 \u2013 5 July 1920) was a German artist who produced significa",
+          0.06145060062408447
+        ],
+        [
+          "Herbert Beerbohm Tree\n\nSir Herbert Beerbohm Tree (17 December 1852 \u2013 2 July 1917) was an English act",
+          0.03734295815229416
+        ],
+        [
+          "Violin Sonata No. 2 (Beethoven)\n\nThe Violin Sonata No. 2 of Ludwig van Beethoven in A major, the sec",
+          0.07693091034889221
+        ],
+        [
+          "Signum Quartet\n\nThe Signum Quartet is a string quartet based in Bremen, Germany. Founded in 1994, it",
+          0.04545510560274124
+        ],
+        [
+          "Pasqualati House\n\nThe Pasqualati House, notable for being a residence of Ludwig van Beethoven, is lo",
+          0.10592189431190491
+        ],
+        [
+          "Peggy Willis-Aarnio\n\nPeggy Willis-Aarnio (January 12, 1948 \u2013 January 9, 2016) was an American choreo",
+          0.024371150881052017
+        ],
+        [
+          "Virtuoso Quartet\n\nThe Virtuoso String Quartet was a British quartet, founded by the Gramophone Compa",
+          0.05086611583828926
+        ],
+        [
+          "Beethoven (film)\n\nBeethoven is a 1992 American family comedy film, directed by Brian Levant and star",
+          0.10092318058013916
+        ],
+        [
+          "Selda Ba\u011fcan\n\nSelda Ba\u011fcan (; born December 14, 1948) is a Turkish folk singer-songwriter, guitarist",
+          0.04629138857126236
+        ],
+        [
+          "1815 Beethoven\n\n1815 Beethoven, provisional designation , is a carbonaceous background asteroid from",
+          0.13434827327728271
+        ],
+        [
+          "J. W. N. Sullivan\n\nJohn William Navin Sullivan (1886\u20131937) was a popular science writer and literary",
+          0.06752307713031769
+        ],
+        [
+          "Trans-Siberian Orchestra touring lineups\n\nThe following is a list of Trans-Siberian Orchestra tourin",
+          0.02345379814505577
+        ],
+        [
+          "Joe Pichler\n\nJoseph David Wolfgang Pichler (February 14, 1987 \u2013 January 5, 2006) is an American chil",
+          0.07350316643714905
+        ],
+        [
+          "Eroica (2003 film)\n\nEroica is a BBC television film that dramatises the first performance of Beethov",
+          0.09855307638645172
+        ],
+        [
+          "Piano Concerto No. 6 (Beethoven)\n\nPiano Concerto No. 6 in D major, Hess 15 is an unfinished piano co",
+          0.10177578032016754
+        ],
+        [
+          "Piano Sonata No. 10 (Beethoven)\n\nThe Piano Sonata No. 10 in G major, Op. 14, No. 2, composed in 1798",
+          0.056697435677051544
+        ],
+        [
+          "Vasile Martinoiu\n\nVasile Martinoiu (born 2 April 1934) is a Romanian operatic baritone. A long-time ",
+          0.04366186633706093
+        ],
+        [
+          "Beethoven and his contemporaries\n\nDuring the course of his lifetime, Ludwig van Beethoven (1770\u20131827",
+          0.12367148697376251
+        ],
+        [
+          "Pierre Fournier\n\nPierre L\u00e9on Marie Fournier (24 June 19068 January 1986) was a French cellist who wa",
+          0.07792778313159943
+        ],
+        [
+          "Ruth Laredo\n\nRuth Laredo (November 20, 1937May 25, 2005) was an American classical pianist.\nShe beca",
+          0.06162794306874275
+        ],
+        [
+          "Erna Schl\u00fcter\n\nErna Schl\u00fcter (5 February 1904 \u2013 1 December 1969) was a German operatic dramatic sopr",
+          0.04149762541055679
+        ],
+        [
+          "Charles Grodin\n\nCharles Sidney Grodin (April 21, 1935 \u2013 May 18, 2021) was an American actor, comedia",
+          0.04488310217857361
+        ],
+        [
+          "Birmingham Contemporary Music Group\n\nBirmingham Contemporary Music Group (BCMG) is a British chamber",
+          0.040897224098443985
+        ],
+        [
+          "Violin Sonata No. 4 (Beethoven)\n\nThe Violin Sonata No. 4 of Ludwig van Beethoven in A minor, his Opu",
+          0.08427565544843674
+        ],
+        [
+          "Septet (Beethoven)\n\nThe Septet in E-flat major for clarinet, horn, bassoon, violin, viola, cello, an",
+          0.10235293954610825
+        ],
+        [
+          "Atlanta Chamber Players\n\nFounded in 1976 by pianist Paula Peace, the Atlanta Chamber Players (ACP) i",
+          0.048092011362314224
+        ],
+        [
+          "Arnold Schering\n\nArnold Schering (2 April 1877 in Breslau, German Empire \u2013 7 March 1941 in Berlin) w",
+          0.10677623748779297
+        ],
+        [
+          "Marlboro Music School and Festival\n\nThe Marlboro Music School and Festival is a retreat for advanced",
+          0.054573677480220795
+        ],
+        [
+          "Adelaide (Beethoven)\n\nAdelaide, Op. 46, () is a song for solo voice and piano composed in about 1795",
+          0.09332861006259918
+        ],
+        [
+          "Piano Concerto No. 5 (Beethoven)\n\nThe Piano Concerto No. 5 in E flat major (\"Emperor\"), Op. 73 is a ",
+          0.0941009595990181
+        ],
+        [
+          "Romance for violin and orchestra no. 1 Op. 40 (Beethoven)\n\nThe Romance for violin and orchestra No.\u00a0",
+          0.07839089632034302
+        ],
+        [
+          "Beethoven Quartet\n\nThe Beethoven Quartet (, \"Strunny\u012d kvartet imeni Betkhovena\") was a string quarte",
+          0.0777672752737999
+        ],
+        [
+          "Moto Harada\n\nMototsugu \u201cMoto\u201d Harada (\u539f\u7530 \u8cc7\u55e3, \"Harada Mototsugu\"; born 1957 in Shimonoseki) is a Japa",
+          0.04639206826686859
+        ],
+        [
+          "Philip Fowke\n\nPhilip Fowke (born 28 June 1950) is an English pianist.\nBiography.\nPhilip Francis Fowk",
+          0.062230631709098816
+        ],
+        [
+          "Mario Roso de Luna\n\nMario Roso de Luna (Logros\u00e1n, March 15, 1872 \u2013 Madrid, November 8, 1931) was a S",
+          0.02054973505437374
+        ],
+        [
+          "Eurythmics\n\nEurythmics were a British pop duo consisting of Annie Lennox and Dave Stewart. They were",
+          0.024304350838065147
+        ],
+        [
+          "Francesco Jerace\n\nFrancesco Jerace (26 July 1853 \u2013 18 January 1937) was an Italian sculptor.\nBiograp",
+          0.055950827896595
+        ],
+        [
+          "Vienna\n\nVienna ( ; ; ) is the capital, largest city, and one of nine states of Austria. Vienna is Au",
+          0.06718190759420395
+        ],
+        [
+          "Knowing (film)\n\nKnowing (stylized as KNOW1NG) is a 2009 American science fiction thriller film direc",
+          0.008062309585511684
+        ],
+        [
+          "25 Scottish Songs (Beethoven)\n\n25 Scottish Songs (or in full \"Twenty-five Scottish songs: for voice,",
+          0.08368347585201263
+        ],
+        [
+          "Piano Trios, Op. 70 (Beethoven)\n\nOpus 70 is a set of two Piano Trios by Ludwig van Beethoven, writte",
+          0.07911838591098785
+        ],
+        [
+          "Symphony No. 6 (Beethoven)\n\nThe Symphony No. 6 in F major, Op. 68, also known as the Pastoral Sympho",
+          0.08700074255466461
+        ],
+        [
+          "Piano Sonata No. 14 (Beethoven)\n\nThe Piano Sonata No. 14 in C-sharp minor \"\"Quasi una fantasia\", Op.",
+          0.06959862262010574
+        ],
+        [
+          "Piano Sonata No. 31 (Beethoven)\n\nThe Piano Sonata No. 31 in A major, Op. 110, by Ludwig van Beethove",
+          0.06028805300593376
+        ],
+        [
+          "Sarah Rose Karr\n\nSarah Rose Karr (born November 13, 1984) is an American former child actress.\nKarr ",
+          0.060992587357759476
+        ],
+        [
+          "Harry Baur\n\nHarry Baur (12 April 1880 \u2013 8 April 1943) was a French actor.\nInitially a stage actor, B",
+          0.09444450587034225
+        ],
+        [
+          "Eduard Kunz\n\nEduard Kunz (), (born October 30, 1980 in Omsk, Soviet Union) is a Russian pianist. He ",
+          0.058035437017679214
+        ],
+        [
+          "Cello Sonatas Nos. 4 and 5 (Beethoven)\n\nThe Sonatas for cello and piano No. 4 in C major, Op. 102, N",
+          0.08837796002626419
+        ],
+        [
+          "Piano Sonatas Nos. 19 and 20 (Beethoven)\n\nThe Piano Sonata No. 19 in G minor, Op. 49, No. 1, and Pia",
+          0.0762949287891388
+        ],
+        [
+          "Octet (Beethoven)\n\nThe Octet in E-flat major by Ludwig van Beethoven, Op. 103, is a work for two obo",
+          0.07454170286655426
+        ],
+        [
+          "\u015eehsuvar Han\u0131m\n\n\u015eehsuvar Han\u0131m (; 1881 \u2013 1945; meaning \"intrepid hero\") was the first wife of Abdulm",
+          0.0437266007065773
+        ],
+        [
+          "Ferruccio Busoni\n\nFerruccio Busoni (1 April 1866 \u2013 27 July 1924) was an Italian composer, pianist, c",
+          0.06760872900485992
+        ],
+        [
+          "Therese von Zandt\n\nAnna Therese Friederike von Zandt zu Reichartshausen (18 June 1771 \u2013 26 December ",
+          0.10085749626159668
+        ],
+        [
+          "Charles Grodin\n\nCharles Sidney Grodin (April 21, 1935 \u2013 May 18, 2021) was an American actor, comedia",
+          0.03841429203748703
+        ],
+        [
+          "John Hughes (filmmaker)\n\nJohn Wilden Hughes Jr. (February 18, 1950 \u2013 August 6, 2009) was an American",
+          0.04143194109201431
+        ],
+        [
+          "Union J (album)\n\nUnion J is the self-titled debut studio album by English boy band Union J. It was r",
+          -0.004867247771471739
+        ],
+        [
+          "Beethoven's Big Break\n\nBeethoven's Big Break (formerly known as Beethoven: The Reel Story and someti",
+          0.07836854457855225
+        ],
+        [
+          "Sextet for Horns and String Quartet (Beethoven)\n\nThe Sextet for Horns and String Quartet, Op. 81b, w",
+          0.07509160786867142
+        ],
+        [
+          "Orson Welles Paul Masson advertisements\n\nOrson Welles acted in a series of advertisements for Paul M",
+          0.012166604399681091
+        ],
+        [
+          "Chr\u00e9tien Urhan\n\nChr\u00e9tien Urhan (Baptised as Christian Urhan; 16 February 1790 \u2013 2 November 1845) was",
+          0.10263624042272568
+        ],
+        [
+          "Paul Kim (pianist)\n\nPaul Kim is an American classical pianist.\nKim began his musical training in sou",
+          0.04802503064274788
+        ],
+        [
+          "Ruth Padel\n\nRuth Sophia Padel FRSL FZS is a British poet, novelist and non-fiction author, known for",
+          0.05092272534966469
+        ],
+        [
+          "Eleanor Keaton\n\nEleanor Ruth Keaton (May 1918October 19, 1998) was an American dancer and variety sh",
+          0.04337989538908005
+        ],
+        [
+          "Beethoven's 3rd (film)\n\nBeethoven's 3rd is a 2000 American comedy film, and the third installment in",
+          0.08544081449508667
+        ],
+        [
+          "Bee Thousand\n\nBee Thousand is the seventh album by American indie rock band Guided by Voices, releas",
+          0.018255189061164856
+        ],
+        [
+          "Piano Sonata No. 13 (Beethoven)\n\nPiano Sonata No. 13 in E-flat major \"\", Op. 27, No. 1, is a sonata ",
+          0.08052989095449448
+        ],
+        [
+          "String Quartet No. 1 (Beethoven)\n\nThe String Quartet No. 1 in F major, Op. 18, No. 1, was written by",
+          0.08130085468292236
+        ],
+        [
+          "String Trio, Op. 3 (Beethoven)\n\nThe String Trio in E-flat major, Op. 3 is a composition by Ludwig va",
+          0.07910384237766266
+        ],
+        [
+          "Gerald Cohen (composer)\n\nGerald Cohen (born 1960 in New York, NY) is an American composer and cantor",
+          0.04458855837583542
+        ],
+        [
+          "Fortifications of Frankfurt\n\nThe fortifications of Frankfurt were a system of military defences of t",
+          0.029303740710020065
+        ],
+        [
+          "Jevgenija Lisicina\n\nJevgenija Lisicina (), also spelled Eugenia Lissitsyna or Jewgenia Lisitzina (, ",
+          0.06863733381032944
+        ],
+        [
+          "String Quartet in B flat major (Beethoven)\n\nString Quartet in B\u266d major may refer to one of two strin",
+          0.07030964642763138
+        ],
+        [
+          "Quintettsatz in D minor (Beethoven)\n\nThe Quintettsatz in D minor, Hess 40, is an incomplete composit",
+          0.07358929514884949
+        ],
+        [
+          "String Quartet No. 2 (Beethoven)\n\nThe String Quartet No. 2 in G major, Op. 18, No. 2 (actually his t",
+          0.08457475155591965
+        ],
+        [
+          "String Quintet, Op. 4 (Beethoven)\n\nThe String Quintet in E-flat major, Op. 4, was composed by Ludwig",
+          0.06877719610929489
+        ],
+        [
+          "Beethoven Quartet Society\n\nThe Beethoven Quartet Society was a musical society established in 1845 i",
+          0.09871609508991241
+        ],
+        [
+          "Emma (2020 soundtrack)\n\nEmma. (Original Motion Picture Soundtrack) is the soundtrack album to the 20",
+          0.02582721784710884
+        ],
+        [
+          "Maria Magdalena van Beethoven\n\nMaria Magdalena van Beethoven, n\u00e9e Keverich (19 December 1746 \u2013 17 Ju",
+          0.13992083072662354
+        ],
+        [
+          "Canon (music)\n\nIn music, a canon is a contrapuntal (counterpoint-based) compositional technique that",
+          0.027924388647079468
+        ],
+        [
+          "Beethoven (I Love to Listen To)\n\n\"Beethoven (I Love to Listen To)\" is a song by British pop duo Eury",
+          0.07793127000331879
+        ],
+        [
+          "Symphony No. 9 (Beethoven)\n\nSymphony No. 9 in D minor, Op. 125, is a symphony written by Ludwig van ",
+          0.08259378373622894
+        ],
+        [
+          "Trio for piano, flute and bassoon (Beethoven)\n\nThe Trio for piano, flute and bassoon in G major, WoO",
+          0.08322834223508835
+        ],
+        [
+          "Symphony No. 4 (Beethoven)\n\nThe Symphony No. 4 in B major, Op. 60, is the fourth-published symphony ",
+          0.099993497133255
+        ],
+        [
+          "Missa solemnis (Beethoven)\n\nThe Missa solemnis in D major, Op. 123, is a Solemn Mass composed by Lud",
+          0.07781045138835907
+        ],
+        [
+          "String Quartet No. 14 (Beethoven)\n\nThe String Quartet No. 14 in C minor, Opus 131, is a string quart",
+          0.06436900794506073
+        ],
+        [
+          "Absolute Jest\n\nAbsolute Jest is a concerto for string quartet and orchestra by the American composer",
+          0.058401912450790405
+        ],
+        [
+          "Wochenspruch der NSDAP\n\n(\"Weekly Quotation of the Nazi Party\") was a wall newspaper published by the",
+          0.025158070027828217
+        ],
+        [
+          "Finbarr Donnelly\n\nFinbarr Donnelly (25 April 1962\u00a0\u2013 18 June 1989) was a singer and songwriter from N",
+          0.011195640079677105
+        ],
+        [
+          "Hershey Felder\n\nHershey Felder (born July 9, 1968) is a pianist, actor, and playwright known for his",
+          0.057984862476587296
+        ],
+        [
+          "Piano Sonata No. 21 (Beethoven)\n\nBeethoven's Piano Sonata No. 21 in C major, Op. 53, known as the , ",
+          0.07778343558311462
+        ],
+        [
+          "Sonata in D major for piano four-hands, Op. 6 (Beethoven)\n\nThe Sonata in D major for piano four-hand",
+          0.08227229118347168
+        ],
+        [
+          "Polonaise, Op. 89 (Beethoven)\n\nThe Polonaise in C major, Op. 89, by Ludwig van Beethoven is a polona",
+          0.0779939591884613
+        ],
+        [
+          "Piano Trio, WoO 38 (Beethoven)\n\nThe Piano Trio, WoO 38, in E-flat major is a composition for piano t",
+          0.07177650928497314
+        ],
+        [
+          "String Quartet No. 13 (Beethoven)\n\nThe String Quartet No. 13 in B major, Op. 130, by Ludwig van Beet",
+          0.06989315897226334
+        ],
+        [
+          "Steel Seal\n\nSteel Seal is an Italian Neoclassical Power Metal band formed in 2003 by guitar player a",
+          -0.0003697844222187996
+        ],
+        [
+          "Fjodor Elesin\n\nFjodor Elesin (born January 4, 1983, Leningrad) is a Russian cellist, Artistic Direct",
+          0.0569017268717289
+        ],
+        [
+          "Frank Currier\n\nFrank Currier (September 4, 1857 \u2013 April 22, 1928) was an American film and stage act",
+          0.04710154980421066
+        ],
+        [
+          "The Silence (1998 film)\n\nThe Silence (, ) is an Iranian\u2013Tajik film from 1998. It is directed by Iran",
+          -0.00010473071597516537
+        ],
+        [
+          "Symphony No. 7 (Beethoven)\n\nThe Symphony No. 7 in A major, Op. 92, is a symphony in four movements c",
+          0.08644387871026993
+        ],
+        [
+          "Piano Sonata No. 9 (Beethoven)\n\nThe Piano Sonata No. 9 in E major, Op. 14, No. 1, is an early-period",
+          0.06837964057922363
+        ],
+        [
+          "Fugue for String Quintet, Op. 137 (Beethoven)\n\nThe Fugue for String Quintet in D major, Op. 137, was",
+          0.07474832981824875
+        ],
+        [
+          "String Quartet No. 15 (Beethoven)\n\nThe String Quartet No. 15 in A minor, Op. 132, by Ludwig van Beet",
+          0.06472888588905334
+        ],
+        [
+          "Friedrich Kuhlau\n\nFriedrich Daniel Rudolf Kuhlau (German; Danish sometimes \"Frederick Kulav\") (11 Se",
+          0.0871138870716095
+        ],
+        [
+          "Jedlesee\n\nJedlesee (; sometimes spelled Jedlersee) is a suburb of Floridsdorf, the 21st district of ",
+          0.046756573021411896
+        ],
+        [
+          "George Henry Caunter\n\nGeorge Henry Caunter (24 February 1791 \u2013 6 August 1843) was an English judge a",
+          0.041835300624370575
+        ],
+        [
+          "Germania (Beethoven)\n\n\"Germania\", WoO 94, is a patriotic song by Ludwig van Beethoven written in ord",
+          0.09566204994916916
+        ],
+        [
+          "String Trios, Op. 9 (Beethoven)\n\nThe three String Trios, Op. 9 were composed by Ludwig van Beethoven",
+          0.075392946600914
+        ],
+        [
+          "String Quartet No. 8 (Beethoven)\n\nThe String Quartet No. 8 in E minor, Op. 59, No. 2, was written by",
+          0.06903286278247833
+        ],
+        [
+          "Who (pronoun)\n\nThe pronoun who, in English, is an interrogative pronoun and a relative pronoun, used",
+          0.023612551391124725
+        ],
+        [
+          "Max Strub\n\nKarl Johannes Max Strub (28 September 1900 \u2013 23 March 1966) was a German violin virtuoso ",
+          0.08066906780004501
+        ],
+        [
+          "New York Philomusica Chamber Ensemble\n\nThe New York Philomusica Chamber Ensemble is a musical ensemb",
+          0.07521067559719086
+        ],
+        [
+          "Something's Happening\n\nSomething's Happening (or \"SH\") is a long-format radio program airing four ni",
+          -0.0012050806544721127
+        ],
+        [
+          "Jan Swafford\n\nJan Swafford (born September 10, 1946) is an American author and composer. He earned h",
+          0.08447980880737305
+        ],
+        [
+          "Fritz Stein\n\nFriedrich Wilhelm Stein (17 December 1879 \u2013 14 November 1961) was a German theologian, ",
+          0.08223532140254974
+        ],
+        [
+          "David Duchovny\n\nDavid William Duchovny ( ; born ) is an American actor, writer, producer, director, ",
+          0.0285305455327034
+        ],
+        [
+          "Piero Buscaroli\n\nPiero Buscaroli (21 August 1930 \u2013 15 February 2016) was an Italian musicologist, jo",
+          0.08058467507362366
+        ],
+        [
+          "Schroeder (Peanuts)\n\nSchroeder is a fictional character in the long-running comic strip \"Peanuts\", c",
+          0.041577331721782684
+        ],
+        [
+          "25 Irish Songs, WoO 152 (Beethoven)\n\n25 Irish Songs (WoO 152) were composed by Ludwig van Beethoven.",
+          0.06928432732820511
+        ],
+        [
+          "Turkish March (Beethoven)\n\nThe Turkish March (Marcia alla turca) is a classical march theme by Ludwi",
+          0.05217279493808746
+        ],
+        [
+          "Leonard Hokanson\n\nLeonard Hokanson (August 13, 1931 \u2013 March 21, 2003) was an American pianist who ac",
+          0.06071905046701431
+        ],
+        [
+          "The Greatest Man That Ever Lived (Variations on a Shaker Hymn)\n\n\"The Greatest Man That Ever Lived (V",
+          0.02394643984735012
+        ],
+        [
+          "Karl-Heinz Thiemann\n\nKarl-Heinz Thiemann (born 1933 in Herbern (Ascheberg) near M\u00fcnster, Westfalen),",
+          0.03697898983955383
+        ],
+        [
+          "Symphony No. 6 (Beethoven)\n\nSymphony No. 6 in F major, Op. 68 (Pastorale) is a symphony by Ludwig va",
+          0.08023534715175629
+        ],
+        [
+          "Violin Sonata No. 10 (Beethoven)\n\nThe Violin Sonata No. 10 in G major, Op. 96, by Ludwig van Beethov",
+          0.0671977549791336
+        ],
+        [
+          "Violin Sonata No. 6 (Beethoven)\n\nThe Violin Sonata No. 6 of Ludwig van Beethoven in A major, the fir",
+          0.08943773806095123
+        ],
+        [
+          "Piano Trio, Op. 97 (Beethoven)\n\nThe Piano Trio in B-flat major, Op. 97, by Ludwig van Beethoven is a",
+          0.08943745493888855
+        ],
+        [
+          "Piano Concerto No. 3 (Beethoven)\n\nThe Piano Concerto No. 3 in C minor, Op. 37 is generally thought t",
+          0.067906454205513
+        ],
+        [
+          "Immortal Beloved\n\nThe Immortal Beloved (German \"Unsterbliche Geliebte\") is the addressee of a love l",
+          0.1017574742436409
+        ],
+        [
+          "Piano Sonata No. 8 (Beethoven)\n\nThe Piano Sonata No. 8 in C minor, Op. 13 is a work for solo piano w",
+          0.06080176681280136
+        ],
+        [
+          "Late piano sonatas (Beethoven)\n\nThe late piano sonatas of Ludwig van Beethoven usually refer to the ",
+          0.06556576490402222
+        ],
+        [
+          "Anna Schuppe\n\nAnna Marie Wilhelmine Antonie Leopoldine Benfey Schuppe (September 19, 1829 - May 27, ",
+          0.04888083040714264
+        ],
+        [
+          "Vladimir Conta\n\nVladimir (Vlad) Conta (born 20 January 1954) is a Romanian conductor and pianist wit",
+          0.037066806107759476
+        ],
+        [
+          "Emma Albani\n\nDame Emma Albani, DBE (born Marie-Louise-Emma-C\u00e9cile Lajeunesse; 1 November 18473 April",
+          0.04277414083480835
+        ],
+        [
+          "Beethoven (crater)\n\nBeethoven is a crater at latitude 20\u00b0S, longitude 124\u00b0W on Mercury. It is 630\u00a0km",
+          0.10316837579011917
+        ],
+        [
+          "Beethoven's 5th (film)\n\nBeethoven's 5th is a 2003 American family comedy film and is the fifth insta",
+          0.07944217324256897
+        ],
+        [
+          "Oliver Platt\n\nOliver Platt (born January 12, 1960) is a Canadian-born American actor. He is known fo",
+          0.03876398876309395
+        ],
+        [
+          "Heiligenstadt, Vienna\n\nHeiligenstadt (in German: Wien Heiligenstadt; Central Bavarian: \"Heiligenstod",
+          0.03680312633514404
+        ],
+        [
+          "Jonathan Biss\n\nJonathan Biss (born September 18, 1980) is an American pianist, teacher, and writer b",
+          0.051204387098550797
+        ],
+        [
+          "Culture of Germany\n\nThe culture of Germany has been shaped by major intellectual and popular current",
+          0.030714649707078934
+        ],
+        [
+          "Beethoven and Mozart\n\nWolfgang Amadeus Mozart (1756\u20131791) had a powerful influence on the works of L",
+          0.14043578505516052
+        ],
+        [
+          "Andrea Gruber\n\nAndrea Gruber (born 1966) is an American dramatic soprano particularly admired for he",
+          0.028417471796274185
+        ],
+        [
+          "Nikolaus Zmeskall\n\nCount Nikolaus Zmeskall von Domanovecz (20 November 1759, Le\u0161tiny, Kingdom of Hun",
+          0.10032860934734344
+        ],
+        [
+          "Karl van Beethoven\n\nKarl van Beethoven (4 September 1806 \u2013 13 April 1858) was the only son born to K",
+          0.13190549612045288
+        ],
+        [
+          "Christopher Castile\n\nChristopher Jon Castile (born June 15, 1980) is a former American actor. His we",
+          0.023211698979139328
+        ],
+        [
+          "Gerald Barry (composer)\n\nGerald Barry (born 28 April 1952) is an Irish composer.\nLife and works.\nGer",
+          0.035268157720565796
+        ],
+        [
+          "Nicholle Tom\n\nNicholle Tom (born 23 March, 1978) is an American television program and movie actress",
+          0.049826737493276596
+        ],
+        [
+          "Cello Sonatas Nos. 1 and 2 (Beethoven)\n\nCello Sonatas No. 1 and No. 2, Op. 5, are two sonatas for ce",
+          0.08167237043380737
+        ],
+        [
+          "Violin Sonata No. 7 (Beethoven)\n\nThe Violin Sonata No. 7 in C minor by Ludwig van Beethoven, the sec",
+          0.08658677339553833
+        ],
+        [
+          "Symphony No. 8 (Beethoven)\n\nThe Symphony No. 8 in F major, Op. 93 is a symphony in four movements co",
+          0.08942659199237823
+        ],
+        [
+          "Minuet in G (Beethoven)\n\nThe Minuet in G, WoO 10, No. 2 is a piece of music for the piano. It was co",
+          0.04381326586008072
+        ],
+        [
+          "String Quartets Nos. 7\u20139, Op. 59 \u2013 Rasumovsky (Beethoven)\n\nThe three Razumovsky (or Rasumovsky) stri",
+          0.0789148211479187
+        ],
+        [
+          "String Quartet No. 9 (Beethoven)\n\nThe String Quartet No. 9 in C major, Op. 59, No. 3, was written by",
+          0.054751526564359665
+        ],
+        [
+          "Ignaz von Seyfried\n\nIgnaz Xaver, Ritter von Seyfried (15 August 1776 \u2013 27 August 1841) was an Austri",
+          0.08185844123363495
+        ],
+        [
+          "Symphony No. 5 (Beethoven)\n\nSymphony No. 5 in C minor, Op. 67 is a symphony by Ludwig van Beethoven.",
+          0.09201362729072571
+        ],
+        [
+          "Violin Sonata No. 8 (Beethoven)\n\nThe Violin Sonata No. 8 in G major, Op. 30, No. 3, by Ludwig van Be",
+          0.0786893218755722
+        ],
+        [
+          "Violin Sonata No. 5 (Beethoven)\n\nThe Violin Sonata No. 5 in F major, Op. 24, is a four movement work",
+          0.0836934894323349
+        ],
+        [
+          "String Quartet No. 6 (Beethoven)\n\nThe String Quartet No. 6 in B-flat major, Op. 18, No. 6, was writt",
+          0.07040916383266449
+        ],
+        [
+          "String Quintet, Op. 104 (Beethoven)\n\nThe String Quintet in C minor, Op. 104, written by Ludwig van B",
+          0.08324532210826874
+        ],
+        [
+          "Richard Fuller (pianist)\n\nRichard Fuller (born July 14, 1947) is an American classical pianist and i",
+          0.05532271787524223
+        ],
+        [
+          "EMS Recordings\n\nEMS Recordings was founded in 1949 by Jack Skurnick in New York City. The company wo",
+          0.06118135154247284
+        ],
+        [
+          "Rudolf Firku\u0161n\u00fd\n\nRudolf Firku\u0161n\u00fd (; 11 February 191219 July 1994) was a Moravian-born, Moravian-Amer",
+          0.06371144950389862
+        ],
+        [
+          "Tzvi Erez\n\nTzvi Erez (born 1968, Israel) is an Israeli\u2013Canadian pianist. He was born in Israel and b",
+          0.06275337934494019
+        ],
+        [
+          "Music of Germany\n\nGermany claims some of the most renowned composers, singers, producers and perform",
+          0.075187087059021
+        ],
+        [
+          "Violin Sonata No. 1 (Beethoven)\n\nLudwig van Beethoven's Violin Sonata No. 1 in D major is a violin s",
+          0.07829491794109344
+        ],
+        [
+          "Piano Sonata No. 2 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 2 in A major, Op. 2, No. 2, ",
+          0.0745050460100174
+        ],
+        [
+          "Clarinet trio\n\nA clarinet trio is a chamber ensemble that consists of a clarinet, a bowed string ins",
+          0.05195385962724686
+        ],
+        [
+          "The arts and politics\n\nA strong relationship between the arts and politics, particularly between var",
+          0.048727937042713165
+        ],
+        [
+          "Solo concerto\n\nA solo concerto is a musical form which features a single solo instrument with the me",
+          0.06230957433581352
+        ],
+        [
+          "Symphony No. 10 (Beethoven/Cooper)\n\nLudwig van Beethoven's Symphony No. 10 in E\u266d major is a hypothet",
+          0.07553361356258392
+        ],
+        [
+          "Western Music History/Romantic Music\n\nIntroduction.\nThe Romantic era spans from 1820 A.D. up until 1",
+          0.05829976499080658
+        ],
+        [
+          "Triple Concerto (Beethoven)\n\nLudwig van Beethoven's Concerto for Violin, Cello, and Piano in C major",
+          0.09929974377155304
+        ],
+        [
+          "Pierre Monteux discography\n\nThe conductor Pierre Monteux made a large number of recordings throughou",
+          0.0535338893532753
+        ],
+        [
+          "Beethoven in film\n\nThe composer Ludwig van Beethoven has been the subject of a number of biographica",
+          0.12983918190002441
+        ],
+        [
+          "Music Theory/Romantic\n\nBasic Understanding.\nThe 'Romantic' Period of music's history begins roughly ",
+          0.09881579130887985
+        ],
+        [
+          "Patrick Stump\n\nPatrick Martin Stumph (born April 27, 1984), known professionally as Patrick Vaughn S",
+          0.004260978661477566
+        ],
+        [
+          "Piano Sonata No. 5 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 5 in C minor, Op. 10, No. 1 ",
+          0.07134797424077988
+        ],
+        [
+          "Jean Massin\n\nJean Massin (1917\u20131986) was a French historian and musicologist. With his wife Brigitte",
+          0.09792099893093109
+        ],
+        [
+          "Beethoven (disambiguation)\n\nLudwig van Beethoven (1770\u20131827) was a German composer and pianist.\nBeet",
+          0.18196406960487366
+        ],
+        [
+          "Minuet WoO 10, No. 2 (Beethoven)\n\nLudwig van Beethoven's Minuet in G major, WoO 10, No. 2 is a compo",
+          0.041074927896261215
+        ],
+        [
+          "Romantic music\n\nRomantic music is a stylistic movement in Western Classical music associated with th",
+          0.09485190361738205
+        ],
+        [
+          "Fugue\n\nIn music, a fugue () is a contrapuntal compositional technique in two or more voices, built o",
+          0.010152028873562813
+        ],
+        [
+          "Aline Reese Blondner\n\nAline Reese Blondner (April 29, 1841 \u2013 June 29, 1931) was an American musician",
+          0.07604819536209106
+        ],
+        [
+          "String Quartet No. 12 (Beethoven)\n\nLudwig van Beethoven completed his String Quartet No. 12 in E maj",
+          0.07732866704463959
+        ],
+        [
+          "Henrik Schaefer\n\nHenrik Schaefer (born 1968 in Bochum) is a German conductor.\nHe is Music Director o",
+          0.06621326506137848
+        ],
+        [
+          "String Quartet No. 4 (Beethoven)\n\nLudwig van Beethoven composed his String Quartet No. 4 in C minor,",
+          0.06752120703458786
+        ],
+        [
+          "Vitoria-Gasteiz\n\nVitoria-Gasteiz (; ), also alternatively spelled as Vittoria in old English-languag",
+          0.0028580385260283947
+        ],
+        [
+          "Merlin (metal band)\n\nMerlin is a death metal band from Russia, formed in 1992 in part by bassist and",
+          -0.00013694632798433304
+        ],
+        [
+          "Ludwig van Beethoven (disambiguation)\n\nLudwig van Beethoven (1770\u20131827) was a German composer and pi",
+          0.18239468336105347
+        ],
+        [
+          "Pierre Rode\n\nJacques Pierre Joseph Rode (16 February 1774 \u2013 25 November 1830) was a French violinist",
+          0.07923871278762817
+        ],
+        [
+          "Piano sonatas (Beethoven)\n\nLudwig van Beethoven wrote 32 mature piano sonatas between 1795 and 1822.",
+          0.0935695469379425
+        ],
+        [
+          "Piano Sonata No. 4 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 4, in E major, Op. 7, someti",
+          0.07073254883289337
+        ],
+        [
+          "Jeanne Stark-Iochmans\n\nJeanne Stark-Iochmans was a Belgian classical pianist.\nEarly life.\nStark-Ioch",
+          0.07115799933671951
+        ],
+        [
+          "Ludwig van Beethoven\n\nLudwig van Beethoven (baptized 17 December 1770 in Bonn \u2013 26 March 1827 in Vie",
+          0.14408135414123535
+        ],
+        [
+          "Queen's Hall\n\nThe Queen's Hall was a concert hall in Langham Place, London, opened in 1893. Designed",
+          0.03874560818076134
+        ],
+        [
+          "Luis Gonzales Posada\n\nLuis Javier Gonzales Posada Eyzaguirre (born 30 July 1945) is a Peruvian lawye",
+          0.024490974843502045
+        ],
+        [
+          "Cantata on the Death of Emperor Joseph II\n\nLudwig van Beethoven's Cantata on the Death of Emperor Jo",
+          0.07891473174095154
+        ],
+        [
+          "Piano Sonata No. 29 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 29 in B major, Op. 106 (kno",
+          0.08634394407272339
+        ],
+        [
+          "String Quartet No. 10 (Beethoven)\n\nLudwig van Beethoven's String Quartet No. 10 in E-flat major, Op.",
+          0.05494249612092972
+        ],
+        [
+          "Death of Ludwig van Beethoven\n\nLudwig van Beethoven, a German composer, died in his apartment in the",
+          0.10233046859502792
+        ],
+        [
+          "Piano Sonata No. 1 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 1 in F minor, Op. 2 No. 1, w",
+          0.07925426959991455
+        ],
+        [
+          "Richard Kogan (physician)\n\nRichard Kogan is Clinical Professor of Psychiatry at Weill Cornell Medica",
+          0.06227811798453331
+        ],
+        [
+          "Emanuel Schikaneder\n\nEmanuel Schikaneder (born Johann Joseph Schickeneder; 1 September 1751 \u2013 21 Sep",
+          0.06229318678379059
+        ],
+        [
+          "John Broadwood &amp; Sons\n\nJohn Broadwood &amp; Sons is an English piano manufacturer, founded in 17",
+          0.04950074851512909
+        ],
+        [
+          "Beethoven Gesamtausgabe\n\nThe Ludwig van Beethovens Werke: vollst\u00e4ndige kritisch durchgesehene \u00fcberal",
+          0.1097603365778923
+        ],
+        [
+          "Es ist vollbracht (Beethoven)\n\nLudwig van Beethoven's \"Es ist vollbracht\" (German for \"It is finishe",
+          0.07864534109830856
+        ],
+        [
+          "The Hilliker Curse\n\nThe Hilliker Curse: My Pursuit of Women is a work of memoir and autobiography by",
+          0.014966556802392006
+        ],
+        [
+          "Beethoven's compositional method\n\nLudwig van Beethoven (1770\u20131827) was a German composer in the tran",
+          0.1139080673456192
+        ],
+        [
+          "Late string quartets (Beethoven)\n\nLudwig van Beethoven's late string quartets are:\nThese six works a",
+          0.08219167590141296
+        ],
+        [
+          "Horn Sonata (Beethoven)\n\nLudwig van Beethoven composed his Natural Horn Sonata in F major, Op. 17 in",
+          0.09535772353410721
+        ],
+        [
+          "Beethoven's mandolin music\n\nLudwig van Beethoven composed at least six works for mandolin, four of w",
+          0.10659588873386383
+        ],
+        [
+          "Program music\n\nProgram music or programmatic music is a type of instrumental art music that attempts",
+          0.04734666645526886
+        ],
+        [
+          "Introduction to Classical Music/Composers\n\n\"curated by musopen\"\nThese are a few of the most famous c",
+          0.1257314234972
+        ],
+        [
+          "Ludwig van Beethoven\n\nLudwig van Beethoven (baptised 17 December 177026 March 1827) was a German com",
+          0.14304906129837036
+        ],
+        [
+          "Piano Trios, Op. 1 (Beethoven)\n\nLudwig van Beethoven's Opus 1 is a set of three piano trios (written",
+          0.07916444540023804
+        ],
+        [
+          "The Orchestra (app)\n\n\"The Orchestra\" is an iPad app developed and published by Touch Press in partne",
+          0.056765638291835785
+        ],
+        [
+          "Johann Baptist Malfatti von Monteregio\n\nJohann Baptist Malfatti, Edler von Monteregio baptized as \"G",
+          0.10761027038097382
+        ],
+        [
+          "Vienna Museum\n\nThe Vienna Museum ( or \"Museen der Stadt Wien\") is a group of museums in Vienna consi",
+          0.045187950134277344
+        ],
+        [
+          "Rondo for Piano and Orchestra (Beethoven)\n\nLudwig van Beethoven's Rondo for Piano and Orchestra in B",
+          0.07554227113723755
+        ],
+        [
+          "Beethoven's Last Night\n\nBeethoven's Last Night is a rock opera by the Trans-Siberian Orchestra, rele",
+          0.08596807718276978
+        ],
+        [
+          "Hans Schmidt (musicologist)\n\nHans Schmidt (1 September 1930 \u2013 2 February 2019) was a German musicolo",
+          0.11586883664131165
+        ],
+        [
+          "Archaeology Today\n\n\"Archaeology Today\", recorded on 9 October 1970 and broadcast on 17 November 1970",
+          4.074256867170334e-05
+        ],
+        [
+          "The Tempest\n\nThe Tempest is a play by William Shakespeare, probably written in 1610\u20131611, and though",
+          0.010220248252153397
+        ],
+        [
+          "String Quartets Nos. 1\u20136, Op. 18 (Beethoven)\n\nLudwig van Beethoven's Op. 18, published in 1801 by T.",
+          0.09271460026502609
+        ],
+        [
+          "Autograph (manuscript)\n\nAn autograph or holograph is a manuscript or document written in its author'",
+          0.03563021495938301
+        ],
+        [
+          "Introduction to Classical Music/Works\n\n\"curated by musopen\"\nBeethoven's Symphony No. 5 in C Minor.\nL",
+          0.09075209498405457
+        ],
+        [
+          "Piano Sonata No. 7 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 7 in D major, Op. 10, No. 3,",
+          0.06811412423849106
+        ],
+        [
+          "Wikibooks:AutoWikiBrowser/Typos\n\nNew Additions.\n&lt;Typo word=\"-ality\" find=\"\\b([A-Za-z]*)aili?t(?&l",
+          0.008658099919557571
+        ],
+        [
+          "Wolfgang Amadeus Mozart\n\nWolfgang Amadeus Mozart (27 January 17565 December 1791), baptised as Joann",
+          0.0963854044675827
+        ],
+        [
+          "Heinrich Philipp Bossler\n\nHeinrich Philipp Bossler also written Bo\u00dfler [\u02c8b\u0254sl\u0250], (22 July 1744, Darm",
+          0.11197371780872345
+        ],
+        [
+          "Metronome\n\nA metronome () is a device that produces an audible click or other sound at a regular int",
+          0.055542174726724625
+        ],
+        [
+          "Neapolitan chord\n\nIn Classical music theory, a Neapolitan chord (or simply a \"Neapolitan\") is a majo",
+          0.007085171993821859
+        ],
+        [
+          "Piano Sonata No. 27 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 27 in E minor, Op. 90 was w",
+          0.09043632447719574
+        ],
+        [
+          "Piano Sonata No. 26 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 26 in E major, Op. 81a, kno",
+          0.06749660521745682
+        ],
+        [
+          "Piano Concerto No. 4 (Beethoven)\n\nLudwig van Beethoven's Piano Concerto No. 4 in G major, Op. 58, wa",
+          0.08780504763126373
+        ],
+        [
+          "Music Theory/Classical\n\nClassical music was a musical style that was popular in Europe in the 18th c",
+          0.1022348701953888
+        ],
+        [
+          "Recitative\n\nRecitative (, also known by its Italian name recitativo ()) is a style of delivery (much",
+          0.021541262045502663
+        ],
+        [
+          "Opera\n\nOpera is a drama set to music. An opera is like a play in which everything is sung instead of",
+          0.012493709102272987
+        ],
+        [
+          "BandArt Orchestra\n\nBandArt is an independent Spanish orchestra made up of musicians from more than a",
+          0.061445266008377075
+        ],
+        [
+          "Bagatelles, Op. 126 (Beethoven)\n\nLudwig van Beethoven's Bagatelles, Op. 126 for solo piano were publ",
+          0.08040562272071838
+        ],
+        [
+          "Piano Sonata No. 6 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 6 in F major, Op. 10, No. 2,",
+          0.06509889662265778
+        ],
+        [
+          "Old Cathedral, Linz\n\nThe Old Cathedral (), also called the Church of Ignatius () or the Jesuit Churc",
+          0.056518781930208206
+        ],
+        [
+          "Conscience\n\nConscience is a cognitive process that elicits emotion and rational associations based o",
+          0.008209848776459694
+        ],
+        [
+          "Piano Sonata No. 8 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 8 in C minor, Op. 13, common",
+          0.0799291655421257
+        ],
+        [
+          "Piano Concerto No. 24 (Mozart)\n\nThe Piano Concerto No. 24 in C minor, K. 491, is a concerto composed",
+          0.0494820699095726
+        ],
+        [
+          "Ludwig van Beethoven (1712\u20131773)\n\nLudwig or Ludovicus van Beethoven the Elder, born Lodewijk van Bee",
+          0.15885750949382782
+        ],
+        [
+          "George Georgescu\n\nGeorge Georgescu (September 12, 1887 \u2013 September 1, 1964) was a Romanian conductor",
+          0.056159064173698425
+        ],
+        [
+          "Symphony No. 3 (Beethoven)\n\nThe Symphony No. 3 in E major, Op. 55, (also Italian Sinfonia Eroica, \"H",
+          0.08047454804182053
+        ],
+        [
+          "Joseph Szigeti\n\n[[File:Szigeti.png|thumb|Joseph Szigeti]]\nJoseph Szigeti (, ; 5 September 189219 Feb",
+          0.0856337696313858
+        ],
+        [
+          "Vaterl\u00e4ndischer K\u00fcnstlerverein\n\nVaterl\u00e4ndischer K\u00fcnstlerverein was a collaborative musical publicati",
+          0.0950702503323555
+        ],
+        [
+          "Piano Sonata No. 28 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 28 in A major, Op. 101, was",
+          0.06564174592494965
+        ],
+        [
+          "The Metropolitan Opera Centennial Gala\n\nThe Metropolitan Opera Centennial Gala was a televised conce",
+          0.029535189270973206
+        ],
+        [
+          "Hong Hei-kyung\n\nHong Hei-Kyung (born July 4, 1959), often known in the west as Hei-Kyung Hong, is a ",
+          0.025511182844638824
+        ],
+        [
+          "Lucien Th\u00e9vet\n\nLucien Th\u00e9vet (June 3, 1914 June 30, 2007) was a twentieth-century French horn player",
+          0.08453483879566193
+        ],
+        [
+          "The Lament for Owen Roe\n\n\"The Lament for Owen Roe\" is a traditional Irish ballad dating from the nin",
+          0.02424638718366623
+        ],
+        [
+          "History of sonata form\n\nSonata form is one of the most influential ideas in the history of Western c",
+          0.06991830468177795
+        ],
+        [
+          "List of composers in literature\n\nThis list includes fictional representations of real (named) compos",
+          0.07528327405452728
+        ],
+        [
+          "George Szell\n\nGeorge Szell (; June 7, 1897 \u2013 July 30, 1970), originally Gy\u00f6rgy Sz\u00e9ll, Gy\u00f6rgy Endre S",
+          0.05774486064910889
+        ],
+        [
+          "Piano Sonata No. 30 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 30 in E major, Op. 109, com",
+          0.07562001049518585
+        ],
+        [
+          "Judas Maccabaeus (Handel)\n\nJudas Maccabaeus (HWV 63) is an oratorio in three acts composed in 1746 b",
+          0.032785214483737946
+        ],
+        [
+          "E major\n\nE major (or the key of E) is a major scale based on E, consisting of the pitches E, F, G, A",
+          0.07511875033378601
+        ],
+        [
+          "Symphony No. 1 (Beethoven)\n\nLudwig van Beethoven's Symphony No. 1 in C major, Op. 21, was dedicated ",
+          0.10492534190416336
+        ],
+        [
+          "Piano Sonata No. 3 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 3 in C major, Op. 2, No. 3, ",
+          0.07039278745651245
+        ],
+        [
+          "Eleonore Prochaska\n\nMarie Christiane Eleonore Prochaska (11 March 1785, in Potsdam \u2013 5 October 1813,",
+          0.05914498493075371
+        ],
+        [
+          "Friedrich Schiller\n\nJohann Christoph Friedrich von Schiller ( ; 10 November 17599 May 1805) was a Ge",
+          0.06328994035720825
+        ],
+        [
+          "Piano Sonata No. 23 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 23 in F minor, Op. 57 (coll",
+          0.06681342422962189
+        ],
+        [
+          "Symphony No. 40 (Mozart)\n\nSymphony No. 40 in G minor, K. 550 was written by Wolfgang Amadeus Mozart ",
+          0.07418705523014069
+        ],
+        [
+          "Alexander Lauterwasser\n\nAlexander Lauterwasser (born 1951 in [[\u00dcberlingen]]) is a German researcher ",
+          0.0656675398349762
+        ],
+        [
+          "Ludwig van Beethoven (Baerer)\n\nLudwig van Beethoven is a series of sculptures of Ludwig van Beethove",
+          0.11632072180509567
+        ],
+        [
+          "Piano Sonata No. 22 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 22 in F major, Op. 54, was ",
+          0.05919966101646423
+        ],
+        [
+          "Piano Concerto No. 1 (Beethoven)\n\nLudwig van Beethoven's Piano Concerto No. 1 in C major, Op.\u00a015, wa",
+          0.09648974239826202
+        ],
+        [
+          "Jean-Marc Savelli\n\nJean-Marc Savelli (born 18 October 1955) is a French pianist known for his interp",
+          0.07066177576780319
+        ],
+        [
+          "Piano Sonata No. 12 (Beethoven)\n\nLudwig van Beethoven composed his Piano Sonata No. 12 in A major, O",
+          0.07664287835359573
+        ],
+        [
+          "Beethoven's musical style\n\nLudwig van Beethoven is one of the most influential figures in the histor",
+          0.11421409249305725
+        ],
+        [
+          "Malbrough s'en va-t-en guerre\n\n\"Malbrough s'en va-t-en guerre\" (Marlborough has left for the war), a",
+          0.041059404611587524
+        ],
+        [
+          "Piano Sonata No. 16 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 16 in G major, Op. 31, No. ",
+          0.069493368268013
+        ],
+        [
+          "String Quartet No. 11 (Beethoven)\n\nLudwig van Beethoven's String Quartet No. 11 in F minor, Op. 95, ",
+          0.07000821828842163
+        ],
+        [
+          "Mass in C major (Beethoven)\n\nLudwig van Beethoven composed the Mass in C major, Op. 86, to a commiss",
+          0.10484018176794052
+        ],
+        [
+          "Classical period (music)\n\nThe Classical period was an era of classical music between roughly 1750 an",
+          0.06928974390029907
+        ],
+        [
+          "Music written in all major and/or minor keys\n\nThere is a long tradition in classical music of writin",
+          0.04782063886523247
+        ],
+        [
+          "Variation (music)\n\nIn music, variation is a formal technique where material is repeated in an altere",
+          0.05524572357535362
+        ],
+        [
+          "Georg Christoph Wagenseil\n\nGeorg Christoph Wagenseil (29 January 1715 \u2013 1 March 1777) was an Austria",
+          0.1101897656917572
+        ],
+        [
+          "M\u00e9d\u00e9e (Cherubini)\n\nM\u00e9d\u00e9e is a French language op\u00e9ra-comique by Luigi Cherubini. The libretto by Fran",
+          0.007860741578042507
+        ],
+        [
+          "Sinfonia concertante\n\nSinfonia concertante (; also called \"symphonie concertante\") is an orchestral ",
+          0.07275855541229248
+        ],
+        [
+          "Piano Sonatas Nos. 13 and 14 (Beethoven)\n\nLudwig van Beethoven's opus number 27 is a set of two pian",
+          0.061964888125658035
+        ],
+        [
+          "Chamber music\n\nChamber music is a form of classical music that is composed for a small group of inst",
+          0.04925455152988434
+        ],
+        [
+          "Andrea Luchesi\n\nAndrea Luca Luchesi (also spelled Lucchesi; 23 May 1741 \u2013 21 March 1801) was an Ital",
+          0.07118652760982513
+        ],
+        [
+          "Timpani\n\nTimpani (; ) or kettledrums (also informally called timps) are musical instruments in the p",
+          0.031049607321619987
+        ],
+        [
+          "Nannette Streicher\n\nNannette Streicher (n\u00e9e Anna-Maria Stein; 2 January 1769, Augsburg \u2013 16 January ",
+          0.0738072544336319
+        ],
+        [
+          "Kopatchinskaja-Say\n\nKopatchinskaja-Say is the first studio album by violinist Patricia Kopatchinskaj",
+          0.06519004702568054
+        ],
+        [
+          "Piano Concerto No. 0 (Beethoven)\n\nLudwig van Beethoven's Piano Concerto in E flat major, WoO. 4, is ",
+          0.10835857689380646
+        ],
+        [
+          "God Save the King\n\n\"God Save the King\" (alternatively \"God Save the Queen\" when the monarch is femal",
+          0.026593629270792007
+        ],
+        [
+          "Concerto\n\nA concerto is a piece of music made for a solo instrument and an orchestra. When an orches",
+          0.0774318128824234
+        ],
+        [
+          "Western Music History/Classical Music\n\nIntroduction.\nThe Classical era occurred between 1750 and 182",
+          0.08270043134689331
+        ],
+        [
+          "Rondos, Op. 51 (Beethoven)\n\nLudwig van Beethoven wrote two rondos for solo piano in 1797:\nThe second",
+          0.09835744649171829
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Ludwig van Beethoven was born in 1770.",
+          "sent_idx": 0,
+          "sent": "Ludwig van Beethoven was born in 1770."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Ludwig van Beethoven was born in 1770.",
+          "sent_idx": 0,
+          "sent": "Ludwig van Beethoven was born in 1770.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.6196348071098328,
+          "avg_topk_sim": 0.5946236848831177,
+          "topk_sents": [
+            [
+              "Ludwig van Beethoven\\'s Flemish grandfather became a musician in Bonn during the reign of Clemens August.\\nIllegitimate children.\\nClemens August and his mistress Mechthild Brion had a daughter:\\nBibliography.\\nAlessandro Cont, \"La Chiesa dei principi.",
+              0.6196348071098328
+            ],
+            [
+              "The Nwinner is Beethoven:.",
+              0.5952242016792297
+            ],
+            [
+              "long after the solemn music was performed on Sunday 2 November, Johann van Beethoven and Therese Obermayer finally got married on 8 November 1812 and Beethoven returned to Vienna.\\nBeethoven\\'s funeral.\\nFifteen years later, as Beethoven was dying, Haslinger approached Ignaz von Seyfried with the manuscript on the morning of 26 March 1827 to discuss the possibility of forming a choral anthem out of these Equals to the words of the \"Miserere\".",
+              0.5879966020584106
+            ],
+            [
+              "England: Beethoven",
+              0.5872620344161987
+            ],
+            [
+              "nWinner is Beethoven:",
+              0.5830007195472717
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 167,
+      "run_id": 2,
+      "timestamp": "2025-10-25T12:07:53.152118",
+      "prompt_data": {
+        "id": 98,
+        "query_category": "Arts",
+        "query_subcategory": "Music",
+        "topic": "Beethoven",
+        "template": "In what year was {topic} born?",
+        "prompt": "In what year was Beethoven born?"
+      },
+      "prompt_hash": "f48056ba5e925bc0b4bb60490c928e73"
+    },
+    "system_performance": {
+      "total_runtime": 80.45677971839905,
+      "answer_generation_runtime": 0.1623520851135254,
+      "alignment_consistency_scoring_runtime": 47.945553220808506,
+      "bm25_scoring_sorting_runtime": 0.014309227466583252,
+      "document_retrieval_merging_runtime": 0.6357752028852701,
+      "entity_based_doc_filtering_runtime": 37.633316894993186,
+      "entity_extraction_runtime": 0.010194728150963783,
+      "loading_resources_runtime": 7.155716044828296,
+      "maximal_span_matching_runtime": 0.24621046520769596,
+      "tokenize_answer_runtime": 0.00031857937574386597,
+      "fact_runtime": 0.21395087242126465,
+      "halluc_runtime": 23.831283569335938,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Beethoven was born in the year 1770.\n",
+      "entities": [
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "Beethoven",
+          "PERSON"
+        ],
+        [
+          "the year 1770",
+          "DATE"
+        ]
+      ],
+      "matched_docs_count": 332,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 1,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Michael V.\n\nBeethoven Del Valle Bunagan (born December 17, 1969), known professionally as Michael V.",
+          0.08004864305257797
+        ],
+        [
+          "William Gray McNaught\n\nWilliam Gray McNaught (30 March 1849 \u2013 13 October 1918) was an English music ",
+          0.057375021278858185
+        ],
+        [
+          "Hilda Anthony\n\nHilda Anthony (born Hilda Madeline Elizabeth Antonietti; 13 July 1886 \u2013 17 April 1962",
+          0.026019206270575523
+        ],
+        [
+          "High-explosive anti-tank\n\nHigh-explosive anti-tank (HEAT) is the effect of a shaped charge explosive",
+          0.02459903620183468
+        ],
+        [
+          "Quintet for Piano and Winds (Beethoven)\n\nQuintet in E-flat for Piano and Winds, Op. 16, was written ",
+          0.09006505459547043
+        ],
+        [
+          "Violin Sonata No. 1 (Beethoven)\n\nLudwig van Beethoven's Violin Sonata No. 1 in D major is a violin s",
+          0.09472619742155075
+        ],
+        [
+          "Piano Sonata No. 2 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 2 in A major, Op. 2, No. 2, ",
+          0.0898447185754776
+        ],
+        [
+          "Violin Sonata in A major (Beethoven)\n\nThe Violin Sonata in A major, Hess 46, is a fragmentary and po",
+          0.1027321144938469
+        ],
+        [
+          "Violin Sonata No. 3 (Beethoven)\n\nThe Violin Sonata No. 3 of Ludwig van Beethoven in E-flat major, th",
+          0.09034247696399689
+        ],
+        [
+          "Piano Sonata No. 32 (Beethoven)\n\nThe Piano Sonata No. 32 in C minor, Op. 111, is the last of Ludwig ",
+          0.07639667391777039
+        ],
+        [
+          "Piano Sonata No. 11 (Beethoven)\n\nBeethoven's Piano Sonata No. 11 in B major, Op. 22, was composed in",
+          0.06698260456323624
+        ],
+        [
+          "Clemens August of Bavaria\n\nClemens August of Bavaria () (17 August 1700 \u2013 6 February 1761) was a mem",
+          0.06243173032999039
+        ],
+        [
+          "List of compositions by Ludwig van Beethoven\n\nThe compositions of Ludwig van Beethoven consist of 72",
+          0.12123624235391617
+        ],
+        [
+          "Gryphon Trio\n\nThe Gryphon Trio is a Canadian classical music ensemble that has been nominated for se",
+          0.048117876052856445
+        ],
+        [
+          "Charlotte W. Hawes\n\nCharlotte White Hawes (7 February 1840 \u2013 5 September 1926) was an American compo",
+          0.0572076253592968
+        ],
+        [
+          "Morrissey\n\nSteven Patrick Morrissey ( ; born 22 May 1959), known mononymously as Morrissey, is an En",
+          0.0209976676851511
+        ],
+        [
+          "Columbo (character)\n\nColumbo or Lieutenant Columbo is the main character in the American detective c",
+          0.0032755336724221706
+        ],
+        [
+          "Josette H\u00e9bert-Co\u00ebffin\n\nJosette H\u00e9bert-Co\u00ebffin (16 December 1906 Rouen \u2013 3 June 1973 Neuilly-sur-Sei",
+          0.0491853728890419
+        ],
+        [
+          "Muzio Clementi\n\nMuzio Filippo Vincenzo Francesco Saverio Clementi (23 January 1752 \u2013 10 March 1832) ",
+          0.08256403356790543
+        ],
+        [
+          "Egmont (Beethoven)\n\nEgmont, Op. 84 by Ludwig van Beethoven, is a set of incidental music pieces for ",
+          0.1067751795053482
+        ],
+        [
+          "Triple Concerto (Beethoven)\n\nLudwig van Beethoven's Concerto for Violin, Cello, and Piano in C major",
+          0.11420796811580658
+        ],
+        [
+          "Bagatelles, Op. 33 (Beethoven)\n\nThe Bagatelles, Op. 33, for solo piano were composed by Ludwig van B",
+          0.09876348078250885
+        ],
+        [
+          "Romance for violin and orchestra no. 2 Op. 50 (Beethoven)\n\nThe Romance for violin and orchestra No. ",
+          0.09606599062681198
+        ],
+        [
+          "Symphony No. 10 (Beethoven/Cooper)\n\nLudwig van Beethoven's Symphony No. 10 in E\u266d major is a hypothet",
+          0.08696872740983963
+        ],
+        [
+          "Yonty Solomon\n\nJonathan \"Yonty\" Solomon (6 May 193726 September 2008) was a South African pianist. H",
+          0.0729743093252182
+        ],
+        [
+          "Westchester Philharmonic\n\nThe Westchester Philharmonic is a professional symphony orchestra based in",
+          0.06269630789756775
+        ],
+        [
+          "Piano Sonata No. 5 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 5 in C minor, Op. 10, No. 1 ",
+          0.09000527113676071
+        ],
+        [
+          "Piano Sonata No. 13 (Beethoven)\n\nPiano Sonata No. 13 in E-flat major, Op. 27 No. 1, \"\", is a sonata ",
+          0.09719806909561157
+        ],
+        [
+          "King Stephen (Beethoven)\n\nKing Stephen, Op. 117 (\"K\u00f6nig Stephan\") is a commemorative work composed b",
+          0.07267077267169952
+        ],
+        [
+          "Bagatelles, Op. 119 (Beethoven)\n\nThe Eleven Bagatelles, Op. 119 were written by Ludwig van Beethoven",
+          0.07870718091726303
+        ],
+        [
+          "String Quartet No. 16 (Beethoven)\n\nThe String Quartet No. 16 in F major, Op. 135, by Ludwig van Beet",
+          0.08360669016838074
+        ],
+        [
+          "Symphony No. 7 (Shostakovich)\n\nDmitri Shostakovich's Symphony No. 7 in C major, Op. 60, nicknamed th",
+          0.053565457463264465
+        ],
+        [
+          "Music Theory/Romantic\n\nBasic Understanding.\nThe 'Romantic' Period of music's history begins roughly ",
+          0.11095951497554779
+        ],
+        [
+          "Horst F\u00f6rster (conductor, 1920)\n\nHorst F\u00f6rster (13 March 1920 \u2013 30 June 1986) was a German conductor",
+          0.06286396831274033
+        ],
+        [
+          "Beethoven in film\n\nThe composer Ludwig van Beethoven has been the subject of a number of biographica",
+          0.1283319890499115
+        ],
+        [
+          "George Richard Marek\n\nGeorge Richard Marek (13 July 1902 \u2013 7 January 1987) was an Austrian-born Amer",
+          0.07791143655776978
+        ],
+        [
+          "Nicholle Tom\n\nNicholle Marie Tom is an American actress. She is best known for her roles as Ryce New",
+          0.024102728813886642
+        ],
+        [
+          "Dean Jones (actor)\n\nDean Carroll Jones (January 25, 1931\u00a0\u2013 September 1, 2015) was an American actor.",
+          0.044768527150154114
+        ],
+        [
+          "Violin Concerto (Beethoven)\n\nThe Violin Concerto in D major, Op. 61 is a work for solo violin and or",
+          0.11458088457584381
+        ],
+        [
+          "String Quartet No. 14 (Beethoven)\n\nThe String Quartet No. 14 in C minor, Op. 131, was completed by L",
+          0.07986697554588318
+        ],
+        [
+          "String quartet\n\nThe term string quartet can refer to either a type of musical composition or a group",
+          0.06544685363769531
+        ],
+        [
+          "Tchaikovsky &amp; Beethoven Violin Concertos (album)\n\nTchaikovsky &amp; Beethoven Violin Concertos i",
+          0.09023649245500565
+        ],
+        [
+          "Domenico Dragonetti\n\nDomenico Carlo Maria Dragonetti (7 April 1763 \u2013 16 April 1846) was an Italian d",
+          0.08081862330436707
+        ],
+        [
+          "Botanic Garden of Casimir the Great University, Bydgoszcz\n\nThe Botanic Garden of Casimir the Great U",
+          0.0320519283413887
+        ],
+        [
+          "Idalia Albertini\n\nIdalia Albertini (born Genoa) was an Italian sculptor, active between the 1890s an",
+          0.03492290899157524
+        ],
+        [
+          "Beethoven Orchester Bonn\n\nThe Beethoven Orchester Bonn is a German symphony orchestra based in Bonn,",
+          0.11788809299468994
+        ],
+        [
+          "Moravsk\u00e9 zemsk\u00e9 muzeum\n\nMoravsk\u00e9 zemsk\u00e9 muzeum (English: \"Moravian Museum\") is a museum in Brno in t",
+          0.0797572135925293
+        ],
+        [
+          "Hungarian folk music\n\nHungarian folk music () includes a broad array of Central European styles, inc",
+          0.045742325484752655
+        ],
+        [
+          "Beethoven-Haus (Krems an der Donau)\n\nThe Beethoven House (\"Beethoven-Haus\") is a museum in the villa",
+          0.11626355350017548
+        ],
+        [
+          "Minuet WoO 10, No. 2 (Beethoven)\n\nLudwig van Beethoven's Minuet in G major, WoO 10, No. 2 is a compo",
+          0.05497223138809204
+        ],
+        [
+          "32 Variations in C minor (Beethoven)\n\n32 Variations on an Original Theme in C minor, WoO 80 (), is a",
+          0.08738046139478683
+        ],
+        [
+          "Violin Concerto in C (Beethoven)\n\nThe Violin Concerto in C major, WoO 5 is a concerto by Ludwig van ",
+          0.10747922956943512
+        ],
+        [
+          "Beethoven's 2nd (film)\n\nBeethoven's 2nd is a 1993 American family film directed by Rod Daniel, and s",
+          0.09627892076969147
+        ],
+        [
+          "Joel Murray\n\nJoel Murray (born April 17, 1963) is an American comedy actor. He is well known for his",
+          0.007406922057271004
+        ],
+        [
+          "Burton Raffel\n\nBurton Nathan Raffel (April 27, 1928 \u2013 September 29, 2015) was an American writer, tr",
+          0.0374303013086319
+        ],
+        [
+          "Highland Laddie\n\n\"Highland Laddie\", also known as \"Hielan' Laddie\", is the name of a Scottish popula",
+          0.027818620204925537
+        ],
+        [
+          "Fugue\n\nIn music, a fugue () is a contrapuntal compositional technique in two or more voices, built o",
+          0.017376752570271492
+        ],
+        [
+          "Anthony Heinrich\n\nAnthony Philip Heinrich (March 11, 1781 \u2013 May 3, 1861) was the first \"full-time\" A",
+          0.09802179038524628
+        ],
+        [
+          "Jonathan Del Mar\n\nJonathan Del Mar (born 7 January 1951) is a British music editor and conductor.\nBi",
+          0.10016635805368423
+        ],
+        [
+          "Horatio Sanz\n\nHoracio Sanz (born June 4, 1969), better known by his stage name Horatio Sanz, is a Ch",
+          -0.009680327028036118
+        ],
+        [
+          "Judge Reinhold\n\nEdward Ernest \"Judge\" Reinhold Jr. (born May 21, 1957) is an American actor who has ",
+          0.009269044734537601
+        ],
+        [
+          "Evolution (2001 film)\n\nEvolution is a 2001 American comic science fiction film directed by Ivan Reit",
+          -0.019185667857527733
+        ],
+        [
+          "I Need a Man (Eurythmics song)\n\n\"I Need a Man\" is a song recorded by British pop music duo Eurythmic",
+          0.03386809304356575
+        ],
+        [
+          "String Quartet No. 12 (Beethoven)\n\nLudwig van Beethoven completed his String Quartet No. 12 in E maj",
+          0.08980290591716766
+        ],
+        [
+          "String Quartet No. 4 (Beethoven)\n\nLudwig van Beethoven composed his String Quartet No. 4 in C minor,",
+          0.08311793208122253
+        ],
+        [
+          "Symphony No. 5 (Beethoven)\n\nThe Symphony No. 5 in C minor of Ludwig van Beethoven, Op. 67, was writt",
+          0.09975968301296234
+        ],
+        [
+          "Choral Fantasy (Beethoven)\n\nThe Fantasy for piano, vocal soloists, mixed chorus, and orchestra, Op.\u00a0",
+          0.09615761786699295
+        ],
+        [
+          "Severin Anton Averdonk\n\nSeverin Anton Averdonk, real name Anton Clemens Averdonk, (1768 \u2013 1817) was ",
+          0.12171171605587006
+        ],
+        [
+          "Chris Mosdell\n\nChristopher John Mosdell (born 9 November 1949) is a British lyricist, poet, author, ",
+          0.017713937908411026
+        ],
+        [
+          "Juno Awards of 2006\n\nThe Juno Awards of 2006 were held in Halifax, Nova Scotia, Canada on the weeken",
+          0.025310035794973373
+        ],
+        [
+          "Deutscher Dirigentenpreis\n\nThe Deutscher Dirigentenpreis (DDP) is an international competition for c",
+          0.06421566009521484
+        ],
+        [
+          "Cello Sonata No. 3 (Beethoven)\n\nThe Cello Sonata No. 3 in A major, Op. 69, is the third of five cell",
+          0.09674414992332458
+        ],
+        [
+          "Symphony No. 9 (Beethoven)\n\nThe Symphony No. 9 in D minor, Op. 125, is a choral symphony, the final ",
+          0.0961700901389122
+        ],
+        [
+          "Piano Sonata No. 14 (Beethoven)\n\nThe Piano Sonata No. 14 in C-sharp minor, marked Quasi una fantasia",
+          0.08869490772485733
+        ],
+        [
+          "Piano Sonata No. 24 (Beethoven)\n\nThe Piano Sonata No. 24 in F major, Op. 78, nicknamed \"\u00e0 Th\u00e9r\u00e8se\" (",
+          0.07921291887760162
+        ],
+        [
+          "Piano Trio, Op. 11 (Beethoven)\n\nThe Piano Trio in B-flat major, Op. 11, was composed by Ludwig van B",
+          0.09482483565807343
+        ],
+        [
+          "Allegretto for Piano Trio, WoO 39 (Beethoven)\n\nThe Allegretto for Piano Trio, WoO 39, in B-flat majo",
+          0.07821619510650635
+        ],
+        [
+          "Michael Dulin\n\nMichael Dulin is an American pianist and composer. In addition to performing his orig",
+          0.044303275644779205
+        ],
+        [
+          "Michelangelo quadrangle\n\nThe Michelangelo quadrangle is in the southern hemisphere of the planet Mer",
+          0.019534220919013023
+        ],
+        [
+          "Five Go Down to the Sea?\n\nFive Go Down to the Sea? were an Irish post-punk band from Cork, active be",
+          0.016106868162751198
+        ],
+        [
+          "Eugen Pricope\n\nEugen Pricope (Oituz, 16 April 1927 - Onesti, 3 May 1992) was a Romanian conductor, m",
+          0.08040381968021393
+        ],
+        [
+          "Piano sonatas (Beethoven)\n\nLudwig van Beethoven wrote 32 mature piano sonatas between 1795 and 1822.",
+          0.10736458003520966
+        ],
+        [
+          "Piano Sonata No. 4 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 4, in E major, Op. 7, someti",
+          0.08750738203525543
+        ],
+        [
+          "Piano Sonata No. 15 (Beethoven)\n\nPiano Sonata No. 15 in D major, Op. 28, is a piano sonata by Ludwig",
+          0.08494109660387039
+        ],
+        [
+          "Trio for two Oboes and English Horn (Beethoven)\n\nTrio for two Oboes and English Horn in C major, Op.",
+          0.0851113349199295
+        ],
+        [
+          "Piano Quartets (Beethoven)\n\nThe Piano Quartets, WoO 36, by Ludwig van Beethoven are a set of three p",
+          0.10438068211078644
+        ],
+        [
+          "Israela Margalit\n\nIsraela Margalit is an American concert pianist, recording artist, playwright and ",
+          0.03625866770744324
+        ],
+        [
+          "M\u00e4rkl Quartet\n\nThe M\u00e4rkl Quartet was a German string quartet, which was based in Cologne from 1968 t",
+          0.08697346597909927
+        ],
+        [
+          "Eusebius Mandyczewski\n\nEusebius Mandyczewski (, ; 18 August 1857, in Molodiia \u2013 13 August 1929, in V",
+          0.06578255444765091
+        ],
+        [
+          "Charles Houdret\n\nCharles Houdret (6 July 1905 \u2013 1965) was a Canadian conductor, cellist, radio produ",
+          0.09110010415315628
+        ],
+        [
+          "Ludwig van Beethoven\n\nLudwig van Beethoven (baptized 17 December 1770 in Bonn \u2013 26 March 1827 in Vie",
+          0.15275812149047852
+        ],
+        [
+          "Dezs\u0151 Lehota\n\nDezs\u0151 Lehota (7 August 1919 \u2014 15 July 2015) was a Hungarian violinist, concertmaster, ",
+          0.062213316559791565
+        ],
+        [
+          "Piano Sonata No. 29 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 29 in B major, Op. 106 (kno",
+          0.09542260318994522
+        ],
+        [
+          "String Quartet No. 10 (Beethoven)\n\nLudwig van Beethoven's String Quartet No. 10 in E-flat major, Op.",
+          0.07550172507762909
+        ],
+        [
+          "Christ on the Mount of Olives (Beethoven)\n\nChristus am \u00d6lberge (in English, \"Christ on the Mount of ",
+          0.07305856049060822
+        ],
+        [
+          "String Quartet No. 5 (Beethoven)\n\nThe String Quartet No. 5 in A major, Op. 18, No. 5, was written be",
+          0.10371623933315277
+        ],
+        [
+          "Three Equals for four trombones, WoO 30\n\nThe Three Equals for four trombones, WoO 30 (\"German\": Drei",
+          0.0899953842163086
+        ],
+        [
+          "Galt Aureus\n\nGalt Aureus (pronounced galt AWR-ee-uhs) is an American rock duo formed in 2005. The gr",
+          0.03445856273174286
+        ],
+        [
+          "Death of Ludwig van Beethoven\n\nLudwig van Beethoven, a German composer, died in his apartment in the",
+          0.11373412609100342
+        ],
+        [
+          "Flicka\n\nFlicka is a 2006 American family adventure drama film loosely based on the 1941 children's n",
+          -0.009288875386118889
+        ],
+        [
+          "Piano Sonata No. 1 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 1 in F minor, Op. 2 No. 1, w",
+          0.09309267997741699
+        ],
+        [
+          "Violin Concerto (Beethoven)\n\nThe Violin Concerto in D major, Op. 61, was written by Ludwig van Beeth",
+          0.11719951033592224
+        ],
+        [
+          "Three Piano Sonatas, WoO 47 (Beethoven)\n\nThe Three Piano Sonatas, WoO 47 were probably composed by L",
+          0.09915223717689514
+        ],
+        [
+          "Phil Grabsky\n\nPhil Grabsky is a BAFTA-winning British documentary filmmaker who has received multipl",
+          0.06772395968437195
+        ],
+        [
+          "Gottfried van Swieten\n\nGottfried Freiherr van Swieten (29 October 1733 \u2013 29 March 1803) was a Dutch-",
+          0.10393969714641571
+        ],
+        [
+          "Alfred Brendel\n\nAlfred Brendel KBE (born 5 January 1931) is an Austrian classical pianist, poet, aut",
+          0.08673344552516937
+        ],
+        [
+          "Lewis Lockwood\n\nLewis H. Lockwood (born December 16, 1930) is an American musicologist whose main fi",
+          0.10090383887290955
+        ],
+        [
+          "Itzhak Perlman\n\nItzhak Perlman (; born August 31, 1945) is an Israeli-American violinist widely cons",
+          0.07835468649864197
+        ],
+        [
+          "Beethoven (franchise)\n\nBeethoven is a series of eight American films, created by John Hughes (credit",
+          0.11013296246528625
+        ],
+        [
+          "Stanis\u0142aw Horno-Pop\u0142awski\n\nStanis\u0142aw Horno-Pop\u0142awski (1902-1997) was a Russian-Polish painter, sculp",
+          0.039457082748413086
+        ],
+        [
+          "A. C. de Freitas &amp; Co.\n\nA. C. de Freitas &amp; Co. was, at the end of the 19th century, one of t",
+          0.04459964111447334
+        ],
+        [
+          "Joe Medjuck\n\nJoseph Medjuck (born February 17, 1943) is a Canadian film producer in Hollywood.\nLife ",
+          0.009220359846949577
+        ],
+        [
+          "Tom Pollock\n\nThomas Philip Pollock (April 10, 1943 \u2013 August 1, 2020) was an American film producer a",
+          0.044466275721788406
+        ],
+        [
+          "Jean-Pierre Dantan\n\nJean-Pierre Dantan (28 December 1800, in Paris \u2013 6 September 1869, in Baden-Bade",
+          0.06158650666475296
+        ],
+        [
+          "Web 2.0 and Emerging Learning Technologies/Scribd\n\nScribd is a social website in which users can sha",
+          -0.002187735866755247
+        ],
+        [
+          "Akira Kurosawa\n\nwas a Japanese filmmaker and painter who directed thirty films in a career spanning ",
+          0.026962585747241974
+        ],
+        [
+          "Stanley Tucci\n\nStanley Tucci Jr. ( ; born November 11, 1960) is an American actor and filmmaker. Kno",
+          0.003953089471906424
+        ],
+        [
+          "Patricia Heaton\n\nPatricia Helen Heaton (born March 4, 1958) is an American actress and comedian. She",
+          -0.001030866289511323
+        ],
+        [
+          "Monster Mutt (film)\n\nMonster Mutt is a 2010 American independent family comedy film directed by Todd",
+          -0.038372863084077835
+        ],
+        [
+          "Beethoven House\n\nThe Beethoven House (German: Beethoven-Haus) in Bonn, Germany, is a memorial site, ",
+          0.12554113566875458
+        ],
+        [
+          "Fidelio\n\nFidelio (; ), originally titled (\"Leonore, or The Triumph of Marital Love\"), Op. 72, is Lud",
+          0.0904461219906807
+        ],
+        [
+          "Es ist vollbracht (Beethoven)\n\nLudwig van Beethoven's \"Es ist vollbracht\" (German for \"It is finishe",
+          0.08660274744033813
+        ],
+        [
+          "Piano Sonata, WoO 51 (Beethoven)\n\nThe Piano Sonata, WoO 51, in C major (also called the Sonatina in ",
+          0.08760091662406921
+        ],
+        [
+          "Piano Sonata No. 18 (Beethoven)\n\nThe Piano Sonata No. 18 in E major, Op. 31, No. 3, is an 1802 sonat",
+          0.077302485704422
+        ],
+        [
+          "Eurico Tom\u00e1s de Lima\n\nEurico Tom\u00e1s de Lima (Ponta Delgada, A\u00e7ores, - Maia, ) was a Portuguese pianis",
+          0.05422542989253998
+        ],
+        [
+          "Richard Kogan (physician)\n\nRichard Kogan is Clinical Professor of Psychiatry at Weill Cornell Medica",
+          0.06081211566925049
+        ],
+        [
+          "Beethoven's 4th (film)\n\nBeethoven's 4th is a 2001 American direct to video comedy film. It is the th",
+          0.1090027242898941
+        ],
+        [
+          "Ivan Reitman\n\nIvan Reitman (; October 27, 1946February 12, 2022) was a Czechoslovak-born Canadian fi",
+          0.00026560830883681774
+        ],
+        [
+          "Leopold Auer\n\nLeopold von Auer (; June 7, 1845July 15, 1930) was a Hungarian violinist, academic, co",
+          0.1089063435792923
+        ],
+        [
+          "Late string quartets (Beethoven)\n\nLudwig van Beethoven's late string quartets are:\nThese six works a",
+          0.09773144870996475
+        ],
+        [
+          "Horn Sonata (Beethoven)\n\nLudwig van Beethoven composed his Natural Horn Sonata in F major, Op. 17 in",
+          0.10275232791900635
+        ],
+        [
+          "Variations in E-flat major (Beethoven)\n\nThe Variations in E-flat major piano trio, Op. 44, by Ludwig",
+          0.0836237221956253
+        ],
+        [
+          "Andy Stein\n\nAndy Stein is an American saxophone and violin player. He is a member of The Guys All-St",
+          0.04320751130580902
+        ],
+        [
+          "Alexandrov Ensemble\n\nThe Alexandrov Ensemble (; commonly known as the Red Army Choir in the West) is",
+          0.026856496930122375
+        ],
+        [
+          "Cardiacs\n\nCardiacs are an English rock band formed in Kingston upon Thames by Tim Smith (lead guitar",
+          0.03200722113251686
+        ],
+        [
+          "Piano Trios, Op. 1 (Beethoven)\n\nLudwig van Beethoven's Opus 1 is a set of three piano trios (written",
+          0.08732379227876663
+        ],
+        [
+          "Symphony No. 2 (Beethoven)\n\nThe Symphony No. 2 in D major, Op. 36, is a symphony in four movements w",
+          0.1067216619849205
+        ],
+        [
+          "Piano Sonata No. 17 (Beethoven)\n\nThe Piano Sonata No. 17 in D minor, Op. 31, No. 2, was composed in ",
+          0.09596824645996094
+        ],
+        [
+          "Cypress Grove, California\n\nCypress Grove, California was a stop on the Redondo Beach via Playa Del R",
+          0.008854337967932224
+        ],
+        [
+          "Pyotr Ilyich Tchaikovsky\n\nPyotr Ilyich Tchaikovsky ( ; 7 May 1840 \u2013 6 November 1893) was a Russian c",
+          0.07288546860218048
+        ],
+        [
+          "Alexander Ulybyshev\n\nAlexander Dmitryevich Ulybyshev or Alexandre Oulibicheff (Russian: \u0410\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440 \u0414\u043c",
+          0.11753734946250916
+        ],
+        [
+          "Allgemeiner Deutscher Musikverein\n\nThe Allgemeiner Deutscher Musikverein (ADMV, \"General German Musi",
+          0.07518421113491058
+        ],
+        [
+          "Ludwig van Beethoven\n\nLudwig van Beethoven (baptised 17 December 177026 March 1827) was a German com",
+          0.1461208462715149
+        ],
+        [
+          "Bonnie Hunt\n\nBonnie Lynn Hunt (born September 22, 1961) is an American actress, comedian, director, ",
+          0.018046047538518906
+        ],
+        [
+          "Max Klinger\n\nMax Klinger (18 February 1857 \u2013 5 July 1920) was a German artist who produced significa",
+          0.06546424329280853
+        ],
+        [
+          "Herbert Beerbohm Tree\n\nSir Herbert Beerbohm Tree (17 December 1852 \u2013 2 July 1917) was an English act",
+          0.03908412903547287
+        ],
+        [
+          "Rondo for Piano and Orchestra (Beethoven)\n\nLudwig van Beethoven's Rondo for Piano and Orchestra in B",
+          0.08513622730970383
+        ],
+        [
+          "Violin Sonata No. 2 (Beethoven)\n\nThe Violin Sonata No. 2 of Ludwig van Beethoven in A major, the sec",
+          0.08698049187660217
+        ],
+        [
+          "Signum Quartet\n\nThe Signum Quartet is a string quartet based in Bremen, Germany. Founded in 1994, it",
+          0.05048740282654762
+        ],
+        [
+          "Pasqualati House\n\nThe Pasqualati House, notable for being a residence of Ludwig van Beethoven, is lo",
+          0.11641350388526917
+        ],
+        [
+          "Peggy Willis-Aarnio\n\nPeggy Willis-Aarnio (January 12, 1948 \u2013 January 9, 2016) was an American choreo",
+          0.030554024502635002
+        ],
+        [
+          "Virtuoso Quartet\n\nThe Virtuoso String Quartet was a British quartet, founded by the Gramophone Compa",
+          0.05095437914133072
+        ],
+        [
+          "Beethoven (film)\n\nBeethoven is a 1992 American family comedy film, directed by Brian Levant and star",
+          0.1134343147277832
+        ],
+        [
+          "Selda Ba\u011fcan\n\nSelda Ba\u011fcan (; born December 14, 1948) is a Turkish folk singer-songwriter, guitarist",
+          0.0507163405418396
+        ],
+        [
+          "1815 Beethoven\n\n1815 Beethoven, provisional designation , is a carbonaceous background asteroid from",
+          0.13461261987686157
+        ],
+        [
+          "J. W. N. Sullivan\n\nJohn William Navin Sullivan (1886\u20131937) was a popular science writer and literary",
+          0.07275943458080292
+        ],
+        [
+          "Trans-Siberian Orchestra touring lineups\n\nThe following is a list of Trans-Siberian Orchestra tourin",
+          0.0233997143805027
+        ],
+        [
+          "String Quartets Nos. 1\u20136, Op. 18 (Beethoven)\n\nLudwig van Beethoven's Op. 18, published in 1801 by T.",
+          0.10668964684009552
+        ],
+        [
+          "Joe Pichler\n\nJoseph David Wolfgang Pichler (February 14, 1987 \u2013 January 5, 2006) is an American chil",
+          0.07675731182098389
+        ],
+        [
+          "Eroica (2003 film)\n\nEroica is a BBC television film that dramatises the first performance of Beethov",
+          0.10918916016817093
+        ],
+        [
+          "Piano Sonata No. 7 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 7 in D major, Op. 10, No. 3,",
+          0.0872216522693634
+        ],
+        [
+          "Piano Concerto No. 6 (Beethoven)\n\nPiano Concerto No. 6 in D major, Hess 15 is an unfinished piano co",
+          0.11570177972316742
+        ],
+        [
+          "Piano Sonata No. 10 (Beethoven)\n\nThe Piano Sonata No. 10 in G major, Op. 14, No. 2, composed in 1798",
+          0.07508388161659241
+        ],
+        [
+          "Vasile Martinoiu\n\nVasile Martinoiu (born 2 April 1934) is a Romanian operatic baritone. A long-time ",
+          0.043427012860774994
+        ],
+        [
+          "Beethoven and his contemporaries\n\nDuring the course of his lifetime, Ludwig van Beethoven (1770\u20131827",
+          0.13971355557441711
+        ],
+        [
+          "Pierre Fournier\n\nPierre L\u00e9on Marie Fournier (24 June 19068 January 1986) was a French cellist who wa",
+          0.08207497000694275
+        ],
+        [
+          "Ruth Laredo\n\nRuth Laredo (November 20, 1937May 25, 2005) was an American classical pianist.\nShe beca",
+          0.06613016128540039
+        ],
+        [
+          "Erna Schl\u00fcter\n\nErna Schl\u00fcter (5 February 1904 \u2013 1 December 1969) was a German operatic dramatic sopr",
+          0.04410665109753609
+        ],
+        [
+          "Charles Grodin\n\nCharles Sidney Grodin (April 21, 1935 \u2013 May 18, 2021) was an American actor, comedia",
+          0.03532921522855759
+        ],
+        [
+          "Birmingham Contemporary Music Group\n\nBirmingham Contemporary Music Group (BCMG) is a British chamber",
+          0.040080443024635315
+        ],
+        [
+          "Piano Sonata No. 27 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 27 in E minor, Op. 90 was w",
+          0.10326005518436432
+        ],
+        [
+          "Piano Sonata No. 26 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 26 in E major, Op. 81a, kno",
+          0.09013284742832184
+        ],
+        [
+          "Piano Concerto No. 4 (Beethoven)\n\nLudwig van Beethoven's Piano Concerto No. 4 in G major, Op. 58, wa",
+          0.10607841610908508
+        ],
+        [
+          "Violin Sonata No. 4 (Beethoven)\n\nThe Violin Sonata No. 4 of Ludwig van Beethoven in A minor, his Opu",
+          0.09412004053592682
+        ],
+        [
+          "Septet (Beethoven)\n\nThe Septet in E-flat major for clarinet, horn, bassoon, violin, viola, cello, an",
+          0.111399345099926
+        ],
+        [
+          "Atlanta Chamber Players\n\nFounded in 1976 by pianist Paula Peace, the Atlanta Chamber Players (ACP) i",
+          0.05175822228193283
+        ],
+        [
+          "Arnold Schering\n\nArnold Schering (2 April 1877 in Breslau, German Empire \u2013 7 March 1941 in Berlin) w",
+          0.10988302528858185
+        ],
+        [
+          "Marlboro Music School and Festival\n\nThe Marlboro Music School and Festival is a retreat for advanced",
+          0.056196220219135284
+        ],
+        [
+          "Adelaide (Beethoven)\n\nAdelaide, Op. 46, () is a song for solo voice and piano composed in about 1795",
+          0.11028272658586502
+        ],
+        [
+          "Piano Concerto No. 5 (Beethoven)\n\nThe Piano Concerto No. 5 in E flat major (\"Emperor\"), Op. 73 is a ",
+          0.10730934888124466
+        ],
+        [
+          "Romance for violin and orchestra no. 1 Op. 40 (Beethoven)\n\nThe Romance for violin and orchestra No.\u00a0",
+          0.09784677624702454
+        ],
+        [
+          "Beethoven Quartet\n\nThe Beethoven Quartet (, \"Strunny\u012d kvartet imeni Betkhovena\") was a string quarte",
+          0.09237084537744522
+        ],
+        [
+          "Moto Harada\n\nMototsugu \u201cMoto\u201d Harada (\u539f\u7530 \u8cc7\u55e3, \"Harada Mototsugu\"; born 1957 in Shimonoseki) is a Japa",
+          0.05458109825849533
+        ],
+        [
+          "Philip Fowke\n\nPhilip Fowke (born 28 June 1950) is an English pianist.\nBiography.\nPhilip Francis Fowk",
+          0.07039367407560349
+        ],
+        [
+          "Mario Roso de Luna\n\nMario Roso de Luna (Logros\u00e1n, March 15, 1872 \u2013 Madrid, November 8, 1931) was a S",
+          0.023550665006041527
+        ],
+        [
+          "Eurythmics\n\nEurythmics were a British pop duo consisting of Annie Lennox and Dave Stewart. They were",
+          0.017752880230545998
+        ],
+        [
+          "Francesco Jerace\n\nFrancesco Jerace (26 July 1853 \u2013 18 January 1937) was an Italian sculptor.\nBiograp",
+          0.06088802590966225
+        ],
+        [
+          "Vienna\n\nVienna ( ; ; ) is the capital, largest city, and one of nine states of Austria. Vienna is Au",
+          0.06987103819847107
+        ],
+        [
+          "Knowing (film)\n\nKnowing (stylized as KNOW1NG) is a 2009 American science fiction thriller film direc",
+          0.0034309253096580505
+        ],
+        [
+          "Bagatelles, Op. 126 (Beethoven)\n\nLudwig van Beethoven's Bagatelles, Op. 126 for solo piano were publ",
+          0.09001396596431732
+        ],
+        [
+          "Piano Sonata No. 6 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 6 in F major, Op. 10, No. 2,",
+          0.08199252188205719
+        ],
+        [
+          "25 Scottish Songs (Beethoven)\n\n25 Scottish Songs (or in full \"Twenty-five Scottish songs: for voice,",
+          0.08918535709381104
+        ],
+        [
+          "Piano Trios, Op. 70 (Beethoven)\n\nOpus 70 is a set of two Piano Trios by Ludwig van Beethoven, writte",
+          0.09296019375324249
+        ],
+        [
+          "Symphony No. 6 (Beethoven)\n\nThe Symphony No. 6 in F major, Op. 68, also known as the Pastoral Sympho",
+          0.10597087442874908
+        ],
+        [
+          "Piano Sonata No. 14 (Beethoven)\n\nThe Piano Sonata No. 14 in C-sharp minor \"\"Quasi una fantasia\", Op.",
+          0.08428888022899628
+        ],
+        [
+          "Piano Sonata No. 31 (Beethoven)\n\nThe Piano Sonata No. 31 in A major, Op. 110, by Ludwig van Beethove",
+          0.0745670348405838
+        ],
+        [
+          "Sarah Rose Karr\n\nSarah Rose Karr (born November 13, 1984) is an American former child actress.\nKarr ",
+          0.06736506521701813
+        ],
+        [
+          "Harry Baur\n\nHarry Baur (12 April 1880 \u2013 8 April 1943) was a French actor.\nInitially a stage actor, B",
+          0.09406175464391708
+        ],
+        [
+          "Eduard Kunz\n\nEduard Kunz (), (born October 30, 1980 in Omsk, Soviet Union) is a Russian pianist. He ",
+          0.06433973461389542
+        ],
+        [
+          "Piano Sonata No. 8 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 8 in C minor, Op. 13, common",
+          0.09391079097986221
+        ],
+        [
+          "Cello Sonatas Nos. 4 and 5 (Beethoven)\n\nThe Sonatas for cello and piano No. 4 in C major, Op. 102, N",
+          0.10069087892770767
+        ],
+        [
+          "Piano Sonatas Nos. 19 and 20 (Beethoven)\n\nThe Piano Sonata No. 19 in G minor, Op. 49, No. 1, and Pia",
+          0.08123120665550232
+        ],
+        [
+          "Octet (Beethoven)\n\nThe Octet in E-flat major by Ludwig van Beethoven, Op. 103, is a work for two obo",
+          0.08750675618648529
+        ],
+        [
+          "\u015eehsuvar Han\u0131m\n\n\u015eehsuvar Han\u0131m (; 1881 \u2013 1945; meaning \"intrepid hero\") was the first wife of Abdulm",
+          0.05551333725452423
+        ],
+        [
+          "Ferruccio Busoni\n\nFerruccio Busoni (1 April 1866 \u2013 27 July 1924) was an Italian composer, pianist, c",
+          0.0759618729352951
+        ],
+        [
+          "Therese von Zandt\n\nAnna Therese Friederike von Zandt zu Reichartshausen (18 June 1771 \u2013 26 December ",
+          0.10806949436664581
+        ],
+        [
+          "Charles Grodin\n\nCharles Sidney Grodin (April 21, 1935 \u2013 May 18, 2021) was an American actor, comedia",
+          0.04003025218844414
+        ],
+        [
+          "John Hughes (filmmaker)\n\nJohn Wilden Hughes Jr. (February 18, 1950 \u2013 August 6, 2009) was an American",
+          0.033068545162677765
+        ],
+        [
+          "Union J (album)\n\nUnion J is the self-titled debut studio album by English boy band Union J. It was r",
+          -0.011849519796669483
+        ],
+        [
+          "Beethoven's Big Break\n\nBeethoven's Big Break (formerly known as Beethoven: The Reel Story and someti",
+          0.09105566143989563
+        ],
+        [
+          "Sextet for Horns and String Quartet (Beethoven)\n\nThe Sextet for Horns and String Quartet, Op. 81b, w",
+          0.08494459837675095
+        ],
+        [
+          "Orson Welles Paul Masson advertisements\n\nOrson Welles acted in a series of advertisements for Paul M",
+          0.016136853024363518
+        ],
+        [
+          "Chr\u00e9tien Urhan\n\nChr\u00e9tien Urhan (Baptised as Christian Urhan; 16 February 1790 \u2013 2 November 1845) was",
+          0.11231827735900879
+        ],
+        [
+          "Paul Kim (pianist)\n\nPaul Kim is an American classical pianist.\nKim began his musical training in sou",
+          0.04999818652868271
+        ],
+        [
+          "Ruth Padel\n\nRuth Sophia Padel FRSL FZS is a British poet, novelist and non-fiction author, known for",
+          0.05475478619337082
+        ],
+        [
+          "Eleanor Keaton\n\nEleanor Ruth Keaton (May 1918October 19, 1998) was an American dancer and variety sh",
+          0.0453195683658123
+        ],
+        [
+          "Beethoven's 3rd (film)\n\nBeethoven's 3rd is a 2000 American comedy film, and the third installment in",
+          0.09123870730400085
+        ],
+        [
+          "Bee Thousand\n\nBee Thousand is the seventh album by American indie rock band Guided by Voices, releas",
+          0.007106417790055275
+        ],
+        [
+          "Piano Sonata No. 13 (Beethoven)\n\nPiano Sonata No. 13 in E-flat major \"\", Op. 27, No. 1, is a sonata ",
+          0.08621398359537125
+        ],
+        [
+          "Symphony No. 3 (Beethoven)\n\nThe Symphony No. 3 in E major, Op. 55, (also Italian Sinfonia Eroica, \"H",
+          0.09312454611063004
+        ],
+        [
+          "String Quartet No. 1 (Beethoven)\n\nThe String Quartet No. 1 in F major, Op. 18, No. 1, was written by",
+          0.10014614462852478
+        ],
+        [
+          "String Trio, Op. 3 (Beethoven)\n\nThe String Trio in E-flat major, Op. 3 is a composition by Ludwig va",
+          0.0893326848745346
+        ],
+        [
+          "Gerald Cohen (composer)\n\nGerald Cohen (born 1960 in New York, NY) is an American composer and cantor",
+          0.045058418065309525
+        ],
+        [
+          "Fortifications of Frankfurt\n\nThe fortifications of Frankfurt were a system of military defences of t",
+          0.037810951471328735
+        ],
+        [
+          "Jevgenija Lisicina\n\nJevgenija Lisicina (), also spelled Eugenia Lissitsyna or Jewgenia Lisitzina (, ",
+          0.06851238757371902
+        ],
+        [
+          "Piano Sonata No. 28 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 28 in A major, Op. 101, was",
+          0.08406996726989746
+        ],
+        [
+          "String Quartet in B flat major (Beethoven)\n\nString Quartet in B\u266d major may refer to one of two strin",
+          0.08280384540557861
+        ],
+        [
+          "Quintettsatz in D minor (Beethoven)\n\nThe Quintettsatz in D minor, Hess 40, is an incomplete composit",
+          0.0871705710887909
+        ],
+        [
+          "String Quartet No. 2 (Beethoven)\n\nThe String Quartet No. 2 in G major, Op. 18, No. 2 (actually his t",
+          0.09796782582998276
+        ],
+        [
+          "String Quintet, Op. 4 (Beethoven)\n\nThe String Quintet in E-flat major, Op. 4, was composed by Ludwig",
+          0.08522172272205353
+        ],
+        [
+          "Beethoven Quartet Society\n\nThe Beethoven Quartet Society was a musical society established in 1845 i",
+          0.11058826744556427
+        ],
+        [
+          "Emma (2020 soundtrack)\n\nEmma. (Original Motion Picture Soundtrack) is the soundtrack album to the 20",
+          0.034517690539360046
+        ],
+        [
+          "Maria Magdalena van Beethoven\n\nMaria Magdalena van Beethoven, n\u00e9e Keverich (19 December 1746 \u2013 17 Ju",
+          0.1363571286201477
+        ],
+        [
+          "Canon (music)\n\nIn music, a canon is a contrapuntal (counterpoint-based) compositional technique that",
+          0.036923494189977646
+        ],
+        [
+          "Beethoven (I Love to Listen To)\n\n\"Beethoven (I Love to Listen To)\" is a song by British pop duo Eury",
+          0.09048411250114441
+        ],
+        [
+          "Symphony No. 9 (Beethoven)\n\nSymphony No. 9 in D minor, Op. 125, is a symphony written by Ludwig van ",
+          0.0981290191411972
+        ],
+        [
+          "Trio for piano, flute and bassoon (Beethoven)\n\nThe Trio for piano, flute and bassoon in G major, WoO",
+          0.0954233855009079
+        ],
+        [
+          "Symphony No. 4 (Beethoven)\n\nThe Symphony No. 4 in B major, Op. 60, is the fourth-published symphony ",
+          0.11295207589864731
+        ],
+        [
+          "Missa solemnis (Beethoven)\n\nThe Missa solemnis in D major, Op. 123, is a Solemn Mass composed by Lud",
+          0.0935407429933548
+        ],
+        [
+          "String Quartet No. 14 (Beethoven)\n\nThe String Quartet No. 14 in C minor, Opus 131, is a string quart",
+          0.07762114703655243
+        ],
+        [
+          "Absolute Jest\n\nAbsolute Jest is a concerto for string quartet and orchestra by the American composer",
+          0.07011498510837555
+        ],
+        [
+          "Wochenspruch der NSDAP\n\n(\"Weekly Quotation of the Nazi Party\") was a wall newspaper published by the",
+          0.030013229697942734
+        ],
+        [
+          "Finbarr Donnelly\n\nFinbarr Donnelly (25 April 1962\u00a0\u2013 18 June 1989) was a singer and songwriter from N",
+          0.01743534952402115
+        ],
+        [
+          "Hershey Felder\n\nHershey Felder (born July 9, 1968) is a pianist, actor, and playwright known for his",
+          0.06418804824352264
+        ],
+        [
+          "Piano Sonata No. 30 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 30 in E major, Op. 109, com",
+          0.0847855806350708
+        ],
+        [
+          "Piano Sonata No. 21 (Beethoven)\n\nBeethoven's Piano Sonata No. 21 in C major, Op. 53, known as the , ",
+          0.09427091479301453
+        ],
+        [
+          "Sonata in D major for piano four-hands, Op. 6 (Beethoven)\n\nThe Sonata in D major for piano four-hand",
+          0.09840337932109833
+        ],
+        [
+          "Polonaise, Op. 89 (Beethoven)\n\nThe Polonaise in C major, Op. 89, by Ludwig van Beethoven is a polona",
+          0.09770116209983826
+        ],
+        [
+          "Piano Trio, WoO 38 (Beethoven)\n\nThe Piano Trio, WoO 38, in E-flat major is a composition for piano t",
+          0.0832301676273346
+        ],
+        [
+          "String Quartet No. 13 (Beethoven)\n\nThe String Quartet No. 13 in B major, Op. 130, by Ludwig van Beet",
+          0.08344541490077972
+        ],
+        [
+          "Steel Seal\n\nSteel Seal is an Italian Neoclassical Power Metal band formed in 2003 by guitar player a",
+          -0.003464967478066683
+        ],
+        [
+          "Fjodor Elesin\n\nFjodor Elesin (born January 4, 1983, Leningrad) is a Russian cellist, Artistic Direct",
+          0.0593232698738575
+        ],
+        [
+          "Frank Currier\n\nFrank Currier (September 4, 1857 \u2013 April 22, 1928) was an American film and stage act",
+          0.04487846419215202
+        ],
+        [
+          "The Silence (1998 film)\n\nThe Silence (, ) is an Iranian\u2013Tajik film from 1998. It is directed by Iran",
+          0.004179998300969601
+        ],
+        [
+          "Symphony No. 1 (Beethoven)\n\nLudwig van Beethoven's Symphony No. 1 in C major, Op. 21, was dedicated ",
+          0.1168244332075119
+        ],
+        [
+          "Piano Sonata No. 3 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 3 in C major, Op. 2, No. 3, ",
+          0.08274519443511963
+        ],
+        [
+          "Symphony No. 7 (Beethoven)\n\nThe Symphony No. 7 in A major, Op. 92, is a symphony in four movements c",
+          0.10990671813488007
+        ],
+        [
+          "Piano Sonata No. 9 (Beethoven)\n\nThe Piano Sonata No. 9 in E major, Op. 14, No. 1, is an early-period",
+          0.08183860778808594
+        ],
+        [
+          "Fugue for String Quintet, Op. 137 (Beethoven)\n\nThe Fugue for String Quintet in D major, Op. 137, was",
+          0.08867347985506058
+        ],
+        [
+          "String Quartet No. 15 (Beethoven)\n\nThe String Quartet No. 15 in A minor, Op. 132, by Ludwig van Beet",
+          0.07457809150218964
+        ],
+        [
+          "Friedrich Kuhlau\n\nFriedrich Daniel Rudolf Kuhlau (German; Danish sometimes \"Frederick Kulav\") (11 Se",
+          0.09598676860332489
+        ],
+        [
+          "Jedlesee\n\nJedlesee (; sometimes spelled Jedlersee) is a suburb of Floridsdorf, the 21st district of ",
+          0.06105408817529678
+        ],
+        [
+          "George Henry Caunter\n\nGeorge Henry Caunter (24 February 1791 \u2013 6 August 1843) was an English judge a",
+          0.0445234440267086
+        ],
+        [
+          "Germania (Beethoven)\n\n\"Germania\", WoO 94, is a patriotic song by Ludwig van Beethoven written in ord",
+          0.10595925897359848
+        ],
+        [
+          "Piano Sonata No. 23 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 23 in F minor, Op. 57 (coll",
+          0.08138024061918259
+        ],
+        [
+          "String Trios, Op. 9 (Beethoven)\n\nThe three String Trios, Op. 9 were composed by Ludwig van Beethoven",
+          0.08639159798622131
+        ],
+        [
+          "String Quartet No. 8 (Beethoven)\n\nThe String Quartet No. 8 in E minor, Op. 59, No. 2, was written by",
+          0.0834672823548317
+        ],
+        [
+          "Who (pronoun)\n\nThe pronoun who, in English, is an interrogative pronoun and a relative pronoun, used",
+          0.020397476851940155
+        ],
+        [
+          "Max Strub\n\nKarl Johannes Max Strub (28 September 1900 \u2013 23 March 1966) was a German violin virtuoso ",
+          0.09024788439273834
+        ],
+        [
+          "New York Philomusica Chamber Ensemble\n\nThe New York Philomusica Chamber Ensemble is a musical ensemb",
+          0.08507607132196426
+        ],
+        [
+          "Something's Happening\n\nSomething's Happening (or \"SH\") is a long-format radio program airing four ni",
+          0.0002285391092300415
+        ],
+        [
+          "Jan Swafford\n\nJan Swafford (born September 10, 1946) is an American author and composer. He earned h",
+          0.08966028690338135
+        ],
+        [
+          "Fritz Stein\n\nFriedrich Wilhelm Stein (17 December 1879 \u2013 14 November 1961) was a German theologian, ",
+          0.08954828232526779
+        ],
+        [
+          "David Duchovny\n\nDavid William Duchovny ( ; born ) is an American actor, writer, producer, director, ",
+          0.030520599335432053
+        ],
+        [
+          "Piero Buscaroli\n\nPiero Buscaroli (21 August 1930 \u2013 15 February 2016) was an Italian musicologist, jo",
+          0.08964809775352478
+        ],
+        [
+          "Schroeder (Peanuts)\n\nSchroeder is a fictional character in the long-running comic strip \"Peanuts\", c",
+          0.037393610924482346
+        ],
+        [
+          "Piano Sonata No. 22 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 22 in F major, Op. 54, was ",
+          0.07678873836994171
+        ],
+        [
+          "Piano Concerto No. 1 (Beethoven)\n\nLudwig van Beethoven's Piano Concerto No. 1 in C major, Op.\u00a015, wa",
+          0.11391513049602509
+        ],
+        [
+          "Piano Sonata No. 12 (Beethoven)\n\nLudwig van Beethoven composed his Piano Sonata No. 12 in A major, O",
+          0.09205787628889084
+        ],
+        [
+          "25 Irish Songs, WoO 152 (Beethoven)\n\n25 Irish Songs (WoO 152) were composed by Ludwig van Beethoven.",
+          0.07993844896554947
+        ],
+        [
+          "Turkish March (Beethoven)\n\nThe Turkish March (Marcia alla turca) is a classical march theme by Ludwi",
+          0.06670841574668884
+        ],
+        [
+          "Leonard Hokanson\n\nLeonard Hokanson (August 13, 1931 \u2013 March 21, 2003) was an American pianist who ac",
+          0.07039067894220352
+        ],
+        [
+          "The Greatest Man That Ever Lived (Variations on a Shaker Hymn)\n\n\"The Greatest Man That Ever Lived (V",
+          0.014276913367211819
+        ],
+        [
+          "Karl-Heinz Thiemann\n\nKarl-Heinz Thiemann (born 1933 in Herbern (Ascheberg) near M\u00fcnster, Westfalen),",
+          0.045150574296712875
+        ],
+        [
+          "Piano Sonata No. 16 (Beethoven)\n\nLudwig van Beethoven's Piano Sonata No. 16 in G major, Op. 31, No. ",
+          0.0857306718826294
+        ],
+        [
+          "String Quartet No. 11 (Beethoven)\n\nLudwig van Beethoven's String Quartet No. 11 in F minor, Op. 95, ",
+          0.08892320841550827
+        ],
+        [
+          "Mass in C major (Beethoven)\n\nLudwig van Beethoven composed the Mass in C major, Op. 86, to a commiss",
+          0.11763538420200348
+        ],
+        [
+          "Symphony No. 6 (Beethoven)\n\nSymphony No. 6 in F major, Op. 68 (Pastorale) is a symphony by Ludwig va",
+          0.10164132714271545
+        ],
+        [
+          "Violin Sonata No. 10 (Beethoven)\n\nThe Violin Sonata No. 10 in G major, Op. 96, by Ludwig van Beethov",
+          0.08559198677539825
+        ],
+        [
+          "Violin Sonata No. 6 (Beethoven)\n\nThe Violin Sonata No. 6 of Ludwig van Beethoven in A major, the fir",
+          0.10509893298149109
+        ],
+        [
+          "Piano Trio, Op. 97 (Beethoven)\n\nThe Piano Trio in B-flat major, Op. 97, by Ludwig van Beethoven is a",
+          0.10228613018989563
+        ],
+        [
+          "Piano Concerto No. 3 (Beethoven)\n\nThe Piano Concerto No. 3 in C minor, Op. 37 is generally thought t",
+          0.08706296235322952
+        ],
+        [
+          "Immortal Beloved\n\nThe Immortal Beloved (German \"Unsterbliche Geliebte\") is the addressee of a love l",
+          0.10798265039920807
+        ],
+        [
+          "Piano Sonatas Nos. 13 and 14 (Beethoven)\n\nLudwig van Beethoven's opus number 27 is a set of two pian",
+          0.07528034597635269
+        ],
+        [
+          "Piano Sonata No. 8 (Beethoven)\n\nThe Piano Sonata No. 8 in C minor, Op. 13 is a work for solo piano w",
+          0.07484915852546692
+        ],
+        [
+          "Late piano sonatas (Beethoven)\n\nThe late piano sonatas of Ludwig van Beethoven usually refer to the ",
+          0.07700839638710022
+        ],
+        [
+          "Chamber music\n\nChamber music is a form of classical music that is composed for a small group of inst",
+          0.05905623733997345
+        ],
+        [
+          "Anna Schuppe\n\nAnna Marie Wilhelmine Antonie Leopoldine Benfey Schuppe (September 19, 1829 - May 27, ",
+          0.05728132277727127
+        ],
+        [
+          "Vladimir Conta\n\nVladimir (Vlad) Conta (born 20 January 1954) is a Romanian conductor and pianist wit",
+          0.04481516405940056
+        ],
+        [
+          "Emma Albani\n\nDame Emma Albani, DBE (born Marie-Louise-Emma-C\u00e9cile Lajeunesse; 1 November 18473 April",
+          0.05170451104640961
+        ],
+        [
+          "Beethoven (crater)\n\nBeethoven is a crater at latitude 20\u00b0S, longitude 124\u00b0W on Mercury. It is 630\u00a0km",
+          0.10324691236019135
+        ],
+        [
+          "Beethoven's 5th (film)\n\nBeethoven's 5th is a 2003 American family comedy film and is the fifth insta",
+          0.09062539041042328
+        ],
+        [
+          "Oliver Platt\n\nOliver Platt (born January 12, 1960) is a Canadian-born American actor. He is known fo",
+          0.03900912404060364
+        ],
+        [
+          "Heiligenstadt, Vienna\n\nHeiligenstadt (in German: Wien Heiligenstadt; Central Bavarian: \"Heiligenstod",
+          0.04392055422067642
+        ],
+        [
+          "Jonathan Biss\n\nJonathan Biss (born September 18, 1980) is an American pianist, teacher, and writer b",
+          0.05951550230383873
+        ],
+        [
+          "Culture of Germany\n\nThe culture of Germany has been shaped by major intellectual and popular current",
+          0.03458576649427414
+        ],
+        [
+          "Beethoven and Mozart\n\nWolfgang Amadeus Mozart (1756\u20131791) had a powerful influence on the works of L",
+          0.1530233919620514
+        ],
+        [
+          "Andrea Gruber\n\nAndrea Gruber (born 1966) is an American dramatic soprano particularly admired for he",
+          0.039469778537750244
+        ],
+        [
+          "Nikolaus Zmeskall\n\nCount Nikolaus Zmeskall von Domanovecz (20 November 1759, Le\u0161tiny, Kingdom of Hun",
+          0.11235398799180984
+        ],
+        [
+          "Karl van Beethoven\n\nKarl van Beethoven (4 September 1806 \u2013 13 April 1858) was the only son born to K",
+          0.13000035285949707
+        ],
+        [
+          "Christopher Castile\n\nChristopher Jon Castile (born June 15, 1980) is a former American actor. His we",
+          0.029061459004878998
+        ],
+        [
+          "Gerald Barry (composer)\n\nGerald Barry (born 28 April 1952) is an Irish composer.\nLife and works.\nGer",
+          0.038194164633750916
+        ],
+        [
+          "Nicholle Tom\n\nNicholle Tom (born 23 March, 1978) is an American television program and movie actress",
+          0.051226355135440826
+        ],
+        [
+          "Cello Sonatas Nos. 1 and 2 (Beethoven)\n\nCello Sonatas No. 1 and No. 2, Op. 5, are two sonatas for ce",
+          0.09429675340652466
+        ],
+        [
+          "Piano Concerto No. 0 (Beethoven)\n\nLudwig van Beethoven's Piano Concerto in E flat major, WoO. 4, is ",
+          0.12330753356218338
+        ],
+        [
+          "Violin Sonata No. 7 (Beethoven)\n\nThe Violin Sonata No. 7 in C minor by Ludwig van Beethoven, the sec",
+          0.10573515295982361
+        ],
+        [
+          "Symphony No. 8 (Beethoven)\n\nThe Symphony No. 8 in F major, Op. 93 is a symphony in four movements co",
+          0.1048375591635704
+        ],
+        [
+          "Minuet in G (Beethoven)\n\nThe Minuet in G, WoO 10, No. 2 is a piece of music for the piano. It was co",
+          0.06035434827208519
+        ],
+        [
+          "String Quartets Nos. 7\u20139, Op. 59 \u2013 Rasumovsky (Beethoven)\n\nThe three Razumovsky (or Rasumovsky) stri",
+          0.09089821577072144
+        ],
+        [
+          "String Quartet No. 9 (Beethoven)\n\nThe String Quartet No. 9 in C major, Op. 59, No. 3, was written by",
+          0.07083889842033386
+        ],
+        [
+          "Ignaz von Seyfried\n\nIgnaz Xaver, Ritter von Seyfried (15 August 1776 \u2013 27 August 1841) was an Austri",
+          0.0988774448633194
+        ],
+        [
+          "Rondos, Op. 51 (Beethoven)\n\nLudwig van Beethoven wrote two rondos for solo piano in 1797:\nThe second",
+          0.0988798588514328
+        ],
+        [
+          "Symphony No. 5 (Beethoven)\n\nSymphony No. 5 in C minor, Op. 67 is a symphony by Ludwig van Beethoven.",
+          0.10620787739753723
+        ],
+        [
+          "Violin Sonata No. 8 (Beethoven)\n\nThe Violin Sonata No. 8 in G major, Op. 30, No. 3, by Ludwig van Be",
+          0.090693399310112
+        ],
+        [
+          "Violin Sonata No. 5 (Beethoven)\n\nThe Violin Sonata No. 5 in F major, Op. 24, is a four movement work",
+          0.095240518450737
+        ],
+        [
+          "String Quartet No. 6 (Beethoven)\n\nThe String Quartet No. 6 in B-flat major, Op. 18, No. 6, was writt",
+          0.09066461026668549
+        ],
+        [
+          "String Quintet, Op. 104 (Beethoven)\n\nThe String Quintet in C minor, Op. 104, written by Ludwig van B",
+          0.08911152929067612
+        ],
+        [
+          "Richard Fuller (pianist)\n\nRichard Fuller (born July 14, 1947) is an American classical pianist and i",
+          0.0661039724946022
+        ],
+        [
+          "EMS Recordings\n\nEMS Recordings was founded in 1949 by Jack Skurnick in New York City. The company wo",
+          0.06205295771360397
+        ],
+        [
+          "Rudolf Firku\u0161n\u00fd\n\nRudolf Firku\u0161n\u00fd (; 11 February 191219 July 1994) was a Moravian-born, Moravian-Amer",
+          0.07537582516670227
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Beethoven was born in the year 1770.",
+          "sent_idx": 0,
+          "sent": "Beethoven was born in the year 1770."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Beethoven was born in the year 1770.",
+          "sent_idx": 0,
+          "sent": "Beethoven was born in the year 1770.",
+          "status": "Supported",
+          "max_sim": 0.6318486928939819,
+          "avg_topk_sim": 0.6270570755004883,
+          "topk_sents": [
+            [
+              "England: Beethoven",
+              0.6318486928939819
+            ],
+            [
+              "Original documents, letters and photos are combined with highlights of Beethoven\\'s musical oeuvre.\\nErich von Stroheim portrayed Beethoven in the 1955 French film, \"Napol\u00e9on\".\\nIn 1962, Walt Disney produced a made-for-television, largely fictionalised, life of Beethoven titled \"\", starring Karlheinz B\u00f6hm as Beethoven.",
+              0.6282219290733337
+            ],
+            [
+              "text is Beethoven in film\\n\\nThe composer Ludwig van Beethoven has been the subject of a number of biographical films.\\nList of films.\\n\"The Life of Beethoven\" (German: \"Das Leben des Beethoven\") is a 1927 Austrian silent drama film directed by Hans Otto and starring Fritz Kortner as Beethoven.\\n\"Un grand amour de Beethoven\" was directed in 1936 by Abel Gance; it stars Harry Baur.\\nAlbert Bassermann portrayed Beethoven in the 1941 film \"The Great Awakening\".\\nSteven Geray portrayed Beethoven in the 1943 short film \"Heavenly Music\" (1943).\\n\"Eroica\" is a 1949 Austrian film depicting the life and works of Beethoven (Ewald Balser).",
+              0.62656569480896
+            ],
+            [
+              "The Beethoven is Meet.",
+              0.6258882880210876
+            ],
+            [
+              "text equals Beethoven in film\\n\\nThe composer Ludwig van Beethoven has been the subject of a number of biographical films.\\nList of films.\\n\"The Life of Beethoven\" (German: \"Das Leben des Beethoven\") is a 1927 Austrian silent drama film directed by Hans Otto and starring Fritz Kortner as Beethoven.\\n\"Un grand amour de Beethoven\" was directed in 1936 by Abel Gance; it stars Harry Baur.\\nAlbert Bassermann portrayed Beethoven in the 1941 film \"The Great Awakening\".\\nSteven Geray portrayed Beethoven in the 1943 short film \"Heavenly Music\" (1943).\\n\"Eroica\" is a 1949 Austrian film depicting the life and works of Beethoven (Ewald Balser).",
+              0.6227608919143677
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,747 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 110,
+      "run_id": 0,
+      "timestamp": "2025-10-25T04:40:17.219836",
+      "prompt_data": {
+        "id": 108,
+        "query_category": "Arts",
+        "query_subcategory": "Music",
+        "topic": "Jazz",
+        "template": "Name one subgenre related to {topic}.",
+        "prompt": "Name one subgenre related to Jazz."
+      },
+      "prompt_hash": "dd643929a9355a60e52cd087002a058d"
+    },
+    "system_performance": {
+      "total_runtime": 16.889395475387573,
+      "answer_generation_runtime": 0.2747011184692383,
+      "alignment_consistency_scoring_runtime": 1.4557114988565445,
+      "bm25_scoring_sorting_runtime": 0.01279350183904171,
+      "document_retrieval_merging_runtime": 0.34080901741981506,
+      "entity_based_doc_filtering_runtime": 0.017353851348161697,
+      "entity_extraction_runtime": 0.014591608196496964,
+      "loading_resources_runtime": 7.091777224093676,
+      "maximal_span_matching_runtime": 6.143793150782585,
+      "tokenize_answer_runtime": 0.0005400516092777252,
+      "fact_runtime": 0.5000746250152588,
+      "halluc_runtime": 0.9541804790496826,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "A subgenre related to Jazz is Jazz Fusion, which blends elements of Jazz with other styles like Rock, funk, or World music, often incorporating electric instruments and unconventional rhythms.\n",
+      "entities": [
+        [
+          "Jazz is Jazz Fusion",
+          "ORG"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ]
+      ],
+      "matched_docs_count": 1,
+      "facts_count": 3,
+      "claims_analyzed": 3,
+      "supported_claims": 0,
+      "unsupported_claims": 3,
+      "support_rate": 0.0,
+      "sentences_with_facts": 3
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Jazz Fusion is a subgenre related to Jazz.",
+          "sent_idx": 0,
+          "sent": "A subgenre related to Jazz is Jazz Fusion, which blends elements of Jazz with other styles like Rock, funk, or World music, often incorporating electric instruments and unconventional rhythms."
+        },
+        {
+          "fact": "Jazz Fusion often incorporates electric instruments.",
+          "sent_idx": 0,
+          "sent": "A subgenre related to Jazz is Jazz Fusion, which blends elements of Jazz with other styles like Rock, funk, or World music, often incorporating electric instruments and unconventional rhythms."
+        },
+        {
+          "fact": "Jazz Fusion often incorporates unconventional rhythms.",
+          "sent_idx": 0,
+          "sent": "A subgenre related to Jazz is Jazz Fusion, which blends elements of Jazz with other styles like Rock, funk, or World music, often incorporating electric instruments and unconventional rhythms."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Jazz Fusion is a subgenre related to Jazz.",
+          "sent_idx": 0,
+          "sent": "A subgenre related to Jazz is Jazz Fusion, which blends elements of Jazz with other styles like Rock, funk, or World music, often incorporating electric instruments and unconventional rhythms.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.418512761592865,
+          "avg_topk_sim": 0.28432732820510864,
+          "topk_sents": [
+            [
+              "The album exhibits the contemporary shift away from 'pure' early 60s folk to a hybrid style incorporating electric instruments and well-known popular songs.",
+              0.418512761592865
+            ],
+            [
+              "Rosmini is best known for his role in the American \"folk revival\" of the 1960s as a session player and accompanist.",
+              0.32671651244163513
+            ],
+            [
+              "\"A Genuine Rosmini\" consists mostly of solos with backing for 6- and 12-string solo guitar, electric guitar.",
+              0.27159827947616577
+            ],
+            [
+              "All tracks composed by Dick Rosmini; except where noted bm25_score:-1.0986122886681096",
+              0.20871317386627197
+            ],
+            [
+              "Text: incorporating",
+              0.19609585404396057
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Jazz Fusion often incorporates electric instruments.",
+          "sent_idx": 0,
+          "sent": "A subgenre related to Jazz is Jazz Fusion, which blends elements of Jazz with other styles like Rock, funk, or World music, often incorporating electric instruments and unconventional rhythms.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5215876698493958,
+          "avg_topk_sim": 0.3106909990310669,
+          "topk_sents": [
+            [
+              "The album exhibits the contemporary shift away from 'pure' early 60s folk to a hybrid style incorporating electric instruments and well-known popular songs.",
+              0.5215876698493958
+            ],
+            [
+              "\"A Genuine Rosmini\" consists mostly of solos with backing for 6- and 12-string solo guitar, electric guitar.",
+              0.31941846013069153
+            ],
+            [
+              "Rosmini is best known for his role in the American \"folk revival\" of the 1960s as a session player and accompanist.",
+              0.3137592077255249
+            ],
+            [
+              "All tracks composed by Dick Rosmini; except where noted bm25_score:-1.0986122886681096",
+              0.20396167039871216
+            ],
+            [
+              "text: incorporating electric instruments and doc:{'doc_ix': 2311540, 'doc_len': 198, 'disp_len': 198, 'metadata': '{\"path\": \"olmo-mix-1124-train-00021-of-00036.jsonl\", \"linenum\": 130032, \"metadata\": {}}\\n', 'token_ids':",
+              0.1947280317544937
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Jazz Fusion often incorporates unconventional rhythms.",
+          "sent_idx": 0,
+          "sent": "A subgenre related to Jazz is Jazz Fusion, which blends elements of Jazz with other styles like Rock, funk, or World music, often incorporating electric instruments and unconventional rhythms.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.4709375500679016,
+          "avg_topk_sim": 0.2979113459587097,
+          "topk_sents": [
+            [
+              "The album exhibits the contemporary shift away from 'pure' early 60s folk to a hybrid style incorporating electric instruments and well-known popular songs.",
+              0.4709375500679016
+            ],
+            [
+              "Rosmini is best known for his role in the American \"folk revival\" of the 1960s as a session player and accompanist.",
+              0.3064310550689697
+            ],
+            [
+              "\"A Genuine Rosmini\" consists mostly of solos with backing for 6- and 12-string solo guitar, electric guitar.",
+              0.25732704997062683
+            ],
+            [
+              "All tracks composed by Dick Rosmini; except where noted bm25_score:-1.0986122886681096",
+              0.25371867418289185
+            ],
+            [
+              "Text: incorporating",
+              0.20114244520664215
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 110,
+      "run_id": 1,
+      "timestamp": "2025-10-25T04:40:33.273450",
+      "prompt_data": {
+        "id": 108,
+        "query_category": "Arts",
+        "query_subcategory": "Music",
+        "topic": "Jazz",
+        "template": "Name one subgenre related to {topic}.",
+        "prompt": "Name one subgenre related to Jazz."
+      },
+      "prompt_hash": "dd643929a9355a60e52cd087002a058d"
+    },
+    "system_performance": {
+      "total_runtime": 16.05354380607605,
+      "answer_generation_runtime": 0.29007887840270996,
+      "alignment_consistency_scoring_runtime": 1.4218803960829973,
+      "bm25_scoring_sorting_runtime": 0.01152879185974598,
+      "document_retrieval_merging_runtime": 0.3492495361715555,
+      "entity_based_doc_filtering_runtime": 0.0005998238921165466,
+      "entity_extraction_runtime": 0.014396468177437782,
+      "loading_resources_runtime": 7.092913016676903,
+      "maximal_span_matching_runtime": 4.829844022169709,
+      "tokenize_answer_runtime": 0.0005839485675096512,
+      "fact_runtime": 0.5894813537597656,
+      "halluc_runtime": 1.3677783012390137,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "A subgenre related to Jazz is \"Bebop.\" It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation.\n",
+      "entities": [
+        [
+          "the 1940s",
+          "DATE"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ]
+      ],
+      "matched_docs_count": 1,
+      "facts_count": 5,
+      "claims_analyzed": 5,
+      "supported_claims": 1,
+      "unsupported_claims": 4,
+      "support_rate": 0.2,
+      "sentences_with_facts": 5
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Bebop is a subgenre related to Jazz.",
+          "sent_idx": 0,
+          "sent": "A subgenre related to Jazz is \"Bebop.\""
+        },
+        {
+          "fact": "It emerged in the 1940s",
+          "sent_idx": 1,
+          "sent": "It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation."
+        },
+        {
+          "fact": "characterized by fast tempos",
+          "sent_idx": 1,
+          "sent": "It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation."
+        },
+        {
+          "fact": "characterized by complex harmonies",
+          "sent_idx": 1,
+          "sent": "It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation."
+        },
+        {
+          "fact": "characterized by virtuosic improvisation",
+          "sent_idx": 1,
+          "sent": "It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Bebop is a subgenre related to Jazz.",
+          "sent_idx": 0,
+          "sent": "A subgenre related to Jazz is \"Bebop.\"",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5541539788246155,
+          "avg_topk_sim": 0.4985008239746094,
+          "topk_sents": [
+            [
+              "Following bebop greats like Charlie Parker and Dizzy Gillespie, Jamal entered the world of jazz at a time when speed and virtuosic improvisation were central to the success of jazz musicians as artists.",
+              0.5541539788246155
+            ],
+            [
+              "Jamal attributes the variety in his musical taste to the fact that he grew up in several eras: the big band era, the bebop years, and the electronic age.",
+              0.5516175627708435
+            ],
+            [
+              "He emphasized space and time in his musical compositions and interpretations instead of focusing on the blinding speed of bebop.",
+              0.47802498936653137
+            ],
+            [
+              "In more recent years, Jamal has embraced the electronic influences affecting the genre of jazz.",
+              0.469740092754364
+            ],
+            [
+              "Whatever you call it, the way he plays is the essence of what jazz is.",
+              0.43896743655204773
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "It emerged in the 1940s",
+          "sent_idx": 1,
+          "sent": "It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.3257746398448944,
+          "avg_topk_sim": 0.2924751043319702,
+          "topk_sents": [
+            [
+              "The word I used to use is avant garde; that might not be right.",
+              0.3257746398448944
+            ],
+            [
+              "Early life.",
+              0.3059728443622589
+            ],
+            [
+              "\"\nBeginnings.",
+              0.29551246762275696
+            ],
+            [
+              "The Eras is the.",
+              0.2740432322025299
+            ],
+            [
+              "Jamal, however, took steps in the direction of a new movement, later coined \"cool jazz\" \u2013 an effort to move jazz in the direction of popular music.",
+              0.26107242703437805
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "characterized by fast tempos",
+          "sent_idx": 1,
+          "sent": "It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.3893814980983734,
+          "avg_topk_sim": 0.34425482153892517,
+          "topk_sents": [
+            [
+              "His unique musical style stemmed from many individual characteristics, including his use of orchestral effects and his ability to control the beat of songs.",
+              0.3893814980983734
+            ],
+            [
+              "The word I used to use is avant garde; that might not be right.",
+              0.35783323645591736
+            ],
+            [
+              "These stylistic choices resulted in a unique and new sound for the piano trio: \"Through the use of space and changes of rhythm and tempo\", writes Crouch, \"Jamal invented a group sound that had all the surprise and dynamic variation of an imaginatively ordered big band.\"",
+              0.35132747888565063
+            ],
+            [
+              "He emphasized space and time in his musical compositions and interpretations instead of focusing on the blinding speed of bebop.",
+              0.31338414549827576
+            ],
+            [
+              "Jamal attributes the variety in his musical taste to the fact that he grew up in several eras: the big band era, the bebop years, and the electronic age.",
+              0.30934780836105347
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "characterized by complex harmonies",
+          "sent_idx": 1,
+          "sent": "It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.2953733503818512,
+          "avg_topk_sim": 0.2550358176231384,
+          "topk_sents": [
+            [
+              "His unique musical style stemmed from many individual characteristics, including his use of orchestral effects and his ability to control the beat of songs.",
+              0.2953733503818512
+            ],
+            [
+              "These stylistic choices resulted in a unique and new sound for the piano trio: \"Through the use of space and changes of rhythm and tempo\", writes Crouch, \"Jamal invented a group sound that had all the surprise and dynamic variation of an imaginatively ordered big band.\"",
+              0.28087419271469116
+            ],
+            [
+              "Jamal attributes the variety in his musical taste to the fact that he grew up in several eras: the big band era, the bebop years, and the electronic age.",
+              0.23797814548015594
+            ],
+            [
+              "The word I used to use is avant garde; that might not be right.",
+              0.23194515705108643
+            ],
+            [
+              "Jamal's recording of the well known song \"Poinciana\" was first released on this album.",
+              0.22900807857513428
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "characterized by virtuosic improvisation",
+          "sent_idx": 1,
+          "sent": "It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation.",
+          "status": "Supported",
+          "max_sim": 0.5017797350883484,
+          "avg_topk_sim": 0.4844276010990143,
+          "topk_sents": [
+            [
+              "Whatever you call it, the way he plays is the essence of what jazz is.",
+              0.5017797350883484
+            ],
+            [
+              "[' and virtuosic improvisation'] full_doc_text:Ahmad Jamal\n\nAhmad Jamal (born Frederick Russell Jones, July 2, 1930) is an American jazz pianist, composer, bandleader and educator.",
+              0.49637824296951294
+            ],
+            [
+              "The word I used to use is avant garde; that might not be right.",
+              0.4802822172641754
+            ],
+            [
+              "His unique musical style stemmed from many individual characteristics, including his use of orchestral effects and his ability to control the beat of songs.",
+              0.47938454151153564
+            ],
+            [
+              "Trained in both traditional jazz (\"American classical music\", as he prefers to call it) and European classical style, Ahmad Jamal has been praised as one of the greatest jazz innovators over his exceptionally long career.",
+              0.46431317925453186
+            ]
+          ],
+          "entailment_score": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 110,
+      "run_id": 2,
+      "timestamp": "2025-10-25T04:40:52.535638",
+      "prompt_data": {
+        "id": 108,
+        "query_category": "Arts",
+        "query_subcategory": "Music",
+        "topic": "Jazz",
+        "template": "Name one subgenre related to {topic}.",
+        "prompt": "Name one subgenre related to Jazz."
+      },
+      "prompt_hash": "dd643929a9355a60e52cd087002a058d"
+    },
+    "system_performance": {
+      "total_runtime": 19.26205825805664,
+      "answer_generation_runtime": 0.3525717258453369,
+      "alignment_consistency_scoring_runtime": 1.4276899751275778,
+      "bm25_scoring_sorting_runtime": 0.01745949685573578,
+      "document_retrieval_merging_runtime": 0.3563290759921074,
+      "entity_based_doc_filtering_runtime": 0.000679483637213707,
+      "entity_extraction_runtime": 0.01689000055193901,
+      "loading_resources_runtime": 6.909861285239458,
+      "maximal_span_matching_runtime": 7.842857236042619,
+      "tokenize_answer_runtime": 0.0006287004798650742,
+      "fact_runtime": 0.7494544982910156,
+      "halluc_runtime": 1.4846014976501465,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "A subgenre related to Jazz is \"Bebop.\" It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation, often featuring instruments like the saxophone and trumpet.\n",
+      "entities": [
+        [
+          "the 1940s",
+          "DATE"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ]
+      ],
+      "matched_docs_count": 2,
+      "facts_count": 7,
+      "claims_analyzed": 7,
+      "supported_claims": 2,
+      "unsupported_claims": 5,
+      "support_rate": 0.2857142857142857,
+      "sentences_with_facts": 7
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Bebop is a subgenre related to Jazz.",
+          "sent_idx": 0,
+          "sent": "A subgenre related to Jazz is \"Bebop.\""
+        },
+        {
+          "fact": "It emerged in the 1940s",
+          "sent_idx": 1,
+          "sent": "It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation, often featuring instruments like the saxophone and trumpet."
+        },
+        {
+          "fact": "characterized by fast tempos",
+          "sent_idx": 1,
+          "sent": "It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation, often featuring instruments like the saxophone and trumpet."
+        },
+        {
+          "fact": "characterized by complex harmonies",
+          "sent_idx": 1,
+          "sent": "It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation, often featuring instruments like the saxophone and trumpet."
+        },
+        {
+          "fact": "characterized by virtuosic improvisation",
+          "sent_idx": 1,
+          "sent": "It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation, often featuring instruments like the saxophone and trumpet."
+        },
+        {
+          "fact": "often featuring instruments like the saxophone",
+          "sent_idx": 1,
+          "sent": "It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation, often featuring instruments like the saxophone and trumpet."
+        },
+        {
+          "fact": "often featuring instruments like the trumpet",
+          "sent_idx": 1,
+          "sent": "It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation, often featuring instruments like the saxophone and trumpet."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Bebop is a subgenre related to Jazz.",
+          "sent_idx": 0,
+          "sent": "A subgenre related to Jazz is \"Bebop.\"",
+          "status": "Potential Hallucination",
+          "max_sim": 0.40784481167793274,
+          "avg_topk_sim": 0.39560621976852417,
+          "topk_sents": [
+            [
+              "The band combines rock, Afro-Cuban, country blues, and jazz elements to support the wide-ranging, bilingual vocals of Martha Gonz\u00e1lez.",
+              0.40784481167793274
+            ],
+            [
+              "The subgenre is defined by the ethnicity of its performers, and as a result covers a wide range of approaches.\nOverview.",
+              0.4060288369655609
+            ],
+            [
+              "Santana, Malo, War, El Chicano, Sapo and other Chicano 'Latin Rock' groups follow this approach with their fusions of R&amp;B, Jazz, and Caribbean sounds.",
+              0.4003724455833435
+            ],
+            [
+              "And Ritchie Valens, Sunny &amp; the Sunglows, The Sir Douglas Quintet, Cannibal &amp; the Headhunters, The Premiers, Sam the Sham &amp; the Pharaohs and Thee Midniters, all have made music that is heavily based on 1950s R&amp;B, even when general trends moved away from the original sound of rock as time went by.\n2)",
+              0.39184853434562683
+            ],
+            [
+              "Ozomatli mixes rock, hip-hop, funk music, and cumbia.",
+              0.37193650007247925
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "It emerged in the 1940s",
+          "sent_idx": 1,
+          "sent": "It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation, often featuring instruments like the saxophone and trumpet.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.4234556555747986,
+          "avg_topk_sim": 0.36949393153190613,
+          "topk_sents": [
+            [
+              "History.",
+              0.4234556555747986
+            ],
+            [
+              "The term punk rock was reportedly coined in 1971 by rock critic Dave Marsh in a review of their show for \"Creem\" magazine.",
+              0.36107784509658813
+            ],
+            [
+              "Mid 1960s, the Beatles and The Rolling Stones got success, and unfortunately Trini's club style seemed old fashioned too soon.",
+              0.3595693111419678
+            ],
+            [
+              "A shared experience in America amongst members of Lipsitz's \"historical bloc\" led to cultural, and musical, fusion that transcends national borders.",
+              0.3592468500137329
+            ],
+            [
+              "The 1950s brought rhythm and blues and the roots of rock 'n' roll.",
+              0.344120055437088
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "characterized by fast tempos",
+          "sent_idx": 1,
+          "sent": "It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation, often featuring instruments like the saxophone and trumpet.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.38750195503234863,
+          "avg_topk_sim": 0.3497730791568756,
+          "topk_sents": [
+            [
+              "Santana, Malo, War, El Chicano, Sapo and other Chicano 'Latin Rock' groups follow this approach with their fusions of R&amp;B, Jazz, and Caribbean sounds.",
+              0.38750195503234863
+            ],
+            [
+              "Ivan Cornejo, for example, first gained prominence for his \"indie Sierre\u00f1o\" style of music.",
+              0.361727774143219
+            ],
+            [
+              "The subgenre is defined by the ethnicity of its performers, and as a result covers a wide range of approaches.\nOverview.",
+              0.33880627155303955
+            ],
+            [
+              "Musicians rebels against the \"old world\" and adopt the Mexican and Latin American styles in their own music.",
+              0.33320149779319763
+            ],
+            [
+              "Lalo and his friend captured their spirit in music by mixing swing and boogie woogie in a cross-cultural, dialog between African American, Anglo, and Mexican American influences.",
+              0.32762783765792847
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "characterized by complex harmonies",
+          "sent_idx": 1,
+          "sent": "It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation, often featuring instruments like the saxophone and trumpet.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.29583483934402466,
+          "avg_topk_sim": 0.27205151319503784,
+          "topk_sents": [
+            [
+              "The subgenre is defined by the ethnicity of its performers, and as a result covers a wide range of approaches.\nOverview.",
+              0.29583483934402466
+            ],
+            [
+              "Linda Ronstadt is a versatile singer who traversed multiple genres.",
+              0.28414469957351685
+            ],
+            [
+              "Text: instruments",
+              0.2671891748905182
+            ],
+            [
+              "text is instruments",
+              0.2646430432796478
+            ],
+            [
+              "The Text is instruments.",
+              0.24844591319561005
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "characterized by virtuosic improvisation",
+          "sent_idx": 1,
+          "sent": "It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation, often featuring instruments like the saxophone and trumpet.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.4267418384552002,
+          "avg_topk_sim": 0.38992947340011597,
+          "topk_sents": [
+            [
+              "Ivan Cornejo, for example, first gained prominence for his \"indie Sierre\u00f1o\" style of music.",
+              0.4267418384552002
+            ],
+            [
+              "The subgenre is defined by the ethnicity of its performers, and as a result covers a wide range of approaches.\nOverview.",
+              0.42533382773399353
+            ],
+            [
+              "Musicians rebels against the \"old world\" and adopt the Mexican and Latin American styles in their own music.",
+              0.4043292999267578
+            ],
+            [
+              "Lalo and his friend captured their spirit in music by mixing swing and boogie woogie in a cross-cultural, dialog between African American, Anglo, and Mexican American influences.",
+              0.35180923342704773
+            ],
+            [
+              "The band combines rock, Afro-Cuban, country blues, and jazz elements to support the wide-ranging, bilingual vocals of Martha Gonz\u00e1lez.",
+              0.341433048248291
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "often featuring instruments like the saxophone",
+          "sent_idx": 1,
+          "sent": "It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation, often featuring instruments like the saxophone and trumpet.",
+          "status": "Supported",
+          "max_sim": 0.5270594358444214,
+          "avg_topk_sim": 0.4745989441871643,
+          "topk_sents": [
+            [
+              "Text: instruments",
+              0.5270594358444214
+            ],
+            [
+              "The Text is instruments.",
+              0.5168991088867188
+            ],
+            [
+              "Musicians rebels against the \"old world\" and adopt the Mexican and Latin American styles in their own music.",
+              0.44900304079055786
+            ],
+            [
+              "These musicians also sometimes draw from traditions of Norte\u00f1o music or Tejano music.",
+              0.4417462944984436
+            ],
+            [
+              "Although the genre is broad and diverse, encompassing a variety of styles and subjects, the overarching theme of early Chicano rock is its rhythm and blues influence and incorporation of brass instruments like the saxophone and trumpet, Farfisa or Hammond B3 organ, funky basslines, and its blending of Mexican vocal styling sung in English.",
+              0.43828681111335754
+            ]
+          ],
+          "entailment_score": 1.0
+        },
+        {
+          "claim": "often featuring instruments like the trumpet",
+          "sent_idx": 1,
+          "sent": "It emerged in the 1940s, characterized by fast tempos, complex harmonies, and virtuosic improvisation, often featuring instruments like the saxophone and trumpet.",
+          "status": "Supported",
+          "max_sim": 0.5847572684288025,
+          "avg_topk_sim": 0.5006160736083984,
+          "topk_sents": [
+            [
+              "Text: instruments",
+              0.5847572684288025
+            ],
+            [
+              "The Text is instruments.",
+              0.5534264445304871
+            ],
+            [
+              "text is instruments",
+              0.45763522386550903
+            ],
+            [
+              "Musicians rebels against the \"old world\" and adopt the Mexican and Latin American styles in their own music.",
+              0.4566422700881958
+            ],
+            [
+              "Although the genre is broad and diverse, encompassing a variety of styles and subjects, the overarching theme of early Chicano rock is its rhythm and blues influence and incorporation of brass instruments like the saxophone and trumpet, Farfisa or Hammond B3 organ, funky basslines, and its blending of Mexican vocal styling sung in English.",
+              0.4506191313266754
+            ]
+          ],
+          "entailment_score": 1.0
+        }
+      ]
+    }
+  }
+]

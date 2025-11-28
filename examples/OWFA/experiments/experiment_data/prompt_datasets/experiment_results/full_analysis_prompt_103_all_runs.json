@@ -1,0 +1,3827 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 103,
+      "run_id": 0,
+      "timestamp": "2025-10-25T03:54:34.262379",
+      "prompt_data": {
+        "id": 188,
+        "query_category": "Organizations",
+        "query_subcategory": "Companies",
+        "topic": "Apple Inc.",
+        "template": "In what year was {topic} founded?",
+        "prompt": "In what year was Apple Inc. founded?"
+      },
+      "prompt_hash": "6885a497eff491002020591f6b802df8"
+    },
+    "system_performance": {
+      "total_runtime": 88.67823457717896,
+      "answer_generation_runtime": 0.20084810256958008,
+      "alignment_consistency_scoring_runtime": 46.79540746100247,
+      "bm25_scoring_sorting_runtime": 0.02215704694390297,
+      "document_retrieval_merging_runtime": 0.9825329352170229,
+      "entity_based_doc_filtering_runtime": 37.817318892106414,
+      "entity_extraction_runtime": 0.011630520224571228,
+      "loading_resources_runtime": 6.934210060164332,
+      "maximal_span_matching_runtime": 1.1752311531454325,
+      "tokenize_answer_runtime": 0.00039639323949813843,
+      "fact_runtime": 0.5205821990966797,
+      "halluc_runtime": 31.80242657661438,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.\n",
+      "entities": [
+        [
+          "Steve Jobs",
+          "PERSON"
+        ],
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "Apple Inc.",
+          "ORG"
+        ],
+        [
+          "Ronald Wayne",
+          "PERSON"
+        ],
+        [
+          "1976",
+          "DATE"
+        ],
+        [
+          "Steve Wozniak",
+          "PERSON"
+        ]
+      ],
+      "matched_docs_count": 263,
+      "facts_count": 3,
+      "claims_analyzed": 3,
+      "supported_claims": 3,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 3
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Swift Introduction/SwiftAdvanced\n\n= Swift Advanced =\nClosure Expressions.\nClosure expressions are un",
+          0.019563909620046616
+        ],
+        [
+          "McIntosh (apple)\n\nThe McIntosh ( ), McIntosh Red, or colloquially the Mac, is an apple cultivar, the",
+          0.07733102142810822
+        ],
+        [
+          "Wilmer Cutler Pickering Hale and Dorr\n\nWilmer Cutler Pickering Hale and Dorr LLP, also known as Hale",
+          0.0210973359644413
+        ],
+        [
+          "Litigation involving Apple Inc.\n\nThe multinational technology corporation Apple Inc. has been a part",
+          0.11159750819206238
+        ],
+        [
+          "Environmental impact of Apple\n\nApple Inc. has received praise and criticism for its environmental pr",
+          0.09670330584049225
+        ],
+        [
+          "Responses to the COVID-19 pandemic in June 2020\n\nThis article documents the chronology of the respon",
+          -0.015464270487427711
+        ],
+        [
+          "List of iOS, tvOS, and watchOS devices\n\nApple Inc. has developed four Unix-like operating systems, n",
+          0.07404767721891403
+        ],
+        [
+          "Lentis/Working Conditions at Apple Hardware Factories in China\n\nApple Inc. is the largest and most s",
+          0.07891255617141724
+        ],
+        [
+          "Kathleen Sullivan (lawyer)\n\nKathleen Marie Sullivan (born August 20, 1955) is an American lawyer and",
+          0.021429255604743958
+        ],
+        [
+          "Friday Night Baseball\n\nFriday Night Baseball is a live broadcast of Major League Baseball (MLB) game",
+          0.009304229170084
+        ],
+        [
+          "Motorola Mobility v. Apple Inc.\n\nMotorola Mobility v. Apple Inc. was one of a series of lawsuits bet",
+          0.062019605189561844
+        ],
+        [
+          "Yvonne Gonzalez Rogers\n\nMaria Yvonne Gonzalez Rogers (born February 1, 1965) is an American lawyer a",
+          0.016929809004068375
+        ],
+        [
+          "Safari (web browser)\n\nSafari is a web browser developed by Apple Inc. which can be downloaded free o",
+          0.0850842297077179
+        ],
+        [
+          "Apple Inc. advertising\n\nApple Inc. has had many notable advertisements since the 1980s. The \"1984\" S",
+          0.1070442646741867
+        ],
+        [
+          "List of mergers and acquisitions by Apple\n\nApple Inc. is an American multinational corporation that ",
+          0.12461604177951813
+        ],
+        [
+          "Theodore Olson\n\nTheodore Bevry Olson (born September 11, 1940) is an American lawyer who served as t",
+          0.012544900178909302
+        ],
+        [
+          "Timeline of the San Francisco Bay Area\n\nThis is a timeline of the San Francisco Bay Area in Californ",
+          0.03678348287940025
+        ],
+        [
+          "Typography of Apple Inc.\n\nApple Inc. uses a large variety of typefaces in its marketing, operating s",
+          0.0974387377500534
+        ],
+        [
+          "Apple Inc.\n\nApple Inc. is a multinational company that makes personal computers (the Macintoshes), m",
+          0.15974442660808563
+        ],
+        [
+          "Apple Inc. v. Samsung Electronics Co.\n\nApple Inc. v. Samsung Electronic Co., Ltd. was the first of a",
+          0.07937335968017578
+        ],
+        [
+          "HopStop\n\nHopStop was an online city transit guide offering detailed, door-to-door biking, bus, subwa",
+          0.054735034704208374
+        ],
+        [
+          "Directing Technology/iPad\n\nIntroduction.\nThe iPad2 is Apple Inc.'s second generation tablet computer",
+          0.051241762936115265
+        ],
+        [
+          "Automatic Reference Counting\n\nAutomatic Reference Counting (ARC) is a memory management feature of t",
+          0.019769374281167984
+        ],
+        [
+          "Charge cycle\n\nA charge cycle is the process of charging a rechargeable battery and discharging it as",
+          0.01375475525856018
+        ],
+        [
+          "Keker, Van Nest &amp; Peters LLP\n\nKeker, Van Nest &amp; Peters LLP is a litigation boutique located ",
+          0.041521526873111725
+        ],
+        [
+          "2010s in the music industry\n\nThe second decade of the 21st century has continued to usher in new tec",
+          0.04729469120502472
+        ],
+        [
+          "Apple displays\n\nApple Inc. sold a variety of LCD and CRT computer displays in the past. Apple paused",
+          0.0873044952750206
+        ],
+        [
+          "The Writing's on the Wall (OK Go song)\n\n\"The Writing's on the Wall\" is a song by American rock band ",
+          -0.007151595316827297
+        ],
+        [
+          "Zapfino\n\nZapfino is a calligraphic typeface designed for Linotype by typeface designer Hermann Zapf ",
+          0.026240812614560127
+        ],
+        [
+          "Mobile phone\n\nA mobile phone (cellphone, etc.) is a portable telephone that can make and receive cal",
+          0.02856648713350296
+        ],
+        [
+          "John Gruber\n\nJohn Gruber (born 1973) is a technology blogger, UI designer, and one of the inventors ",
+          0.03234994783997536
+        ],
+        [
+          "Apple Inc.\n\nApple Inc. is an American multinational technology company headquartered in Cupertino, C",
+          0.16122081875801086
+        ],
+        [
+          "Lala (website)\n\nLala was an online music store created by Silicon Valley entrepreneur Bill Nguyen. T",
+          0.04238458722829819
+        ],
+        [
+          "Apple Inc. design motifs\n\nApple Inc. products has had various design motifs since its inception. Rec",
+          0.08967515826225281
+        ],
+        [
+          "Time Bandits\n\nTime Bandits is a 1981 British fantasy adventure film co-written, produced, and direct",
+          0.03434080630540848
+        ],
+        [
+          "Apple keyboards\n\nApple Inc. has designed and developed many external keyboard models for use with fa",
+          0.040178872644901276
+        ],
+        [
+          "Finisar\n\nFinisar Corporation is a manufacturer of optical communication components and subsystems. \n",
+          0.07528750598430634
+        ],
+        [
+          "Lexicon Branding\n\nLexicon Branding, Inc., is an American marketing firm founded in 1982 by David Pla",
+          0.08831129968166351
+        ],
+        [
+          "Webwereld\n\nWebwereld was a Dutch online newspaper about IT by the International Data Group. It was t",
+          0.055028196424245834
+        ],
+        [
+          "Apple headphones\n\nApple Inc. has produced and sold headphones since 2001, available for standalone p",
+          0.05907707288861275
+        ],
+        [
+          "2001\n\n2001 was dominated by the September 11 attacks against the United States by Al-Qaeda, which ki",
+          0.048387426882982254
+        ],
+        [
+          "The Old Apartment\n\n\"The Old Apartment\" is a song by the Canadian alternative rock group Barenaked La",
+          -0.012714117765426636
+        ],
+        [
+          "Force Touch\n\nForce Touch is a haptic technology developed by Apple Inc. that enables trackpads and t",
+          0.03531406819820404
+        ],
+        [
+          "Google litigation\n\nGoogle has been involved in multiple lawsuits over issues such as privacy, advert",
+          0.04091012477874756
+        ],
+        [
+          "IPhone 6\n\nThe iPhone 6 and iPhone 6 Plus are smartphones that were designed and marketed by Apple In",
+          0.04890529811382294
+        ],
+        [
+          "Indian rupee sign\n\nThe Indian rupee sign (\u20b9) is the currency symbol for the Indian rupee (ISO 4217: ",
+          0.0024434998631477356
+        ],
+        [
+          "Digital rights management\n\nDigital rights management (DRM) is the management of legal access to digi",
+          0.019790837541222572
+        ],
+        [
+          "Portable computer\n\nA portable computer is a computer designed to be easily moved from one place to a",
+          0.029631949961185455
+        ],
+        [
+          "AirPort Express\n\nThe AirPort Express is a Wi-Fi base station product from Apple Inc., part of the Ai",
+          0.035284463316202164
+        ],
+        [
+          "List of current Major League Soccer broadcasters\n\nThe following is a list of current Major League So",
+          -0.012756409123539925
+        ],
+        [
+          "Apple speakers\n\nApple Inc. has produced and sold numerous music and multimedia speakers, available f",
+          0.06962480396032333
+        ],
+        [
+          "Bridging (programming)\n\nIn computer science, bridging describes systems that map the runtime behavio",
+          0.02388831041753292
+        ],
+        [
+          "Wikibooks:Reading room/Archives/2008/January\n\nHello! I'm a new user here...\nHello Everyone!\nI'm sear",
+          0.0009135219734162092
+        ],
+        [
+          "AirPort Extreme\n\nThe AirPort Extreme is a residential gateway combining the functions of a router, n",
+          0.030594365671277046
+        ],
+        [
+          "List of Jimmy Fallon games and sketches\n\nThe following is a list of recurring games, sketches, and o",
+          -0.00015597476158291101
+        ],
+        [
+          "Resonant inductive coupling\n\nResonant inductive coupling or magnetic phase synchronous coupling is a",
+          0.018429378047585487
+        ],
+        [
+          "Dovecot (software)\n\nDovecot is an open-source IMAP and POP3 server for Unix-like operating systems, ",
+          -0.0004688797052949667
+        ],
+        [
+          "Comparative advertising\n\nComparative advertising, or combative advertising, is an advertisement in w",
+          0.008338065817952156
+        ],
+        [
+          "Apple Computer, Inc. v. Microsoft Corp.\n\nApple Computer, Inc. v. Microsoft Corporation, 35 F.3d 1435",
+          0.0933484435081482
+        ],
+        [
+          "Illinois Brick Co. v. Illinois\n\nIllinois Brick Co. v. Illinois, 431 U.S. 720 (1977), is a United Sta",
+          0.02033688873052597
+        ],
+        [
+          "Responses to the COVID-19 pandemic in April 2020\n\nThis article documents the chronology of the respo",
+          -0.020862197503447533
+        ],
+        [
+          "Apple supply chain\n\nApple Inc. manufactures most of its products in China through partners like Foxc",
+          0.08143626153469086
+        ],
+        [
+          "Photek discography\n\nThis is the discography for British electronic musician Photek.\nSingles and EPs.",
+          -0.02381216734647751
+        ],
+        [
+          "Internet-related prefixes\n\nInternet-related prefixes such as \"e-\", \"i-\", \"cyber-\", \"info-\", \"techno-",
+          0.03760099411010742
+        ],
+        [
+          "Umbrella brand\n\nUmbrella branding (also known as family branding) is a marketing practice involving ",
+          0.03000030666589737
+        ],
+        [
+          "Susan Kare\n\nSusan Kare ( \"care\"; born February 5, 1954) is an American artist and graphic designer b",
+          0.1132485494017601
+        ],
+        [
+          "Apple Inc. v. Pepper\n\nApple Inc. v. Pepper, 587 U.S. ___ (2019), was a United States Supreme Court c",
+          0.06849640607833862
+        ],
+        [
+          "Swift (programming language)\n\nSwift is a high-level general-purpose, multi-paradigm, compiled progra",
+          0.046895332634449005
+        ],
+        [
+          "Elk Grove, California\n\nElk Grove is a city in Sacramento County, California, United States. Located ",
+          0.03769311681389809
+        ],
+        [
+          "Apple pointing devices\n\nApple Inc. has designed and manufactured several models of mice, trackpads a",
+          0.09240426123142242
+        ],
+        [
+          "Lucy Koh\n\nLucy Haeran Koh (born August 7, 1968) is an American lawyer and jurist serving as a U.S. c",
+          0.004942697938531637
+        ],
+        [
+          "MyPhone\n\nThe MyPhone (stylized as my|phone) is a Philippine mobile phone and multimedia brand design",
+          0.031243793666362762
+        ],
+        [
+          "Adium\n\nAdium is a free and open source instant messaging client for macOS that supports multiple IM ",
+          0.041912391781806946
+        ],
+        [
+          "Revenue Commissioners\n\nThe Revenue Commissioners (), commonly called Revenue, is the Irish Governmen",
+          0.01261207927018404
+        ],
+        [
+          "Information Technology and Ethics/Privacy in the News\n\nApple.\nApple Inc. has been in the headlines m",
+          0.05234069377183914
+        ],
+        [
+          "Apple worker organizations\n\nApple Inc. workers around the globe have been involved in organizing sin",
+          0.1276056170463562
+        ],
+        [
+          "Responses to the COVID-19 pandemic in February 2020\n\nThis article documents the chronology of the re",
+          -0.014768392778933048
+        ],
+        [
+          "University of Maryland Human\u2013Computer Interaction Lab\n\nThe Human\u2013Computer Interaction Lab (HCIL) at ",
+          0.03923409804701805
+        ],
+        [
+          "Indic computing\n\nIndic Computing means \"computing in Indic\", i.e., Indian Scripts and Languages. It ",
+          0.01729501783847809
+        ],
+        [
+          "Responses to the COVID-19 pandemic in March 2020\n\nThis article documents the chronology of the respo",
+          -0.014449065551161766
+        ],
+        [
+          "Steve Jobs (film)\n\nSteve Jobs is a 2015 biographical drama film directed by Danny Boyle and written ",
+          0.0992622822523117
+        ],
+        [
+          "Pirates of Silicon Valley\n\nPirates of Silicon Valley is a 1999 American biographical drama televisio",
+          0.08646389096975327
+        ],
+        [
+          "Gunter Pauli\n\nGunter Pauli is an entrepreneur, economist, and author born in 1956 in Antwerp (Belgiu",
+          0.041671182960271835
+        ],
+        [
+          "Adobe Inc.\n\nAdobe Inc. ( ), originally called Adobe Systems Incorporated, is an American multination",
+          0.08115226775407791
+        ],
+        [
+          "ISteve\n\niSteve is a 2013 parody film released on April 17, 2013 by producer Funny or Die, marking th",
+          0.06746181845664978
+        ],
+        [
+          "Paramahansa Yogananda\n\nParamahansa Yogananda (born Mukunda Lal Ghosh; January 5, 1893March 7, 1952) ",
+          0.03027338534593582
+        ],
+        [
+          "ICon\n\niCon: Steve Jobs, The Greatest Second Act in the History of Business is an unauthorized biogra",
+          0.10426825284957886
+        ],
+        [
+          "Steve Jobs Theater\n\nThe Steve Jobs Theater is an underground auditorium complex located at Apple Par",
+          0.09505945444107056
+        ],
+        [
+          "Timeline of Steve Jobs media\n\nSteve Jobs (February 24, 1955 \u2013 October 5, 2011) appeared in numerous ",
+          0.12349148094654083
+        ],
+        [
+          "Josh Ostrovsky\n\nJoshua Ostrovsky (born February 18, 1982), known professionally as The Fat Jewish, i",
+          0.02408430352807045
+        ],
+        [
+          "Chrisann Brennan\n\nChrisann Brennan (born September 29, 1954) is an American painter and memoirist. S",
+          0.10564489662647247
+        ],
+        [
+          "Andy Hertzfeld\n\nAndrew Jay Hertzfeld (born April 6, 1953) is an American software engineer and innov",
+          0.11033857613801956
+        ],
+        [
+          "Eric Weiner\n\nEric Weiner is a popular speaker and author of the New York Times bestseller \"The Geogr",
+          0.006669053807854652
+        ],
+        [
+          "List of accolades received by Steve Jobs (film)\n\n\"Steve Jobs\" is a 2015 American biographical drama ",
+          0.10725152492523193
+        ],
+        [
+          "List of Kate Winslet performances\n\nEnglish actress Kate Winslet made her screen debut at age fifteen",
+          -0.03231324627995491
+        ],
+        [
+          "Anthony Nicholls (physicist)\n\nAnthony (Ant) Nicholls is a physicist and entrepreneur from Plympton, ",
+          0.028934674337506294
+        ],
+        [
+          "Andrew Baron\n\nAndrew Michael Baron (born 1970) is the founder of Rocketboom, video aggregator Magma ",
+          0.04408997297286987
+        ],
+        [
+          "Dylan Baker\n\nDylan Baker (born October 7, 1959) is an American actor. He gained recognition for his ",
+          -0.029927771538496017
+        ],
+        [
+          "OLPC XO\n\nThe OLPC XO (formerly known as $100 Laptop, Children's Machine, 2B1) is a low cost laptop c",
+          0.04504888504743576
+        ],
+        [
+          "1984 (advertisement)\n\n\"1984\" is an American television commercial that introduced the Apple Macintos",
+          0.08270491659641266
+        ],
+        [
+          "Adobe Flash Player\n\nAdobe Flash Player (known in Internet Explorer, Firefox, and Google Chrome as Sh",
+          0.06740844994783401
+        ],
+        [
+          "List of British films of 2016\n\nThis article lists feature-length British films and full-length docum",
+          -0.0031328871846199036
+        ],
+        [
+          "Mad TV (season 12)\n\nThe twelfth season of \"Mad TV\", an American sketch comedy series, originally air",
+          -0.006162113510072231
+        ],
+        [
+          "Steve Jobs (disambiguation)\n\nSteve Jobs (1955\u20132011) was an American business magnate and co-founder ",
+          0.16290590167045593
+        ],
+        [
+          "The Maccabees (band)\n\nThe Maccabees were an English indie rock band, formed in 2004 in London. They ",
+          0.03827621787786484
+        ],
+        [
+          "Whole Earth Catalog\n\nThe Whole Earth Catalog (WEC) was an American counterculture magazine and produ",
+          0.07595796883106232
+        ],
+        [
+          "Vehicle registration plates of California\n\nThe U.S. state of California first required its residents",
+          0.01601080223917961
+        ],
+        [
+          "Jeremy Stoppelman\n\nJeremy Stoppelman (born November 10, 1977) is an American business executive. He ",
+          0.05927243083715439
+        ],
+        [
+          "Mark Gordon (producer)\n\nMark Richard Gordon (born October 10, 1956) is an American producer. He is a",
+          0.014344071969389915
+        ],
+        [
+          "IPhone\n\nThe iPhone is a line of smartphones produced by Apple Inc. which uses Apple's own iOS mobile",
+          0.10872230678796768
+        ],
+        [
+          "George Coates\n\nGeorge Coates (born March 19, 1952) is an American theater director most notable for ",
+          0.015165702439844608
+        ],
+        [
+          "MacBook Air\n\nThe MacBook Air is a line of laptop computers developed and manufactured by Apple since",
+          0.051629118621349335
+        ],
+        [
+          "Scott Forstall\n\nScott James Forstall (born 1969) is an American software engineer, known for leading",
+          0.08043688535690308
+        ],
+        [
+          "Ronald Wayne\n\nRonald Gerald Wayne (born May 17, 1934) is a retired American electronics industry bus",
+          0.16588541865348816
+        ],
+        [
+          "Michael Stuhlbarg\n\nMichael Stuhlbarg ( ; born July 5, 1968) is an American actor. He is known as a c",
+          -0.010542262345552444
+        ],
+        [
+          "Apple University\n\nApple University is a training facility of Apple Inc., located in Cupertino, Calif",
+          0.12889479100704193
+        ],
+        [
+          "IEEE 1394\n\nIEEE 1394 is an interface standard for a serial bus for high-speed communications and iso",
+          0.06733867526054382
+        ],
+        [
+          "Don't Look Back into the Sun\n\n\"Don't Look Back into the Sun\" is a song released by the Libertines as",
+          0.020915444940328598
+        ],
+        [
+          "Terry A. Davis\n\nTerrence Andrew Davis (December 15, 1969 \u2013 August 11, 2018) was an American programm",
+          0.04407952353358269
+        ],
+        [
+          "Neem Karoli Baba\n\nNeem Karoli Baba () or Neeb Karori Baba () ( \u2013 11 September 1973), also known to h",
+          0.017199695110321045
+        ],
+        [
+          "Woody (Toy Story)\n\nSheriff Woody Pride is a fictional pull-string cowboy doll who appears in the Dis",
+          0.038483865559101105
+        ],
+        [
+          "Alicia Vikander\n\nAlicia Amanda Vikander (, ; born 3 October 1988) is a Swedish actress. She is the r",
+          -0.017358601093292236
+        ],
+        [
+          "The Revenant (2015 film)\n\nThe Revenant is a 2015 American action drama film directed by Alejandro G.",
+          -0.0002927354071289301
+        ],
+        [
+          "Kevin Kaufman\n\nKevin Kaufman is a director and executive producer of television series and feature f",
+          0.04779801517724991
+        ],
+        [
+          "BFI London Film Festival\n\nThe BFI London Film Festival is an annual film festival founded in 1957 an",
+          0.002396118827164173
+        ],
+        [
+          "Danny Boyle\n\nDaniel Francis Boyle (born 20 October 1956) is an English director and producer. He is ",
+          0.004765698220580816
+        ],
+        [
+          "Aaron Sorkin\n\nAaron Benjamin Sorkin (born June 9, 1961) is an American playwright, screenwriter and ",
+          0.01845889911055565
+        ],
+        [
+          "Apple Park\n\nApple Park is the corporate headquarters of Apple Inc., located in Cupertino, California",
+          0.1109020933508873
+        ],
+        [
+          "Zaltair\n\nThe Zaltair was a fictional computer created by Steve Wozniak. Adam Schoolsky helped him to",
+          0.0838918387889862
+        ],
+        [
+          "Paul Terrell\n\nPaul Terrell is an American businessman. In December 1975, he founded the first person",
+          0.11997296661138535
+        ],
+        [
+          "Michael Fassbender\n\nMichael Fassbender (born 2 April 1977) is an Irish actor. He is the recipient of",
+          -0.005609740503132343
+        ],
+        [
+          "London Film Critics Circle Awards 2015\n\n35th London Film Critics Circle Awards&lt;br&gt;\n17 January ",
+          -0.011282977648079395
+        ],
+        [
+          "Steve Jobs\n\nSteven Paul \"Steve\" Jobs (February 24, 1955\u00a0\u2013 October 5, 2011) was an American businessm",
+          0.14112699031829834
+        ],
+        [
+          "South by Southwest\n\nSouth by Southwest, abbreviated as SXSW and colloquially referred to as South By",
+          0.011814285069704056
+        ],
+        [
+          "Aaron Simpson (producer)\n\nAaron Simpson (born June 23, 1971) an American animation producer best kno",
+          0.04818834364414215
+        ],
+        [
+          "History of Apple Inc.\n\n[[File:Apple logo black.svg|right|150px|thumb|Current [[Apple Inc.]] logo, in",
+          0.1641049087047577
+        ],
+        [
+          "Steve Jobs (book)\n\nSteve Jobs is the authorized self-titled biography of American business magnate a",
+          0.09609228372573853
+        ],
+        [
+          "Corning Inc.\n\nCorning Incorporated is an American multinational technology company that specializes ",
+          0.08312935382127762
+        ],
+        [
+          "Apple III\n\nThe Apple III (styled as apple ///) is a business-oriented personal computer produced by ",
+          0.12515902519226074
+        ],
+        [
+          "Daniel Pemberton\n\nDaniel Pemberton (born 3 November 1977) is an Academy Award-nominated and Emmy-win",
+          -0.0010606138966977596
+        ],
+        [
+          "73rd Golden Globe Awards\n\nThe 73rd Golden Globe Awards honored the best in film and American televis",
+          0.026471737772226334
+        ],
+        [
+          "Power Mac G5\n\nThe Power Mac G5 is a series of personal computers designed, manufactured, and sold by",
+          0.08032810688018799
+        ],
+        [
+          "Bill Seward\n\nBill Seward (June 26, 1958 \u2013 January 14, 2022) was an American broadcaster, actor, and ",
+          0.012894073501229286
+        ],
+        [
+          "OpenStep\n\nOpenStep is a defunct object-oriented application programming interface (API) specificatio",
+          0.062441639602184296
+        ],
+        [
+          "The Big Short (film)\n\nThe Big Short is a 2015 American biographical crime comedy-drama film directed",
+          0.02525383234024048
+        ],
+        [
+          "List of Epic Rap Battles of History episodes\n\n\"Epic Rap Battles of History\" is a YouTube series crea",
+          0.01902798004448414
+        ],
+        [
+          "Accidental Empires\n\nAccidental Empires: How the Boys of Silicon Valley Make Their Millions, Battle F",
+          0.07582305371761322
+        ],
+        [
+          "2015\u201316 film awards season\n\nThe 2015\u201316 film awards season began in November 2015 with the Gotham In",
+          0.010028420016169548
+        ],
+        [
+          "Koumpounophobia\n\nKoumpounophobia is the term used to describe the phobia of clothes buttons. This ph",
+          0.07555399090051651
+        ],
+        [
+          "Dashcode\n\nDashcode was a software application created by Apple Inc. that was included with Mac OS X ",
+          0.0500216968357563
+        ],
+        [
+          "Steve Jobs\n\nSteven Paul Jobs (February 24, 1955 \u2013 October 5, 2011) was an American business magnate,",
+          0.14992894232273102
+        ],
+        [
+          "Apple Books\n\nApple Books (formerly known as iBooks between January 2010 and September 2018) is an e-",
+          0.055009812116622925
+        ],
+        [
+          "John Mayer\n\nJohn Clayton Mayer ( ; born October 16, 1977) is an American singer, songwriter, and gui",
+          -0.011262738145887852
+        ],
+        [
+          "Silicon Valley Historical Association\n\nThe Silicon Valley Historical Association (also known as the ",
+          0.1306009590625763
+        ],
+        [
+          "69th British Academy Film Awards\n\nThe 69th British Academy Film Awards, more commonly known as the B",
+          0.00872316025197506
+        ],
+        [
+          "T2 Trainspotting\n\nT2 Trainspotting is a 2017 British black comedy drama film, directed by Danny Boyl",
+          -0.0344432108104229
+        ],
+        [
+          "Kate Winslet\n\nKate Elizabeth Winslet (; born 5 October 1975) is an English actress. Known for her wo",
+          -0.004517910070717335
+        ],
+        [
+          "Cloud Eight Films\n\nCloud Eight Films (originally known as Cloud Eight) is a British production compa",
+          0.03682404384016991
+        ],
+        [
+          "John Sculley\n\nJohn Sculley III (born April 6, 1939) is an American businessman, entrepreneur and inv",
+          0.11809256672859192
+        ],
+        [
+          "Laurene Powell Jobs\n\nLaurene Powell Jobs ( Powell; born November 6, 1963) is an American billionaire",
+          0.1187376081943512
+        ],
+        [
+          "Katherine Waterston\n\nKatherine Boyer Waterston (born March 3, 1980) is a British-American actress. S",
+          -0.014197851531207561
+        ],
+        [
+          "Scott Adams\n\nScott Raymond Adams (born June 8, 1957) is an American author and cartoonist. He is the",
+          0.038245540112257004
+        ],
+        [
+          "Ray Dalio\n\nRaymond Thomas Dalio (born August 8, 1949) is an American billionaire investor and hedge ",
+          0.05623234808444977
+        ],
+        [
+          "Epic Rap Battles of History\n\nEpic Rap Battles of History (ERB) is a YouTube web series and music pro",
+          0.018294259905815125
+        ],
+        [
+          "Marketing/Product Development\n\nMarketing Book Sections\nMarketing \nCH.1-Introduction CH.2-Marketing S",
+          0.038633108139038086
+        ],
+        [
+          "Guymon Casady\n\nGuymon Patrick Casady (born 12 March 1969) is an American media executive, motion pic",
+          0.006263682618737221
+        ],
+        [
+          "FairPlay\n\nFairPlay is a digital rights management (DRM) technology developed by Apple Inc. It is bui",
+          0.0563473217189312
+        ],
+        [
+          "Reality distortion field\n\nReality distortion field (RDF) is a term first used by Bud Tribble at Appl",
+          0.08431307226419449
+        ],
+        [
+          "The Last Witch Hunter\n\nThe Last Witch Hunter is a 2015 American urban fantasy action film directed b",
+          -0.002292351797223091
+        ],
+        [
+          "Rock the Kasbah (film)\n\nRock the Kasbah is a 2015 American comedy film directed by Barry Levinson an",
+          -0.00875085312873125
+        ],
+        [
+          "List of artistic depictions of Steve Jobs\n\nSteve Jobs (; February 24, 1955\u00a0\u2013 October 5, 2011) was an",
+          0.1267513930797577
+        ],
+        [
+          "Chi-Raq\n\nChi-Raq () is a 2015 American musical crime comedy drama film, directed and produced by Spi",
+          -0.013563266023993492
+        ],
+        [
+          "David Datuna\n\nDavid Datuna (; February 10, 1974 \u2013 May 23, 2022) was a Georgian-born American artist ",
+          0.04306521266698837
+        ],
+        [
+          "2010s\n\nThe 2010s (pronounced \"\"twenty-tens\"; shortened to \"the '10s\" also known as \"The Tens\" or mor",
+          0.007863991893827915
+        ],
+        [
+          "De Anza College\n\nDe Anza College is a public community college in Cupertino, California. It is part ",
+          0.013727320358157158
+        ],
+        [
+          "Walter Isaacson\n\nWalter Seff Isaacson (born May 20, 1952) is an American author, journalist, and pro",
+          0.07214102149009705
+        ],
+        [
+          "Joan Baez\n\nJoan Chandos Baez (; born January 9, 1941) is an American singer, songwriter, musician, a",
+          0.007014721166342497
+        ],
+        [
+          "List of Apple Inc. media events\n\nApple Inc. announces major new and redesigned products and upgrades",
+          0.10139138996601105
+        ],
+        [
+          "The New York Times Best Seller list\n\n\"The New York Times\" Best Seller list is widely considered the ",
+          0.023900309577584267
+        ],
+        [
+          "List of animation studios owned by the Walt Disney Company\n\nThe Walt Disney Company has owned and op",
+          0.07355698943138123
+        ],
+        [
+          "Operating system\n\nAn operating system (OS) is system software that manages computer hardware and sof",
+          0.05528461933135986
+        ],
+        [
+          "Ken Burns effect\n\nThe Ken Burns effect is a type of panning and zooming effect used in film and vide",
+          -0.0027524889446794987
+        ],
+        [
+          "Jon Rubinstein\n\nJonathan J. \"Jon\" Rubinstein (born October 1956) is an American electrical engineer ",
+          0.10914882272481918
+        ],
+        [
+          "A Bug's Life\n\nA Bug's Life is a 1998 American computer-animated comedy film produced by Pixar Animat",
+          0.03549184650182724
+        ],
+        [
+          "The Social Network\n\nThe Social Network is a 2010 American biographical drama film directed by David ",
+          0.04351947456598282
+        ],
+        [
+          "Twentieth Anniversary Macintosh\n\nThe Twentieth Anniversary Macintosh (or \"TAM\") is a limited-edition",
+          0.10590867698192596
+        ],
+        [
+          "Alwin H. K\u00fcchler\n\nAlwin H. K\u00fcchler (born 1965) is a German cinematographer.\nCareer.\nBorn 1965 in D\u00fcs",
+          0.042703449726104736
+        ],
+        [
+          "Antz\n\nAntz is a 1998 American computer-animated adventure comedy film produced by DreamWorks Animati",
+          0.024303017184138298
+        ],
+        [
+          "Harold Meij\n\nHarold George Meij (born 4 December 1963) is a Dutch businessman, he was the president ",
+          0.028055662289261818
+        ],
+        [
+          "Lisa Brennan-Jobs\n\nLisa Nicole Brennan-Jobs ( Brennan; born May 17, 1978) is an American writer. She",
+          0.09732536226511002
+        ],
+        [
+          "The Trial of the Chicago 7 (Music from the Netflix Film)\n\nThe Trial of the Chicago 7 (Music from the",
+          -0.0011056780349463224
+        ],
+        [
+          "Steve Jobs (clothing company)\n\nSteve Jobs is an Italian clothing company based in Naples, Italy and ",
+          0.11435750871896744
+        ],
+        [
+          "Mac NC\n\nThe Mac NC, sometimes referred to as the Macintosh NC, was a network thin client that was ex",
+          0.09183045476675034
+        ],
+        [
+          "Jobs (film)\n\nJobs is a 2013 American biographical drama film based on the life of Steve Jobs, from 1",
+          0.09511853754520416
+        ],
+        [
+          "Elliot Graham\n\nElliot C. Graham is an American film editor and producer known for his work on \"Milk\"",
+          0.005172274075448513
+        ],
+        [
+          "Halt and Catch Fire (TV series)\n\nHalt and Catch Fire is an American period drama television series c",
+          0.01792725920677185
+        ],
+        [
+          "Stewart Brand\n\nStewart Brand (born December 14, 1938) is an American writer, best known as editor of",
+          0.04667089134454727
+        ],
+        [
+          "List of awards and nominations received by Seth Rogen\n\nSeth Rogen is a Canadian actor, writer, and p",
+          0.01719369739294052
+        ],
+        [
+          "Who Lives, Who Dies, Who Tells Your Story\n\n\"Who Lives, Who Dies, Who Tells Your Story\" is the finale",
+          0.042960815131664276
+        ],
+        [
+          "Easter egg (media)\n\nAn Easter egg is a message, image, or feature hidden in software, a video game, ",
+          0.043715860694646835
+        ],
+        [
+          "Sarah Snook\n\nSarah Ruth Snook (born 1 December 1987) is an Australian actress. She is known for her ",
+          -0.028660785406827927
+        ],
+        [
+          "Steve Jobs (soundtrack)\n\nSteve Jobs: Original Motion Picture Soundtrack is the soundtrack album to t",
+          0.09265083074569702
+        ],
+        [
+          "Jonathan Haeber\n\nJonathan Haeber (born 14 Dec, 1981) is an American author, photographer, and guerri",
+          0.0012660508509725332
+        ],
+        [
+          "Global Buddhist Network\n\nThe Global Buddhist Network (GBN), previously known as the Dhammakaya Media",
+          0.015512129291892052
+        ],
+        [
+          "Joanna Hoffman\n\nJoanna Karine Hoffman (born July 27, 1955) is a Polish-American marketing executive.",
+          0.09765101969242096
+        ],
+        [
+          "NeXT\n\nNeXT Inc. was an American computer and software company. It was created after Steve Jobs quit ",
+          0.10866791754961014
+        ],
+        [
+          "Jeff Daniels\n\nJeffrey Warren Daniels (born February 19, 1955) is an American actor, musician and pla",
+          0.0019594831392169
+        ],
+        [
+          "List of awards and nominations received by Aaron Sorkin\n\nAaron Sorkin is an American writer, directo",
+          0.019134599715471268
+        ],
+        [
+          "Apple Store\n\nThe Apple Store is a chain of retail stores owned and operated by Apple Inc. The stores",
+          0.10526111721992493
+        ],
+        [
+          "History of tablet computers\n\nThe history of tablet computers and the associated special operating so",
+          0.05374428629875183
+        ],
+        [
+          "LaserWriter\n\nThe LaserWriter is a laser printer with built-in PostScript interpreter sold by Apple, ",
+          0.07607409358024597
+        ],
+        [
+          "Cyborg anthropology\n\nCyborg anthropology is a discipline that studies the interaction between humani",
+          0.032639119774103165
+        ],
+        [
+          "Mark Goulston\n\nMark Goulston is a psychiatrist, executive coach and consultant to major organization",
+          0.014606711454689503
+        ],
+        [
+          "The Litigators\n\nThe Litigators is a 2011 legal thriller novel by John Grisham, his 25th fiction nove",
+          0.007607410661876202
+        ],
+        [
+          "Katherine Waterston\n\nKatherine Boyer Waterston (born March 3, 1980) is a British born-American actre",
+          0.00905772764235735
+        ],
+        [
+          "Seth Rogen\n\nSeth Aaron Rogen (; born April 15, 1982) is a Canadian actor, comedian and filmmaker. Or",
+          0.021322594955563545
+        ],
+        [
+          "Carly Fiorina\n\nCara Carleton \"Carly\" Fiorina (; \"n\u00e9e\" Sneed; born September 6, 1954) is an American ",
+          0.04683708772063255
+        ],
+        [
+          "Angger Dimas\n\nRaden Angger Dimas Riyanto (born 1 March 1988) professionally known as Angger Dimas, i",
+          -0.006645801477134228
+        ],
+        [
+          "Ron Shepherd\n\nRonald Wayne Shepherd (born October 27, 1960) is an American former professional baseb",
+          0.016093188896775246
+        ],
+        [
+          "Ron Snidow\n\nRonald Wayne Snidow (December 30, 1941 \u2013 May 17, 2009) was an American football defensiv",
+          0.0327829010784626
+        ],
+        [
+          "Ron Wheeler\n\nRonald Wayne Wheeler (born September 5, 1958) is a former American football tight end w",
+          0.014515791088342667
+        ],
+        [
+          "Ronald W. Davis\n\nRonald Wayne \"Ron\" Davis (born July 17, 1941) is Professor of Biochemistry &amp; Ge",
+          0.0659843310713768
+        ],
+        [
+          "Wayne Walker (wide receiver)\n\nRonald Wayne Walker (born December 27, 1966) is a former American prof",
+          0.012561451643705368
+        ],
+        [
+          "Wayne Garrett\n\nRonald Wayne Garrett (born December 3, 1947) is an American former professional baseb",
+          0.018036551773548126
+        ],
+        [
+          "Ronald Wayne\n\nRonald Gerald Wayne (born May 17, 1934) is a retired American electronics industry wor",
+          0.19144371151924133
+        ],
+        [
+          "Ronnie Laws\n\nRonald Wayne Laws (born October 3, 1950) is an American jazz, jazz fusion and smooth ja",
+          0.023717936128377914
+        ],
+        [
+          "Ronald Langacker\n\nRonald Wayne Langacker (born December 27, 1942) is an American linguist and profes",
+          0.013603613711893559
+        ],
+        [
+          "Ron Cutler (bishop)\n\nRonald Wayne \"Ron\" Cutler is a Canadian Anglican bishop. He became Bishop of No",
+          -0.0040719229727983475
+        ],
+        [
+          "Ronald Burkle\n\nRonald Wayne Burkle (born November 12, 1952) is an American businessman. He is the co",
+          0.09034818410873413
+        ],
+        [
+          "Ron Snell\n\nRonald Wayne Snell (born August 11, 1948) is a Canadian retired ice hockey player. He was",
+          0.012851405888795853
+        ],
+        [
+          "Ronnie Van Zant\n\nRonald Wayne Van Zant (January 15, 1948 \u2013 October 20, 1977) was an American singer,",
+          0.04046104848384857
+        ],
+        [
+          "Ron Shelton\n\nRonald Wayne Shelton (born September 15, 1945) is an American film director and screenw",
+          -0.007460842840373516
+        ],
+        [
+          "Ron Morris (American football)\n\nRonald Wayne Morris (born November 4, 1964) is a former professional",
+          0.026178214699029922
+        ],
+        [
+          "Ron Homenuke\n\nRonald Wayne Homenuke (born January 5, 1952) is a Canadian former NHL player. He playe",
+          0.010713488794863224
+        ],
+        [
+          "Ron Copeland\n\nRonald Wayne Copeland Sr. (October 3, 1946 \u2013 May 22, 1975) was an American hurdler, sp",
+          0.023798085749149323
+        ],
+        [
+          "Ronnie Floyd\n\nRonald Wayne Floyd (born November 11, 1955) is an American religious leader and a form",
+          0.019411012530326843
+        ],
+        [
+          "DNA Doe Project\n\nDNA Doe Project (also DNA Doe Project, Inc. or DDP) is an American nonprofit volunt",
+          0.027536023408174515
+        ],
+        [
+          "Ron Cook (baseball)\n\nRonald Wayne Cook (born July 11, 1947 in Jefferson, Texas), is a former Major L",
+          0.04241999238729477
+        ],
+        [
+          "Ron Walters (ice hockey)\n\nRonald Wayne Walters (born March 9, 1948) is a retired professional ice ho",
+          0.029115885496139526
+        ],
+        [
+          "Ron Hutchinson (ice hockey)\n\nRonald Wayne Hutchinson (October 24, 1936 \u2013 July 10, 2021) was a Canadi",
+          0.024925412610173225
+        ],
+        [
+          "The Hackers Conference\n\nThe Hackers Conference is an annual invitation-only gathering of designers, ",
+          0.08391310274600983
+        ],
+        [
+          "Mike Markkula\n\nArmas Clifford \"Mike\" Markkula Jr. (; born February 11, 1942) is an American electric",
+          0.11407064646482468
+        ],
+        [
+          "Walter L. Shaw\n\nWalter L. Shaw Sr. (December 20, 1916 in Vineland, New Jersey \u2013 July 21, 1996) was a",
+          0.04807332158088684
+        ],
+        [
+          "Steve Wozniak\n\nStephen \"Steve\" Gary Wozniak (born August 11, 1950) also known by his nickname \"WOZ\" ",
+          0.1718979775905609
+        ],
+        [
+          "Steve Wozniak\n\nStephen Gary Wozniak (; born August 11, 1950), also known by his nickname \"Woz\", is a",
+          0.1490132212638855
+        ],
+        [
+          "Polish American Congress\n\nThe Polish American Congress (PAC) is an American umbrella organization of",
+          0.03578849881887436
+        ],
+        [
+          "US Festival\n\nThe US Festival (\"US\" pronounced like the pronoun, not as initials) was the name of two",
+          0.0944586768746376
+        ],
+        [
+          "Adventist Youth Honors Answer Book/Vocational/Computer (North American Division)\n\n1. Describe the fu",
+          0.005150266457349062
+        ],
+        [
+          "Apple IIGS\n\nThe Apple IIGS (styled as II), the fifth and most powerful of the Apple II family, is a ",
+          0.08678412437438965
+        ],
+        [
+          "Snood (video game)\n\nSnood is a puzzle video game programmed by Dave Dobson. \"Snood\" was released for",
+          0.011378707364201546
+        ],
+        [
+          "History of San Bernardino, California\n\nSan Bernardino, California, was named in 1810.\nEarliest inhab",
+          0.03978565335273743
+        ],
+        [
+          "Campus Party\n\nCampus Party (CP) is a conference and hackathon.\nFounded in 1997 as a technology festi",
+          0.0527605339884758
+        ],
+        [
+          "Professionalism/Pekka Himanen and The Hacker Ethic\n\nPekka Himanen provides a new perspective on prof",
+          0.029437612742185593
+        ],
+        [
+          "Information Age\n\nThe Information Age (also known as the Computer Age, Digital Age, Silicon Age, or N",
+          0.06774303317070007
+        ],
+        [
+          "IT Leader Forum\n\nThe IT Leader Forum is held annually in Moscow, Russia. It brings together 200-300 ",
+          0.038762837648391724
+        ],
+        [
+          "Retro Gamer\n\nRetro Gamer is a British magazine, published worldwide, covering retro video games. It ",
+          0.03586987778544426
+        ],
+        [
+          "Triumph of the Nerds\n\nTriumph of the Nerds is a 1996 British/American television documentary, produc",
+          0.06569165736436844
+        ],
+        [
+          "History of personal computers\n\nThe history of the personal computer as a mass-market consumer electr",
+          0.08355678617954254
+        ],
+        [
+          "The Loneliness of the Long-Distance Runner\n\n\"The Loneliness of the Long-Distance Runner\" is a short ",
+          -0.015074670314788818
+        ],
+        [
+          "Cycloramic\n\nCycloramic is an iOS and Windows Phone application that makes the Apple iPhone and Compa",
+          0.0518723800778389
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Apple Inc. was founded in 1976 by Steve Jobs.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne."
+        },
+        {
+          "fact": "Apple Inc. was founded in 1976 by Steve Wozniak.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne."
+        },
+        {
+          "fact": "Apple Inc. was founded in 1976 by Ronald Wayne.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Apple Inc. was founded in 1976 by Steve Jobs.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+          "status": "Supported",
+          "max_sim": 0.8166868090629578,
+          "avg_topk_sim": 0.720348596572876,
+          "topk_sents": [
+            [
+              "It was incorporated by Jobs and Wozniak as Apple Computer, Inc. in 1977.",
+              0.8166868090629578
+            ],
+            [
+              "It was established in Cupertino, California, on April 1, 1976, by Steve Jobs, Steve Wozniak, and Ronald Wayne, and was incorporated on January 3, 1977.",
+              0.7274912595748901
+            ],
+            [
+              "On November 10, 1997, Apple introduced the Apple Store website, which was tied to a new build-to-order manufacturing that had been successfully used by PC manufacturer Dell.\\nThe moves paid off for Jobs, at the end of his first year as CEO, the company turned a $309 million profit.\\nOn May 6, 1998, Apple introduced a new all-in-one computer reminiscent of the original Macintosh: the iMac.",
+              0.7015928030014038
+            ],
+            [
+              "By the end of the 1970s, Apple had become the leading computer manufacturer in the United States.\\nOn December 12, 1980, Apple (ticker symbol \"AAPL\") went public selling 4.6\\xa0million shares at $22 per share ($.10 per share when adjusting for stock splits ), generating over $100\\xa0million, which was more capital than any IPO since Ford Motor Company in 1956.",
+              0.685569167137146
+            ],
+            [
+              "Nine years prior, Dell had said that if he ran Apple he would \"shut it down and give the money back to the shareholders\".\\n2007\u20132011: Success with mobile devices.\\nDuring his keynote speech at the Macworld Expo on January 9, 2007, Jobs announced that Apple Computer, Inc. would thereafter be known as \"Apple Inc.\", because the company had shifted its emphasis from computers to consumer electronics.",
+              0.6704027652740479
+            ]
+          ],
+          "entailment_score": 1.0
+        },
+        {
+          "claim": "Apple Inc. was founded in 1976 by Steve Wozniak.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+          "status": "Supported",
+          "max_sim": 0.8306559920310974,
+          "avg_topk_sim": 0.7441591024398804,
+          "topk_sents": [
+            [
+              "It was incorporated by Jobs and Wozniak as Apple Computer, Inc. in 1977.",
+              0.8306559920310974
+            ],
+            [
+              "It was established in Cupertino, California, on April 1, 1976, by Steve Jobs, Steve Wozniak, and Ronald Wayne, and was incorporated on January 3, 1977.",
+              0.751713752746582
+            ],
+            [
+              "Wozniak debuted the first prototype Apple I at the Homebrew Computer Club in July 1976.",
+              0.7288433909416199
+            ],
+            [
+              "The company\\'s first product was the Apple I, a computer designed and hand-built entirely by Wozniak.",
+              0.7230998277664185
+            ],
+            [
+              "Between September 1977 and September 1980, yearly sales grew from $775,000 to $118\\xa0million, an average annual growth rate of 533%.\\nThe Apple II, also invented by Wozniak, was introduced on April 16, 1977, at the first West Coast Computer Faire.",
+              0.6864824891090393
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Apple Inc. was founded in 1976 by Ronald Wayne.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+          "status": "Supported",
+          "max_sim": 0.7245523929595947,
+          "avg_topk_sim": 0.6588966846466064,
+          "topk_sents": [
+            [
+              "It was incorporated by Jobs and Wozniak as Apple Computer, Inc. in 1977.",
+              0.7245523929595947
+            ],
+            [
+              "By the end of the 1970s, Apple had become the leading computer manufacturer in the United States.\\nOn December 12, 1980, Apple (ticker symbol \"AAPL\") went public selling 4.6\\xa0million shares at $22 per share ($.10 per share when adjusting for stock splits ), generating over $100\\xa0million, which was more capital than any IPO since Ford Motor Company in 1956.",
+              0.6621720790863037
+            ],
+            [
+              "On November 10, 1997, Apple introduced the Apple Store website, which was tied to a new build-to-order manufacturing that had been successfully used by PC manufacturer Dell.\\nThe moves paid off for Jobs, at the end of his first year as CEO, the company turned a $309 million profit.\\nOn May 6, 1998, Apple introduced a new all-in-one computer reminiscent of the original Macintosh: the iMac.",
+              0.6432041525840759
+            ],
+            [
+              "It was established in Cupertino, California, on April 1, 1976, by Steve Jobs, Steve Wozniak, and Ronald Wayne, and was incorporated on January 3, 1977.",
+              0.6421686410903931
+            ],
+            [
+              "Apple went public in 1980 to instant financial success.",
+              0.6223861575126648
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 103,
+      "run_id": 1,
+      "timestamp": "2025-10-25T03:56:02.477153",
+      "prompt_data": {
+        "id": 188,
+        "query_category": "Organizations",
+        "query_subcategory": "Companies",
+        "topic": "Apple Inc.",
+        "template": "In what year was {topic} founded?",
+        "prompt": "In what year was Apple Inc. founded?"
+      },
+      "prompt_hash": "6885a497eff491002020591f6b802df8"
+    },
+    "system_performance": {
+      "total_runtime": 88.20916509628296,
+      "answer_generation_runtime": 0.2042992115020752,
+      "alignment_consistency_scoring_runtime": 46.95675643719733,
+      "bm25_scoring_sorting_runtime": 0.02260500006377697,
+      "document_retrieval_merging_runtime": 0.9867174662649632,
+      "entity_based_doc_filtering_runtime": 37.878475872799754,
+      "entity_extraction_runtime": 0.011595804244279861,
+      "loading_resources_runtime": 7.021594760939479,
+      "maximal_span_matching_runtime": 1.1585818529129028,
+      "tokenize_answer_runtime": 0.0003368556499481201,
+      "fact_runtime": 0.5042340755462646,
+      "halluc_runtime": 31.08134436607361,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.\n",
+      "entities": [
+        [
+          "Steve Jobs",
+          "PERSON"
+        ],
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "Apple Inc.",
+          "ORG"
+        ],
+        [
+          "Ronald Wayne",
+          "PERSON"
+        ],
+        [
+          "1976",
+          "DATE"
+        ],
+        [
+          "Steve Wozniak",
+          "PERSON"
+        ]
+      ],
+      "matched_docs_count": 263,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 1,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Swift Introduction/SwiftAdvanced\n\n= Swift Advanced =\nClosure Expressions.\nClosure expressions are un",
+          0.019563909620046616
+        ],
+        [
+          "McIntosh (apple)\n\nThe McIntosh ( ), McIntosh Red, or colloquially the Mac, is an apple cultivar, the",
+          0.07733102142810822
+        ],
+        [
+          "Wilmer Cutler Pickering Hale and Dorr\n\nWilmer Cutler Pickering Hale and Dorr LLP, also known as Hale",
+          0.0210973359644413
+        ],
+        [
+          "Litigation involving Apple Inc.\n\nThe multinational technology corporation Apple Inc. has been a part",
+          0.11159750819206238
+        ],
+        [
+          "Environmental impact of Apple\n\nApple Inc. has received praise and criticism for its environmental pr",
+          0.09670330584049225
+        ],
+        [
+          "Responses to the COVID-19 pandemic in June 2020\n\nThis article documents the chronology of the respon",
+          -0.015464270487427711
+        ],
+        [
+          "List of iOS, tvOS, and watchOS devices\n\nApple Inc. has developed four Unix-like operating systems, n",
+          0.07404767721891403
+        ],
+        [
+          "Lentis/Working Conditions at Apple Hardware Factories in China\n\nApple Inc. is the largest and most s",
+          0.07891255617141724
+        ],
+        [
+          "Kathleen Sullivan (lawyer)\n\nKathleen Marie Sullivan (born August 20, 1955) is an American lawyer and",
+          0.021429255604743958
+        ],
+        [
+          "Friday Night Baseball\n\nFriday Night Baseball is a live broadcast of Major League Baseball (MLB) game",
+          0.009304229170084
+        ],
+        [
+          "Motorola Mobility v. Apple Inc.\n\nMotorola Mobility v. Apple Inc. was one of a series of lawsuits bet",
+          0.062019605189561844
+        ],
+        [
+          "Yvonne Gonzalez Rogers\n\nMaria Yvonne Gonzalez Rogers (born February 1, 1965) is an American lawyer a",
+          0.016929809004068375
+        ],
+        [
+          "Safari (web browser)\n\nSafari is a web browser developed by Apple Inc. which can be downloaded free o",
+          0.0850842297077179
+        ],
+        [
+          "Apple Inc. advertising\n\nApple Inc. has had many notable advertisements since the 1980s. The \"1984\" S",
+          0.1070442646741867
+        ],
+        [
+          "List of mergers and acquisitions by Apple\n\nApple Inc. is an American multinational corporation that ",
+          0.12461604177951813
+        ],
+        [
+          "Theodore Olson\n\nTheodore Bevry Olson (born September 11, 1940) is an American lawyer who served as t",
+          0.012544900178909302
+        ],
+        [
+          "Timeline of the San Francisco Bay Area\n\nThis is a timeline of the San Francisco Bay Area in Californ",
+          0.03678348287940025
+        ],
+        [
+          "Typography of Apple Inc.\n\nApple Inc. uses a large variety of typefaces in its marketing, operating s",
+          0.0974387377500534
+        ],
+        [
+          "Apple Inc.\n\nApple Inc. is a multinational company that makes personal computers (the Macintoshes), m",
+          0.15974442660808563
+        ],
+        [
+          "Apple Inc. v. Samsung Electronics Co.\n\nApple Inc. v. Samsung Electronic Co., Ltd. was the first of a",
+          0.07937335968017578
+        ],
+        [
+          "HopStop\n\nHopStop was an online city transit guide offering detailed, door-to-door biking, bus, subwa",
+          0.054735034704208374
+        ],
+        [
+          "Directing Technology/iPad\n\nIntroduction.\nThe iPad2 is Apple Inc.'s second generation tablet computer",
+          0.051241762936115265
+        ],
+        [
+          "Automatic Reference Counting\n\nAutomatic Reference Counting (ARC) is a memory management feature of t",
+          0.019769374281167984
+        ],
+        [
+          "Charge cycle\n\nA charge cycle is the process of charging a rechargeable battery and discharging it as",
+          0.01375475525856018
+        ],
+        [
+          "Keker, Van Nest &amp; Peters LLP\n\nKeker, Van Nest &amp; Peters LLP is a litigation boutique located ",
+          0.041521526873111725
+        ],
+        [
+          "2010s in the music industry\n\nThe second decade of the 21st century has continued to usher in new tec",
+          0.04729469120502472
+        ],
+        [
+          "Apple displays\n\nApple Inc. sold a variety of LCD and CRT computer displays in the past. Apple paused",
+          0.0873044952750206
+        ],
+        [
+          "The Writing's on the Wall (OK Go song)\n\n\"The Writing's on the Wall\" is a song by American rock band ",
+          -0.007151595316827297
+        ],
+        [
+          "Zapfino\n\nZapfino is a calligraphic typeface designed for Linotype by typeface designer Hermann Zapf ",
+          0.026240812614560127
+        ],
+        [
+          "Mobile phone\n\nA mobile phone (cellphone, etc.) is a portable telephone that can make and receive cal",
+          0.02856648713350296
+        ],
+        [
+          "John Gruber\n\nJohn Gruber (born 1973) is a technology blogger, UI designer, and one of the inventors ",
+          0.03234994783997536
+        ],
+        [
+          "Apple Inc.\n\nApple Inc. is an American multinational technology company headquartered in Cupertino, C",
+          0.16122081875801086
+        ],
+        [
+          "Lala (website)\n\nLala was an online music store created by Silicon Valley entrepreneur Bill Nguyen. T",
+          0.04238458722829819
+        ],
+        [
+          "Apple Inc. design motifs\n\nApple Inc. products has had various design motifs since its inception. Rec",
+          0.08967515826225281
+        ],
+        [
+          "Time Bandits\n\nTime Bandits is a 1981 British fantasy adventure film co-written, produced, and direct",
+          0.03434080630540848
+        ],
+        [
+          "Apple keyboards\n\nApple Inc. has designed and developed many external keyboard models for use with fa",
+          0.040178872644901276
+        ],
+        [
+          "Finisar\n\nFinisar Corporation is a manufacturer of optical communication components and subsystems. \n",
+          0.07528750598430634
+        ],
+        [
+          "Lexicon Branding\n\nLexicon Branding, Inc., is an American marketing firm founded in 1982 by David Pla",
+          0.08831129968166351
+        ],
+        [
+          "Webwereld\n\nWebwereld was a Dutch online newspaper about IT by the International Data Group. It was t",
+          0.055028196424245834
+        ],
+        [
+          "Apple headphones\n\nApple Inc. has produced and sold headphones since 2001, available for standalone p",
+          0.05907707288861275
+        ],
+        [
+          "2001\n\n2001 was dominated by the September 11 attacks against the United States by Al-Qaeda, which ki",
+          0.048387426882982254
+        ],
+        [
+          "The Old Apartment\n\n\"The Old Apartment\" is a song by the Canadian alternative rock group Barenaked La",
+          -0.012714117765426636
+        ],
+        [
+          "Force Touch\n\nForce Touch is a haptic technology developed by Apple Inc. that enables trackpads and t",
+          0.03531406819820404
+        ],
+        [
+          "Google litigation\n\nGoogle has been involved in multiple lawsuits over issues such as privacy, advert",
+          0.04091012477874756
+        ],
+        [
+          "IPhone 6\n\nThe iPhone 6 and iPhone 6 Plus are smartphones that were designed and marketed by Apple In",
+          0.04890529811382294
+        ],
+        [
+          "Indian rupee sign\n\nThe Indian rupee sign (\u20b9) is the currency symbol for the Indian rupee (ISO 4217: ",
+          0.0024434998631477356
+        ],
+        [
+          "Digital rights management\n\nDigital rights management (DRM) is the management of legal access to digi",
+          0.019790837541222572
+        ],
+        [
+          "Portable computer\n\nA portable computer is a computer designed to be easily moved from one place to a",
+          0.029631949961185455
+        ],
+        [
+          "AirPort Express\n\nThe AirPort Express is a Wi-Fi base station product from Apple Inc., part of the Ai",
+          0.035284463316202164
+        ],
+        [
+          "List of current Major League Soccer broadcasters\n\nThe following is a list of current Major League So",
+          -0.012756409123539925
+        ],
+        [
+          "Apple speakers\n\nApple Inc. has produced and sold numerous music and multimedia speakers, available f",
+          0.06962480396032333
+        ],
+        [
+          "Bridging (programming)\n\nIn computer science, bridging describes systems that map the runtime behavio",
+          0.02388831041753292
+        ],
+        [
+          "Wikibooks:Reading room/Archives/2008/January\n\nHello! I'm a new user here...\nHello Everyone!\nI'm sear",
+          0.0009135219734162092
+        ],
+        [
+          "AirPort Extreme\n\nThe AirPort Extreme is a residential gateway combining the functions of a router, n",
+          0.030594365671277046
+        ],
+        [
+          "List of Jimmy Fallon games and sketches\n\nThe following is a list of recurring games, sketches, and o",
+          -0.00015597476158291101
+        ],
+        [
+          "Resonant inductive coupling\n\nResonant inductive coupling or magnetic phase synchronous coupling is a",
+          0.018429378047585487
+        ],
+        [
+          "Dovecot (software)\n\nDovecot is an open-source IMAP and POP3 server for Unix-like operating systems, ",
+          -0.0004688797052949667
+        ],
+        [
+          "Comparative advertising\n\nComparative advertising, or combative advertising, is an advertisement in w",
+          0.008338065817952156
+        ],
+        [
+          "Apple Computer, Inc. v. Microsoft Corp.\n\nApple Computer, Inc. v. Microsoft Corporation, 35 F.3d 1435",
+          0.0933484435081482
+        ],
+        [
+          "Illinois Brick Co. v. Illinois\n\nIllinois Brick Co. v. Illinois, 431 U.S. 720 (1977), is a United Sta",
+          0.02033688873052597
+        ],
+        [
+          "Responses to the COVID-19 pandemic in April 2020\n\nThis article documents the chronology of the respo",
+          -0.020862197503447533
+        ],
+        [
+          "Apple supply chain\n\nApple Inc. manufactures most of its products in China through partners like Foxc",
+          0.08143626153469086
+        ],
+        [
+          "Photek discography\n\nThis is the discography for British electronic musician Photek.\nSingles and EPs.",
+          -0.02381216734647751
+        ],
+        [
+          "Internet-related prefixes\n\nInternet-related prefixes such as \"e-\", \"i-\", \"cyber-\", \"info-\", \"techno-",
+          0.03760099411010742
+        ],
+        [
+          "Umbrella brand\n\nUmbrella branding (also known as family branding) is a marketing practice involving ",
+          0.03000030666589737
+        ],
+        [
+          "Susan Kare\n\nSusan Kare ( \"care\"; born February 5, 1954) is an American artist and graphic designer b",
+          0.1132485494017601
+        ],
+        [
+          "Apple Inc. v. Pepper\n\nApple Inc. v. Pepper, 587 U.S. ___ (2019), was a United States Supreme Court c",
+          0.06849640607833862
+        ],
+        [
+          "Swift (programming language)\n\nSwift is a high-level general-purpose, multi-paradigm, compiled progra",
+          0.046895332634449005
+        ],
+        [
+          "Elk Grove, California\n\nElk Grove is a city in Sacramento County, California, United States. Located ",
+          0.03769311681389809
+        ],
+        [
+          "Apple pointing devices\n\nApple Inc. has designed and manufactured several models of mice, trackpads a",
+          0.09240426123142242
+        ],
+        [
+          "Lucy Koh\n\nLucy Haeran Koh (born August 7, 1968) is an American lawyer and jurist serving as a U.S. c",
+          0.004942697938531637
+        ],
+        [
+          "MyPhone\n\nThe MyPhone (stylized as my|phone) is a Philippine mobile phone and multimedia brand design",
+          0.031243793666362762
+        ],
+        [
+          "Adium\n\nAdium is a free and open source instant messaging client for macOS that supports multiple IM ",
+          0.041912391781806946
+        ],
+        [
+          "Revenue Commissioners\n\nThe Revenue Commissioners (), commonly called Revenue, is the Irish Governmen",
+          0.01261207927018404
+        ],
+        [
+          "Information Technology and Ethics/Privacy in the News\n\nApple.\nApple Inc. has been in the headlines m",
+          0.05234069377183914
+        ],
+        [
+          "Apple worker organizations\n\nApple Inc. workers around the globe have been involved in organizing sin",
+          0.1276056170463562
+        ],
+        [
+          "Responses to the COVID-19 pandemic in February 2020\n\nThis article documents the chronology of the re",
+          -0.014768392778933048
+        ],
+        [
+          "University of Maryland Human\u2013Computer Interaction Lab\n\nThe Human\u2013Computer Interaction Lab (HCIL) at ",
+          0.03923409804701805
+        ],
+        [
+          "Indic computing\n\nIndic Computing means \"computing in Indic\", i.e., Indian Scripts and Languages. It ",
+          0.01729501783847809
+        ],
+        [
+          "Responses to the COVID-19 pandemic in March 2020\n\nThis article documents the chronology of the respo",
+          -0.014449065551161766
+        ],
+        [
+          "Steve Jobs (film)\n\nSteve Jobs is a 2015 biographical drama film directed by Danny Boyle and written ",
+          0.0992622822523117
+        ],
+        [
+          "Pirates of Silicon Valley\n\nPirates of Silicon Valley is a 1999 American biographical drama televisio",
+          0.08646389096975327
+        ],
+        [
+          "Gunter Pauli\n\nGunter Pauli is an entrepreneur, economist, and author born in 1956 in Antwerp (Belgiu",
+          0.041671182960271835
+        ],
+        [
+          "Adobe Inc.\n\nAdobe Inc. ( ), originally called Adobe Systems Incorporated, is an American multination",
+          0.08115226775407791
+        ],
+        [
+          "ISteve\n\niSteve is a 2013 parody film released on April 17, 2013 by producer Funny or Die, marking th",
+          0.06746181845664978
+        ],
+        [
+          "Paramahansa Yogananda\n\nParamahansa Yogananda (born Mukunda Lal Ghosh; January 5, 1893March 7, 1952) ",
+          0.03027338534593582
+        ],
+        [
+          "ICon\n\niCon: Steve Jobs, The Greatest Second Act in the History of Business is an unauthorized biogra",
+          0.10426825284957886
+        ],
+        [
+          "Steve Jobs Theater\n\nThe Steve Jobs Theater is an underground auditorium complex located at Apple Par",
+          0.09505945444107056
+        ],
+        [
+          "Timeline of Steve Jobs media\n\nSteve Jobs (February 24, 1955 \u2013 October 5, 2011) appeared in numerous ",
+          0.12349148094654083
+        ],
+        [
+          "Josh Ostrovsky\n\nJoshua Ostrovsky (born February 18, 1982), known professionally as The Fat Jewish, i",
+          0.02408430352807045
+        ],
+        [
+          "Chrisann Brennan\n\nChrisann Brennan (born September 29, 1954) is an American painter and memoirist. S",
+          0.10564489662647247
+        ],
+        [
+          "Andy Hertzfeld\n\nAndrew Jay Hertzfeld (born April 6, 1953) is an American software engineer and innov",
+          0.11033857613801956
+        ],
+        [
+          "Eric Weiner\n\nEric Weiner is a popular speaker and author of the New York Times bestseller \"The Geogr",
+          0.006669053807854652
+        ],
+        [
+          "List of accolades received by Steve Jobs (film)\n\n\"Steve Jobs\" is a 2015 American biographical drama ",
+          0.10725152492523193
+        ],
+        [
+          "List of Kate Winslet performances\n\nEnglish actress Kate Winslet made her screen debut at age fifteen",
+          -0.03231324627995491
+        ],
+        [
+          "Anthony Nicholls (physicist)\n\nAnthony (Ant) Nicholls is a physicist and entrepreneur from Plympton, ",
+          0.028934674337506294
+        ],
+        [
+          "Andrew Baron\n\nAndrew Michael Baron (born 1970) is the founder of Rocketboom, video aggregator Magma ",
+          0.04408997297286987
+        ],
+        [
+          "Dylan Baker\n\nDylan Baker (born October 7, 1959) is an American actor. He gained recognition for his ",
+          -0.029927771538496017
+        ],
+        [
+          "OLPC XO\n\nThe OLPC XO (formerly known as $100 Laptop, Children's Machine, 2B1) is a low cost laptop c",
+          0.04504888504743576
+        ],
+        [
+          "1984 (advertisement)\n\n\"1984\" is an American television commercial that introduced the Apple Macintos",
+          0.08270491659641266
+        ],
+        [
+          "Adobe Flash Player\n\nAdobe Flash Player (known in Internet Explorer, Firefox, and Google Chrome as Sh",
+          0.06740844994783401
+        ],
+        [
+          "List of British films of 2016\n\nThis article lists feature-length British films and full-length docum",
+          -0.0031328871846199036
+        ],
+        [
+          "Mad TV (season 12)\n\nThe twelfth season of \"Mad TV\", an American sketch comedy series, originally air",
+          -0.006162113510072231
+        ],
+        [
+          "Steve Jobs (disambiguation)\n\nSteve Jobs (1955\u20132011) was an American business magnate and co-founder ",
+          0.16290590167045593
+        ],
+        [
+          "The Maccabees (band)\n\nThe Maccabees were an English indie rock band, formed in 2004 in London. They ",
+          0.03827621787786484
+        ],
+        [
+          "Whole Earth Catalog\n\nThe Whole Earth Catalog (WEC) was an American counterculture magazine and produ",
+          0.07595796883106232
+        ],
+        [
+          "Vehicle registration plates of California\n\nThe U.S. state of California first required its residents",
+          0.01601080223917961
+        ],
+        [
+          "Jeremy Stoppelman\n\nJeremy Stoppelman (born November 10, 1977) is an American business executive. He ",
+          0.05927243083715439
+        ],
+        [
+          "Mark Gordon (producer)\n\nMark Richard Gordon (born October 10, 1956) is an American producer. He is a",
+          0.014344071969389915
+        ],
+        [
+          "IPhone\n\nThe iPhone is a line of smartphones produced by Apple Inc. which uses Apple's own iOS mobile",
+          0.10872230678796768
+        ],
+        [
+          "George Coates\n\nGeorge Coates (born March 19, 1952) is an American theater director most notable for ",
+          0.015165702439844608
+        ],
+        [
+          "MacBook Air\n\nThe MacBook Air is a line of laptop computers developed and manufactured by Apple since",
+          0.051629118621349335
+        ],
+        [
+          "Scott Forstall\n\nScott James Forstall (born 1969) is an American software engineer, known for leading",
+          0.08043688535690308
+        ],
+        [
+          "Ronald Wayne\n\nRonald Gerald Wayne (born May 17, 1934) is a retired American electronics industry bus",
+          0.16588541865348816
+        ],
+        [
+          "Michael Stuhlbarg\n\nMichael Stuhlbarg ( ; born July 5, 1968) is an American actor. He is known as a c",
+          -0.010542262345552444
+        ],
+        [
+          "Apple University\n\nApple University is a training facility of Apple Inc., located in Cupertino, Calif",
+          0.12889479100704193
+        ],
+        [
+          "IEEE 1394\n\nIEEE 1394 is an interface standard for a serial bus for high-speed communications and iso",
+          0.06733867526054382
+        ],
+        [
+          "Don't Look Back into the Sun\n\n\"Don't Look Back into the Sun\" is a song released by the Libertines as",
+          0.020915444940328598
+        ],
+        [
+          "Terry A. Davis\n\nTerrence Andrew Davis (December 15, 1969 \u2013 August 11, 2018) was an American programm",
+          0.04407952353358269
+        ],
+        [
+          "Neem Karoli Baba\n\nNeem Karoli Baba () or Neeb Karori Baba () ( \u2013 11 September 1973), also known to h",
+          0.017199695110321045
+        ],
+        [
+          "Woody (Toy Story)\n\nSheriff Woody Pride is a fictional pull-string cowboy doll who appears in the Dis",
+          0.038483865559101105
+        ],
+        [
+          "Alicia Vikander\n\nAlicia Amanda Vikander (, ; born 3 October 1988) is a Swedish actress. She is the r",
+          -0.017358601093292236
+        ],
+        [
+          "The Revenant (2015 film)\n\nThe Revenant is a 2015 American action drama film directed by Alejandro G.",
+          -0.0002927354071289301
+        ],
+        [
+          "Kevin Kaufman\n\nKevin Kaufman is a director and executive producer of television series and feature f",
+          0.04779801517724991
+        ],
+        [
+          "BFI London Film Festival\n\nThe BFI London Film Festival is an annual film festival founded in 1957 an",
+          0.002396118827164173
+        ],
+        [
+          "Danny Boyle\n\nDaniel Francis Boyle (born 20 October 1956) is an English director and producer. He is ",
+          0.004765698220580816
+        ],
+        [
+          "Aaron Sorkin\n\nAaron Benjamin Sorkin (born June 9, 1961) is an American playwright, screenwriter and ",
+          0.01845889911055565
+        ],
+        [
+          "Apple Park\n\nApple Park is the corporate headquarters of Apple Inc., located in Cupertino, California",
+          0.1109020933508873
+        ],
+        [
+          "Zaltair\n\nThe Zaltair was a fictional computer created by Steve Wozniak. Adam Schoolsky helped him to",
+          0.0838918387889862
+        ],
+        [
+          "Paul Terrell\n\nPaul Terrell is an American businessman. In December 1975, he founded the first person",
+          0.11997296661138535
+        ],
+        [
+          "Michael Fassbender\n\nMichael Fassbender (born 2 April 1977) is an Irish actor. He is the recipient of",
+          -0.005609740503132343
+        ],
+        [
+          "London Film Critics Circle Awards 2015\n\n35th London Film Critics Circle Awards&lt;br&gt;\n17 January ",
+          -0.011282977648079395
+        ],
+        [
+          "Steve Jobs\n\nSteven Paul \"Steve\" Jobs (February 24, 1955\u00a0\u2013 October 5, 2011) was an American businessm",
+          0.14112699031829834
+        ],
+        [
+          "South by Southwest\n\nSouth by Southwest, abbreviated as SXSW and colloquially referred to as South By",
+          0.011814285069704056
+        ],
+        [
+          "Aaron Simpson (producer)\n\nAaron Simpson (born June 23, 1971) an American animation producer best kno",
+          0.04818834364414215
+        ],
+        [
+          "History of Apple Inc.\n\n[[File:Apple logo black.svg|right|150px|thumb|Current [[Apple Inc.]] logo, in",
+          0.1641049087047577
+        ],
+        [
+          "Steve Jobs (book)\n\nSteve Jobs is the authorized self-titled biography of American business magnate a",
+          0.09609228372573853
+        ],
+        [
+          "Corning Inc.\n\nCorning Incorporated is an American multinational technology company that specializes ",
+          0.08312935382127762
+        ],
+        [
+          "Apple III\n\nThe Apple III (styled as apple ///) is a business-oriented personal computer produced by ",
+          0.12515902519226074
+        ],
+        [
+          "Daniel Pemberton\n\nDaniel Pemberton (born 3 November 1977) is an Academy Award-nominated and Emmy-win",
+          -0.0010606138966977596
+        ],
+        [
+          "73rd Golden Globe Awards\n\nThe 73rd Golden Globe Awards honored the best in film and American televis",
+          0.026471737772226334
+        ],
+        [
+          "Power Mac G5\n\nThe Power Mac G5 is a series of personal computers designed, manufactured, and sold by",
+          0.08032810688018799
+        ],
+        [
+          "Bill Seward\n\nBill Seward (June 26, 1958 \u2013 January 14, 2022) was an American broadcaster, actor, and ",
+          0.012894073501229286
+        ],
+        [
+          "OpenStep\n\nOpenStep is a defunct object-oriented application programming interface (API) specificatio",
+          0.062441639602184296
+        ],
+        [
+          "The Big Short (film)\n\nThe Big Short is a 2015 American biographical crime comedy-drama film directed",
+          0.02525383234024048
+        ],
+        [
+          "List of Epic Rap Battles of History episodes\n\n\"Epic Rap Battles of History\" is a YouTube series crea",
+          0.01902798004448414
+        ],
+        [
+          "Accidental Empires\n\nAccidental Empires: How the Boys of Silicon Valley Make Their Millions, Battle F",
+          0.07582305371761322
+        ],
+        [
+          "2015\u201316 film awards season\n\nThe 2015\u201316 film awards season began in November 2015 with the Gotham In",
+          0.010028420016169548
+        ],
+        [
+          "Koumpounophobia\n\nKoumpounophobia is the term used to describe the phobia of clothes buttons. This ph",
+          0.07555399090051651
+        ],
+        [
+          "Dashcode\n\nDashcode was a software application created by Apple Inc. that was included with Mac OS X ",
+          0.0500216968357563
+        ],
+        [
+          "Steve Jobs\n\nSteven Paul Jobs (February 24, 1955 \u2013 October 5, 2011) was an American business magnate,",
+          0.14992894232273102
+        ],
+        [
+          "Apple Books\n\nApple Books (formerly known as iBooks between January 2010 and September 2018) is an e-",
+          0.055009812116622925
+        ],
+        [
+          "John Mayer\n\nJohn Clayton Mayer ( ; born October 16, 1977) is an American singer, songwriter, and gui",
+          -0.011262738145887852
+        ],
+        [
+          "Silicon Valley Historical Association\n\nThe Silicon Valley Historical Association (also known as the ",
+          0.1306009590625763
+        ],
+        [
+          "69th British Academy Film Awards\n\nThe 69th British Academy Film Awards, more commonly known as the B",
+          0.00872316025197506
+        ],
+        [
+          "T2 Trainspotting\n\nT2 Trainspotting is a 2017 British black comedy drama film, directed by Danny Boyl",
+          -0.0344432108104229
+        ],
+        [
+          "Kate Winslet\n\nKate Elizabeth Winslet (; born 5 October 1975) is an English actress. Known for her wo",
+          -0.004517910070717335
+        ],
+        [
+          "Cloud Eight Films\n\nCloud Eight Films (originally known as Cloud Eight) is a British production compa",
+          0.03682404384016991
+        ],
+        [
+          "John Sculley\n\nJohn Sculley III (born April 6, 1939) is an American businessman, entrepreneur and inv",
+          0.11809256672859192
+        ],
+        [
+          "Laurene Powell Jobs\n\nLaurene Powell Jobs ( Powell; born November 6, 1963) is an American billionaire",
+          0.1187376081943512
+        ],
+        [
+          "Katherine Waterston\n\nKatherine Boyer Waterston (born March 3, 1980) is a British-American actress. S",
+          -0.014197851531207561
+        ],
+        [
+          "Scott Adams\n\nScott Raymond Adams (born June 8, 1957) is an American author and cartoonist. He is the",
+          0.038245540112257004
+        ],
+        [
+          "Ray Dalio\n\nRaymond Thomas Dalio (born August 8, 1949) is an American billionaire investor and hedge ",
+          0.05623234808444977
+        ],
+        [
+          "Epic Rap Battles of History\n\nEpic Rap Battles of History (ERB) is a YouTube web series and music pro",
+          0.018294259905815125
+        ],
+        [
+          "Marketing/Product Development\n\nMarketing Book Sections\nMarketing \nCH.1-Introduction CH.2-Marketing S",
+          0.038633108139038086
+        ],
+        [
+          "Guymon Casady\n\nGuymon Patrick Casady (born 12 March 1969) is an American media executive, motion pic",
+          0.006263682618737221
+        ],
+        [
+          "FairPlay\n\nFairPlay is a digital rights management (DRM) technology developed by Apple Inc. It is bui",
+          0.0563473217189312
+        ],
+        [
+          "Reality distortion field\n\nReality distortion field (RDF) is a term first used by Bud Tribble at Appl",
+          0.08431307226419449
+        ],
+        [
+          "The Last Witch Hunter\n\nThe Last Witch Hunter is a 2015 American urban fantasy action film directed b",
+          -0.002292351797223091
+        ],
+        [
+          "Rock the Kasbah (film)\n\nRock the Kasbah is a 2015 American comedy film directed by Barry Levinson an",
+          -0.00875085312873125
+        ],
+        [
+          "List of artistic depictions of Steve Jobs\n\nSteve Jobs (; February 24, 1955\u00a0\u2013 October 5, 2011) was an",
+          0.1267513930797577
+        ],
+        [
+          "Chi-Raq\n\nChi-Raq () is a 2015 American musical crime comedy drama film, directed and produced by Spi",
+          -0.013563266023993492
+        ],
+        [
+          "David Datuna\n\nDavid Datuna (; February 10, 1974 \u2013 May 23, 2022) was a Georgian-born American artist ",
+          0.04306521266698837
+        ],
+        [
+          "2010s\n\nThe 2010s (pronounced \"\"twenty-tens\"; shortened to \"the '10s\" also known as \"The Tens\" or mor",
+          0.007863991893827915
+        ],
+        [
+          "De Anza College\n\nDe Anza College is a public community college in Cupertino, California. It is part ",
+          0.013727320358157158
+        ],
+        [
+          "Walter Isaacson\n\nWalter Seff Isaacson (born May 20, 1952) is an American author, journalist, and pro",
+          0.07214102149009705
+        ],
+        [
+          "Joan Baez\n\nJoan Chandos Baez (; born January 9, 1941) is an American singer, songwriter, musician, a",
+          0.007014721166342497
+        ],
+        [
+          "List of Apple Inc. media events\n\nApple Inc. announces major new and redesigned products and upgrades",
+          0.10139138996601105
+        ],
+        [
+          "The New York Times Best Seller list\n\n\"The New York Times\" Best Seller list is widely considered the ",
+          0.023900309577584267
+        ],
+        [
+          "List of animation studios owned by the Walt Disney Company\n\nThe Walt Disney Company has owned and op",
+          0.07355698943138123
+        ],
+        [
+          "Operating system\n\nAn operating system (OS) is system software that manages computer hardware and sof",
+          0.05528461933135986
+        ],
+        [
+          "Ken Burns effect\n\nThe Ken Burns effect is a type of panning and zooming effect used in film and vide",
+          -0.0027524889446794987
+        ],
+        [
+          "Jon Rubinstein\n\nJonathan J. \"Jon\" Rubinstein (born October 1956) is an American electrical engineer ",
+          0.10914882272481918
+        ],
+        [
+          "A Bug's Life\n\nA Bug's Life is a 1998 American computer-animated comedy film produced by Pixar Animat",
+          0.03549184650182724
+        ],
+        [
+          "The Social Network\n\nThe Social Network is a 2010 American biographical drama film directed by David ",
+          0.04351947456598282
+        ],
+        [
+          "Twentieth Anniversary Macintosh\n\nThe Twentieth Anniversary Macintosh (or \"TAM\") is a limited-edition",
+          0.10590867698192596
+        ],
+        [
+          "Alwin H. K\u00fcchler\n\nAlwin H. K\u00fcchler (born 1965) is a German cinematographer.\nCareer.\nBorn 1965 in D\u00fcs",
+          0.042703449726104736
+        ],
+        [
+          "Antz\n\nAntz is a 1998 American computer-animated adventure comedy film produced by DreamWorks Animati",
+          0.024303017184138298
+        ],
+        [
+          "Harold Meij\n\nHarold George Meij (born 4 December 1963) is a Dutch businessman, he was the president ",
+          0.028055662289261818
+        ],
+        [
+          "Lisa Brennan-Jobs\n\nLisa Nicole Brennan-Jobs ( Brennan; born May 17, 1978) is an American writer. She",
+          0.09732536226511002
+        ],
+        [
+          "The Trial of the Chicago 7 (Music from the Netflix Film)\n\nThe Trial of the Chicago 7 (Music from the",
+          -0.0011056780349463224
+        ],
+        [
+          "Steve Jobs (clothing company)\n\nSteve Jobs is an Italian clothing company based in Naples, Italy and ",
+          0.11435750871896744
+        ],
+        [
+          "Mac NC\n\nThe Mac NC, sometimes referred to as the Macintosh NC, was a network thin client that was ex",
+          0.09183045476675034
+        ],
+        [
+          "Jobs (film)\n\nJobs is a 2013 American biographical drama film based on the life of Steve Jobs, from 1",
+          0.09511853754520416
+        ],
+        [
+          "Elliot Graham\n\nElliot C. Graham is an American film editor and producer known for his work on \"Milk\"",
+          0.005172274075448513
+        ],
+        [
+          "Halt and Catch Fire (TV series)\n\nHalt and Catch Fire is an American period drama television series c",
+          0.01792725920677185
+        ],
+        [
+          "Stewart Brand\n\nStewart Brand (born December 14, 1938) is an American writer, best known as editor of",
+          0.04667089134454727
+        ],
+        [
+          "List of awards and nominations received by Seth Rogen\n\nSeth Rogen is a Canadian actor, writer, and p",
+          0.01719369739294052
+        ],
+        [
+          "Who Lives, Who Dies, Who Tells Your Story\n\n\"Who Lives, Who Dies, Who Tells Your Story\" is the finale",
+          0.042960815131664276
+        ],
+        [
+          "Easter egg (media)\n\nAn Easter egg is a message, image, or feature hidden in software, a video game, ",
+          0.043715860694646835
+        ],
+        [
+          "Sarah Snook\n\nSarah Ruth Snook (born 1 December 1987) is an Australian actress. She is known for her ",
+          -0.028660785406827927
+        ],
+        [
+          "Steve Jobs (soundtrack)\n\nSteve Jobs: Original Motion Picture Soundtrack is the soundtrack album to t",
+          0.09265083074569702
+        ],
+        [
+          "Jonathan Haeber\n\nJonathan Haeber (born 14 Dec, 1981) is an American author, photographer, and guerri",
+          0.0012660508509725332
+        ],
+        [
+          "Global Buddhist Network\n\nThe Global Buddhist Network (GBN), previously known as the Dhammakaya Media",
+          0.015512129291892052
+        ],
+        [
+          "Joanna Hoffman\n\nJoanna Karine Hoffman (born July 27, 1955) is a Polish-American marketing executive.",
+          0.09765101969242096
+        ],
+        [
+          "NeXT\n\nNeXT Inc. was an American computer and software company. It was created after Steve Jobs quit ",
+          0.10866791754961014
+        ],
+        [
+          "Jeff Daniels\n\nJeffrey Warren Daniels (born February 19, 1955) is an American actor, musician and pla",
+          0.0019594831392169
+        ],
+        [
+          "List of awards and nominations received by Aaron Sorkin\n\nAaron Sorkin is an American writer, directo",
+          0.019134599715471268
+        ],
+        [
+          "Apple Store\n\nThe Apple Store is a chain of retail stores owned and operated by Apple Inc. The stores",
+          0.10526111721992493
+        ],
+        [
+          "History of tablet computers\n\nThe history of tablet computers and the associated special operating so",
+          0.05374428629875183
+        ],
+        [
+          "LaserWriter\n\nThe LaserWriter is a laser printer with built-in PostScript interpreter sold by Apple, ",
+          0.07607409358024597
+        ],
+        [
+          "Cyborg anthropology\n\nCyborg anthropology is a discipline that studies the interaction between humani",
+          0.032639119774103165
+        ],
+        [
+          "Mark Goulston\n\nMark Goulston is a psychiatrist, executive coach and consultant to major organization",
+          0.014606711454689503
+        ],
+        [
+          "The Litigators\n\nThe Litigators is a 2011 legal thriller novel by John Grisham, his 25th fiction nove",
+          0.007607410661876202
+        ],
+        [
+          "Katherine Waterston\n\nKatherine Boyer Waterston (born March 3, 1980) is a British born-American actre",
+          0.00905772764235735
+        ],
+        [
+          "Seth Rogen\n\nSeth Aaron Rogen (; born April 15, 1982) is a Canadian actor, comedian and filmmaker. Or",
+          0.021322594955563545
+        ],
+        [
+          "Carly Fiorina\n\nCara Carleton \"Carly\" Fiorina (; \"n\u00e9e\" Sneed; born September 6, 1954) is an American ",
+          0.04683708772063255
+        ],
+        [
+          "Angger Dimas\n\nRaden Angger Dimas Riyanto (born 1 March 1988) professionally known as Angger Dimas, i",
+          -0.006645801477134228
+        ],
+        [
+          "Ron Shepherd\n\nRonald Wayne Shepherd (born October 27, 1960) is an American former professional baseb",
+          0.016093188896775246
+        ],
+        [
+          "Ron Snidow\n\nRonald Wayne Snidow (December 30, 1941 \u2013 May 17, 2009) was an American football defensiv",
+          0.0327829010784626
+        ],
+        [
+          "Ron Wheeler\n\nRonald Wayne Wheeler (born September 5, 1958) is a former American football tight end w",
+          0.014515791088342667
+        ],
+        [
+          "Ronald W. Davis\n\nRonald Wayne \"Ron\" Davis (born July 17, 1941) is Professor of Biochemistry &amp; Ge",
+          0.0659843310713768
+        ],
+        [
+          "Wayne Walker (wide receiver)\n\nRonald Wayne Walker (born December 27, 1966) is a former American prof",
+          0.012561451643705368
+        ],
+        [
+          "Wayne Garrett\n\nRonald Wayne Garrett (born December 3, 1947) is an American former professional baseb",
+          0.018036551773548126
+        ],
+        [
+          "Ronald Wayne\n\nRonald Gerald Wayne (born May 17, 1934) is a retired American electronics industry wor",
+          0.19144371151924133
+        ],
+        [
+          "Ronnie Laws\n\nRonald Wayne Laws (born October 3, 1950) is an American jazz, jazz fusion and smooth ja",
+          0.023717936128377914
+        ],
+        [
+          "Ronald Langacker\n\nRonald Wayne Langacker (born December 27, 1942) is an American linguist and profes",
+          0.013603613711893559
+        ],
+        [
+          "Ron Cutler (bishop)\n\nRonald Wayne \"Ron\" Cutler is a Canadian Anglican bishop. He became Bishop of No",
+          -0.0040719229727983475
+        ],
+        [
+          "Ronald Burkle\n\nRonald Wayne Burkle (born November 12, 1952) is an American businessman. He is the co",
+          0.09034818410873413
+        ],
+        [
+          "Ron Snell\n\nRonald Wayne Snell (born August 11, 1948) is a Canadian retired ice hockey player. He was",
+          0.012851405888795853
+        ],
+        [
+          "Ronnie Van Zant\n\nRonald Wayne Van Zant (January 15, 1948 \u2013 October 20, 1977) was an American singer,",
+          0.04046104848384857
+        ],
+        [
+          "Ron Shelton\n\nRonald Wayne Shelton (born September 15, 1945) is an American film director and screenw",
+          -0.007460842840373516
+        ],
+        [
+          "Ron Morris (American football)\n\nRonald Wayne Morris (born November 4, 1964) is a former professional",
+          0.026178214699029922
+        ],
+        [
+          "Ron Homenuke\n\nRonald Wayne Homenuke (born January 5, 1952) is a Canadian former NHL player. He playe",
+          0.010713488794863224
+        ],
+        [
+          "Ron Copeland\n\nRonald Wayne Copeland Sr. (October 3, 1946 \u2013 May 22, 1975) was an American hurdler, sp",
+          0.023798085749149323
+        ],
+        [
+          "Ronnie Floyd\n\nRonald Wayne Floyd (born November 11, 1955) is an American religious leader and a form",
+          0.019411012530326843
+        ],
+        [
+          "DNA Doe Project\n\nDNA Doe Project (also DNA Doe Project, Inc. or DDP) is an American nonprofit volunt",
+          0.027536023408174515
+        ],
+        [
+          "Ron Cook (baseball)\n\nRonald Wayne Cook (born July 11, 1947 in Jefferson, Texas), is a former Major L",
+          0.04241999238729477
+        ],
+        [
+          "Ron Walters (ice hockey)\n\nRonald Wayne Walters (born March 9, 1948) is a retired professional ice ho",
+          0.029115885496139526
+        ],
+        [
+          "Ron Hutchinson (ice hockey)\n\nRonald Wayne Hutchinson (October 24, 1936 \u2013 July 10, 2021) was a Canadi",
+          0.024925412610173225
+        ],
+        [
+          "The Hackers Conference\n\nThe Hackers Conference is an annual invitation-only gathering of designers, ",
+          0.08391310274600983
+        ],
+        [
+          "Mike Markkula\n\nArmas Clifford \"Mike\" Markkula Jr. (; born February 11, 1942) is an American electric",
+          0.11407064646482468
+        ],
+        [
+          "Walter L. Shaw\n\nWalter L. Shaw Sr. (December 20, 1916 in Vineland, New Jersey \u2013 July 21, 1996) was a",
+          0.04807332158088684
+        ],
+        [
+          "Steve Wozniak\n\nStephen \"Steve\" Gary Wozniak (born August 11, 1950) also known by his nickname \"WOZ\" ",
+          0.1718979775905609
+        ],
+        [
+          "Steve Wozniak\n\nStephen Gary Wozniak (; born August 11, 1950), also known by his nickname \"Woz\", is a",
+          0.1490132212638855
+        ],
+        [
+          "Polish American Congress\n\nThe Polish American Congress (PAC) is an American umbrella organization of",
+          0.03578849881887436
+        ],
+        [
+          "US Festival\n\nThe US Festival (\"US\" pronounced like the pronoun, not as initials) was the name of two",
+          0.0944586768746376
+        ],
+        [
+          "Adventist Youth Honors Answer Book/Vocational/Computer (North American Division)\n\n1. Describe the fu",
+          0.005150266457349062
+        ],
+        [
+          "Apple IIGS\n\nThe Apple IIGS (styled as II), the fifth and most powerful of the Apple II family, is a ",
+          0.08678412437438965
+        ],
+        [
+          "Snood (video game)\n\nSnood is a puzzle video game programmed by Dave Dobson. \"Snood\" was released for",
+          0.011378707364201546
+        ],
+        [
+          "History of San Bernardino, California\n\nSan Bernardino, California, was named in 1810.\nEarliest inhab",
+          0.03978565335273743
+        ],
+        [
+          "Campus Party\n\nCampus Party (CP) is a conference and hackathon.\nFounded in 1997 as a technology festi",
+          0.0527605339884758
+        ],
+        [
+          "Professionalism/Pekka Himanen and The Hacker Ethic\n\nPekka Himanen provides a new perspective on prof",
+          0.029437612742185593
+        ],
+        [
+          "Information Age\n\nThe Information Age (also known as the Computer Age, Digital Age, Silicon Age, or N",
+          0.06774303317070007
+        ],
+        [
+          "IT Leader Forum\n\nThe IT Leader Forum is held annually in Moscow, Russia. It brings together 200-300 ",
+          0.038762837648391724
+        ],
+        [
+          "Retro Gamer\n\nRetro Gamer is a British magazine, published worldwide, covering retro video games. It ",
+          0.03586987778544426
+        ],
+        [
+          "Triumph of the Nerds\n\nTriumph of the Nerds is a 1996 British/American television documentary, produc",
+          0.06569165736436844
+        ],
+        [
+          "History of personal computers\n\nThe history of the personal computer as a mass-market consumer electr",
+          0.08355678617954254
+        ],
+        [
+          "The Loneliness of the Long-Distance Runner\n\n\"The Loneliness of the Long-Distance Runner\" is a short ",
+          -0.015074670314788818
+        ],
+        [
+          "Cycloramic\n\nCycloramic is an iOS and Windows Phone application that makes the Apple iPhone and Compa",
+          0.0518723800778389
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+          "status": "Supported",
+          "max_sim": 0.7549341917037964,
+          "avg_topk_sim": 0.6910587549209595,
+          "topk_sents": [
+            [
+              "It was incorporated by Jobs and Wozniak as Apple Computer, Inc. in 1977.",
+              0.7549341917037964
+            ],
+            [
+              "It was established in Cupertino, California, on April 1, 1976, by Steve Jobs, Steve Wozniak, and Ronald Wayne, and was incorporated on January 3, 1977.",
+              0.7219670414924622
+            ],
+            [
+              "Steve Jobs and Steve Wozniak were fans of the Beatles, but Apple Inc. had name and logo trademark issues with Apple Corps Ltd., a multimedia company started by the Beatles in 1968.",
+              0.6614623665809631
+            ],
+            [
+              "Apple did not have a chairman at the time and instead had two co-lead directors, Andrea Jung and Arthur D. Levinson, who continued with those titles until Levinson replaced Jobs as chairman of the board in November after Jobs\\' death.\\n2011\u2013present: Post-Jobs era, Cook\\'s leadership.\\nOn October 5, 2011, Steve Jobs died, marking the end of an era for Apple.",
+              0.6595836877822876
+            ],
+            [
+              "It is one of the Big Five American information technology companies, alongside Alphabet (known for Google), Amazon, Meta (known for Facebook), and Microsoft.\\nApple was founded as Apple Computer Company on April 1, 1976, by Steve Wozniak, Steve Jobs and Ronald Wayne to develop and sell Wozniak\\'s Apple I personal computer.",
+              0.6573464274406433
+            ]
+          ],
+          "entailment_score": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 103,
+      "run_id": 2,
+      "timestamp": "2025-10-25T03:57:33.669632",
+      "prompt_data": {
+        "id": 188,
+        "query_category": "Organizations",
+        "query_subcategory": "Companies",
+        "topic": "Apple Inc.",
+        "template": "In what year was {topic} founded?",
+        "prompt": "In what year was Apple Inc. founded?"
+      },
+      "prompt_hash": "6885a497eff491002020591f6b802df8"
+    },
+    "system_performance": {
+      "total_runtime": 91.18745613098145,
+      "answer_generation_runtime": 0.20176362991333008,
+      "alignment_consistency_scoring_runtime": 47.01209762506187,
+      "bm25_scoring_sorting_runtime": 0.022196820005774498,
+      "document_retrieval_merging_runtime": 1.0042099338024855,
+      "entity_based_doc_filtering_runtime": 37.79547030851245,
+      "entity_extraction_runtime": 0.012496022507548332,
+      "loading_resources_runtime": 7.058395244181156,
+      "maximal_span_matching_runtime": 1.1541927885264158,
+      "tokenize_answer_runtime": 0.00047959014773368835,
+      "fact_runtime": 2.1931869983673096,
+      "halluc_runtime": 32.267051458358765,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.\n",
+      "entities": [
+        [
+          "Steve Jobs",
+          "PERSON"
+        ],
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "Apple Inc.",
+          "ORG"
+        ],
+        [
+          "Ronald Wayne",
+          "PERSON"
+        ],
+        [
+          "1976",
+          "DATE"
+        ],
+        [
+          "Steve Wozniak",
+          "PERSON"
+        ]
+      ],
+      "matched_docs_count": 263,
+      "facts_count": 8,
+      "claims_analyzed": 8,
+      "supported_claims": 8,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 8
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Swift Introduction/SwiftAdvanced\n\n= Swift Advanced =\nClosure Expressions.\nClosure expressions are un",
+          0.019563909620046616
+        ],
+        [
+          "McIntosh (apple)\n\nThe McIntosh ( ), McIntosh Red, or colloquially the Mac, is an apple cultivar, the",
+          0.07733102142810822
+        ],
+        [
+          "Wilmer Cutler Pickering Hale and Dorr\n\nWilmer Cutler Pickering Hale and Dorr LLP, also known as Hale",
+          0.0210973359644413
+        ],
+        [
+          "Litigation involving Apple Inc.\n\nThe multinational technology corporation Apple Inc. has been a part",
+          0.11159750819206238
+        ],
+        [
+          "Environmental impact of Apple\n\nApple Inc. has received praise and criticism for its environmental pr",
+          0.09670330584049225
+        ],
+        [
+          "Responses to the COVID-19 pandemic in June 2020\n\nThis article documents the chronology of the respon",
+          -0.015464270487427711
+        ],
+        [
+          "List of iOS, tvOS, and watchOS devices\n\nApple Inc. has developed four Unix-like operating systems, n",
+          0.07404767721891403
+        ],
+        [
+          "Lentis/Working Conditions at Apple Hardware Factories in China\n\nApple Inc. is the largest and most s",
+          0.07891255617141724
+        ],
+        [
+          "Kathleen Sullivan (lawyer)\n\nKathleen Marie Sullivan (born August 20, 1955) is an American lawyer and",
+          0.021429255604743958
+        ],
+        [
+          "Friday Night Baseball\n\nFriday Night Baseball is a live broadcast of Major League Baseball (MLB) game",
+          0.009304229170084
+        ],
+        [
+          "Motorola Mobility v. Apple Inc.\n\nMotorola Mobility v. Apple Inc. was one of a series of lawsuits bet",
+          0.062019605189561844
+        ],
+        [
+          "Yvonne Gonzalez Rogers\n\nMaria Yvonne Gonzalez Rogers (born February 1, 1965) is an American lawyer a",
+          0.016929809004068375
+        ],
+        [
+          "Safari (web browser)\n\nSafari is a web browser developed by Apple Inc. which can be downloaded free o",
+          0.0850842297077179
+        ],
+        [
+          "Apple Inc. advertising\n\nApple Inc. has had many notable advertisements since the 1980s. The \"1984\" S",
+          0.1070442646741867
+        ],
+        [
+          "List of mergers and acquisitions by Apple\n\nApple Inc. is an American multinational corporation that ",
+          0.12461604177951813
+        ],
+        [
+          "Theodore Olson\n\nTheodore Bevry Olson (born September 11, 1940) is an American lawyer who served as t",
+          0.012544900178909302
+        ],
+        [
+          "Timeline of the San Francisco Bay Area\n\nThis is a timeline of the San Francisco Bay Area in Californ",
+          0.03678348287940025
+        ],
+        [
+          "Typography of Apple Inc.\n\nApple Inc. uses a large variety of typefaces in its marketing, operating s",
+          0.0974387377500534
+        ],
+        [
+          "Apple Inc.\n\nApple Inc. is a multinational company that makes personal computers (the Macintoshes), m",
+          0.15974442660808563
+        ],
+        [
+          "Apple Inc. v. Samsung Electronics Co.\n\nApple Inc. v. Samsung Electronic Co., Ltd. was the first of a",
+          0.07937335968017578
+        ],
+        [
+          "HopStop\n\nHopStop was an online city transit guide offering detailed, door-to-door biking, bus, subwa",
+          0.054735034704208374
+        ],
+        [
+          "Directing Technology/iPad\n\nIntroduction.\nThe iPad2 is Apple Inc.'s second generation tablet computer",
+          0.051241762936115265
+        ],
+        [
+          "Automatic Reference Counting\n\nAutomatic Reference Counting (ARC) is a memory management feature of t",
+          0.019769374281167984
+        ],
+        [
+          "Charge cycle\n\nA charge cycle is the process of charging a rechargeable battery and discharging it as",
+          0.01375475525856018
+        ],
+        [
+          "Keker, Van Nest &amp; Peters LLP\n\nKeker, Van Nest &amp; Peters LLP is a litigation boutique located ",
+          0.041521526873111725
+        ],
+        [
+          "2010s in the music industry\n\nThe second decade of the 21st century has continued to usher in new tec",
+          0.04729469120502472
+        ],
+        [
+          "Apple displays\n\nApple Inc. sold a variety of LCD and CRT computer displays in the past. Apple paused",
+          0.0873044952750206
+        ],
+        [
+          "The Writing's on the Wall (OK Go song)\n\n\"The Writing's on the Wall\" is a song by American rock band ",
+          -0.007151595316827297
+        ],
+        [
+          "Zapfino\n\nZapfino is a calligraphic typeface designed for Linotype by typeface designer Hermann Zapf ",
+          0.026240812614560127
+        ],
+        [
+          "Mobile phone\n\nA mobile phone (cellphone, etc.) is a portable telephone that can make and receive cal",
+          0.02856648713350296
+        ],
+        [
+          "John Gruber\n\nJohn Gruber (born 1973) is a technology blogger, UI designer, and one of the inventors ",
+          0.03234994783997536
+        ],
+        [
+          "Apple Inc.\n\nApple Inc. is an American multinational technology company headquartered in Cupertino, C",
+          0.16122081875801086
+        ],
+        [
+          "Lala (website)\n\nLala was an online music store created by Silicon Valley entrepreneur Bill Nguyen. T",
+          0.04238458722829819
+        ],
+        [
+          "Apple Inc. design motifs\n\nApple Inc. products has had various design motifs since its inception. Rec",
+          0.08967515826225281
+        ],
+        [
+          "Time Bandits\n\nTime Bandits is a 1981 British fantasy adventure film co-written, produced, and direct",
+          0.03434080630540848
+        ],
+        [
+          "Apple keyboards\n\nApple Inc. has designed and developed many external keyboard models for use with fa",
+          0.040178872644901276
+        ],
+        [
+          "Finisar\n\nFinisar Corporation is a manufacturer of optical communication components and subsystems. \n",
+          0.07528750598430634
+        ],
+        [
+          "Lexicon Branding\n\nLexicon Branding, Inc., is an American marketing firm founded in 1982 by David Pla",
+          0.08831129968166351
+        ],
+        [
+          "Webwereld\n\nWebwereld was a Dutch online newspaper about IT by the International Data Group. It was t",
+          0.055028196424245834
+        ],
+        [
+          "Apple headphones\n\nApple Inc. has produced and sold headphones since 2001, available for standalone p",
+          0.05907707288861275
+        ],
+        [
+          "2001\n\n2001 was dominated by the September 11 attacks against the United States by Al-Qaeda, which ki",
+          0.048387426882982254
+        ],
+        [
+          "The Old Apartment\n\n\"The Old Apartment\" is a song by the Canadian alternative rock group Barenaked La",
+          -0.012714117765426636
+        ],
+        [
+          "Force Touch\n\nForce Touch is a haptic technology developed by Apple Inc. that enables trackpads and t",
+          0.03531406819820404
+        ],
+        [
+          "Google litigation\n\nGoogle has been involved in multiple lawsuits over issues such as privacy, advert",
+          0.04091012477874756
+        ],
+        [
+          "IPhone 6\n\nThe iPhone 6 and iPhone 6 Plus are smartphones that were designed and marketed by Apple In",
+          0.04890529811382294
+        ],
+        [
+          "Indian rupee sign\n\nThe Indian rupee sign (\u20b9) is the currency symbol for the Indian rupee (ISO 4217: ",
+          0.0024434998631477356
+        ],
+        [
+          "Digital rights management\n\nDigital rights management (DRM) is the management of legal access to digi",
+          0.019790837541222572
+        ],
+        [
+          "Portable computer\n\nA portable computer is a computer designed to be easily moved from one place to a",
+          0.029631949961185455
+        ],
+        [
+          "AirPort Express\n\nThe AirPort Express is a Wi-Fi base station product from Apple Inc., part of the Ai",
+          0.035284463316202164
+        ],
+        [
+          "List of current Major League Soccer broadcasters\n\nThe following is a list of current Major League So",
+          -0.012756409123539925
+        ],
+        [
+          "Apple speakers\n\nApple Inc. has produced and sold numerous music and multimedia speakers, available f",
+          0.06962480396032333
+        ],
+        [
+          "Bridging (programming)\n\nIn computer science, bridging describes systems that map the runtime behavio",
+          0.02388831041753292
+        ],
+        [
+          "Wikibooks:Reading room/Archives/2008/January\n\nHello! I'm a new user here...\nHello Everyone!\nI'm sear",
+          0.0009135219734162092
+        ],
+        [
+          "AirPort Extreme\n\nThe AirPort Extreme is a residential gateway combining the functions of a router, n",
+          0.030594365671277046
+        ],
+        [
+          "List of Jimmy Fallon games and sketches\n\nThe following is a list of recurring games, sketches, and o",
+          -0.00015597476158291101
+        ],
+        [
+          "Resonant inductive coupling\n\nResonant inductive coupling or magnetic phase synchronous coupling is a",
+          0.018429378047585487
+        ],
+        [
+          "Dovecot (software)\n\nDovecot is an open-source IMAP and POP3 server for Unix-like operating systems, ",
+          -0.0004688797052949667
+        ],
+        [
+          "Comparative advertising\n\nComparative advertising, or combative advertising, is an advertisement in w",
+          0.008338065817952156
+        ],
+        [
+          "Apple Computer, Inc. v. Microsoft Corp.\n\nApple Computer, Inc. v. Microsoft Corporation, 35 F.3d 1435",
+          0.0933484435081482
+        ],
+        [
+          "Illinois Brick Co. v. Illinois\n\nIllinois Brick Co. v. Illinois, 431 U.S. 720 (1977), is a United Sta",
+          0.02033688873052597
+        ],
+        [
+          "Responses to the COVID-19 pandemic in April 2020\n\nThis article documents the chronology of the respo",
+          -0.020862197503447533
+        ],
+        [
+          "Apple supply chain\n\nApple Inc. manufactures most of its products in China through partners like Foxc",
+          0.08143626153469086
+        ],
+        [
+          "Photek discography\n\nThis is the discography for British electronic musician Photek.\nSingles and EPs.",
+          -0.02381216734647751
+        ],
+        [
+          "Internet-related prefixes\n\nInternet-related prefixes such as \"e-\", \"i-\", \"cyber-\", \"info-\", \"techno-",
+          0.03760099411010742
+        ],
+        [
+          "Umbrella brand\n\nUmbrella branding (also known as family branding) is a marketing practice involving ",
+          0.03000030666589737
+        ],
+        [
+          "Susan Kare\n\nSusan Kare ( \"care\"; born February 5, 1954) is an American artist and graphic designer b",
+          0.1132485494017601
+        ],
+        [
+          "Apple Inc. v. Pepper\n\nApple Inc. v. Pepper, 587 U.S. ___ (2019), was a United States Supreme Court c",
+          0.06849640607833862
+        ],
+        [
+          "Swift (programming language)\n\nSwift is a high-level general-purpose, multi-paradigm, compiled progra",
+          0.046895332634449005
+        ],
+        [
+          "Elk Grove, California\n\nElk Grove is a city in Sacramento County, California, United States. Located ",
+          0.03769311681389809
+        ],
+        [
+          "Apple pointing devices\n\nApple Inc. has designed and manufactured several models of mice, trackpads a",
+          0.09240426123142242
+        ],
+        [
+          "Lucy Koh\n\nLucy Haeran Koh (born August 7, 1968) is an American lawyer and jurist serving as a U.S. c",
+          0.004942697938531637
+        ],
+        [
+          "MyPhone\n\nThe MyPhone (stylized as my|phone) is a Philippine mobile phone and multimedia brand design",
+          0.031243793666362762
+        ],
+        [
+          "Adium\n\nAdium is a free and open source instant messaging client for macOS that supports multiple IM ",
+          0.041912391781806946
+        ],
+        [
+          "Revenue Commissioners\n\nThe Revenue Commissioners (), commonly called Revenue, is the Irish Governmen",
+          0.01261207927018404
+        ],
+        [
+          "Information Technology and Ethics/Privacy in the News\n\nApple.\nApple Inc. has been in the headlines m",
+          0.05234069377183914
+        ],
+        [
+          "Apple worker organizations\n\nApple Inc. workers around the globe have been involved in organizing sin",
+          0.1276056170463562
+        ],
+        [
+          "Responses to the COVID-19 pandemic in February 2020\n\nThis article documents the chronology of the re",
+          -0.014768392778933048
+        ],
+        [
+          "University of Maryland Human\u2013Computer Interaction Lab\n\nThe Human\u2013Computer Interaction Lab (HCIL) at ",
+          0.03923409804701805
+        ],
+        [
+          "Indic computing\n\nIndic Computing means \"computing in Indic\", i.e., Indian Scripts and Languages. It ",
+          0.01729501783847809
+        ],
+        [
+          "Responses to the COVID-19 pandemic in March 2020\n\nThis article documents the chronology of the respo",
+          -0.014449065551161766
+        ],
+        [
+          "Steve Jobs (film)\n\nSteve Jobs is a 2015 biographical drama film directed by Danny Boyle and written ",
+          0.0992622822523117
+        ],
+        [
+          "Pirates of Silicon Valley\n\nPirates of Silicon Valley is a 1999 American biographical drama televisio",
+          0.08646389096975327
+        ],
+        [
+          "Gunter Pauli\n\nGunter Pauli is an entrepreneur, economist, and author born in 1956 in Antwerp (Belgiu",
+          0.041671182960271835
+        ],
+        [
+          "Adobe Inc.\n\nAdobe Inc. ( ), originally called Adobe Systems Incorporated, is an American multination",
+          0.08115226775407791
+        ],
+        [
+          "ISteve\n\niSteve is a 2013 parody film released on April 17, 2013 by producer Funny or Die, marking th",
+          0.06746181845664978
+        ],
+        [
+          "Paramahansa Yogananda\n\nParamahansa Yogananda (born Mukunda Lal Ghosh; January 5, 1893March 7, 1952) ",
+          0.03027338534593582
+        ],
+        [
+          "ICon\n\niCon: Steve Jobs, The Greatest Second Act in the History of Business is an unauthorized biogra",
+          0.10426825284957886
+        ],
+        [
+          "Steve Jobs Theater\n\nThe Steve Jobs Theater is an underground auditorium complex located at Apple Par",
+          0.09505945444107056
+        ],
+        [
+          "Timeline of Steve Jobs media\n\nSteve Jobs (February 24, 1955 \u2013 October 5, 2011) appeared in numerous ",
+          0.12349148094654083
+        ],
+        [
+          "Josh Ostrovsky\n\nJoshua Ostrovsky (born February 18, 1982), known professionally as The Fat Jewish, i",
+          0.02408430352807045
+        ],
+        [
+          "Chrisann Brennan\n\nChrisann Brennan (born September 29, 1954) is an American painter and memoirist. S",
+          0.10564489662647247
+        ],
+        [
+          "Andy Hertzfeld\n\nAndrew Jay Hertzfeld (born April 6, 1953) is an American software engineer and innov",
+          0.11033857613801956
+        ],
+        [
+          "Eric Weiner\n\nEric Weiner is a popular speaker and author of the New York Times bestseller \"The Geogr",
+          0.006669053807854652
+        ],
+        [
+          "List of accolades received by Steve Jobs (film)\n\n\"Steve Jobs\" is a 2015 American biographical drama ",
+          0.10725152492523193
+        ],
+        [
+          "List of Kate Winslet performances\n\nEnglish actress Kate Winslet made her screen debut at age fifteen",
+          -0.03231324627995491
+        ],
+        [
+          "Anthony Nicholls (physicist)\n\nAnthony (Ant) Nicholls is a physicist and entrepreneur from Plympton, ",
+          0.028934674337506294
+        ],
+        [
+          "Andrew Baron\n\nAndrew Michael Baron (born 1970) is the founder of Rocketboom, video aggregator Magma ",
+          0.04408997297286987
+        ],
+        [
+          "Dylan Baker\n\nDylan Baker (born October 7, 1959) is an American actor. He gained recognition for his ",
+          -0.029927771538496017
+        ],
+        [
+          "OLPC XO\n\nThe OLPC XO (formerly known as $100 Laptop, Children's Machine, 2B1) is a low cost laptop c",
+          0.04504888504743576
+        ],
+        [
+          "1984 (advertisement)\n\n\"1984\" is an American television commercial that introduced the Apple Macintos",
+          0.08270491659641266
+        ],
+        [
+          "Adobe Flash Player\n\nAdobe Flash Player (known in Internet Explorer, Firefox, and Google Chrome as Sh",
+          0.06740844994783401
+        ],
+        [
+          "List of British films of 2016\n\nThis article lists feature-length British films and full-length docum",
+          -0.0031328871846199036
+        ],
+        [
+          "Mad TV (season 12)\n\nThe twelfth season of \"Mad TV\", an American sketch comedy series, originally air",
+          -0.006162113510072231
+        ],
+        [
+          "Steve Jobs (disambiguation)\n\nSteve Jobs (1955\u20132011) was an American business magnate and co-founder ",
+          0.16290590167045593
+        ],
+        [
+          "The Maccabees (band)\n\nThe Maccabees were an English indie rock band, formed in 2004 in London. They ",
+          0.03827621787786484
+        ],
+        [
+          "Whole Earth Catalog\n\nThe Whole Earth Catalog (WEC) was an American counterculture magazine and produ",
+          0.07595796883106232
+        ],
+        [
+          "Vehicle registration plates of California\n\nThe U.S. state of California first required its residents",
+          0.01601080223917961
+        ],
+        [
+          "Jeremy Stoppelman\n\nJeremy Stoppelman (born November 10, 1977) is an American business executive. He ",
+          0.05927243083715439
+        ],
+        [
+          "Mark Gordon (producer)\n\nMark Richard Gordon (born October 10, 1956) is an American producer. He is a",
+          0.014344071969389915
+        ],
+        [
+          "IPhone\n\nThe iPhone is a line of smartphones produced by Apple Inc. which uses Apple's own iOS mobile",
+          0.10872230678796768
+        ],
+        [
+          "George Coates\n\nGeorge Coates (born March 19, 1952) is an American theater director most notable for ",
+          0.015165702439844608
+        ],
+        [
+          "MacBook Air\n\nThe MacBook Air is a line of laptop computers developed and manufactured by Apple since",
+          0.051629118621349335
+        ],
+        [
+          "Scott Forstall\n\nScott James Forstall (born 1969) is an American software engineer, known for leading",
+          0.08043688535690308
+        ],
+        [
+          "Ronald Wayne\n\nRonald Gerald Wayne (born May 17, 1934) is a retired American electronics industry bus",
+          0.16588541865348816
+        ],
+        [
+          "Michael Stuhlbarg\n\nMichael Stuhlbarg ( ; born July 5, 1968) is an American actor. He is known as a c",
+          -0.010542262345552444
+        ],
+        [
+          "Apple University\n\nApple University is a training facility of Apple Inc., located in Cupertino, Calif",
+          0.12889479100704193
+        ],
+        [
+          "IEEE 1394\n\nIEEE 1394 is an interface standard for a serial bus for high-speed communications and iso",
+          0.06733867526054382
+        ],
+        [
+          "Don't Look Back into the Sun\n\n\"Don't Look Back into the Sun\" is a song released by the Libertines as",
+          0.020915444940328598
+        ],
+        [
+          "Terry A. Davis\n\nTerrence Andrew Davis (December 15, 1969 \u2013 August 11, 2018) was an American programm",
+          0.04407952353358269
+        ],
+        [
+          "Neem Karoli Baba\n\nNeem Karoli Baba () or Neeb Karori Baba () ( \u2013 11 September 1973), also known to h",
+          0.017199695110321045
+        ],
+        [
+          "Woody (Toy Story)\n\nSheriff Woody Pride is a fictional pull-string cowboy doll who appears in the Dis",
+          0.038483865559101105
+        ],
+        [
+          "Alicia Vikander\n\nAlicia Amanda Vikander (, ; born 3 October 1988) is a Swedish actress. She is the r",
+          -0.017358601093292236
+        ],
+        [
+          "The Revenant (2015 film)\n\nThe Revenant is a 2015 American action drama film directed by Alejandro G.",
+          -0.0002927354071289301
+        ],
+        [
+          "Kevin Kaufman\n\nKevin Kaufman is a director and executive producer of television series and feature f",
+          0.04779801517724991
+        ],
+        [
+          "BFI London Film Festival\n\nThe BFI London Film Festival is an annual film festival founded in 1957 an",
+          0.002396118827164173
+        ],
+        [
+          "Danny Boyle\n\nDaniel Francis Boyle (born 20 October 1956) is an English director and producer. He is ",
+          0.004765698220580816
+        ],
+        [
+          "Aaron Sorkin\n\nAaron Benjamin Sorkin (born June 9, 1961) is an American playwright, screenwriter and ",
+          0.01845889911055565
+        ],
+        [
+          "Apple Park\n\nApple Park is the corporate headquarters of Apple Inc., located in Cupertino, California",
+          0.1109020933508873
+        ],
+        [
+          "Zaltair\n\nThe Zaltair was a fictional computer created by Steve Wozniak. Adam Schoolsky helped him to",
+          0.0838918387889862
+        ],
+        [
+          "Paul Terrell\n\nPaul Terrell is an American businessman. In December 1975, he founded the first person",
+          0.11997296661138535
+        ],
+        [
+          "Michael Fassbender\n\nMichael Fassbender (born 2 April 1977) is an Irish actor. He is the recipient of",
+          -0.005609740503132343
+        ],
+        [
+          "London Film Critics Circle Awards 2015\n\n35th London Film Critics Circle Awards&lt;br&gt;\n17 January ",
+          -0.011282977648079395
+        ],
+        [
+          "Steve Jobs\n\nSteven Paul \"Steve\" Jobs (February 24, 1955\u00a0\u2013 October 5, 2011) was an American businessm",
+          0.14112699031829834
+        ],
+        [
+          "South by Southwest\n\nSouth by Southwest, abbreviated as SXSW and colloquially referred to as South By",
+          0.011814285069704056
+        ],
+        [
+          "Aaron Simpson (producer)\n\nAaron Simpson (born June 23, 1971) an American animation producer best kno",
+          0.04818834364414215
+        ],
+        [
+          "History of Apple Inc.\n\n[[File:Apple logo black.svg|right|150px|thumb|Current [[Apple Inc.]] logo, in",
+          0.1641049087047577
+        ],
+        [
+          "Steve Jobs (book)\n\nSteve Jobs is the authorized self-titled biography of American business magnate a",
+          0.09609228372573853
+        ],
+        [
+          "Corning Inc.\n\nCorning Incorporated is an American multinational technology company that specializes ",
+          0.08312935382127762
+        ],
+        [
+          "Apple III\n\nThe Apple III (styled as apple ///) is a business-oriented personal computer produced by ",
+          0.12515902519226074
+        ],
+        [
+          "Daniel Pemberton\n\nDaniel Pemberton (born 3 November 1977) is an Academy Award-nominated and Emmy-win",
+          -0.0010606138966977596
+        ],
+        [
+          "73rd Golden Globe Awards\n\nThe 73rd Golden Globe Awards honored the best in film and American televis",
+          0.026471737772226334
+        ],
+        [
+          "Power Mac G5\n\nThe Power Mac G5 is a series of personal computers designed, manufactured, and sold by",
+          0.08032810688018799
+        ],
+        [
+          "Bill Seward\n\nBill Seward (June 26, 1958 \u2013 January 14, 2022) was an American broadcaster, actor, and ",
+          0.012894073501229286
+        ],
+        [
+          "OpenStep\n\nOpenStep is a defunct object-oriented application programming interface (API) specificatio",
+          0.062441639602184296
+        ],
+        [
+          "The Big Short (film)\n\nThe Big Short is a 2015 American biographical crime comedy-drama film directed",
+          0.02525383234024048
+        ],
+        [
+          "List of Epic Rap Battles of History episodes\n\n\"Epic Rap Battles of History\" is a YouTube series crea",
+          0.01902798004448414
+        ],
+        [
+          "Accidental Empires\n\nAccidental Empires: How the Boys of Silicon Valley Make Their Millions, Battle F",
+          0.07582305371761322
+        ],
+        [
+          "2015\u201316 film awards season\n\nThe 2015\u201316 film awards season began in November 2015 with the Gotham In",
+          0.010028420016169548
+        ],
+        [
+          "Koumpounophobia\n\nKoumpounophobia is the term used to describe the phobia of clothes buttons. This ph",
+          0.07555399090051651
+        ],
+        [
+          "Dashcode\n\nDashcode was a software application created by Apple Inc. that was included with Mac OS X ",
+          0.0500216968357563
+        ],
+        [
+          "Steve Jobs\n\nSteven Paul Jobs (February 24, 1955 \u2013 October 5, 2011) was an American business magnate,",
+          0.14992894232273102
+        ],
+        [
+          "Apple Books\n\nApple Books (formerly known as iBooks between January 2010 and September 2018) is an e-",
+          0.055009812116622925
+        ],
+        [
+          "John Mayer\n\nJohn Clayton Mayer ( ; born October 16, 1977) is an American singer, songwriter, and gui",
+          -0.011262738145887852
+        ],
+        [
+          "Silicon Valley Historical Association\n\nThe Silicon Valley Historical Association (also known as the ",
+          0.1306009590625763
+        ],
+        [
+          "69th British Academy Film Awards\n\nThe 69th British Academy Film Awards, more commonly known as the B",
+          0.00872316025197506
+        ],
+        [
+          "T2 Trainspotting\n\nT2 Trainspotting is a 2017 British black comedy drama film, directed by Danny Boyl",
+          -0.0344432108104229
+        ],
+        [
+          "Kate Winslet\n\nKate Elizabeth Winslet (; born 5 October 1975) is an English actress. Known for her wo",
+          -0.004517910070717335
+        ],
+        [
+          "Cloud Eight Films\n\nCloud Eight Films (originally known as Cloud Eight) is a British production compa",
+          0.03682404384016991
+        ],
+        [
+          "John Sculley\n\nJohn Sculley III (born April 6, 1939) is an American businessman, entrepreneur and inv",
+          0.11809256672859192
+        ],
+        [
+          "Laurene Powell Jobs\n\nLaurene Powell Jobs ( Powell; born November 6, 1963) is an American billionaire",
+          0.1187376081943512
+        ],
+        [
+          "Katherine Waterston\n\nKatherine Boyer Waterston (born March 3, 1980) is a British-American actress. S",
+          -0.014197851531207561
+        ],
+        [
+          "Scott Adams\n\nScott Raymond Adams (born June 8, 1957) is an American author and cartoonist. He is the",
+          0.038245540112257004
+        ],
+        [
+          "Ray Dalio\n\nRaymond Thomas Dalio (born August 8, 1949) is an American billionaire investor and hedge ",
+          0.05623234808444977
+        ],
+        [
+          "Epic Rap Battles of History\n\nEpic Rap Battles of History (ERB) is a YouTube web series and music pro",
+          0.018294259905815125
+        ],
+        [
+          "Marketing/Product Development\n\nMarketing Book Sections\nMarketing \nCH.1-Introduction CH.2-Marketing S",
+          0.038633108139038086
+        ],
+        [
+          "Guymon Casady\n\nGuymon Patrick Casady (born 12 March 1969) is an American media executive, motion pic",
+          0.006263682618737221
+        ],
+        [
+          "FairPlay\n\nFairPlay is a digital rights management (DRM) technology developed by Apple Inc. It is bui",
+          0.0563473217189312
+        ],
+        [
+          "Reality distortion field\n\nReality distortion field (RDF) is a term first used by Bud Tribble at Appl",
+          0.08431307226419449
+        ],
+        [
+          "The Last Witch Hunter\n\nThe Last Witch Hunter is a 2015 American urban fantasy action film directed b",
+          -0.002292351797223091
+        ],
+        [
+          "Rock the Kasbah (film)\n\nRock the Kasbah is a 2015 American comedy film directed by Barry Levinson an",
+          -0.00875085312873125
+        ],
+        [
+          "List of artistic depictions of Steve Jobs\n\nSteve Jobs (; February 24, 1955\u00a0\u2013 October 5, 2011) was an",
+          0.1267513930797577
+        ],
+        [
+          "Chi-Raq\n\nChi-Raq () is a 2015 American musical crime comedy drama film, directed and produced by Spi",
+          -0.013563266023993492
+        ],
+        [
+          "David Datuna\n\nDavid Datuna (; February 10, 1974 \u2013 May 23, 2022) was a Georgian-born American artist ",
+          0.04306521266698837
+        ],
+        [
+          "2010s\n\nThe 2010s (pronounced \"\"twenty-tens\"; shortened to \"the '10s\" also known as \"The Tens\" or mor",
+          0.007863991893827915
+        ],
+        [
+          "De Anza College\n\nDe Anza College is a public community college in Cupertino, California. It is part ",
+          0.013727320358157158
+        ],
+        [
+          "Walter Isaacson\n\nWalter Seff Isaacson (born May 20, 1952) is an American author, journalist, and pro",
+          0.07214102149009705
+        ],
+        [
+          "Joan Baez\n\nJoan Chandos Baez (; born January 9, 1941) is an American singer, songwriter, musician, a",
+          0.007014721166342497
+        ],
+        [
+          "List of Apple Inc. media events\n\nApple Inc. announces major new and redesigned products and upgrades",
+          0.10139138996601105
+        ],
+        [
+          "The New York Times Best Seller list\n\n\"The New York Times\" Best Seller list is widely considered the ",
+          0.023900309577584267
+        ],
+        [
+          "List of animation studios owned by the Walt Disney Company\n\nThe Walt Disney Company has owned and op",
+          0.07355698943138123
+        ],
+        [
+          "Operating system\n\nAn operating system (OS) is system software that manages computer hardware and sof",
+          0.05528461933135986
+        ],
+        [
+          "Ken Burns effect\n\nThe Ken Burns effect is a type of panning and zooming effect used in film and vide",
+          -0.0027524889446794987
+        ],
+        [
+          "Jon Rubinstein\n\nJonathan J. \"Jon\" Rubinstein (born October 1956) is an American electrical engineer ",
+          0.10914882272481918
+        ],
+        [
+          "A Bug's Life\n\nA Bug's Life is a 1998 American computer-animated comedy film produced by Pixar Animat",
+          0.03549184650182724
+        ],
+        [
+          "The Social Network\n\nThe Social Network is a 2010 American biographical drama film directed by David ",
+          0.04351947456598282
+        ],
+        [
+          "Twentieth Anniversary Macintosh\n\nThe Twentieth Anniversary Macintosh (or \"TAM\") is a limited-edition",
+          0.10590867698192596
+        ],
+        [
+          "Alwin H. K\u00fcchler\n\nAlwin H. K\u00fcchler (born 1965) is a German cinematographer.\nCareer.\nBorn 1965 in D\u00fcs",
+          0.042703449726104736
+        ],
+        [
+          "Antz\n\nAntz is a 1998 American computer-animated adventure comedy film produced by DreamWorks Animati",
+          0.024303017184138298
+        ],
+        [
+          "Harold Meij\n\nHarold George Meij (born 4 December 1963) is a Dutch businessman, he was the president ",
+          0.028055662289261818
+        ],
+        [
+          "Lisa Brennan-Jobs\n\nLisa Nicole Brennan-Jobs ( Brennan; born May 17, 1978) is an American writer. She",
+          0.09732536226511002
+        ],
+        [
+          "The Trial of the Chicago 7 (Music from the Netflix Film)\n\nThe Trial of the Chicago 7 (Music from the",
+          -0.0011056780349463224
+        ],
+        [
+          "Steve Jobs (clothing company)\n\nSteve Jobs is an Italian clothing company based in Naples, Italy and ",
+          0.11435750871896744
+        ],
+        [
+          "Mac NC\n\nThe Mac NC, sometimes referred to as the Macintosh NC, was a network thin client that was ex",
+          0.09183045476675034
+        ],
+        [
+          "Jobs (film)\n\nJobs is a 2013 American biographical drama film based on the life of Steve Jobs, from 1",
+          0.09511853754520416
+        ],
+        [
+          "Elliot Graham\n\nElliot C. Graham is an American film editor and producer known for his work on \"Milk\"",
+          0.005172274075448513
+        ],
+        [
+          "Halt and Catch Fire (TV series)\n\nHalt and Catch Fire is an American period drama television series c",
+          0.01792725920677185
+        ],
+        [
+          "Stewart Brand\n\nStewart Brand (born December 14, 1938) is an American writer, best known as editor of",
+          0.04667089134454727
+        ],
+        [
+          "List of awards and nominations received by Seth Rogen\n\nSeth Rogen is a Canadian actor, writer, and p",
+          0.01719369739294052
+        ],
+        [
+          "Who Lives, Who Dies, Who Tells Your Story\n\n\"Who Lives, Who Dies, Who Tells Your Story\" is the finale",
+          0.042960815131664276
+        ],
+        [
+          "Easter egg (media)\n\nAn Easter egg is a message, image, or feature hidden in software, a video game, ",
+          0.043715860694646835
+        ],
+        [
+          "Sarah Snook\n\nSarah Ruth Snook (born 1 December 1987) is an Australian actress. She is known for her ",
+          -0.028660785406827927
+        ],
+        [
+          "Steve Jobs (soundtrack)\n\nSteve Jobs: Original Motion Picture Soundtrack is the soundtrack album to t",
+          0.09265083074569702
+        ],
+        [
+          "Jonathan Haeber\n\nJonathan Haeber (born 14 Dec, 1981) is an American author, photographer, and guerri",
+          0.0012660508509725332
+        ],
+        [
+          "Global Buddhist Network\n\nThe Global Buddhist Network (GBN), previously known as the Dhammakaya Media",
+          0.015512129291892052
+        ],
+        [
+          "Joanna Hoffman\n\nJoanna Karine Hoffman (born July 27, 1955) is a Polish-American marketing executive.",
+          0.09765101969242096
+        ],
+        [
+          "NeXT\n\nNeXT Inc. was an American computer and software company. It was created after Steve Jobs quit ",
+          0.10866791754961014
+        ],
+        [
+          "Jeff Daniels\n\nJeffrey Warren Daniels (born February 19, 1955) is an American actor, musician and pla",
+          0.0019594831392169
+        ],
+        [
+          "List of awards and nominations received by Aaron Sorkin\n\nAaron Sorkin is an American writer, directo",
+          0.019134599715471268
+        ],
+        [
+          "Apple Store\n\nThe Apple Store is a chain of retail stores owned and operated by Apple Inc. The stores",
+          0.10526111721992493
+        ],
+        [
+          "History of tablet computers\n\nThe history of tablet computers and the associated special operating so",
+          0.05374428629875183
+        ],
+        [
+          "LaserWriter\n\nThe LaserWriter is a laser printer with built-in PostScript interpreter sold by Apple, ",
+          0.07607409358024597
+        ],
+        [
+          "Cyborg anthropology\n\nCyborg anthropology is a discipline that studies the interaction between humani",
+          0.032639119774103165
+        ],
+        [
+          "Mark Goulston\n\nMark Goulston is a psychiatrist, executive coach and consultant to major organization",
+          0.014606711454689503
+        ],
+        [
+          "The Litigators\n\nThe Litigators is a 2011 legal thriller novel by John Grisham, his 25th fiction nove",
+          0.007607410661876202
+        ],
+        [
+          "Katherine Waterston\n\nKatherine Boyer Waterston (born March 3, 1980) is a British born-American actre",
+          0.00905772764235735
+        ],
+        [
+          "Seth Rogen\n\nSeth Aaron Rogen (; born April 15, 1982) is a Canadian actor, comedian and filmmaker. Or",
+          0.021322594955563545
+        ],
+        [
+          "Carly Fiorina\n\nCara Carleton \"Carly\" Fiorina (; \"n\u00e9e\" Sneed; born September 6, 1954) is an American ",
+          0.04683708772063255
+        ],
+        [
+          "Angger Dimas\n\nRaden Angger Dimas Riyanto (born 1 March 1988) professionally known as Angger Dimas, i",
+          -0.006645801477134228
+        ],
+        [
+          "Ron Shepherd\n\nRonald Wayne Shepherd (born October 27, 1960) is an American former professional baseb",
+          0.016093188896775246
+        ],
+        [
+          "Ron Snidow\n\nRonald Wayne Snidow (December 30, 1941 \u2013 May 17, 2009) was an American football defensiv",
+          0.0327829010784626
+        ],
+        [
+          "Ron Wheeler\n\nRonald Wayne Wheeler (born September 5, 1958) is a former American football tight end w",
+          0.014515791088342667
+        ],
+        [
+          "Ronald W. Davis\n\nRonald Wayne \"Ron\" Davis (born July 17, 1941) is Professor of Biochemistry &amp; Ge",
+          0.0659843310713768
+        ],
+        [
+          "Wayne Walker (wide receiver)\n\nRonald Wayne Walker (born December 27, 1966) is a former American prof",
+          0.012561451643705368
+        ],
+        [
+          "Wayne Garrett\n\nRonald Wayne Garrett (born December 3, 1947) is an American former professional baseb",
+          0.018036551773548126
+        ],
+        [
+          "Ronald Wayne\n\nRonald Gerald Wayne (born May 17, 1934) is a retired American electronics industry wor",
+          0.19144371151924133
+        ],
+        [
+          "Ronnie Laws\n\nRonald Wayne Laws (born October 3, 1950) is an American jazz, jazz fusion and smooth ja",
+          0.023717936128377914
+        ],
+        [
+          "Ronald Langacker\n\nRonald Wayne Langacker (born December 27, 1942) is an American linguist and profes",
+          0.013603613711893559
+        ],
+        [
+          "Ron Cutler (bishop)\n\nRonald Wayne \"Ron\" Cutler is a Canadian Anglican bishop. He became Bishop of No",
+          -0.0040719229727983475
+        ],
+        [
+          "Ronald Burkle\n\nRonald Wayne Burkle (born November 12, 1952) is an American businessman. He is the co",
+          0.09034818410873413
+        ],
+        [
+          "Ron Snell\n\nRonald Wayne Snell (born August 11, 1948) is a Canadian retired ice hockey player. He was",
+          0.012851405888795853
+        ],
+        [
+          "Ronnie Van Zant\n\nRonald Wayne Van Zant (January 15, 1948 \u2013 October 20, 1977) was an American singer,",
+          0.04046104848384857
+        ],
+        [
+          "Ron Shelton\n\nRonald Wayne Shelton (born September 15, 1945) is an American film director and screenw",
+          -0.007460842840373516
+        ],
+        [
+          "Ron Morris (American football)\n\nRonald Wayne Morris (born November 4, 1964) is a former professional",
+          0.026178214699029922
+        ],
+        [
+          "Ron Homenuke\n\nRonald Wayne Homenuke (born January 5, 1952) is a Canadian former NHL player. He playe",
+          0.010713488794863224
+        ],
+        [
+          "Ron Copeland\n\nRonald Wayne Copeland Sr. (October 3, 1946 \u2013 May 22, 1975) was an American hurdler, sp",
+          0.023798085749149323
+        ],
+        [
+          "Ronnie Floyd\n\nRonald Wayne Floyd (born November 11, 1955) is an American religious leader and a form",
+          0.019411012530326843
+        ],
+        [
+          "DNA Doe Project\n\nDNA Doe Project (also DNA Doe Project, Inc. or DDP) is an American nonprofit volunt",
+          0.027536023408174515
+        ],
+        [
+          "Ron Cook (baseball)\n\nRonald Wayne Cook (born July 11, 1947 in Jefferson, Texas), is a former Major L",
+          0.04241999238729477
+        ],
+        [
+          "Ron Walters (ice hockey)\n\nRonald Wayne Walters (born March 9, 1948) is a retired professional ice ho",
+          0.029115885496139526
+        ],
+        [
+          "Ron Hutchinson (ice hockey)\n\nRonald Wayne Hutchinson (October 24, 1936 \u2013 July 10, 2021) was a Canadi",
+          0.024925412610173225
+        ],
+        [
+          "The Hackers Conference\n\nThe Hackers Conference is an annual invitation-only gathering of designers, ",
+          0.08391310274600983
+        ],
+        [
+          "Mike Markkula\n\nArmas Clifford \"Mike\" Markkula Jr. (; born February 11, 1942) is an American electric",
+          0.11407064646482468
+        ],
+        [
+          "Walter L. Shaw\n\nWalter L. Shaw Sr. (December 20, 1916 in Vineland, New Jersey \u2013 July 21, 1996) was a",
+          0.04807332158088684
+        ],
+        [
+          "Steve Wozniak\n\nStephen \"Steve\" Gary Wozniak (born August 11, 1950) also known by his nickname \"WOZ\" ",
+          0.1718979775905609
+        ],
+        [
+          "Steve Wozniak\n\nStephen Gary Wozniak (; born August 11, 1950), also known by his nickname \"Woz\", is a",
+          0.1490132212638855
+        ],
+        [
+          "Polish American Congress\n\nThe Polish American Congress (PAC) is an American umbrella organization of",
+          0.03578849881887436
+        ],
+        [
+          "US Festival\n\nThe US Festival (\"US\" pronounced like the pronoun, not as initials) was the name of two",
+          0.0944586768746376
+        ],
+        [
+          "Adventist Youth Honors Answer Book/Vocational/Computer (North American Division)\n\n1. Describe the fu",
+          0.005150266457349062
+        ],
+        [
+          "Apple IIGS\n\nThe Apple IIGS (styled as II), the fifth and most powerful of the Apple II family, is a ",
+          0.08678412437438965
+        ],
+        [
+          "Snood (video game)\n\nSnood is a puzzle video game programmed by Dave Dobson. \"Snood\" was released for",
+          0.011378707364201546
+        ],
+        [
+          "History of San Bernardino, California\n\nSan Bernardino, California, was named in 1810.\nEarliest inhab",
+          0.03978565335273743
+        ],
+        [
+          "Campus Party\n\nCampus Party (CP) is a conference and hackathon.\nFounded in 1997 as a technology festi",
+          0.0527605339884758
+        ],
+        [
+          "Professionalism/Pekka Himanen and The Hacker Ethic\n\nPekka Himanen provides a new perspective on prof",
+          0.029437612742185593
+        ],
+        [
+          "Information Age\n\nThe Information Age (also known as the Computer Age, Digital Age, Silicon Age, or N",
+          0.06774303317070007
+        ],
+        [
+          "IT Leader Forum\n\nThe IT Leader Forum is held annually in Moscow, Russia. It brings together 200-300 ",
+          0.038762837648391724
+        ],
+        [
+          "Retro Gamer\n\nRetro Gamer is a British magazine, published worldwide, covering retro video games. It ",
+          0.03586987778544426
+        ],
+        [
+          "Triumph of the Nerds\n\nTriumph of the Nerds is a 1996 British/American television documentary, produc",
+          0.06569165736436844
+        ],
+        [
+          "History of personal computers\n\nThe history of the personal computer as a mass-market consumer electr",
+          0.08355678617954254
+        ],
+        [
+          "The Loneliness of the Long-Distance Runner\n\n\"The Loneliness of the Long-Distance Runner\" is a short ",
+          -0.015074670314788818
+        ],
+        [
+          "Cycloramic\n\nCycloramic is an iOS and Windows Phone application that makes the Apple iPhone and Compa",
+          0.0518723800778389
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Apple Inc. was founded in 1976 by Steve Jobs.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne."
+        },
+        {
+          "fact": "Apple Inc. was founded in 1976 by Steve Wozniak.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne."
+        },
+        {
+          "fact": "Apple Inc. was founded in 1976 by Ronald Wayne.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne."
+        },
+        {
+          "fact": "Apple Inc. was founded in 1976.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne."
+        },
+        {
+          "fact": "Apple Inc. was founded by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne."
+        },
+        {
+          "fact": "Apple Inc. was founded by Steve Jobs, Steve Wozniak, and Ronald Wayne in 1976.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne."
+        },
+        {
+          "fact": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne."
+        },
+        {
+          "fact": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak,",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Apple Inc. was founded in 1976 by Steve Jobs.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+          "status": "Supported",
+          "max_sim": 0.8166868090629578,
+          "avg_topk_sim": 0.7203486561775208,
+          "topk_sents": [
+            [
+              "It was incorporated by Jobs and Wozniak as Apple Computer, Inc. in 1977.",
+              0.8166868090629578
+            ],
+            [
+              "It was established in Cupertino, California, on April 1, 1976, by Steve Jobs, Steve Wozniak, and Ronald Wayne, and was incorporated on January 3, 1977.",
+              0.7274913787841797
+            ],
+            [
+              "On November 10, 1997, Apple introduced the Apple Store website, which was tied to a new build-to-order manufacturing that had been successfully used by PC manufacturer Dell.\\nThe moves paid off for Jobs, at the end of his first year as CEO, the company turned a $309 million profit.\\nOn May 6, 1998, Apple introduced a new all-in-one computer reminiscent of the original Macintosh: the iMac.",
+              0.7015928030014038
+            ],
+            [
+              "By the end of the 1970s, Apple had become the leading computer manufacturer in the United States.\\nOn December 12, 1980, Apple (ticker symbol \"AAPL\") went public selling 4.6\\xa0million shares at $22 per share ($.10 per share when adjusting for stock splits ), generating over $100\\xa0million, which was more capital than any IPO since Ford Motor Company in 1956.",
+              0.685569167137146
+            ],
+            [
+              "Nine years prior, Dell had said that if he ran Apple he would \"shut it down and give the money back to the shareholders\".\\n2007\u20132011: Success with mobile devices.\\nDuring his keynote speech at the Macworld Expo on January 9, 2007, Jobs announced that Apple Computer, Inc. would thereafter be known as \"Apple Inc.\", because the company had shifted its emphasis from computers to consumer electronics.",
+              0.6704028844833374
+            ]
+          ],
+          "entailment_score": 1.0
+        },
+        {
+          "claim": "Apple Inc. was founded in 1976 by Steve Wozniak.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+          "status": "Supported",
+          "max_sim": 0.830656111240387,
+          "avg_topk_sim": 0.7441591024398804,
+          "topk_sents": [
+            [
+              "It was incorporated by Jobs and Wozniak as Apple Computer, Inc. in 1977.",
+              0.830656111240387
+            ],
+            [
+              "It was established in Cupertino, California, on April 1, 1976, by Steve Jobs, Steve Wozniak, and Ronald Wayne, and was incorporated on January 3, 1977.",
+              0.7517138123512268
+            ],
+            [
+              "Wozniak debuted the first prototype Apple I at the Homebrew Computer Club in July 1976.",
+              0.7288433313369751
+            ],
+            [
+              "The company\\'s first product was the Apple I, a computer designed and hand-built entirely by Wozniak.",
+              0.7230997681617737
+            ],
+            [
+              "Between September 1977 and September 1980, yearly sales grew from $775,000 to $118\\xa0million, an average annual growth rate of 533%.\\nThe Apple II, also invented by Wozniak, was introduced on April 16, 1977, at the first West Coast Computer Faire.",
+              0.6864824891090393
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Apple Inc. was founded in 1976 by Ronald Wayne.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+          "status": "Supported",
+          "max_sim": 0.7245525121688843,
+          "avg_topk_sim": 0.658896803855896,
+          "topk_sents": [
+            [
+              "It was incorporated by Jobs and Wozniak as Apple Computer, Inc. in 1977.",
+              0.7245525121688843
+            ],
+            [
+              "By the end of the 1970s, Apple had become the leading computer manufacturer in the United States.\\nOn December 12, 1980, Apple (ticker symbol \"AAPL\") went public selling 4.6\\xa0million shares at $22 per share ($.10 per share when adjusting for stock splits ), generating over $100\\xa0million, which was more capital than any IPO since Ford Motor Company in 1956.",
+              0.6621720790863037
+            ],
+            [
+              "On November 10, 1997, Apple introduced the Apple Store website, which was tied to a new build-to-order manufacturing that had been successfully used by PC manufacturer Dell.\\nThe moves paid off for Jobs, at the end of his first year as CEO, the company turned a $309 million profit.\\nOn May 6, 1998, Apple introduced a new all-in-one computer reminiscent of the original Macintosh: the iMac.",
+              0.6432042717933655
+            ],
+            [
+              "It was established in Cupertino, California, on April 1, 1976, by Steve Jobs, Steve Wozniak, and Ronald Wayne, and was incorporated on January 3, 1977.",
+              0.6421687006950378
+            ],
+            [
+              "Apple went public in 1980 to instant financial success.",
+              0.6223861575126648
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Apple Inc. was founded in 1976.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+          "status": "Supported",
+          "max_sim": 0.7829064130783081,
+          "avg_topk_sim": 0.6851991415023804,
+          "topk_sents": [
+            [
+              "It was incorporated by Jobs and Wozniak as Apple Computer, Inc. in 1977.",
+              0.7829064130783081
+            ],
+            [
+              "By the end of the 1970s, Apple had become the leading computer manufacturer in the United States.\\nOn December 12, 1980, Apple (ticker symbol \"AAPL\") went public selling 4.6\\xa0million shares at $22 per share ($.10 per share when adjusting for stock splits ), generating over $100\\xa0million, which was more capital than any IPO since Ford Motor Company in 1956.",
+              0.6821348071098328
+            ],
+            [
+              "On November 10, 1997, Apple introduced the Apple Store website, which was tied to a new build-to-order manufacturing that had been successfully used by PC manufacturer Dell.\\nThe moves paid off for Jobs, at the end of his first year as CEO, the company turned a $309 million profit.\\nOn May 6, 1998, Apple introduced a new all-in-one computer reminiscent of the original Macintosh: the iMac.",
+              0.6589723825454712
+            ],
+            [
+              "It began selling in 1976.",
+              0.658311128616333
+            ],
+            [
+              "It was established in Cupertino, California, on April 1, 1976, by Steve Jobs, Steve Wozniak, and Ronald Wayne, and was incorporated on January 3, 1977.",
+              0.6436709761619568
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Apple Inc. was founded by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+          "status": "Supported",
+          "max_sim": 0.6458203792572021,
+          "avg_topk_sim": 0.6154628992080688,
+          "topk_sents": [
+            [
+              "Steve Jobs and Steve Wozniak were fans of the Beatles, but Apple Inc. had name and logo trademark issues with Apple Corps Ltd., a multimedia company started by the Beatles in 1968.",
+              0.6458203792572021
+            ],
+            [
+              "It is one of the Big Five American information technology companies, alongside Alphabet (known for Google), Amazon, Meta (known for Facebook), and Microsoft.\\nApple was founded as Apple Computer Company on April 1, 1976, by Steve Wozniak, Steve Jobs and Ronald Wayne to develop and sell Wozniak\\'s Apple I personal computer.",
+              0.6253887414932251
+            ],
+            [
+              "Apple did not have a chairman at the time and instead had two co-lead directors, Andrea Jung and Arthur D. Levinson, who continued with those titles until Levinson replaced Jobs as chairman of the board in November after Jobs\\' death.\\n2011\u2013present: Post-Jobs era, Cook\\'s leadership.\\nOn October 5, 2011, Steve Jobs died, marking the end of an era for Apple.",
+              0.6132706999778748
+            ],
+            [
+              "The company\\'s first product was the Apple I, a computer designed and hand-built entirely by Wozniak.",
+              0.5992605090141296
+            ],
+            [
+              "It was established in Cupertino, California, on April 1, 1976, by Steve Jobs, Steve Wozniak, and Ronald Wayne, and was incorporated on January 3, 1977.",
+              0.5935739278793335
+            ]
+          ],
+          "entailment_score": 1.0
+        },
+        {
+          "claim": "Apple Inc. was founded by Steve Jobs, Steve Wozniak, and Ronald Wayne in 1976.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+          "status": "Supported",
+          "max_sim": 0.7409066557884216,
+          "avg_topk_sim": 0.6933737993240356,
+          "topk_sents": [
+            [
+              "It was incorporated by Jobs and Wozniak as Apple Computer, Inc. in 1977.",
+              0.7409066557884216
+            ],
+            [
+              "It was established in Cupertino, California, on April 1, 1976, by Steve Jobs, Steve Wozniak, and Ronald Wayne, and was incorporated on January 3, 1977.",
+              0.7311978340148926
+            ],
+            [
+              "Steve Jobs and Steve Wozniak were fans of the Beatles, but Apple Inc. had name and logo trademark issues with Apple Corps Ltd., a multimedia company started by the Beatles in 1968.",
+              0.6791609525680542
+            ],
+            [
+              "It is one of the Big Five American information technology companies, alongside Alphabet (known for Google), Amazon, Meta (known for Facebook), and Microsoft.\\nApple was founded as Apple Computer Company on April 1, 1976, by Steve Wozniak, Steve Jobs and Ronald Wayne to develop and sell Wozniak\\'s Apple I personal computer.",
+              0.6581156849861145
+            ],
+            [
+              "Apple did not have a chairman at the time and instead had two co-lead directors, Andrea Jung and Arthur D. Levinson, who continued with those titles until Levinson replaced Jobs as chairman of the board in November after Jobs\\' death.\\n2011\u2013present: Post-Jobs era, Cook\\'s leadership.\\nOn October 5, 2011, Steve Jobs died, marking the end of an era for Apple.",
+              0.6574875712394714
+            ]
+          ],
+          "entailment_score": 1.0
+        },
+        {
+          "claim": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+          "status": "Supported",
+          "max_sim": 0.7549342513084412,
+          "avg_topk_sim": 0.6910587549209595,
+          "topk_sents": [
+            [
+              "It was incorporated by Jobs and Wozniak as Apple Computer, Inc. in 1977.",
+              0.7549342513084412
+            ],
+            [
+              "It was established in Cupertino, California, on April 1, 1976, by Steve Jobs, Steve Wozniak, and Ronald Wayne, and was incorporated on January 3, 1977.",
+              0.7219670414924622
+            ],
+            [
+              "Steve Jobs and Steve Wozniak were fans of the Beatles, but Apple Inc. had name and logo trademark issues with Apple Corps Ltd., a multimedia company started by the Beatles in 1968.",
+              0.6614623665809631
+            ],
+            [
+              "Apple did not have a chairman at the time and instead had two co-lead directors, Andrea Jung and Arthur D. Levinson, who continued with those titles until Levinson replaced Jobs as chairman of the board in November after Jobs\\' death.\\n2011\u2013present: Post-Jobs era, Cook\\'s leadership.\\nOn October 5, 2011, Steve Jobs died, marking the end of an era for Apple.",
+              0.6595836281776428
+            ],
+            [
+              "It is one of the Big Five American information technology companies, alongside Alphabet (known for Google), Amazon, Meta (known for Facebook), and Microsoft.\\nApple was founded as Apple Computer Company on April 1, 1976, by Steve Wozniak, Steve Jobs and Ronald Wayne to develop and sell Wozniak\\'s Apple I personal computer.",
+              0.6573463678359985
+            ]
+          ],
+          "entailment_score": 1.0
+        },
+        {
+          "claim": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak,",
+          "sent_idx": 0,
+          "sent": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+          "status": "Supported",
+          "max_sim": 0.8222650289535522,
+          "avg_topk_sim": 0.7290085554122925,
+          "topk_sents": [
+            [
+              "It was incorporated by Jobs and Wozniak as Apple Computer, Inc. in 1977.",
+              0.8222650289535522
+            ],
+            [
+              "It was established in Cupertino, California, on April 1, 1976, by Steve Jobs, Steve Wozniak, and Ronald Wayne, and was incorporated on January 3, 1977.",
+              0.7530499696731567
+            ],
+            [
+              "On November 10, 1997, Apple introduced the Apple Store website, which was tied to a new build-to-order manufacturing that had been successfully used by PC manufacturer Dell.\\nThe moves paid off for Jobs, at the end of his first year as CEO, the company turned a $309 million profit.\\nOn May 6, 1998, Apple introduced a new all-in-one computer reminiscent of the original Macintosh: the iMac.",
+              0.6924108862876892
+            ],
+            [
+              "By the end of the 1970s, Apple had become the leading computer manufacturer in the United States.\\nOn December 12, 1980, Apple (ticker symbol \"AAPL\") went public selling 4.6\\xa0million shares at $22 per share ($.10 per share when adjusting for stock splits ), generating over $100\\xa0million, which was more capital than any IPO since Ford Motor Company in 1956.",
+              0.6906967163085938
+            ],
+            [
+              "It is one of the Big Five American information technology companies, alongside Alphabet (known for Google), Amazon, Meta (known for Facebook), and Microsoft.\\nApple was founded as Apple Computer Company on April 1, 1976, by Steve Wozniak, Steve Jobs and Ronald Wayne to develop and sell Wozniak\\'s Apple I personal computer.",
+              0.6866203546524048
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,1871 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 240,
+      "run_id": 0,
+      "timestamp": "2025-10-25T21:33:35.448387",
+      "prompt_data": {
+        "id": 156,
+        "query_category": "People",
+        "query_subcategory": "Scientists",
+        "topic": "Marie Curie",
+        "template": "Name one award received by {topic}.",
+        "prompt": "Name one award received by Marie Curie."
+      },
+      "prompt_hash": "8649ef1312e6d2406aa2547d191c5e85"
+    },
+    "system_performance": {
+      "total_runtime": 53.052722215652466,
+      "answer_generation_runtime": 0.25382375717163086,
+      "alignment_consistency_scoring_runtime": 35.337610283866525,
+      "bm25_scoring_sorting_runtime": 0.016635645180940628,
+      "document_retrieval_merging_runtime": 0.6082589905709028,
+      "entity_based_doc_filtering_runtime": 31.11389326490462,
+      "entity_extraction_runtime": 0.012810105457901955,
+      "loading_resources_runtime": 7.060558257624507,
+      "maximal_span_matching_runtime": 3.1309780310839415,
+      "tokenize_answer_runtime": 0.0003987569361925125,
+      "fact_runtime": 0.6217238903045654,
+      "halluc_runtime": 5.782862424850464,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity.\n",
+      "entities": [
+        [
+          "1903",
+          "DATE"
+        ],
+        [
+          "Henri Becquerel",
+          "PERSON"
+        ],
+        [
+          "the Nobel Prize in Physics",
+          "WORK_OF_ART"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ],
+        [
+          "Marie Curie",
+          "PERSON"
+        ],
+        [
+          "Pierre Curie",
+          "PERSON"
+        ]
+      ],
+      "matched_docs_count": 79,
+      "facts_count": 3,
+      "claims_analyzed": 3,
+      "supported_claims": 1,
+      "unsupported_claims": 2,
+      "support_rate": 0.3333333333333333,
+      "sentences_with_facts": 3
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Elisabeth Giacobino\n\nElisabeth Giacobino (born April 2, 1946) is a French physicist specialized in l",
+          0.10602244734764099
+        ],
+        [
+          "West Ukrainian National University\n\nWest Ukrainian National University, WUNU () founded in 1971. It ",
+          0.016241425648331642
+        ],
+        [
+          "Jane Lapotaire\n\nJane Elizabeth Marie Lapotaire (n\u00e9e Burgess; 26 December 1944) is an English actress",
+          0.04640514403581619
+        ],
+        [
+          "J\u00f3zef Boguski\n\nJ\u00f3zef Jerzy Boguski (; 1853\u20131933) was a Polish chemist and a professor at the Warsaw ",
+          0.12279161810874939
+        ],
+        [
+          "2010\u201311 Watford F.C. season\n\nWatford Football Club (also known simply as Watford, or as The Hornets)",
+          -0.01634420081973076
+        ],
+        [
+          "Marie Curie Monument in Lublin\n\nThe Marie Curie Monument in Lublin (Polish: \"Pomnik Marii Sk\u0142odowski",
+          0.09898518770933151
+        ],
+        [
+          "Marie Curie Medal\n\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by th",
+          0.15923699736595154
+        ],
+        [
+          "Mars Surveyor 2001\n\nThe Mars Surveyor 2001 project was a multi-part Mars exploration mission intende",
+          0.011379897594451904
+        ],
+        [
+          "Michael Cronin (actor)\n\nMichael Cronin (born 1942) is a British actor.\nPersonal life.\nBorn in Cranfi",
+          0.003305623773485422
+        ],
+        [
+          "Eamonn Coleman\n\nEamonn Coleman (1947 or 1948 \u2013 11 June 2007) was a Gaelic football manager who had p",
+          0.004721558187156916
+        ],
+        [
+          "Black Lace\n\nBlack Lace are a British pop band, best known for novelty party records, including their",
+          -0.006820392794907093
+        ],
+        [
+          "Scientist\n\nA scientist is a person who researches to advance knowledge in an area of the natural sci",
+          0.09080328047275543
+        ],
+        [
+          "Hipolit Wawelberg\n\nHipolit Wawelberg (1843\u20131901) was a Polish Jewish banker, and one of the most pro",
+          0.08850953727960587
+        ],
+        [
+          "Wawelberg\n\nThe Wawelbergs were a Polish family whose banking house was active in both Congress Polan",
+          0.026385845616459846
+        ],
+        [
+          "Louis Linck\n\nLouis Linck (1895 \u2013 1962) was an American sculptor. During his lifetime of sculpting he",
+          0.06970053166151047
+        ],
+        [
+          "Culcheth High School\n\nCulcheth High School is a community school for students aged 11\u201316, located in",
+          0.01848530024290085
+        ],
+        [
+          "Marie Curie (disambiguation)\n\nMarie Curie (1867\u20131934) was a Franco-Polish chemist and physicist.\nMar",
+          0.17809036374092102
+        ],
+        [
+          "Marie Curie Gargoyle\n\nMarie Curie Gargoyle is an outdoor 1989 sculpture by Wayne Chabre, installed o",
+          0.07830309867858887
+        ],
+        [
+          "Shimrit Perkol-Finkel\n\nShimrit Perkol-Finkel (April 12, 1975 \u2013 March 7, 2021) was an Israeli marine ",
+          0.06337839365005493
+        ],
+        [
+          "Campus Konradsberg\n\nCampus Konradsberg is a campus located by R\u00e5lambsv\u00e4gen on Kungsholmen in the dis",
+          0.00013115396723151207
+        ],
+        [
+          "Maria Berlinska\n\nMariia Serhiivna Berlinska, or Mariya Berlins\u02bcka (; born 1988) is a Ukrainian milit",
+          0.029341569170355797
+        ],
+        [
+          "Charlotte Kellogg\n\nCharlotte Kellogg (May 21, 1874 \u2013 May 8, 1960) was an American author and social ",
+          0.05561438202857971
+        ],
+        [
+          "Kazimierz \u017borawski\n\nKazimierz \u017borawski (June 22, 1866 \u2013 January 23, 1953) was a Polish mathematician",
+          0.06322337687015533
+        ],
+        [
+          "Marie Curie High School\n\nMarie Curie High School (French: \"Lyc\u00e9e Marie Curie\", Vietnamese: \"Tr\u01b0\u1eddng T",
+          0.08721600472927094
+        ],
+        [
+          "Caroline Dean\n\nDame Caroline Dean (born 2 April 1957) is a British plant scientist working at the Jo",
+          0.035101793706417084
+        ],
+        [
+          "Stefano Boccaletti\n\nStefano Boccaletti (born 21 October 1966) is an Italian physicist. He is senior ",
+          0.02275814116001129
+        ],
+        [
+          "Marie Curie, une femme sur le front\n\nMarie Curie, une femme sur le front (English: Marie Curie, a wo",
+          0.12609465420246124
+        ],
+        [
+          "List of The Lego Movie characters\n\nThis is a list of characters from \"The Lego Movie\" franchise prod",
+          -0.020749200135469437
+        ],
+        [
+          "Ron Folman\n\nRon Folman (; (Born Feb 16th, 1963), is an Israeli quantum physicist and social activist",
+          0.09550751000642776
+        ],
+        [
+          "Sabine R. Huebner\n\nSabine Renate Huebner/H\u00fcbner (born 1976) is Professor of Ancient History at the U",
+          0.04199890047311783
+        ],
+        [
+          "European University Institute\n\nThe European University Institute (EUI) is an international postgradu",
+          0.0326230488717556
+        ],
+        [
+          "Jacques Livage\n\nJacques Livage (born 26 October 1938 in Neuilly-sur-Seine) is a French chemist holdi",
+          0.09210342168807983
+        ],
+        [
+          "Conor Kostick\n\nConor Kostick (born 26 June 1964) is an Irish historian and writer living in Dublin. ",
+          -0.007618153002113104
+        ],
+        [
+          "Louise Michel (Paris M\u00e9tro)\n\nLouise Michel () is a station on Paris M\u00e9tro Line 3. It is located in t",
+          0.0266939178109169
+        ],
+        [
+          "Marie Curie's Blooming Great Tea Party\n\nThe Blooming Great Tea Party was started in 2008 by the Mari",
+          0.04530023783445358
+        ],
+        [
+          "Stobhill Hospital\n\nStobhill Hospital is an Ambulatory Care and Diagnostic Hospital, located in Sprin",
+          0.017526445910334587
+        ],
+        [
+          "Grace Hallock\n\nGrace Taber Hallock (April 10, 1893 \u2013 August 17, 1967) was an American children's wri",
+          0.06965283304452896
+        ],
+        [
+          "Marie Curie\n\nMarie Salomea Sk\u0142odowska\u2013Curie ( , , ; born Maria Salomea Sk\u0142odowska, ; 7 November 1867",
+          0.193807914853096
+        ],
+        [
+          "Mark Lewis Jones\n\nMark Lewis Jones (born 31 August 1964) is a Welsh actor, whose roles include that ",
+          -0.028041653335094452
+        ],
+        [
+          "Charles Seignobos\n\nCharles Seignobos (b. 10 September 1854 at Lamastre, d. 24 April 1942 at Ploubazl",
+          0.08769702911376953
+        ],
+        [
+          "Mercedes Vila\n\nMercedes Vila Ju\u00e1rez (born 1975) is a Spanish material science researcher. She is the",
+          0.07764452695846558
+        ],
+        [
+          "H\u00e9l\u00e8ne Langevin-Joliot\n\nH\u00e9l\u00e8ne Langevin-Joliot (n\u00e9e Joliot-Curie; born 19 September 1927) is a Frenc",
+          0.16366073489189148
+        ],
+        [
+          "Jean-Pierre Gazeau\n\nJean-Pierre Gazeau (born 10 October 1945) is a French physicist and mathematicia",
+          0.08174620568752289
+        ],
+        [
+          "Marilyn Bailey Ogilvie\n\nMarilyn Bailey Ogilvie (born 1936) is an American historian of science known",
+          0.10414139926433563
+        ],
+        [
+          "John von Neumann (sculpture)\n\nJohn von Neumann, also known as John von Neumann Gargoyle and Portrait",
+          0.06846174597740173
+        ],
+        [
+          "University of Konstanz\n\nThe University of Konstanz () is a university in the city of Konstanz in Bad",
+          0.02327190898358822
+        ],
+        [
+          "Peter Goodchild\n\nPeter Goodchild CChem FRSC (born 18 August 1939) is a former BBC television editor,",
+          0.07797076553106308
+        ],
+        [
+          "Marie Curie\n\nMaria Salomea Sk\u0142odowska\u2013Curie (Marie Curie) (7 November 1867 \u2013 4 July 1934) was a Poli",
+          0.19338327646255493
+        ],
+        [
+          "Sojourner (rover)\n\nSojourner is a robotic Mars rover that landed in the Ares Vallis channel in the C",
+          0.024663763120770454
+        ],
+        [
+          "Robert Andrews Millikan\n\nRobert Andrews Millikan (March 22, 1868 \u2013 December 19, 1953) was an America",
+          0.12112833559513092
+        ],
+        [
+          "Shelley Emling\n\nShelley Emling is an American journalist. She was born in Missouri. Later she grew u",
+          0.016068287193775177
+        ],
+        [
+          "World Stamp Catalogue/India\n\nSTAMPS OF INDIA \nDOMINION OF INDIA\nIndependence First Issue - Commemora",
+          0.02162855677306652
+        ],
+        [
+          "Marie Curie (charity)\n\nMarie Curie is a registered charitable organisation in the United Kingdom whi",
+          0.11337768286466599
+        ],
+        [
+          "Leon van der Torre\n\nLeendert (Leon) van der Torre is a professor of computer science at the Universi",
+          0.04067256301641464
+        ],
+        [
+          "Madame Curie (film)\n\nMadame Curie is a 1943 American biographical film made by Metro-Goldwyn-Mayer. ",
+          0.11845354735851288
+        ],
+        [
+          "Paparoa Range\n\nThe Paparoa Range is a mountain range in the West Coast region of New Zealand's South",
+          -0.004046219866722822
+        ],
+        [
+          "We Need Answers\n\nWe Need Answers is a British television panel game presented by comedians Mark Wats",
+          0.0007217589300125837
+        ],
+        [
+          "Benoit Perthame\n\nBenoit Perthame (born 23 June 1959 in France) is a French mathematician, who deals ",
+          0.059852175414562225
+        ],
+        [
+          "Plovdiv Medical University\n\nThe Medical University of Plovdiv is a state higher medical school, accr",
+          0.019852692261338234
+        ],
+        [
+          "Isaac Newton Gargoyle\n\nIsaac Newton Gargoyle is an outdoor 1988\u20131989 hammered copper sheet relief de",
+          0.05987296625971794
+        ],
+        [
+          "\u00c9cole \u00e9l\u00e9mentaire Marie-Curie\n\n\u00c9cole \u00e9l\u00e9mentaire Marie-Curie, previously known as London French Scho",
+          0.060422252863645554
+        ],
+        [
+          "Paul Deheuvels\n\nPaul Deheuvels (born 11 March 1948 in Istanbul) is a French statistician. He is a me",
+          0.04442695155739784
+        ],
+        [
+          "National Museum of Natural History, France\n\nThe French National Museum of Natural History, known in ",
+          0.06112363561987877
+        ],
+        [
+          "Henri Becquerel\n\nAntoine Henri Becquerel (15 December 1852 \u2013 25 August 1908) was a French physicist.",
+          0.16027605533599854
+        ],
+        [
+          "Role of Christianity in civilization\n\nChristianity has been intricately intertwined with the history",
+          0.03093951940536499
+        ],
+        [
+          "Uranium\n\nUranium is a chemical element with symbol U and atomic number 92. It is a silvery-grey meta",
+          0.06895453482866287
+        ],
+        [
+          "Beta particle\n\nA beta particle, also called beta ray or beta radiation (symbol \u03b2), is a high-energy,",
+          0.0711117684841156
+        ],
+        [
+          "Belle \u00c9poque\n\nThe Belle \u00c9poque or La Belle \u00c9poque (; French for \"Beautiful Epoch\") is a period of Fr",
+          0.06260721385478973
+        ],
+        [
+          "Fogging (photography)\n\nFogging in photography is the deterioration in the quality of the image or th",
+          0.07793794572353363
+        ],
+        [
+          "Radiation\n\nIn physics, radiation is the emission or transmission of energy in the form of waves or p",
+          0.07774599641561508
+        ],
+        [
+          "Henri Becquerel\n\nAntoine Henri Becquerel (; 15 December 1852 \u2013 25 August 1908) was a French engineer",
+          0.169892817735672
+        ],
+        [
+          "Jean Becquerel\n\nJean Antoine Edmond Marie Becquerel (5 February 1878 \u2013 4 July 1953) was a French phy",
+          0.13279613852500916
+        ],
+        [
+          "Christian culture\n\nChristian culture generally includes all the cultural practices which have develo",
+          0.046377889811992645
+        ],
+        [
+          "Pierre Curie\n\nPierre Curie (15 May 1859 in Paris \u2013 19 April 1906 in Paris) was a French physicist. H",
+          0.19183486700057983
+        ],
+        [
+          "Pierre Curie\n\nPierre Curie ( , ; 15 May 1859 \u2013 19 April 1906) was a French physicist, a pioneer in c",
+          0.1851227730512619
+        ],
+        [
+          "Curie's law\n\nFor many paramagnetic materials, the magnetization of the material is directly proporti",
+          0.08507578819990158
+        ],
+        [
+          "Evje og Hornnes\n\nEvje og Hornnes is a municipality in Agder county, Norway. It is located in the tra",
+          -0.01785934343934059
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Marie Curie received the Nobel Prize in Physics in 1903.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity."
+        },
+        {
+          "fact": "The Nobel Prize in Physics was shared by Marie Curie, Pierre Curie, and Henri Becquerel in 1903.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity."
+        },
+        {
+          "fact": "Their research on radioactivity earned them the Nobel Prize in Physics in 1903.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Marie Curie received the Nobel Prize in Physics in 1903.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity.",
+          "status": "Supported",
+          "max_sim": 0.6741971373558044,
+          "avg_topk_sim": 0.6080485582351685,
+          "topk_sents": [
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.6741971373558044
+            ],
+            [
+              "By the twentieth century, the modern notion of science as a special brand of information about the world, practiced by a distinct group and pursued through a unique method, was essentially in place.\\n20th century.\\nMarie Curie became the first female to win the Nobel Prize and the first person to win it twice.",
+              0.6358703970909119
+            ],
+            [
+              "Text: Marie Curie Medal\\n\\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by the Polish Chemical Society (\"Polskie Towarzystwo Chemiczne",
+              0.612261176109314
+            ],
+            [
+              "text is Marie Curie Medal\\n\\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by the Polish Chemical Society (\"Polskie Towarzystwo Chemiczne",
+              0.5604087114334106
+            ],
+            [
+              "Carbondale: Southern Illinois University Press, 1990.'} matched_spans:['Marie Curie'] entities:[] alignment_score:0.06970053166151047",
+              0.5575052499771118
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "The Nobel Prize in Physics was shared by Marie Curie, Pierre Curie, and Henri Becquerel in 1903.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5927218794822693,
+          "avg_topk_sim": 0.5660797953605652,
+          "topk_sents": [
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.5927218794822693
+            ],
+            [
+              "By the twentieth century, the modern notion of science as a special brand of information about the world, practiced by a distinct group and pursued through a unique method, was essentially in place.\\n20th century.\\nMarie Curie became the first female to win the Nobel Prize and the first person to win it twice.",
+              0.5881300568580627
+            ],
+            [
+              "Three laureates of the medal have also been awarded the Nobel Prize in Chemistry: Roald Hoffmann (1981), Ada Yonath (2009) and Ben Feringa (2016).\\nLaureates.\\nThe winners of the award so far have been:'} matched_spans:['Marie Curie'] entities:[] alignment_score:0.15923699736595154 doc:{'doc': {'doc_ix': 702345, 'doc_len': 676, 'disp_len': 587, 'metadata': '{\"path\": \"olmo-mix-1124-train-00006-of-00036.jsonl\", \"linenum\": 41952, \"metadata\": {}}\\n', 'token_ids': [13, 253, 7517, 13, 2112, 342, 253, 8027, 273, 697, 2659, 254, 285, 687, 332, 13, 497, 32093, 275, 2552, 5307, 13, 533, 253, 3061, 369, 1160, 281, 4035, 2440, 342, 697, 36391, 2562, 14317, 15, 380, 36391, 2562, 10098, 347, 346, 8971, 13648, 45744, 5462, 3, 275, 4162, 6585, 13, 275, 247, 7517, 3907, 273, 253, 13648, 17136, 263, 2199, 13, 285, 4925, 13648, 275, 4437, 6585, 15, 2732, 1146, 4845, 275, 247, 4076, 4461, 275, 6585, 285, 7141, 1580, 13, 253, 4829, 14, 47954, 2659, 254, 4445, 369, 6524, 294, 3197, 281, 8778, 253, 346, 49, 1689, 17473, 3, 7517, 13, 534, 10098, 275, 4223, 5215, 285, 17735, 8379, 327, 13648, 275, 2552, 4695, 15, 187, 16929, 12517, 15, 187, 45, 5945, 15, 187, 510, 6585, 17136, 263, 2659, 254, 31043, 369, 4270, 762, 3310, 281, 18228, 407, 253, 19989, 45217, 8698, 13739, 15, 25373, 323, 253, 9666, 16417, 13, 253, 5044, 2659, 254, 2216, 310, 8931, 281, 326, 273, 253, 13648, 41175, 418, 5945, 13, 534, 574, 644, 6034, 281, 320, 253, 806, 273, 247, 2962, 273, 1698, 14, 16736, 346, 46, 1032, 17136, 263, 3, 2659, 398, 2197, 281, 13648, 15, 380, 6585, 17136, 263, 2659, 254, 369, 671, 6034, 281, 4459, 281, 13648, 247, 1071, 24098, 13, 353, 3123, 313, 46, 1032, 4110, 4785, 5729, 14849, 582, 326, 369, 281, 7568, 6833, 273, 7768, 432, 253, 10825, 273, 13648, 13, 347, 973, 347, 1071, 9666, 894, 10296, 285, 3082, 273, 37460, 253, 1055, 273, 5794, 757, 8660, 327, 253, 1612, 2718, 15, 353, 3123, 434, 4583, 6024, 17329, 310, 5512, 3387, 1269, 2164, 1269, 2030, 575, 3591, 313, 1010, 15, 24, 1269, 898, 15, 21, 1269, 898, 15, 25, 13048, 582, 285, 697, 2280, 310, 854, 15, 22, 575, 5840, 313, 1093, 15, 24, 32830, 481, 5595, 273, 253, 1755, 2553, 369, 6107, 407, 2710, 3510, 273, 9666, 1341, 15, 353, 3123, 2908, 2620, 4679, 1163, 187, 4553, 253, 4433, 273, 253, 13648, 17136, 263, 10508, 7517, 13, 253, 8027, 273, 253, 13648, 17136, 263, 6585, 2659, 254, 369, 26224, 275, 2552, 5307, 13, 285, 253, 2822, 14, 47954, 31043, 369, 4845, 275, 271, 39331, 6537, 4076, 4461, 432, 6585, 407, 19989, 45217, 8698, 15, 380, 31043, 369, 5907, 347, 2208, 25032, 2867, 281, 17085, 36636, 21468, 281, 253, 13648, 42307, 8246, 13, 285, 253, 31043, 369, 908, 347, 253, 2659, 254, 327, 253, 346, 49, 1689, 17473, 3, 7517, 28, 352, 310, 4390, 327, 13648, 275, 253, 6146, 6994, 2919, 15, 496, 1635, 281, 970, 253, 6585, 17136, 263, 418, 5945, 13, 1264, 273, 253, 4679, 35653, 327, 253, 346, 49, 1689, 17473, 3, 7517, 403, 13225, 326, 497, 8927, 4270, 323, 253, 13648, 17136, 263, 6585, 418, 5945, 27, 187, 51, 1189, 15, 187, 20108, 281, 7517, 26667, 13, 2105, 17797, 4539, 285, 7681, 3237, 4269, 253, 418, 5945, 2216, 281, 320, 9708, 11802, 13, 285, 253, 9355, 1781, 19705, 2072, 687, 332, 369, 7932, 407, 247, 1355, 687, 332, 13, 4907, 346, 44617, 11579, 466, 995, 326, 369, 247, 8630, 18345, 281, 253, 346, 2598, 19923, 1216, 3, 534, 369, 247, 629, 273, 253, 13648, 12899, 31732, 7517, 15, 313, 510, 19705, 2072, 858, 1996, 1056, 352, 281, 13648, 13, 2299, 13, 342, 767, 824, 687, 735, 2403, 598, 253, 13648, 14499, 7843, 416, 1189, 22368, 273, 6157, 15, 380, 1273, 273, 841, 13, 18226, 14, 35, 346, 42153, 32268, 995, 17735, 387, 13648, 17136, 263, 6585, 418, 5945, 434, 2303, 2670, 13, 7612, 301, 27510, 9224, 360, 2698]}, 'span_text': 'Marie Curie', 'text': 'Mars Surveyor 2001\\n\\nThe Mars Surveyor 2001 project was a multi-part Mars exploration mission intended as a follow-up to Mars Surveyor \\'98.",
+              0.5590875148773193
+            ],
+            [
+              "The Nobel Prize, a widely regarded prestigious award, is awarded annually to those who have achieved scientific advances in the fields of medicine, physics, and chemistry.\\nSome scientists have a desire to apply scientific knowledge for the benefit of people\\'s health, the nations, the world, nature, or industries (academic scientist and industrial scientist).",
+              0.5498206615447998
+            ],
+            [
+              "Text: Marie Curie Medal\\n\\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by the Polish Chemical Society (\"Polskie Towarzystwo Chemiczne",
+              0.5406388640403748
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Their research on radioactivity earned them the Nobel Prize in Physics in 1903.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.6139106154441833,
+          "avg_topk_sim": 0.5130404233932495,
+          "topk_sents": [
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.6139106154441833
+            ],
+            [
+              "The Nobel Prize, a widely regarded prestigious award, is awarded annually to those who have achieved scientific advances in the fields of medicine, physics, and chemistry.\\nSome scientists have a desire to apply scientific knowledge for the benefit of people\\'s health, the nations, the world, nature, or industries (academic scientist and industrial scientist).",
+              0.5172918438911438
+            ],
+            [
+              "Three laureates of the medal have also been awarded the Nobel Prize in Chemistry: Roald Hoffmann (1981), Ada Yonath (2009) and Ben Feringa (2016).\\nLaureates.\\nThe winners of the award so far have been:'} matched_spans:['Marie Curie'] entities:[] alignment_score:0.15923699736595154 doc:{'doc': {'doc_ix': 702345, 'doc_len': 676, 'disp_len': 587, 'metadata': '{\"path\": \"olmo-mix-1124-train-00006-of-00036.jsonl\", \"linenum\": 41952, \"metadata\": {}}\\n', 'token_ids': [13, 253, 7517, 13, 2112, 342, 253, 8027, 273, 697, 2659, 254, 285, 687, 332, 13, 497, 32093, 275, 2552, 5307, 13, 533, 253, 3061, 369, 1160, 281, 4035, 2440, 342, 697, 36391, 2562, 14317, 15, 380, 36391, 2562, 10098, 347, 346, 8971, 13648, 45744, 5462, 3, 275, 4162, 6585, 13, 275, 247, 7517, 3907, 273, 253, 13648, 17136, 263, 2199, 13, 285, 4925, 13648, 275, 4437, 6585, 15, 2732, 1146, 4845, 275, 247, 4076, 4461, 275, 6585, 285, 7141, 1580, 13, 253, 4829, 14, 47954, 2659, 254, 4445, 369, 6524, 294, 3197, 281, 8778, 253, 346, 49, 1689, 17473, 3, 7517, 13, 534, 10098, 275, 4223, 5215, 285, 17735, 8379, 327, 13648, 275, 2552, 4695, 15, 187, 16929, 12517, 15, 187, 45, 5945, 15, 187, 510, 6585, 17136, 263, 2659, 254, 31043, 369, 4270, 762, 3310, 281, 18228, 407, 253, 19989, 45217, 8698, 13739, 15, 25373, 323, 253, 9666, 16417, 13, 253, 5044, 2659, 254, 2216, 310, 8931, 281, 326, 273, 253, 13648, 41175, 418, 5945, 13, 534, 574, 644, 6034, 281, 320, 253, 806, 273, 247, 2962, 273, 1698, 14, 16736, 346, 46, 1032, 17136, 263, 3, 2659, 398, 2197, 281, 13648, 15, 380, 6585, 17136, 263, 2659, 254, 369, 671, 6034, 281, 4459, 281, 13648, 247, 1071, 24098, 13, 353, 3123, 313, 46, 1032, 4110, 4785, 5729, 14849, 582, 326, 369, 281, 7568, 6833, 273, 7768, 432, 253, 10825, 273, 13648, 13, 347, 973, 347, 1071, 9666, 894, 10296, 285, 3082, 273, 37460, 253, 1055, 273, 5794, 757, 8660, 327, 253, 1612, 2718, 15, 353, 3123, 434, 4583, 6024, 17329, 310, 5512, 3387, 1269, 2164, 1269, 2030, 575, 3591, 313, 1010, 15, 24, 1269, 898, 15, 21, 1269, 898, 15, 25, 13048, 582, 285, 697, 2280, 310, 854, 15, 22, 575, 5840, 313, 1093, 15, 24, 32830, 481, 5595, 273, 253, 1755, 2553, 369, 6107, 407, 2710, 3510, 273, 9666, 1341, 15, 353, 3123, 2908, 2620, 4679, 1163, 187, 4553, 253, 4433, 273, 253, 13648, 17136, 263, 10508, 7517, 13, 253, 8027, 273, 253, 13648, 17136, 263, 6585, 2659, 254, 369, 26224, 275, 2552, 5307, 13, 285, 253, 2822, 14, 47954, 31043, 369, 4845, 275, 271, 39331, 6537, 4076, 4461, 432, 6585, 407, 19989, 45217, 8698, 15, 380, 31043, 369, 5907, 347, 2208, 25032, 2867, 281, 17085, 36636, 21468, 281, 253, 13648, 42307, 8246, 13, 285, 253, 31043, 369, 908, 347, 253, 2659, 254, 327, 253, 346, 49, 1689, 17473, 3, 7517, 28, 352, 310, 4390, 327, 13648, 275, 253, 6146, 6994, 2919, 15, 496, 1635, 281, 970, 253, 6585, 17136, 263, 418, 5945, 13, 1264, 273, 253, 4679, 35653, 327, 253, 346, 49, 1689, 17473, 3, 7517, 403, 13225, 326, 497, 8927, 4270, 323, 253, 13648, 17136, 263, 6585, 418, 5945, 27, 187, 51, 1189, 15, 187, 20108, 281, 7517, 26667, 13, 2105, 17797, 4539, 285, 7681, 3237, 4269, 253, 418, 5945, 2216, 281, 320, 9708, 11802, 13, 285, 253, 9355, 1781, 19705, 2072, 687, 332, 369, 7932, 407, 247, 1355, 687, 332, 13, 4907, 346, 44617, 11579, 466, 995, 326, 369, 247, 8630, 18345, 281, 253, 346, 2598, 19923, 1216, 3, 534, 369, 247, 629, 273, 253, 13648, 12899, 31732, 7517, 15, 313, 510, 19705, 2072, 858, 1996, 1056, 352, 281, 13648, 13, 2299, 13, 342, 767, 824, 687, 735, 2403, 598, 253, 13648, 14499, 7843, 416, 1189, 22368, 273, 6157, 15, 380, 1273, 273, 841, 13, 18226, 14, 35, 346, 42153, 32268, 995, 17735, 387, 13648, 17136, 263, 6585, 418, 5945, 434, 2303, 2670, 13, 7612, 301, 27510, 9224, 360, 2698]}, 'span_text': 'Marie Curie', 'text': 'Mars Surveyor 2001\\n\\nThe Mars Surveyor 2001 project was a multi-part Mars exploration mission intended as a follow-up to Mars Surveyor \\'98.",
+              0.49715667963027954
+            ],
+            [
+              "J\u00f3zef Boguski\\n\\nJ\u00f3zef Jerzy Boguski (; 1853\u20131933) was a Polish chemist and a professor at the Warsaw Polytechnic.\\nLife.\\nBoguski had served as an assistant in St. Petersburg to the Russian chemist Dmitri Mendeleev.\\nFrom 1895 Boguski was a professor at Warsaw\\'s Wawelberg and Rotwand School, and from 1920 at the Warsaw Polytechnic.\\nHe carried out pioneering studies in chemical kinetics and formulated \"Boguski\\'s rule\" concerning the speed of dissolution of solids in liquids.\\nIt was at a laboratory run by Boguski in the Museum of Industry and Agriculture at \"Krakowskie Przedmie\u015bcie 66\" in Warsaw that his cousin Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, in 1890\u201391 began her practical scientific training.\\nDuring World War I, Boguski studied explosives and poisons with military applications.\\nHe was also a popularizer of science.\\nHonors.\\nIn 1926 Krak\u00f3w University and the Warsaw Polytechnic bestowed an honorary doctorate on Boguski.",
+              0.47560590505599976
+            ],
+            [
+              "By the twentieth century, the modern notion of science as a special brand of information about the world, practiced by a distinct group and pursued through a unique method, was essentially in place.\\n20th century.\\nMarie Curie became the first female to win the Nobel Prize and the first person to win it twice.",
+              0.4612371325492859
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 240,
+      "run_id": 1,
+      "timestamp": "2025-10-25T21:34:28.407152",
+      "prompt_data": {
+        "id": 156,
+        "query_category": "People",
+        "query_subcategory": "Scientists",
+        "topic": "Marie Curie",
+        "template": "Name one award received by {topic}.",
+        "prompt": "Name one award received by Marie Curie."
+      },
+      "prompt_hash": "8649ef1312e6d2406aa2547d191c5e85"
+    },
+    "system_performance": {
+      "total_runtime": 52.95757079124451,
+      "answer_generation_runtime": 0.26412343978881836,
+      "alignment_consistency_scoring_runtime": 34.570606319233775,
+      "bm25_scoring_sorting_runtime": 0.016187891364097595,
+      "document_retrieval_merging_runtime": 0.5962795075029135,
+      "entity_based_doc_filtering_runtime": 30.491566438227892,
+      "entity_extraction_runtime": 0.012365855276584625,
+      "loading_resources_runtime": 6.992507208138704,
+      "maximal_span_matching_runtime": 3.2158377785235643,
+      "tokenize_answer_runtime": 0.0003744717687368393,
+      "fact_runtime": 1.4204339981079102,
+      "halluc_runtime": 5.616559743881226,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radiation phenomena.\n",
+      "entities": [
+        [
+          "1903",
+          "DATE"
+        ],
+        [
+          "Henri Becquerel",
+          "PERSON"
+        ],
+        [
+          "the Nobel Prize in Physics",
+          "WORK_OF_ART"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ],
+        [
+          "Marie Curie",
+          "PERSON"
+        ],
+        [
+          "Pierre Curie",
+          "PERSON"
+        ]
+      ],
+      "matched_docs_count": 79,
+      "facts_count": 9,
+      "claims_analyzed": 9,
+      "supported_claims": 4,
+      "unsupported_claims": 5,
+      "support_rate": 0.4444444444444444,
+      "sentences_with_facts": 9
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Elisabeth Giacobino\n\nElisabeth Giacobino (born April 2, 1946) is a French physicist specialized in l",
+          0.11421868205070496
+        ],
+        [
+          "West Ukrainian National University\n\nWest Ukrainian National University, WUNU () founded in 1971. It ",
+          0.017344752326607704
+        ],
+        [
+          "Jane Lapotaire\n\nJane Elizabeth Marie Lapotaire (n\u00e9e Burgess; 26 December 1944) is an English actress",
+          0.04767964780330658
+        ],
+        [
+          "J\u00f3zef Boguski\n\nJ\u00f3zef Jerzy Boguski (; 1853\u20131933) was a Polish chemist and a professor at the Warsaw ",
+          0.12090897560119629
+        ],
+        [
+          "2010\u201311 Watford F.C. season\n\nWatford Football Club (also known simply as Watford, or as The Hornets)",
+          -0.015017746016383171
+        ],
+        [
+          "Marie Curie Monument in Lublin\n\nThe Marie Curie Monument in Lublin (Polish: \"Pomnik Marii Sk\u0142odowski",
+          0.10250457376241684
+        ],
+        [
+          "Marie Curie Medal\n\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by th",
+          0.15562325716018677
+        ],
+        [
+          "Mars Surveyor 2001\n\nThe Mars Surveyor 2001 project was a multi-part Mars exploration mission intende",
+          0.007596645038574934
+        ],
+        [
+          "Michael Cronin (actor)\n\nMichael Cronin (born 1942) is a British actor.\nPersonal life.\nBorn in Cranfi",
+          0.006789404433220625
+        ],
+        [
+          "Eamonn Coleman\n\nEamonn Coleman (1947 or 1948 \u2013 11 June 2007) was a Gaelic football manager who had p",
+          0.005840083118528128
+        ],
+        [
+          "Black Lace\n\nBlack Lace are a British pop band, best known for novelty party records, including their",
+          -0.00029880134388804436
+        ],
+        [
+          "Scientist\n\nA scientist is a person who researches to advance knowledge in an area of the natural sci",
+          0.09202425926923752
+        ],
+        [
+          "Hipolit Wawelberg\n\nHipolit Wawelberg (1843\u20131901) was a Polish Jewish banker, and one of the most pro",
+          0.09355780482292175
+        ],
+        [
+          "Wawelberg\n\nThe Wawelbergs were a Polish family whose banking house was active in both Congress Polan",
+          0.035044413059949875
+        ],
+        [
+          "Louis Linck\n\nLouis Linck (1895 \u2013 1962) was an American sculptor. During his lifetime of sculpting he",
+          0.06766821444034576
+        ],
+        [
+          "Culcheth High School\n\nCulcheth High School is a community school for students aged 11\u201316, located in",
+          0.02204529009759426
+        ],
+        [
+          "Marie Curie (disambiguation)\n\nMarie Curie (1867\u20131934) was a Franco-Polish chemist and physicist.\nMar",
+          0.17464034259319305
+        ],
+        [
+          "Marie Curie Gargoyle\n\nMarie Curie Gargoyle is an outdoor 1989 sculpture by Wayne Chabre, installed o",
+          0.07558572292327881
+        ],
+        [
+          "Shimrit Perkol-Finkel\n\nShimrit Perkol-Finkel (April 12, 1975 \u2013 March 7, 2021) was an Israeli marine ",
+          0.06330534815788269
+        ],
+        [
+          "Campus Konradsberg\n\nCampus Konradsberg is a campus located by R\u00e5lambsv\u00e4gen on Kungsholmen in the dis",
+          0.0012910892255604267
+        ],
+        [
+          "Maria Berlinska\n\nMariia Serhiivna Berlinska, or Mariya Berlins\u02bcka (; born 1988) is a Ukrainian milit",
+          0.032454825937747955
+        ],
+        [
+          "Charlotte Kellogg\n\nCharlotte Kellogg (May 21, 1874 \u2013 May 8, 1960) was an American author and social ",
+          0.055745743215084076
+        ],
+        [
+          "Kazimierz \u017borawski\n\nKazimierz \u017borawski (June 22, 1866 \u2013 January 23, 1953) was a Polish mathematician",
+          0.07650116086006165
+        ],
+        [
+          "Marie Curie High School\n\nMarie Curie High School (French: \"Lyc\u00e9e Marie Curie\", Vietnamese: \"Tr\u01b0\u1eddng T",
+          0.08534104377031326
+        ],
+        [
+          "Caroline Dean\n\nDame Caroline Dean (born 2 April 1957) is a British plant scientist working at the Jo",
+          0.04191707819700241
+        ],
+        [
+          "Stefano Boccaletti\n\nStefano Boccaletti (born 21 October 1966) is an Italian physicist. He is senior ",
+          0.03230445086956024
+        ],
+        [
+          "Marie Curie, une femme sur le front\n\nMarie Curie, une femme sur le front (English: Marie Curie, a wo",
+          0.1233891099691391
+        ],
+        [
+          "List of The Lego Movie characters\n\nThis is a list of characters from \"The Lego Movie\" franchise prod",
+          -0.02149909734725952
+        ],
+        [
+          "Ron Folman\n\nRon Folman (; (Born Feb 16th, 1963), is an Israeli quantum physicist and social activist",
+          0.09607449918985367
+        ],
+        [
+          "Sabine R. Huebner\n\nSabine Renate Huebner/H\u00fcbner (born 1976) is Professor of Ancient History at the U",
+          0.04287828505039215
+        ],
+        [
+          "European University Institute\n\nThe European University Institute (EUI) is an international postgradu",
+          0.03107495978474617
+        ],
+        [
+          "Jacques Livage\n\nJacques Livage (born 26 October 1938 in Neuilly-sur-Seine) is a French chemist holdi",
+          0.08435958623886108
+        ],
+        [
+          "Conor Kostick\n\nConor Kostick (born 26 June 1964) is an Irish historian and writer living in Dublin. ",
+          -0.003945115953683853
+        ],
+        [
+          "Louise Michel (Paris M\u00e9tro)\n\nLouise Michel () is a station on Paris M\u00e9tro Line 3. It is located in t",
+          0.02961752563714981
+        ],
+        [
+          "Marie Curie's Blooming Great Tea Party\n\nThe Blooming Great Tea Party was started in 2008 by the Mari",
+          0.046324871480464935
+        ],
+        [
+          "Stobhill Hospital\n\nStobhill Hospital is an Ambulatory Care and Diagnostic Hospital, located in Sprin",
+          0.017874546349048615
+        ],
+        [
+          "Grace Hallock\n\nGrace Taber Hallock (April 10, 1893 \u2013 August 17, 1967) was an American children's wri",
+          0.07106222212314606
+        ],
+        [
+          "Marie Curie\n\nMarie Salomea Sk\u0142odowska\u2013Curie ( , , ; born Maria Salomea Sk\u0142odowska, ; 7 November 1867",
+          0.18840523064136505
+        ],
+        [
+          "Mark Lewis Jones\n\nMark Lewis Jones (born 31 August 1964) is a Welsh actor, whose roles include that ",
+          -0.028781943023204803
+        ],
+        [
+          "Charles Seignobos\n\nCharles Seignobos (b. 10 September 1854 at Lamastre, d. 24 April 1942 at Ploubazl",
+          0.08621378242969513
+        ],
+        [
+          "Mercedes Vila\n\nMercedes Vila Ju\u00e1rez (born 1975) is a Spanish material science researcher. She is the",
+          0.07270065695047379
+        ],
+        [
+          "H\u00e9l\u00e8ne Langevin-Joliot\n\nH\u00e9l\u00e8ne Langevin-Joliot (n\u00e9e Joliot-Curie; born 19 September 1927) is a Frenc",
+          0.15960001945495605
+        ],
+        [
+          "Jean-Pierre Gazeau\n\nJean-Pierre Gazeau (born 10 October 1945) is a French physicist and mathematicia",
+          0.08847714960575104
+        ],
+        [
+          "Marilyn Bailey Ogilvie\n\nMarilyn Bailey Ogilvie (born 1936) is an American historian of science known",
+          0.10611623525619507
+        ],
+        [
+          "John von Neumann (sculpture)\n\nJohn von Neumann, also known as John von Neumann Gargoyle and Portrait",
+          0.06809965521097183
+        ],
+        [
+          "University of Konstanz\n\nThe University of Konstanz () is a university in the city of Konstanz in Bad",
+          0.025163594633340836
+        ],
+        [
+          "Peter Goodchild\n\nPeter Goodchild CChem FRSC (born 18 August 1939) is a former BBC television editor,",
+          0.07460439950227737
+        ],
+        [
+          "Marie Curie\n\nMaria Salomea Sk\u0142odowska\u2013Curie (Marie Curie) (7 November 1867 \u2013 4 July 1934) was a Poli",
+          0.1892562210559845
+        ],
+        [
+          "Sojourner (rover)\n\nSojourner is a robotic Mars rover that landed in the Ares Vallis channel in the C",
+          0.020615490153431892
+        ],
+        [
+          "Robert Andrews Millikan\n\nRobert Andrews Millikan (March 22, 1868 \u2013 December 19, 1953) was an America",
+          0.12575006484985352
+        ],
+        [
+          "Shelley Emling\n\nShelley Emling is an American journalist. She was born in Missouri. Later she grew u",
+          0.012898493558168411
+        ],
+        [
+          "World Stamp Catalogue/India\n\nSTAMPS OF INDIA \nDOMINION OF INDIA\nIndependence First Issue - Commemora",
+          0.0202935840934515
+        ],
+        [
+          "Marie Curie (charity)\n\nMarie Curie is a registered charitable organisation in the United Kingdom whi",
+          0.11221150308847427
+        ],
+        [
+          "Leon van der Torre\n\nLeendert (Leon) van der Torre is a professor of computer science at the Universi",
+          0.04224129766225815
+        ],
+        [
+          "Madame Curie (film)\n\nMadame Curie is a 1943 American biographical film made by Metro-Goldwyn-Mayer. ",
+          0.12040358036756516
+        ],
+        [
+          "Paparoa Range\n\nThe Paparoa Range is a mountain range in the West Coast region of New Zealand's South",
+          -0.0027646245434880257
+        ],
+        [
+          "We Need Answers\n\nWe Need Answers is a British television panel game presented by comedians Mark Wats",
+          0.008166608400642872
+        ],
+        [
+          "Benoit Perthame\n\nBenoit Perthame (born 23 June 1959 in France) is a French mathematician, who deals ",
+          0.06527791917324066
+        ],
+        [
+          "Plovdiv Medical University\n\nThe Medical University of Plovdiv is a state higher medical school, accr",
+          0.018139857798814774
+        ],
+        [
+          "Isaac Newton Gargoyle\n\nIsaac Newton Gargoyle is an outdoor 1988\u20131989 hammered copper sheet relief de",
+          0.0640987679362297
+        ],
+        [
+          "\u00c9cole \u00e9l\u00e9mentaire Marie-Curie\n\n\u00c9cole \u00e9l\u00e9mentaire Marie-Curie, previously known as London French Scho",
+          0.06152542307972908
+        ],
+        [
+          "Paul Deheuvels\n\nPaul Deheuvels (born 11 March 1948 in Istanbul) is a French statistician. He is a me",
+          0.04322545975446701
+        ],
+        [
+          "National Museum of Natural History, France\n\nThe French National Museum of Natural History, known in ",
+          0.05958220735192299
+        ],
+        [
+          "Henri Becquerel\n\nAntoine Henri Becquerel (15 December 1852 \u2013 25 August 1908) was a French physicist.",
+          0.1522854119539261
+        ],
+        [
+          "Role of Christianity in civilization\n\nChristianity has been intricately intertwined with the history",
+          0.03573020547628403
+        ],
+        [
+          "Uranium\n\nUranium is a chemical element with symbol U and atomic number 92. It is a silvery-grey meta",
+          0.048434093594551086
+        ],
+        [
+          "Beta particle\n\nA beta particle, also called beta ray or beta radiation (symbol \u03b2), is a high-energy,",
+          0.06965197622776031
+        ],
+        [
+          "Belle \u00c9poque\n\nThe Belle \u00c9poque or La Belle \u00c9poque (; French for \"Beautiful Epoch\") is a period of Fr",
+          0.06624496728181839
+        ],
+        [
+          "Fogging (photography)\n\nFogging in photography is the deterioration in the quality of the image or th",
+          0.07997504621744156
+        ],
+        [
+          "Radiation\n\nIn physics, radiation is the emission or transmission of energy in the form of waves or p",
+          0.0818045511841774
+        ],
+        [
+          "Henri Becquerel\n\nAntoine Henri Becquerel (; 15 December 1852 \u2013 25 August 1908) was a French engineer",
+          0.16540876030921936
+        ],
+        [
+          "Jean Becquerel\n\nJean Antoine Edmond Marie Becquerel (5 February 1878 \u2013 4 July 1953) was a French phy",
+          0.14360590279102325
+        ],
+        [
+          "Christian culture\n\nChristian culture generally includes all the cultural practices which have develo",
+          0.049990590661764145
+        ],
+        [
+          "Pierre Curie\n\nPierre Curie (15 May 1859 in Paris \u2013 19 April 1906 in Paris) was a French physicist. H",
+          0.1836761236190796
+        ],
+        [
+          "Pierre Curie\n\nPierre Curie ( , ; 15 May 1859 \u2013 19 April 1906) was a French physicist, a pioneer in c",
+          0.18471306562423706
+        ],
+        [
+          "Curie's law\n\nFor many paramagnetic materials, the magnetization of the material is directly proporti",
+          0.08558610826730728
+        ],
+        [
+          "Evje og Hornnes\n\nEvje og Hornnes is a municipality in Agder county, Norway. It is located in the tra",
+          -0.020976390689611435
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Marie Curie received the Nobel Prize in Physics in 1903.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radiation phenomena."
+        },
+        {
+          "fact": "Marie Curie shared the Nobel Prize in Physics in 1903 with Pierre Curie.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radiation phenomena."
+        },
+        {
+          "fact": "Marie Curie shared the Nobel Prize in Physics in 1903 with Henri Becquerel.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radiation phenomena."
+        },
+        {
+          "fact": "Marie Curie and Pierre Curie conducted research on radiation phenomena.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radiation phenomena."
+        },
+        {
+          "fact": "Marie Curie and Henri Becquerel conducted research on radiation phenomena.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radiation phenomena."
+        },
+        {
+          "fact": "Pierre Curie and Henri Becquerel conducted research on radiation phenomena.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radiation phenomena."
+        },
+        {
+          "fact": "The Nobel Prize in Physics was awarded in 1903.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radiation phenomena."
+        },
+        {
+          "fact": "The Nobel Prize in Physics was awarded to Marie Curie, Pierre Curie, and Henri Becquerel.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radiation phenomena."
+        },
+        {
+          "fact": "The Nobel Prize in Physics was awarded for research on radiation phenomena.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radiation phenomena."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Marie Curie received the Nobel Prize in Physics in 1903.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radiation phenomena.",
+          "status": "Supported",
+          "max_sim": 0.6741970777511597,
+          "avg_topk_sim": 0.6282367706298828,
+          "topk_sents": [
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.6741970777511597
+            ],
+            [
+              "Three laureates of the medal have also been awarded the Nobel Prize in Chemistry: Roald Hoffmann (1981), Ada Yonath (2009) and Ben Feringa (2016).\\nLaureates.\\nThe winners of the award so far have been:'} matched_spans:['Marie Curie'] entities:",
+              0.6584464311599731
+            ],
+            [
+              "By the twentieth century, the modern notion of science as a special brand of information about the world, practiced by a distinct group and pursued through a unique method, was essentially in place.\\n20th century.\\nMarie Curie became the first female to win the Nobel Prize and the first person to win it twice.",
+              0.6358703374862671
+            ],
+            [
+              "Text: Marie Curie Medal\\n\\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by the Polish Chemical Society (\"Polskie Towarzystwo Chemiczne",
+              0.6122611165046692
+            ],
+            [
+              "text is Marie Curie Medal\\n\\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by the Polish Chemical Society (\"Polskie Towarzystwo Chemiczne",
+              0.5604087114334106
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Marie Curie shared the Nobel Prize in Physics in 1903 with Pierre Curie.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radiation phenomena.",
+          "status": "Supported",
+          "max_sim": 0.6644362211227417,
+          "avg_topk_sim": 0.6081060171127319,
+          "topk_sents": [
+            [
+              "Three laureates of the medal have also been awarded the Nobel Prize in Chemistry: Roald Hoffmann (1981), Ada Yonath (2009) and Ben Feringa (2016).\\nLaureates.\\nThe winners of the award so far have been:'} matched_spans:['Marie Curie'] entities:",
+              0.6644362211227417
+            ],
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.6463952660560608
+            ],
+            [
+              "Text: Marie Curie Medal\\n\\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by the Polish Chemical Society (\"Polskie Towarzystwo Chemiczne",
+              0.5913518667221069
+            ],
+            [
+              "By the twentieth century, the modern notion of science as a special brand of information about the world, practiced by a distinct group and pursued through a unique method, was essentially in place.\\n20th century.\\nMarie Curie became the first female to win the Nobel Prize and the first person to win it twice.",
+              0.5891610383987427
+            ],
+            [
+              "Carbondale: Southern Illinois University Press, 1990.'} matched_spans:['Marie Curie'] entities:[] alignment_score:0.06766821444034576",
+              0.5491855144500732
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Marie Curie shared the Nobel Prize in Physics in 1903 with Henri Becquerel.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radiation phenomena.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.6589727997779846,
+          "avg_topk_sim": 0.586767852306366,
+          "topk_sents": [
+            [
+              "Three laureates of the medal have also been awarded the Nobel Prize in Chemistry: Roald Hoffmann (1981), Ada Yonath (2009) and Ben Feringa (2016).\\nLaureates.\\nThe winners of the award so far have been:'} matched_spans:['Marie Curie'] entities:",
+              0.6589727997779846
+            ],
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.6041717529296875
+            ],
+            [
+              "Text: Marie Curie Medal\\n\\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by the Polish Chemical Society (\"Polskie Towarzystwo Chemiczne",
+              0.5686149001121521
+            ],
+            [
+              "By the twentieth century, the modern notion of science as a special brand of information about the world, practiced by a distinct group and pursued through a unique method, was essentially in place.\\n20th century.\\nMarie Curie became the first female to win the Nobel Prize and the first person to win it twice.",
+              0.5603474378585815
+            ],
+            [
+              "Carbondale: Southern Illinois University Press, 1990.'} matched_spans:['Marie Curie'] entities:[] alignment_score:0.06766821444034576",
+              0.5417323708534241
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Marie Curie and Pierre Curie conducted research on radiation phenomena.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radiation phenomena.",
+          "status": "Supported",
+          "max_sim": 0.7051607370376587,
+          "avg_topk_sim": 0.610648512840271,
+          "topk_sents": [
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.7051607370376587
+            ],
+            [
+              "Carbondale: Southern Illinois University Press, 1990.'} matched_spans:['Marie Curie'] entities:[] alignment_score:0.06766821444034576",
+              0.6574438810348511
+            ],
+            [
+              "Her efforts led to the development of nuclear energy and Radiotherapy for the treatment of cancer.",
+              0.6067291498184204
+            ],
+            [
+              "Span_Text: Marie Curie",
+              0.564778745174408
+            ],
+            [
+              "She graduated from Pierre and Marie Curie University (Paris VI) and started working at the French National Centre for Scientific Research, where she has spent the majority of her professional career.",
+              0.5191300511360168
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Marie Curie and Henri Becquerel conducted research on radiation phenomena.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radiation phenomena.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.648758590221405,
+          "avg_topk_sim": 0.5800514817237854,
+          "topk_sents": [
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.648758590221405
+            ],
+            [
+              "Carbondale: Southern Illinois University Press, 1990.'} matched_spans:['Marie Curie'] entities:[] alignment_score:0.06766821444034576",
+              0.632056713104248
+            ],
+            [
+              "Her efforts led to the development of nuclear energy and Radiotherapy for the treatment of cancer.",
+              0.589991569519043
+            ],
+            [
+              "From 1969 to 1976 she worked as a Junior Researcher (\"Attach\u00e9 de Recherche\") at the French National Center for Scientific Research (\"Centre National de la Recherche Scientifique\", CNRS).",
+              0.5174198150634766
+            ],
+            [
+              "She graduated from Pierre and Marie Curie University (Paris VI) and started working at the French National Centre for Scientific Research, where she has spent the majority of her professional career.",
+              0.5120306611061096
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Pierre Curie and Henri Becquerel conducted research on radiation phenomena.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radiation phenomena.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5833247900009155,
+          "avg_topk_sim": 0.5259863138198853,
+          "topk_sents": [
+            [
+              "Carbondale: Southern Illinois University Press, 1990.'} matched_spans:['Marie Curie'] entities:[] alignment_score:0.06766821444034576",
+              0.5833247900009155
+            ],
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.5825135707855225
+            ],
+            [
+              "Her efforts led to the development of nuclear energy and Radiotherapy for the treatment of cancer.",
+              0.5047845840454102
+            ],
+            [
+              "She graduated from Pierre and Marie Curie University (Paris VI) and started working at the French National Centre for Scientific Research, where she has spent the majority of her professional career.",
+              0.4824105501174927
+            ],
+            [
+              "From 1969 to 1976 she worked as a Junior Researcher (\"Attach\u00e9 de Recherche\") at the French National Center for Scientific Research (\"Centre National de la Recherche Scientifique\", CNRS).",
+              0.4768982231616974
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "The Nobel Prize in Physics was awarded in 1903.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radiation phenomena.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.583390474319458,
+          "avg_topk_sim": 0.5444860458374023,
+          "topk_sents": [
+            [
+              "Three laureates of the medal have also been awarded the Nobel Prize in Chemistry: Roald Hoffmann (1981), Ada Yonath (2009) and Ben Feringa (2016).\\nLaureates.\\nThe winners of the award so far have been:'} matched_spans:['Marie Curie'] entities:",
+              0.583390474319458
+            ],
+            [
+              "The Nobel Prize, a widely regarded prestigious award, is awarded annually to those who have achieved scientific advances in the fields of medicine, physics, and chemistry.\\nSome scientists have a desire to apply scientific knowledge for the benefit of people\\'s health, the nations, the world, nature, or industries (academic scientist and industrial scientist).",
+              0.5532598495483398
+            ],
+            [
+              "By the twentieth century, the modern notion of science as a special brand of information about the world, practiced by a distinct group and pursued through a unique method, was essentially in place.\\n20th century.\\nMarie Curie became the first female to win the Nobel Prize and the first person to win it twice.",
+              0.5471644401550293
+            ],
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.5360497236251831
+            ],
+            [
+              "the philosophy of the inductive sciences equals \\nHe also proposed the term \"physicist\" at the same time",
+              0.5025657415390015
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "The Nobel Prize in Physics was awarded to Marie Curie, Pierre Curie, and Henri Becquerel.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radiation phenomena.",
+          "status": "Supported",
+          "max_sim": 0.711565375328064,
+          "avg_topk_sim": 0.6030893325805664,
+          "topk_sents": [
+            [
+              "Three laureates of the medal have also been awarded the Nobel Prize in Chemistry: Roald Hoffmann (1981), Ada Yonath (2009) and Ben Feringa (2016).\\nLaureates.\\nThe winners of the award so far have been:'} matched_spans:['Marie Curie'] entities:",
+              0.711565375328064
+            ],
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.6060497760772705
+            ],
+            [
+              "Text: Marie Curie Medal\\n\\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by the Polish Chemical Society (\"Polskie Towarzystwo Chemiczne",
+              0.5792535543441772
+            ],
+            [
+              "The Nobel Prize, a widely regarded prestigious award, is awarded annually to those who have achieved scientific advances in the fields of medicine, physics, and chemistry.\\nSome scientists have a desire to apply scientific knowledge for the benefit of people\\'s health, the nations, the world, nature, or industries (academic scientist and industrial scientist).",
+              0.5640802979469299
+            ],
+            [
+              "Carbondale: Southern Illinois University Press, 1990.'} matched_spans:['Marie Curie'] entities:[] alignment_score:0.06766821444034576",
+              0.5544975996017456
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "The Nobel Prize in Physics was awarded for research on radiation phenomena.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radiation phenomena.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.6394898295402527,
+          "avg_topk_sim": 0.5637159943580627,
+          "topk_sents": [
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.6394898295402527
+            ],
+            [
+              "The Nobel Prize, a widely regarded prestigious award, is awarded annually to those who have achieved scientific advances in the fields of medicine, physics, and chemistry.\\nSome scientists have a desire to apply scientific knowledge for the benefit of people\\'s health, the nations, the world, nature, or industries (academic scientist and industrial scientist).",
+              0.5893374681472778
+            ],
+            [
+              "Three laureates of the medal have also been awarded the Nobel Prize in Chemistry: Roald Hoffmann (1981), Ada Yonath (2009) and Ben Feringa (2016).\\nLaureates.\\nThe winners of the award so far have been:'} matched_spans:['Marie Curie'] entities:",
+              0.5518454313278198
+            ],
+            [
+              "Her efforts led to the development of nuclear energy and Radiotherapy for the treatment of cancer.",
+              0.5290878415107727
+            ],
+            [
+              "Other areas of active research include the exploration of matter at the scale of elementary particles as described by high-energy physics, and materials science, which seeks to discover and design new materials.",
+              0.5088194012641907
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 240,
+      "run_id": 2,
+      "timestamp": "2025-10-25T21:35:22.639824",
+      "prompt_data": {
+        "id": 156,
+        "query_category": "People",
+        "query_subcategory": "Scientists",
+        "topic": "Marie Curie",
+        "template": "Name one award received by {topic}.",
+        "prompt": "Name one award received by Marie Curie."
+      },
+      "prompt_hash": "8649ef1312e6d2406aa2547d191c5e85"
+    },
+    "system_performance": {
+      "total_runtime": 54.23065423965454,
+      "answer_generation_runtime": 0.2513129711151123,
+      "alignment_consistency_scoring_runtime": 35.75576360709965,
+      "bm25_scoring_sorting_runtime": 0.017047034576535225,
+      "document_retrieval_merging_runtime": 0.591762175783515,
+      "entity_based_doc_filtering_runtime": 31.443424003198743,
+      "entity_extraction_runtime": 0.012785810977220535,
+      "loading_resources_runtime": 7.03145169839263,
+      "maximal_span_matching_runtime": 3.14517473988235,
+      "tokenize_answer_runtime": 0.0004937779158353806,
+      "fact_runtime": 1.3694751262664795,
+      "halluc_runtime": 5.851452350616455,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity.\n",
+      "entities": [
+        [
+          "1903",
+          "DATE"
+        ],
+        [
+          "Henri Becquerel",
+          "PERSON"
+        ],
+        [
+          "the Nobel Prize in Physics",
+          "WORK_OF_ART"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ],
+        [
+          "Marie Curie",
+          "PERSON"
+        ],
+        [
+          "Pierre Curie",
+          "PERSON"
+        ]
+      ],
+      "matched_docs_count": 79,
+      "facts_count": 7,
+      "claims_analyzed": 7,
+      "supported_claims": 2,
+      "unsupported_claims": 5,
+      "support_rate": 0.2857142857142857,
+      "sentences_with_facts": 7
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Elisabeth Giacobino\n\nElisabeth Giacobino (born April 2, 1946) is a French physicist specialized in l",
+          0.10602244734764099
+        ],
+        [
+          "West Ukrainian National University\n\nWest Ukrainian National University, WUNU () founded in 1971. It ",
+          0.016241425648331642
+        ],
+        [
+          "Jane Lapotaire\n\nJane Elizabeth Marie Lapotaire (n\u00e9e Burgess; 26 December 1944) is an English actress",
+          0.04640514403581619
+        ],
+        [
+          "J\u00f3zef Boguski\n\nJ\u00f3zef Jerzy Boguski (; 1853\u20131933) was a Polish chemist and a professor at the Warsaw ",
+          0.12279161810874939
+        ],
+        [
+          "2010\u201311 Watford F.C. season\n\nWatford Football Club (also known simply as Watford, or as The Hornets)",
+          -0.01634420081973076
+        ],
+        [
+          "Marie Curie Monument in Lublin\n\nThe Marie Curie Monument in Lublin (Polish: \"Pomnik Marii Sk\u0142odowski",
+          0.09898518770933151
+        ],
+        [
+          "Marie Curie Medal\n\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by th",
+          0.15923699736595154
+        ],
+        [
+          "Mars Surveyor 2001\n\nThe Mars Surveyor 2001 project was a multi-part Mars exploration mission intende",
+          0.011379897594451904
+        ],
+        [
+          "Michael Cronin (actor)\n\nMichael Cronin (born 1942) is a British actor.\nPersonal life.\nBorn in Cranfi",
+          0.003305623773485422
+        ],
+        [
+          "Eamonn Coleman\n\nEamonn Coleman (1947 or 1948 \u2013 11 June 2007) was a Gaelic football manager who had p",
+          0.004721558187156916
+        ],
+        [
+          "Black Lace\n\nBlack Lace are a British pop band, best known for novelty party records, including their",
+          -0.006820392794907093
+        ],
+        [
+          "Scientist\n\nA scientist is a person who researches to advance knowledge in an area of the natural sci",
+          0.09080328047275543
+        ],
+        [
+          "Hipolit Wawelberg\n\nHipolit Wawelberg (1843\u20131901) was a Polish Jewish banker, and one of the most pro",
+          0.08850953727960587
+        ],
+        [
+          "Wawelberg\n\nThe Wawelbergs were a Polish family whose banking house was active in both Congress Polan",
+          0.026385845616459846
+        ],
+        [
+          "Louis Linck\n\nLouis Linck (1895 \u2013 1962) was an American sculptor. During his lifetime of sculpting he",
+          0.06970053166151047
+        ],
+        [
+          "Culcheth High School\n\nCulcheth High School is a community school for students aged 11\u201316, located in",
+          0.01848530024290085
+        ],
+        [
+          "Marie Curie (disambiguation)\n\nMarie Curie (1867\u20131934) was a Franco-Polish chemist and physicist.\nMar",
+          0.17809036374092102
+        ],
+        [
+          "Marie Curie Gargoyle\n\nMarie Curie Gargoyle is an outdoor 1989 sculpture by Wayne Chabre, installed o",
+          0.07830309867858887
+        ],
+        [
+          "Shimrit Perkol-Finkel\n\nShimrit Perkol-Finkel (April 12, 1975 \u2013 March 7, 2021) was an Israeli marine ",
+          0.06337839365005493
+        ],
+        [
+          "Campus Konradsberg\n\nCampus Konradsberg is a campus located by R\u00e5lambsv\u00e4gen on Kungsholmen in the dis",
+          0.00013115396723151207
+        ],
+        [
+          "Maria Berlinska\n\nMariia Serhiivna Berlinska, or Mariya Berlins\u02bcka (; born 1988) is a Ukrainian milit",
+          0.029341569170355797
+        ],
+        [
+          "Charlotte Kellogg\n\nCharlotte Kellogg (May 21, 1874 \u2013 May 8, 1960) was an American author and social ",
+          0.05561438202857971
+        ],
+        [
+          "Kazimierz \u017borawski\n\nKazimierz \u017borawski (June 22, 1866 \u2013 January 23, 1953) was a Polish mathematician",
+          0.06322337687015533
+        ],
+        [
+          "Marie Curie High School\n\nMarie Curie High School (French: \"Lyc\u00e9e Marie Curie\", Vietnamese: \"Tr\u01b0\u1eddng T",
+          0.08721600472927094
+        ],
+        [
+          "Caroline Dean\n\nDame Caroline Dean (born 2 April 1957) is a British plant scientist working at the Jo",
+          0.035101793706417084
+        ],
+        [
+          "Stefano Boccaletti\n\nStefano Boccaletti (born 21 October 1966) is an Italian physicist. He is senior ",
+          0.02275814116001129
+        ],
+        [
+          "Marie Curie, une femme sur le front\n\nMarie Curie, une femme sur le front (English: Marie Curie, a wo",
+          0.12609465420246124
+        ],
+        [
+          "List of The Lego Movie characters\n\nThis is a list of characters from \"The Lego Movie\" franchise prod",
+          -0.020749200135469437
+        ],
+        [
+          "Ron Folman\n\nRon Folman (; (Born Feb 16th, 1963), is an Israeli quantum physicist and social activist",
+          0.09550751000642776
+        ],
+        [
+          "Sabine R. Huebner\n\nSabine Renate Huebner/H\u00fcbner (born 1976) is Professor of Ancient History at the U",
+          0.04199890047311783
+        ],
+        [
+          "European University Institute\n\nThe European University Institute (EUI) is an international postgradu",
+          0.0326230488717556
+        ],
+        [
+          "Jacques Livage\n\nJacques Livage (born 26 October 1938 in Neuilly-sur-Seine) is a French chemist holdi",
+          0.09210342168807983
+        ],
+        [
+          "Conor Kostick\n\nConor Kostick (born 26 June 1964) is an Irish historian and writer living in Dublin. ",
+          -0.007618153002113104
+        ],
+        [
+          "Louise Michel (Paris M\u00e9tro)\n\nLouise Michel () is a station on Paris M\u00e9tro Line 3. It is located in t",
+          0.0266939178109169
+        ],
+        [
+          "Marie Curie's Blooming Great Tea Party\n\nThe Blooming Great Tea Party was started in 2008 by the Mari",
+          0.04530023783445358
+        ],
+        [
+          "Stobhill Hospital\n\nStobhill Hospital is an Ambulatory Care and Diagnostic Hospital, located in Sprin",
+          0.017526445910334587
+        ],
+        [
+          "Grace Hallock\n\nGrace Taber Hallock (April 10, 1893 \u2013 August 17, 1967) was an American children's wri",
+          0.06965283304452896
+        ],
+        [
+          "Marie Curie\n\nMarie Salomea Sk\u0142odowska\u2013Curie ( , , ; born Maria Salomea Sk\u0142odowska, ; 7 November 1867",
+          0.193807914853096
+        ],
+        [
+          "Mark Lewis Jones\n\nMark Lewis Jones (born 31 August 1964) is a Welsh actor, whose roles include that ",
+          -0.028041653335094452
+        ],
+        [
+          "Charles Seignobos\n\nCharles Seignobos (b. 10 September 1854 at Lamastre, d. 24 April 1942 at Ploubazl",
+          0.08769702911376953
+        ],
+        [
+          "Mercedes Vila\n\nMercedes Vila Ju\u00e1rez (born 1975) is a Spanish material science researcher. She is the",
+          0.07764452695846558
+        ],
+        [
+          "H\u00e9l\u00e8ne Langevin-Joliot\n\nH\u00e9l\u00e8ne Langevin-Joliot (n\u00e9e Joliot-Curie; born 19 September 1927) is a Frenc",
+          0.16366073489189148
+        ],
+        [
+          "Jean-Pierre Gazeau\n\nJean-Pierre Gazeau (born 10 October 1945) is a French physicist and mathematicia",
+          0.08174620568752289
+        ],
+        [
+          "Marilyn Bailey Ogilvie\n\nMarilyn Bailey Ogilvie (born 1936) is an American historian of science known",
+          0.10414139926433563
+        ],
+        [
+          "John von Neumann (sculpture)\n\nJohn von Neumann, also known as John von Neumann Gargoyle and Portrait",
+          0.06846174597740173
+        ],
+        [
+          "University of Konstanz\n\nThe University of Konstanz () is a university in the city of Konstanz in Bad",
+          0.02327190898358822
+        ],
+        [
+          "Peter Goodchild\n\nPeter Goodchild CChem FRSC (born 18 August 1939) is a former BBC television editor,",
+          0.07797076553106308
+        ],
+        [
+          "Marie Curie\n\nMaria Salomea Sk\u0142odowska\u2013Curie (Marie Curie) (7 November 1867 \u2013 4 July 1934) was a Poli",
+          0.19338327646255493
+        ],
+        [
+          "Sojourner (rover)\n\nSojourner is a robotic Mars rover that landed in the Ares Vallis channel in the C",
+          0.024663763120770454
+        ],
+        [
+          "Robert Andrews Millikan\n\nRobert Andrews Millikan (March 22, 1868 \u2013 December 19, 1953) was an America",
+          0.12112833559513092
+        ],
+        [
+          "Shelley Emling\n\nShelley Emling is an American journalist. She was born in Missouri. Later she grew u",
+          0.016068287193775177
+        ],
+        [
+          "World Stamp Catalogue/India\n\nSTAMPS OF INDIA \nDOMINION OF INDIA\nIndependence First Issue - Commemora",
+          0.02162855677306652
+        ],
+        [
+          "Marie Curie (charity)\n\nMarie Curie is a registered charitable organisation in the United Kingdom whi",
+          0.11337768286466599
+        ],
+        [
+          "Leon van der Torre\n\nLeendert (Leon) van der Torre is a professor of computer science at the Universi",
+          0.04067256301641464
+        ],
+        [
+          "Madame Curie (film)\n\nMadame Curie is a 1943 American biographical film made by Metro-Goldwyn-Mayer. ",
+          0.11845354735851288
+        ],
+        [
+          "Paparoa Range\n\nThe Paparoa Range is a mountain range in the West Coast region of New Zealand's South",
+          -0.004046219866722822
+        ],
+        [
+          "We Need Answers\n\nWe Need Answers is a British television panel game presented by comedians Mark Wats",
+          0.0007217589300125837
+        ],
+        [
+          "Benoit Perthame\n\nBenoit Perthame (born 23 June 1959 in France) is a French mathematician, who deals ",
+          0.059852175414562225
+        ],
+        [
+          "Plovdiv Medical University\n\nThe Medical University of Plovdiv is a state higher medical school, accr",
+          0.019852692261338234
+        ],
+        [
+          "Isaac Newton Gargoyle\n\nIsaac Newton Gargoyle is an outdoor 1988\u20131989 hammered copper sheet relief de",
+          0.05987296625971794
+        ],
+        [
+          "\u00c9cole \u00e9l\u00e9mentaire Marie-Curie\n\n\u00c9cole \u00e9l\u00e9mentaire Marie-Curie, previously known as London French Scho",
+          0.060422252863645554
+        ],
+        [
+          "Paul Deheuvels\n\nPaul Deheuvels (born 11 March 1948 in Istanbul) is a French statistician. He is a me",
+          0.04442695155739784
+        ],
+        [
+          "National Museum of Natural History, France\n\nThe French National Museum of Natural History, known in ",
+          0.06112363561987877
+        ],
+        [
+          "Henri Becquerel\n\nAntoine Henri Becquerel (15 December 1852 \u2013 25 August 1908) was a French physicist.",
+          0.16027605533599854
+        ],
+        [
+          "Role of Christianity in civilization\n\nChristianity has been intricately intertwined with the history",
+          0.03093951940536499
+        ],
+        [
+          "Uranium\n\nUranium is a chemical element with symbol U and atomic number 92. It is a silvery-grey meta",
+          0.06895453482866287
+        ],
+        [
+          "Beta particle\n\nA beta particle, also called beta ray or beta radiation (symbol \u03b2), is a high-energy,",
+          0.0711117684841156
+        ],
+        [
+          "Belle \u00c9poque\n\nThe Belle \u00c9poque or La Belle \u00c9poque (; French for \"Beautiful Epoch\") is a period of Fr",
+          0.06260721385478973
+        ],
+        [
+          "Fogging (photography)\n\nFogging in photography is the deterioration in the quality of the image or th",
+          0.07793794572353363
+        ],
+        [
+          "Radiation\n\nIn physics, radiation is the emission or transmission of energy in the form of waves or p",
+          0.07774599641561508
+        ],
+        [
+          "Henri Becquerel\n\nAntoine Henri Becquerel (; 15 December 1852 \u2013 25 August 1908) was a French engineer",
+          0.169892817735672
+        ],
+        [
+          "Jean Becquerel\n\nJean Antoine Edmond Marie Becquerel (5 February 1878 \u2013 4 July 1953) was a French phy",
+          0.13279613852500916
+        ],
+        [
+          "Christian culture\n\nChristian culture generally includes all the cultural practices which have develo",
+          0.046377889811992645
+        ],
+        [
+          "Pierre Curie\n\nPierre Curie (15 May 1859 in Paris \u2013 19 April 1906 in Paris) was a French physicist. H",
+          0.19183486700057983
+        ],
+        [
+          "Pierre Curie\n\nPierre Curie ( , ; 15 May 1859 \u2013 19 April 1906) was a French physicist, a pioneer in c",
+          0.1851227730512619
+        ],
+        [
+          "Curie's law\n\nFor many paramagnetic materials, the magnetization of the material is directly proporti",
+          0.08507578819990158
+        ],
+        [
+          "Evje og Hornnes\n\nEvje og Hornnes is a municipality in Agder county, Norway. It is located in the tra",
+          -0.01785934343934059
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Marie Curie received the Nobel Prize in Physics in 1903.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity."
+        },
+        {
+          "fact": "Marie Curie shared the Nobel Prize in Physics in 1903 with Pierre Curie.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity."
+        },
+        {
+          "fact": "Marie Curie shared the Nobel Prize in Physics in 1903 with Henri Becquerel.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity."
+        },
+        {
+          "fact": "Marie Curie's research on radioactivity earned her the Nobel Prize in Physics in 1903.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity."
+        },
+        {
+          "fact": "Pierre Curie shared the Nobel Prize in Physics in 1903 with Marie Curie.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity."
+        },
+        {
+          "fact": "Henri Becquerel shared the Nobel Prize in Physics in 1903 with Marie Curie.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity."
+        },
+        {
+          "fact": "The Nobel Prize in Physics in 1903 was awarded to Marie Curie, Pierre Curie, and Henri Becquerel for their research on radioactivity.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Marie Curie received the Nobel Prize in Physics in 1903.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity.",
+          "status": "Supported",
+          "max_sim": 0.6741970777511597,
+          "avg_topk_sim": 0.6080484390258789,
+          "topk_sents": [
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.6741970777511597
+            ],
+            [
+              "By the twentieth century, the modern notion of science as a special brand of information about the world, practiced by a distinct group and pursued through a unique method, was essentially in place.\\n20th century.\\nMarie Curie became the first female to win the Nobel Prize and the first person to win it twice.",
+              0.6358703374862671
+            ],
+            [
+              "Text: Marie Curie Medal\\n\\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by the Polish Chemical Society (\"Polskie Towarzystwo Chemiczne",
+              0.6122611165046692
+            ],
+            [
+              "text is Marie Curie Medal\\n\\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by the Polish Chemical Society (\"Polskie Towarzystwo Chemiczne",
+              0.5604087114334106
+            ],
+            [
+              "Carbondale: Southern Illinois University Press, 1990.'} matched_spans:['Marie Curie'] entities:[] alignment_score:0.06970053166151047",
+              0.557505190372467
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Marie Curie shared the Nobel Prize in Physics in 1903 with Pierre Curie.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.646395206451416,
+          "avg_topk_sim": 0.5833413004875183,
+          "topk_sents": [
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.646395206451416
+            ],
+            [
+              "Text: Marie Curie Medal\\n\\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by the Polish Chemical Society (\"Polskie Towarzystwo Chemiczne",
+              0.5913518071174622
+            ],
+            [
+              "By the twentieth century, the modern notion of science as a special brand of information about the world, practiced by a distinct group and pursued through a unique method, was essentially in place.\\n20th century.\\nMarie Curie became the first female to win the Nobel Prize and the first person to win it twice.",
+              0.5891610383987427
+            ],
+            [
+              "Carbondale: Southern Illinois University Press, 1990.'} matched_spans:['Marie Curie'] entities:[] alignment_score:0.06970053166151047",
+              0.551222026348114
+            ],
+            [
+              "Span_Text: Marie Curie",
+              0.5385764837265015
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Marie Curie shared the Nobel Prize in Physics in 1903 with Henri Becquerel.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.6041717529296875,
+          "avg_topk_sim": 0.5592323541641235,
+          "topk_sents": [
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.6041717529296875
+            ],
+            [
+              "Text: Marie Curie Medal\\n\\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by the Polish Chemical Society (\"Polskie Towarzystwo Chemiczne",
+              0.5686149001121521
+            ],
+            [
+              "By the twentieth century, the modern notion of science as a special brand of information about the world, practiced by a distinct group and pursued through a unique method, was essentially in place.\\n20th century.\\nMarie Curie became the first female to win the Nobel Prize and the first person to win it twice.",
+              0.5603474378585815
+            ],
+            [
+              "Carbondale: Southern Illinois University Press, 1990.'} matched_spans:['Marie Curie'] entities:[] alignment_score:0.06970053166151047",
+              0.5436879992485046
+            ],
+            [
+              "Span_Text: Marie Curie",
+              0.5193398594856262
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Marie Curie's research on radioactivity earned her the Nobel Prize in Physics in 1903.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity.",
+          "status": "Supported",
+          "max_sim": 0.7640236020088196,
+          "avg_topk_sim": 0.6205891966819763,
+          "topk_sents": [
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.7640236020088196
+            ],
+            [
+              "Her efforts led to the development of nuclear energy and Radiotherapy for the treatment of cancer.",
+              0.5904659628868103
+            ],
+            [
+              "Text: Marie Curie Medal\\n\\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by the Polish Chemical Society (\"Polskie Towarzystwo Chemiczne",
+              0.5900656580924988
+            ],
+            [
+              "Carbondale: Southern Illinois University Press, 1990.'} matched_spans:['Marie Curie'] entities:[] alignment_score:0.06970053166151047",
+              0.5860554575920105
+            ],
+            [
+              "By the twentieth century, the modern notion of science as a special brand of information about the world, practiced by a distinct group and pursued through a unique method, was essentially in place.\\n20th century.\\nMarie Curie became the first female to win the Nobel Prize and the first person to win it twice.",
+              0.5723352432250977
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Pierre Curie shared the Nobel Prize in Physics in 1903 with Marie Curie.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.6298720240592957,
+          "avg_topk_sim": 0.5732213258743286,
+          "topk_sents": [
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.6298720240592957
+            ],
+            [
+              "Text: Marie Curie Medal\\n\\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by the Polish Chemical Society (\"Polskie Towarzystwo Chemiczne",
+              0.5845158696174622
+            ],
+            [
+              "By the twentieth century, the modern notion of science as a special brand of information about the world, practiced by a distinct group and pursued through a unique method, was essentially in place.\\n20th century.\\nMarie Curie became the first female to win the Nobel Prize and the first person to win it twice.",
+              0.5805097222328186
+            ],
+            [
+              "Carbondale: Southern Illinois University Press, 1990.'} matched_spans:['Marie Curie'] entities:[] alignment_score:0.06970053166151047",
+              0.5393193364143372
+            ],
+            [
+              "text is Marie Curie Medal\\n\\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by the Polish Chemical Society (\"Polskie Towarzystwo Chemiczne",
+              0.5318899154663086
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Henri Becquerel shared the Nobel Prize in Physics in 1903 with Marie Curie.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5588363409042358,
+          "avg_topk_sim": 0.5215705037117004,
+          "topk_sents": [
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.5588363409042358
+            ],
+            [
+              "By the twentieth century, the modern notion of science as a special brand of information about the world, practiced by a distinct group and pursued through a unique method, was essentially in place.\\n20th century.\\nMarie Curie became the first female to win the Nobel Prize and the first person to win it twice.",
+              0.5203539133071899
+            ],
+            [
+              "Text: Marie Curie Medal\\n\\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by the Polish Chemical Society (\"Polskie Towarzystwo Chemiczne",
+              0.5199530124664307
+            ],
+            [
+              "Carbondale: Southern Illinois University Press, 1990.'} matched_spans:['Marie Curie'] entities:[] alignment_score:0.06970053166151047",
+              0.5124531984329224
+            ],
+            [
+              "Three laureates of the medal have also been awarded the Nobel Prize in Chemistry: Roald Hoffmann (1981), Ada Yonath (2009) and Ben Feringa (2016).\\nLaureates.\\nThe winners of the award so far have been:'} matched_spans:['Marie Curie'] entities:[] alignment_score:0.15923699736595154 doc:{'doc': {'doc_ix': 702345, 'doc_len': 676, 'disp_len': 587, 'metadata': '{\"path\": \"olmo-mix-1124-train-00006-of-00036.jsonl\", \"linenum\": 41952, \"metadata\": {}}\\n', 'token_ids': [13, 253, 7517, 13, 2112, 342, 253, 8027, 273, 697, 2659, 254, 285, 687, 332, 13, 497, 32093, 275, 2552, 5307, 13, 533, 253, 3061, 369, 1160, 281, 4035, 2440, 342, 697, 36391, 2562, 14317, 15, 380, 36391, 2562, 10098, 347, 346, 8971, 13648, 45744, 5462, 3, 275, 4162, 6585, 13, 275, 247, 7517, 3907, 273, 253, 13648, 17136, 263, 2199, 13, 285, 4925, 13648, 275, 4437, 6585, 15, 2732, 1146, 4845, 275, 247, 4076, 4461, 275, 6585, 285, 7141, 1580, 13, 253, 4829, 14, 47954, 2659, 254, 4445, 369, 6524, 294, 3197, 281, 8778, 253, 346, 49, 1689, 17473, 3, 7517, 13, 534, 10098, 275, 4223, 5215, 285, 17735, 8379, 327, 13648, 275, 2552, 4695, 15, 187, 16929, 12517, 15, 187, 45, 5945, 15, 187, 510, 6585, 17136, 263, 2659, 254, 31043, 369, 4270, 762, 3310, 281, 18228, 407, 253, 19989, 45217, 8698, 13739, 15, 25373, 323, 253, 9666, 16417, 13, 253, 5044, 2659, 254, 2216, 310, 8931, 281, 326, 273, 253, 13648, 41175, 418, 5945, 13, 534, 574, 644, 6034, 281, 320, 253, 806, 273, 247, 2962, 273, 1698, 14, 16736, 346, 46, 1032, 17136, 263, 3, 2659, 398, 2197, 281, 13648, 15, 380, 6585, 17136, 263, 2659, 254, 369, 671, 6034, 281, 4459, 281, 13648, 247, 1071, 24098, 13, 353, 3123, 313, 46, 1032, 4110, 4785, 5729, 14849, 582, 326, 369, 281, 7568, 6833, 273, 7768, 432, 253, 10825, 273, 13648, 13, 347, 973, 347, 1071, 9666, 894, 10296, 285, 3082, 273, 37460, 253, 1055, 273, 5794, 757, 8660, 327, 253, 1612, 2718, 15, 353, 3123, 434, 4583, 6024, 17329, 310, 5512, 3387, 1269, 2164, 1269, 2030, 575, 3591, 313, 1010, 15, 24, 1269, 898, 15, 21, 1269, 898, 15, 25, 13048, 582, 285, 697, 2280, 310, 854, 15, 22, 575, 5840, 313, 1093, 15, 24, 32830, 481, 5595, 273, 253, 1755, 2553, 369, 6107, 407, 2710, 3510, 273, 9666, 1341, 15, 353, 3123, 2908, 2620, 4679, 1163, 187, 4553, 253, 4433, 273, 253, 13648, 17136, 263, 10508, 7517, 13, 253, 8027, 273, 253, 13648, 17136, 263, 6585, 2659, 254, 369, 26224, 275, 2552, 5307, 13, 285, 253, 2822, 14, 47954, 31043, 369, 4845, 275, 271, 39331, 6537, 4076, 4461, 432, 6585, 407, 19989, 45217, 8698, 15, 380, 31043, 369, 5907, 347, 2208, 25032, 2867, 281, 17085, 36636, 21468, 281, 253, 13648, 42307, 8246, 13, 285, 253, 31043, 369, 908, 347, 253, 2659, 254, 327, 253, 346, 49, 1689, 17473, 3, 7517, 28, 352, 310, 4390, 327, 13648, 275, 253, 6146, 6994, 2919, 15, 496, 1635, 281, 970, 253, 6585, 17136, 263, 418, 5945, 13, 1264, 273, 253, 4679, 35653, 327, 253, 346, 49, 1689, 17473, 3, 7517, 403, 13225, 326, 497, 8927, 4270, 323, 253, 13648, 17136, 263, 6585, 418, 5945, 27, 187, 51, 1189, 15, 187, 20108, 281, 7517, 26667, 13, 2105, 17797, 4539, 285, 7681, 3237, 4269, 253, 418, 5945, 2216, 281, 320, 9708, 11802, 13, 285, 253, 9355, 1781, 19705, 2072, 687, 332, 369, 7932, 407, 247, 1355, 687, 332, 13, 4907, 346, 44617, 11579, 466, 995, 326, 369, 247, 8630, 18345, 281, 253, 346, 2598, 19923, 1216, 3, 534, 369, 247, 629, 273, 253, 13648, 12899, 31732, 7517, 15, 313, 510, 19705, 2072, 858, 1996, 1056, 352, 281, 13648, 13, 2299, 13, 342, 767, 824, 687, 735, 2403, 598, 253, 13648, 14499, 7843, 416, 1189, 22368, 273, 6157, 15, 380, 1273, 273, 841, 13, 18226, 14, 35, 346, 42153, 32268, 995, 17735, 387, 13648, 17136, 263, 6585, 418, 5945, 434, 2303, 2670, 13, 7612, 301, 27510, 9224, 360, 2698]}, 'span_text': 'Marie Curie', 'text': 'Mars Surveyor 2001\\n\\nThe Mars Surveyor 2001 project was a multi-part Mars exploration mission intended as a follow-up to Mars Surveyor \\'98.",
+              0.4962557852268219
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "The Nobel Prize in Physics in 1903 was awarded to Marie Curie, Pierre Curie, and Henri Becquerel for their research on radioactivity.",
+          "sent_idx": 0,
+          "sent": "Marie Curie received the Nobel Prize in Physics in 1903, shared with Pierre Curie and Henri Becquerel, for their research on radioactivity.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.6771717071533203,
+          "avg_topk_sim": 0.586330771446228,
+          "topk_sents": [
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.6771717071533203
+            ],
+            [
+              "The Nobel Prize, a widely regarded prestigious award, is awarded annually to those who have achieved scientific advances in the fields of medicine, physics, and chemistry.\\nSome scientists have a desire to apply scientific knowledge for the benefit of people\\'s health, the nations, the world, nature, or industries (academic scientist and industrial scientist).",
+              0.5736507177352905
+            ],
+            [
+              "Text: Marie Curie Medal\\n\\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by the Polish Chemical Society (\"Polskie Towarzystwo Chemiczne",
+              0.5695496797561646
+            ],
+            [
+              "By the twentieth century, the modern notion of science as a special brand of information about the world, practiced by a distinct group and pursued through a unique method, was essentially in place.\\n20th century.\\nMarie Curie became the first female to win the Nobel Prize and the first person to win it twice.",
+              0.5653402805328369
+            ],
+            [
+              "Three laureates of the medal have also been awarded the Nobel Prize in Chemistry: Roald Hoffmann (1981), Ada Yonath (2009) and Ben Feringa (2016).\\nLaureates.\\nThe winners of the award so far have been:'} matched_spans:['Marie Curie'] entities:[] alignment_score:0.15923699736595154 doc:{'doc': {'doc_ix': 702345, 'doc_len': 676, 'disp_len': 587, 'metadata': '{\"path\": \"olmo-mix-1124-train-00006-of-00036.jsonl\", \"linenum\": 41952, \"metadata\": {}}\\n', 'token_ids': [13, 253, 7517, 13, 2112, 342, 253, 8027, 273, 697, 2659, 254, 285, 687, 332, 13, 497, 32093, 275, 2552, 5307, 13, 533, 253, 3061, 369, 1160, 281, 4035, 2440, 342, 697, 36391, 2562, 14317, 15, 380, 36391, 2562, 10098, 347, 346, 8971, 13648, 45744, 5462, 3, 275, 4162, 6585, 13, 275, 247, 7517, 3907, 273, 253, 13648, 17136, 263, 2199, 13, 285, 4925, 13648, 275, 4437, 6585, 15, 2732, 1146, 4845, 275, 247, 4076, 4461, 275, 6585, 285, 7141, 1580, 13, 253, 4829, 14, 47954, 2659, 254, 4445, 369, 6524, 294, 3197, 281, 8778, 253, 346, 49, 1689, 17473, 3, 7517, 13, 534, 10098, 275, 4223, 5215, 285, 17735, 8379, 327, 13648, 275, 2552, 4695, 15, 187, 16929, 12517, 15, 187, 45, 5945, 15, 187, 510, 6585, 17136, 263, 2659, 254, 31043, 369, 4270, 762, 3310, 281, 18228, 407, 253, 19989, 45217, 8698, 13739, 15, 25373, 323, 253, 9666, 16417, 13, 253, 5044, 2659, 254, 2216, 310, 8931, 281, 326, 273, 253, 13648, 41175, 418, 5945, 13, 534, 574, 644, 6034, 281, 320, 253, 806, 273, 247, 2962, 273, 1698, 14, 16736, 346, 46, 1032, 17136, 263, 3, 2659, 398, 2197, 281, 13648, 15, 380, 6585, 17136, 263, 2659, 254, 369, 671, 6034, 281, 4459, 281, 13648, 247, 1071, 24098, 13, 353, 3123, 313, 46, 1032, 4110, 4785, 5729, 14849, 582, 326, 369, 281, 7568, 6833, 273, 7768, 432, 253, 10825, 273, 13648, 13, 347, 973, 347, 1071, 9666, 894, 10296, 285, 3082, 273, 37460, 253, 1055, 273, 5794, 757, 8660, 327, 253, 1612, 2718, 15, 353, 3123, 434, 4583, 6024, 17329, 310, 5512, 3387, 1269, 2164, 1269, 2030, 575, 3591, 313, 1010, 15, 24, 1269, 898, 15, 21, 1269, 898, 15, 25, 13048, 582, 285, 697, 2280, 310, 854, 15, 22, 575, 5840, 313, 1093, 15, 24, 32830, 481, 5595, 273, 253, 1755, 2553, 369, 6107, 407, 2710, 3510, 273, 9666, 1341, 15, 353, 3123, 2908, 2620, 4679, 1163, 187, 4553, 253, 4433, 273, 253, 13648, 17136, 263, 10508, 7517, 13, 253, 8027, 273, 253, 13648, 17136, 263, 6585, 2659, 254, 369, 26224, 275, 2552, 5307, 13, 285, 253, 2822, 14, 47954, 31043, 369, 4845, 275, 271, 39331, 6537, 4076, 4461, 432, 6585, 407, 19989, 45217, 8698, 15, 380, 31043, 369, 5907, 347, 2208, 25032, 2867, 281, 17085, 36636, 21468, 281, 253, 13648, 42307, 8246, 13, 285, 253, 31043, 369, 908, 347, 253, 2659, 254, 327, 253, 346, 49, 1689, 17473, 3, 7517, 28, 352, 310, 4390, 327, 13648, 275, 253, 6146, 6994, 2919, 15, 496, 1635, 281, 970, 253, 6585, 17136, 263, 418, 5945, 13, 1264, 273, 253, 4679, 35653, 327, 253, 346, 49, 1689, 17473, 3, 7517, 403, 13225, 326, 497, 8927, 4270, 323, 253, 13648, 17136, 263, 6585, 418, 5945, 27, 187, 51, 1189, 15, 187, 20108, 281, 7517, 26667, 13, 2105, 17797, 4539, 285, 7681, 3237, 4269, 253, 418, 5945, 2216, 281, 320, 9708, 11802, 13, 285, 253, 9355, 1781, 19705, 2072, 687, 332, 369, 7932, 407, 247, 1355, 687, 332, 13, 4907, 346, 44617, 11579, 466, 995, 326, 369, 247, 8630, 18345, 281, 253, 346, 2598, 19923, 1216, 3, 534, 369, 247, 629, 273, 253, 13648, 12899, 31732, 7517, 15, 313, 510, 19705, 2072, 858, 1996, 1056, 352, 281, 13648, 13, 2299, 13, 342, 767, 824, 687, 735, 2403, 598, 253, 13648, 14499, 7843, 416, 1189, 22368, 273, 6157, 15, 380, 1273, 273, 841, 13, 18226, 14, 35, 346, 42153, 32268, 995, 17735, 387, 13648, 17136, 263, 6585, 418, 5945, 434, 2303, 2670, 13, 7612, 301, 27510, 9224, 360, 2698]}, 'span_text': 'Marie Curie', 'text': 'Mars Surveyor 2001\\n\\nThe Mars Surveyor 2001 project was a multi-part Mars exploration mission intended as a follow-up to Mars Surveyor \\'98.",
+              0.5459412932395935
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  }
+]

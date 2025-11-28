@@ -1,0 +1,3563 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 215,
+      "run_id": 0,
+      "timestamp": "2025-10-25T18:25:24.668665",
+      "prompt_data": {
+        "id": 138,
+        "query_category": "People",
+        "query_subcategory": "Historical Figures",
+        "topic": "Albert Einstein",
+        "template": "Name one award received by {topic}.",
+        "prompt": "Name one award received by Albert Einstein."
+      },
+      "prompt_hash": "3ec154603054c197d1e97ac7fd26c3bc"
+    },
+    "system_performance": {
+      "total_runtime": 89.96541953086853,
+      "answer_generation_runtime": 0.24184775352478027,
+      "alignment_consistency_scoring_runtime": 46.73398347198963,
+      "bm25_scoring_sorting_runtime": 0.01327955350279808,
+      "document_retrieval_merging_runtime": 0.31342995539307594,
+      "entity_based_doc_filtering_runtime": 37.71168142743409,
+      "entity_extraction_runtime": 0.013126010075211525,
+      "loading_resources_runtime": 7.01382889226079,
+      "maximal_span_matching_runtime": 2.497334873303771,
+      "tokenize_answer_runtime": 0.0005626194179058075,
+      "fact_runtime": 0.4774293899536133,
+      "halluc_runtime": 32.4367413520813,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which contributed to quantum theory.\n",
+      "entities": [
+        [
+          "the Nobel Prize in Physics",
+          "WORK_OF_ART"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ],
+        [
+          "1921",
+          "DATE"
+        ],
+        [
+          "Albert Einstein",
+          "PERSON"
+        ]
+      ],
+      "matched_docs_count": 252,
+      "facts_count": 3,
+      "claims_analyzed": 3,
+      "supported_claims": 3,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 3
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Albert Einstein (album)\n\nAlbert Einstein is the second and last collaborative studio album by Americ",
+          0.03606235608458519
+        ],
+        [
+          "Michelson\u2013Morley experiment\n\nThe Michelson\u2013Morley experiment was an attempt to detect the existence ",
+          0.0990055650472641
+        ],
+        [
+          "List of scientific publications by Albert Einstein\n\nAlbert Einstein (1879\u20131955) was a renowned theor",
+          0.1591518521308899
+        ],
+        [
+          "Asoke Nath Mitra\n\nAsoke Nath Mitra (15 April 1929 - 26 November 2022) was an Indian theoretical phys",
+          0.08567765355110168
+        ],
+        [
+          "Detailed balance\n\nThe principle of detailed balance can be used in kinetic systems which are decompo",
+          0.09577904641628265
+        ],
+        [
+          "Immanuel Velikovsky\n\nImmanuel Velikovsky (; ; 17 November 1979) was a Jewish, Russian-American psych",
+          0.06695342808961868
+        ],
+        [
+          "Debate over the atomic bombings of Hiroshima and Nagasaki\n\nSubstantial debate exists over the ethica",
+          0.036042287945747375
+        ],
+        [
+          "Longines\n\nCompagnie des Montres Longines, Francillon S.A., or simply Longines (), is a Swiss luxury ",
+          0.019479619339108467
+        ],
+        [
+          "Psychopathography of Adolf Hitler\n\nPsychopathography of Adolf Hitler is an umbrella term for psychia",
+          0.05331839621067047
+        ],
+        [
+          "Tropical year\n\nA tropical year or solar year (or tropical period) is the time that the Sun takes to ",
+          0.01330292597413063
+        ],
+        [
+          "Quasi-empirical method\n\nQuasi-empirical methods are methods applied in science and mathematics to ac",
+          0.08743257075548172
+        ],
+        [
+          "Templiner See\n\nTempliner See () is a lake in the state of Brandenburg, Germany. It stretches to the ",
+          0.04608607664704323
+        ],
+        [
+          "General relativity priority dispute\n\nAlbert Einstein presented the theories of special relativity an",
+          0.11059100925922394
+        ],
+        [
+          "Einstein group\n\nAlbert Einstein, in searching for the transformation group for his unified field the",
+          0.06328085064888
+        ],
+        [
+          "Joe Blasco\n\nJoe Blasco (born April 30, 1947, in Jeannette, Pennsylvania) is an American makeup artis",
+          0.030993709340691566
+        ],
+        [
+          "Ezriel Carlebach\n\nEzriel Carlebach (also \"Azriel\"; born Esriel Gotthelf Carlebach, , ; November 7, 1",
+          0.04980751872062683
+        ],
+        [
+          "Uncertainty principle\n\nIn quantum mechanics, the uncertainty principle (also known as Heisenberg's u",
+          0.08705894649028778
+        ],
+        [
+          "Jules Richard (mathematician)\n\nJules Richard (12 August 1862 \u2013 14 October 1956) was a French mathema",
+          0.11512995511293411
+        ],
+        [
+          "Ultraviolet catastrophe\n\nThe ultraviolet catastrophe, also called the Rayleigh\u2013Jeans catastrophe, wa",
+          0.09253755956888199
+        ],
+        [
+          "John Boardman (physicist)\n\nJack Melton Boardman, commonly known as John Boardman, (born September 8,",
+          0.0959482192993164
+        ],
+        [
+          "Albert Einstein School (Vietnam)\n\nAlbert Einstein School (AES; ) is a private international school b",
+          0.07577916979789734
+        ],
+        [
+          "Albert Einstein House\n\nThe Albert Einstein House at 112 Mercer Street in Princeton, Mercer County, N",
+          0.09759076684713364
+        ],
+        [
+          "Falastin\n\nFalastin (), meaning Palestine in Arabic, was an Arabic-language Palestinian newspaper. Fo",
+          0.012137383222579956
+        ],
+        [
+          "David Hume\n\nDavid Hume (; born David Home; 7 May 1711 NS \u2013 25 August 1776) was a Scottish Enlightenm",
+          0.06212911754846573
+        ],
+        [
+          "Labor Zionism\n\nLabor Zionism (, ) or socialist Zionism () refers to the left-wing, socialist variati",
+          0.03353934735059738
+        ],
+        [
+          "Ethical movement\n\nThe Ethical movement, also referred to as the Ethical Culture movement, Ethical Hu",
+          0.028827227652072906
+        ],
+        [
+          "Correspondence principle\n\nIn physics, the correspondence principle states that the behavior of syste",
+          0.11117174476385117
+        ],
+        [
+          "Albert Einstein International School of San Pedro Sula\n\nThe Albert Einstein International School of ",
+          0.03015982173383236
+        ],
+        [
+          "Outline of Albert Einstein\n\nThe following outline is provided as an overview of and topical guide to",
+          0.1996704339981079
+        ],
+        [
+          "Princeton University\n\nPrinceton University is a private Ivy League research university in Princeton,",
+          0.04365300014615059
+        ],
+        [
+          "University of Bern\n\nThe University of Bern (, , ) is a university in the Swiss capital of Bern and w",
+          0.016802707687020302
+        ],
+        [
+          "Theory of relativity\n\nThe theory of relativity usually encompasses two interrelated physics theories",
+          0.13667497038841248
+        ],
+        [
+          "Progress and Poverty\n\nProgress and Poverty: An Inquiry into the Cause of Industrial Depressions and ",
+          0.045445218682289124
+        ],
+        [
+          "Albert Einstein College of Medicine\n\nThe Albert Einstein College of Medicine is a private, nonprofit",
+          0.07905976474285126
+        ],
+        [
+          "University of K\u00f6nigsberg\n\nThe University of K\u00f6nigsberg () was the university of K\u00f6nigsberg in East P",
+          0.04461008310317993
+        ],
+        [
+          "Rip Van Winkle\n\n\"Rip Van Winkle\" is a short story by the American author Washington Irving, first pu",
+          0.03016415797173977
+        ],
+        [
+          "Elliott Waters Montroll\n\nElliott Waters Montroll (May 4, 1916 in Pittsburgh, Pennsylvania, United St",
+          0.09468406438827515
+        ],
+        [
+          "Spacetime diagram\n\nA spacetime diagram is a graphical illustration of the properties of space and ti",
+          0.03342539072036743
+        ],
+        [
+          "Albert Einstein Award\n\nThe Albert Einstein Award (sometimes mistakenly called the \"Albert Einstein M",
+          0.1526755392551422
+        ],
+        [
+          "Orbit\n\nIn celestial mechanics, an orbit is the curved trajectory of an object such as the trajectory",
+          0.05124673992395401
+        ],
+        [
+          "Hanson Robotics\n\nHanson Robotics Limited is a Hong Kong-based engineering and robotics company found",
+          0.012005656957626343
+        ],
+        [
+          "Brownian motion\n\nBrownian motion is the random motion of particles in a liquid or a gas. The motion ",
+          0.12176913022994995
+        ],
+        [
+          "Einstein@Home\n\nEinstein@Home is a volunteer computing project that searches for signals from spinnin",
+          0.0783892348408699
+        ],
+        [
+          "Potsdam\n\nPotsdam () is the capital and, with around 183,000 inhabitants, largest city of the German ",
+          0.032334811985492706
+        ],
+        [
+          "Time in physics\n\nIn physics, time is defined by its measurement: time is what a clock reads. In clas",
+          0.0662296935915947
+        ],
+        [
+          "Inertia\n\nInertia is the idea that an object will continue its current motion until some force causes",
+          0.07495974004268646
+        ],
+        [
+          "Albert Einstein Science Park\n\nThe Albert Einstein Science Park is located on the Telegrafenberg hill",
+          0.09932594746351242
+        ],
+        [
+          "List of haplogroups of historic people\n\nThis is a list of haplogroups of historic people. Haplogroup",
+          0.010666489601135254
+        ],
+        [
+          "Effective Reasoning/A History of Reasoning\n\nThis page presents a (comparatively) brief history of th",
+          0.04777916520833969
+        ],
+        [
+          "Albert Einstein\n\nAlbert Einstein ( ; ; 14 March 1879\u00a0\u2013 18 April 1955) was a German-born theoretical ",
+          0.19323135912418365
+        ],
+        [
+          "National Revolutionary Party (South Korea, 2020)\n\nThe National Revolutionary Party (Korean: \uad6d\uac00\ud601\uba85\ub2f9, H",
+          0.0028395280241966248
+        ],
+        [
+          "Electromagnetic induction\n\nElectromagnetic or magnetic induction is the production of an electromoti",
+          0.09137594699859619
+        ],
+        [
+          "Dominick P. Purpura\n\nDominick P. Purpura (April 2, 1927 \u2013 May 16, 2019) was a neuroscientist. who wa",
+          0.06406526267528534
+        ],
+        [
+          "HUBO\n\nHUBO (; designated KHR-3) is a walking humanoid robot, head mounted on a life-size walking bip",
+          0.006583238020539284
+        ],
+        [
+          "Denia, Haifa\n\nDenia (; other spellings Danya, Dania, Denya) is a district of Haifa, Israel, located ",
+          -0.003290449269115925
+        ],
+        [
+          "Index of Jewish history\u2013related articles\n\n0\u20139.\n188th Armored Brigade\u00a0\u00b7 \n1920 Nebi Musa riots\u00a0\u00b7 \n1929",
+          0.04315280169248581
+        ],
+        [
+          "Albert Einstein Professorship in Science\n\nThe Albert Einstein Professorship in Science is an endowed",
+          0.12474450469017029
+        ],
+        [
+          "History of gravitational theory\n\nIn physics, theories of gravitation postulate mechanisms of interac",
+          0.11455242335796356
+        ],
+        [
+          "Albert and Alberta Gator\n\nAlbert Einstein Gator and Alberta Gator are the official mascots of the Un",
+          0.028942083939909935
+        ],
+        [
+          "Academic careerism\n\nAcademic careerism is the tendency of academics (professors specifically and int",
+          0.04117965325713158
+        ],
+        [
+          "Parody in popular music\n\nThe original use of the term \"parody\" in music referred to re-use for wholl",
+          0.001324665267020464
+        ],
+        [
+          "President of Israel\n\nThe president of the State of Israel (, or ) is the head of state of Israel. Th",
+          0.024936597794294357
+        ],
+        [
+          "Marie Hammontree\n\nMarie Gertrude Hammontree (June 19, 1913 - December 7, 2012) was an American child",
+          0.05854298174381256
+        ],
+        [
+          "Albert Einstein German Academic Refugee Initiative Fund\n\nThe Albert Einstein German Academic Refugee",
+          0.05286107957363129
+        ],
+        [
+          "Military history of Jewish Americans\n\nJewish Americans have served in the United States armed forces",
+          0.0874880775809288
+        ],
+        [
+          "Bernard F. Schutz\n\nBernard F. Schutz (born August 11, 1946, in Paterson, New Jersey) is an American ",
+          0.09962424635887146
+        ],
+        [
+          "Hidden-variable theory\n\nIn physics, hidden-variable theories are proposals to provide explanations o",
+          0.10303883999586105
+        ],
+        [
+          "A Dynamical Theory of the Electromagnetic Field\n\n\"A Dynamical Theory of the Electromagnetic Field\" i",
+          0.11643775552511215
+        ],
+        [
+          "List of historic places in New Jersey\n\nThis is a list of historic places in New Jersey.\nList derived",
+          0.013436324894428253
+        ],
+        [
+          "Capillary action\n\nCapillary action (sometimes called capillarity, capillary motion, capillary rise, ",
+          0.057975754141807556
+        ],
+        [
+          "List of historical opera characters\n\nThis is a list of historical figures who have been characters i",
+          0.015535342507064342
+        ],
+        [
+          "Alfredo Rocco\n\nAlfredo Rocco (9 September 1875 \u2013 28 August 1935) was an Italian politician and juris",
+          0.02832849510014057
+        ],
+        [
+          "Sandra Witelson\n\nSandra Freedman Witelson is a Canadian neuroscientist best known for her analysis o",
+          0.08204472064971924
+        ],
+        [
+          "History of physics\n\nPhysics is a branch of science whose primary objects of study are matter and ene",
+          0.11345168203115463
+        ],
+        [
+          "Moshe Ziffer\n\nMoshe Ziffer (; 24 April 1902 \u2013 9 April 1989) was an Israeli artist and sculptor.\nBiog",
+          0.07815613597631454
+        ],
+        [
+          "Tests of general relativity\n\nTests of general relativity serve to establish observational evidence f",
+          0.08833564817905426
+        ],
+        [
+          "History of Maxwell's equations\n\nIn the beginning of the 19th century, many experimental and theoreti",
+          0.12244733422994614
+        ],
+        [
+          "Relativistic quantum mechanics\n\nIn physics, relativistic quantum mechanics (RQM) is any Poincar\u00e9 cov",
+          0.08986030519008636
+        ],
+        [
+          "Wikiquote\n\nWikiquote is part of a family of wiki-based projects run by the Wikimedia Foundation usin",
+          0.03276895731687546
+        ],
+        [
+          "Albert Einstein Society\n\nThe Albert Einstein Society was founded by Dr. Max Fl\u00fcckiger on 28 June 197",
+          0.13880296051502228
+        ],
+        [
+          "Political views of Albert Einstein\n\nAlbert Einstein was predominantly known during his lifetime for ",
+          0.118791364133358
+        ],
+        [
+          "Jocelyn Read\n\nJocelyn Samantha Read is a Canadian physicist and associate professor of physics at Ca",
+          0.07899414002895355
+        ],
+        [
+          "Religion in Ecuador\n\nWhen it comes to religion, the Ecuadorian society is relatively homogeneous, wi",
+          -0.01010395772755146
+        ],
+        [
+          "Relationship between religion and science\n\nThe relationship between religion and science involves di",
+          0.0886763483285904
+        ],
+        [
+          "Ad hoc hypothesis\n\nIn science and philosophy, an \"ad hoc\" hypothesis is a hypothesis added to a theo",
+          0.07456114143133163
+        ],
+        [
+          "Billy Bat\n\nBilly Bat (stylized as BILLY BAT) is a Japanese manga series written by Naoki Urasawa and",
+          0.016768166795372963
+        ],
+        [
+          "Racial segregation\n\nRacial segregation means separating people because of their races. Segregation w",
+          0.0104726767167449
+        ],
+        [
+          "Albert Einstein Institution\n\nThe Albert Einstein Institution (AEI) is a non-profit organization spec",
+          0.08856642246246338
+        ],
+        [
+          "Education for Death\n\nEducation for Death: The Making of the Nazi is an animated propaganda short fil",
+          0.011371571570634842
+        ],
+        [
+          "Albert Einstein\n\nAlbert Einstein (14 March 1879 \u2013 18 April 1955) was a German-born American scientis",
+          0.15693025290966034
+        ],
+        [
+          "Matthias Staudacher\n\nMatthias Staudacher born 11th January of 1963 is a German theoretical physicist",
+          0.07980679720640182
+        ],
+        [
+          "List of awards and honors received by Albert Einstein\n\nIn 1922 Albert Einstein was awarded the 1921 ",
+          0.184256911277771
+        ],
+        [
+          "Adventist Youth Honors Answer Book/Health and Science/Physics\n\n1. Define the following.\na. Physics.\n",
+          0.08477562665939331
+        ],
+        [
+          "Princeton University Department of Mathematics\n\nThe Princeton University Department of Mathematics i",
+          0.09223569929599762
+        ],
+        [
+          "US History/Keywords4\n\nWorld War II Related.\nRommel&lt;br&gt;\n\"do a Rommel\"&lt;br&gt;\nFirst, Second B",
+          0.045366667211055756
+        ],
+        [
+          "President of Israel\n\nThe President of the State of Israel (, \"Nasi Medinat Yisra'el\", or , \"Nasi HaM",
+          0.06182727962732315
+        ],
+        [
+          "Albert Einstein World Award of Science\n\nThe Albert Einstein World Award for Science is an annual awa",
+          0.15265332162380219
+        ],
+        [
+          "Trivial name\n\nIn chemistry, a trivial name is a nonsystematic name for a chemical substance. That is",
+          0.035674117505550385
+        ],
+        [
+          "List of alumni of Christ Church, Oxford\n\nA list of alumni of Christ Church, Oxford, one of the const",
+          0.04000965133309364
+        ],
+        [
+          "Ahmet \u00c7akar\n\nAhmet Murat \u00c7akar (born 3 August 1962) is a Turkish doctor, sportscaster, actor and a f",
+          0.003092035884037614
+        ],
+        [
+          "Inertia\n\nInertia is the resistance of the object to any change in its motion, including a change in ",
+          0.08550065755844116
+        ],
+        [
+          "Michael L. Marin\n\nMichael L. Marin is an American vascular surgeon. Together with Drs. Frank Veith, ",
+          0.028078844770789146
+        ],
+        [
+          "Adaora Adimora\n\nAdaora Alise Adimora is an American doctor and academic. She is the Sarah Graham Ken",
+          0.02534017339348793
+        ],
+        [
+          "Helen Dukas\n\nHelen Dukas (17 October 1896 \u2013 10 February 1982) was Albert Einstein's secretary. She a",
+          0.08796755224466324
+        ],
+        [
+          "History of the Technion \u2013 Israel Institute of Technology\n\nThe Technion \u2013 Israel Institute of Technol",
+          0.09798213094472885
+        ],
+        [
+          "General Astronomy/Basic Astrophysics\n\nNewtonian Physics.\nIsaac Newton formulated the Universal Law o",
+          0.0807071104645729
+        ],
+        [
+          "A Treatise on Electricity and Magnetism\n\nA Treatise on Electricity and Magnetism is a two-volume tre",
+          0.11928018927574158
+        ],
+        [
+          "Brownian motion\n\nBrownian motion, or pedesis (from \"leaping\"), is the random motion of particles sus",
+          0.11593811959028244
+        ],
+        [
+          "GEO600\n\nGEO600 is a gravitational wave detector located near Sarstedt, a town 20 km to the south of ",
+          0.03970419242978096
+        ],
+        [
+          "M. Alessandra Papa\n\nMaria Alessandra Papa (born 1967) is an Italian physicist specializing in the ob",
+          0.07005138695240021
+        ],
+        [
+          "Ecuadorians\n\nEcuadorians () are people identified with the South American country of Ecuador. This c",
+          -0.00587938679382205
+        ],
+        [
+          "The Physicists\n\nThe Physicists () is a satiric drama/tragic comedy written in 1961 by Swiss writer F",
+          0.09642832726240158
+        ],
+        [
+          "Philipp Lenard\n\nPhilipp Eduard Anton von Lenard (7 June 1862 \u2013 20 May 1947) was a Hungarian-born Ger",
+          0.15933561325073242
+        ],
+        [
+          "George David Birkhoff\n\nGeorge David Birkhoff (March 21, 1884 \u2013 November 12, 1944) was an American ma",
+          0.10816242545843124
+        ],
+        [
+          "Late modern period\n\nIn many periodizations of human history, the late modern period followed the ear",
+          0.044482991099357605
+        ],
+        [
+          "Einstein's unsuccessful investigations\n\nAlbert Einstein conducted several unsuccessful investigation",
+          0.14371119439601898
+        ],
+        [
+          "Stephen Samuel Wise\n\nStephen Samuel Wise (March 17, 1874 \u2013 April 19, 1949) was an early 20th-century",
+          0.04774153605103493
+        ],
+        [
+          "Laser\n\nA laser is a machine that makes an amplified, single-color source of light. It uses special g",
+          0.06041939556598663
+        ],
+        [
+          "Problem solving\n\nProblem solving is the process of achieving a goal by overcoming obstacles, a frequ",
+          0.028949443250894547
+        ],
+        [
+          "Religious and philosophical views of Albert Einstein\n\nAlbert Einstein's religious views have been wi",
+          0.1126425564289093
+        ],
+        [
+          "Prahalad Chunnilal Vaidya\n\nPrahalad Chunnilal Vaidya (P.C.Vaidya; 23 May 1918 \u2013 12 March 2010), was ",
+          0.09021590650081635
+        ],
+        [
+          "Adam Jones (musician)\n\nAdam Thomas Jones (born January 15, 1965) is an American musician and visual ",
+          0.0025602737441658974
+        ],
+        [
+          "Bohr\u2013Einstein debates\n\nThe Bohr\u2013Einstein debates were a series of public disputes about quantum mech",
+          0.1552441269159317
+        ],
+        [
+          "Einstein (disambiguation)\n\nAlbert Einstein (1879\u20131955) was a German-born theoretical physicist.\nEins",
+          0.1629762053489685
+        ],
+        [
+          "Time for Beany\n\nTime for Beany is an American children's television series, with puppets for charact",
+          0.0007406612858176231
+        ],
+        [
+          "OCR A-Level Physics/Electrons, Waves and Photons NEW SPECIFICATION/Quantum physics\n\nThe photon model",
+          0.11333472281694412
+        ],
+        [
+          "Intersubjective verifiability\n\nIntersubjective verifiability is the capacity of a concept to be read",
+          0.03302624449133873
+        ],
+        [
+          "Santa Barbara Museum of Natural History\n\nThe Santa Barbara Museum of Natural History is a natural hi",
+          0.041581716388463974
+        ],
+        [
+          "Introduction to Astrophysics/Albert Einstein\n\nAlbert Einstein, a rare genius, has something that cha",
+          0.14541217684745789
+        ],
+        [
+          "Geocentric model\n\nIn astronomy, the geocentric model (also known as geocentrism, often exemplified s",
+          0.05001712217926979
+        ],
+        [
+          "Philosophy of physics\n\nIn philosophy, philosophy of physics deals with conceptual and interpretation",
+          0.09861087799072266
+        ],
+        [
+          "Prodigy (rapper)\n\nAlbert Johnson (November 2, 1974 \u2013 June 20, 2017), better known by his stage name ",
+          -0.00689140148460865
+        ],
+        [
+          "Ecuador\n\nEcuador ( ; ; Quechua: \"Ikwayur\"; Shuar: \"Ecuador\" or \"Ekuatur\"), officially the Republic o",
+          -0.008384523913264275
+        ],
+        [
+          "Mass\n\nMass is an intrinsic property of a body. It was traditionally believed to be related to the qu",
+          0.06664563715457916
+        ],
+        [
+          "New York Genome Center\n\nThe New York Genome Center (NYGC) is an independent 501(c)(3) nonprofit acad",
+          0.02341672033071518
+        ],
+        [
+          "Automated Transfer Vehicle\n\nThe Automated Transfer Vehicle, originally Ariane Transfer Vehicle or AT",
+          0.0041995360516011715
+        ],
+        [
+          "Wave\u2013particle duality\n\nWave\u2013particle duality is the concept in quantum mechanics that every particle",
+          0.13093984127044678
+        ],
+        [
+          "Arkady Timiryasev\n\nArkady Klimentievich Timiryazev (Russian: \u0410\u0440\u043a\u0430\u0434\u0438\u0439 \u041a\u043b\u0438\u043c\u0435\u043d\u0442\u044c\u0435\u0432\u0438\u0447 \u0422\u0438\u043c\u0438\u0440\u044f\u0437\u0435\u0432; 19 Octo",
+          0.11371514201164246
+        ],
+        [
+          "History of spectroscopy\n\nModern spectroscopy in the Western world started in the 17th century. New d",
+          0.10632708668708801
+        ],
+        [
+          "Albert Einstein Academy Charter School\n\nAlbert Einstein Academy Charter School is an IB Primary Year",
+          0.04376296326518059
+        ],
+        [
+          "The Bronx\n\nThe Bronx () is a borough of New York City, coextensive with Bronx County, in the state o",
+          -0.001584123237989843
+        ],
+        [
+          "Isabelle Rapin\n\nIsabelle Juliette Martha Rapin, M.D. (born December 4, 1927 in Lausanne, Switzerland",
+          0.05284345895051956
+        ],
+        [
+          "Prediction\n\nA prediction (Latin \"pr\u00e6-\", \"before,\" and \"dicere\", \"to say\"), or forecast, is a stateme",
+          0.018679488450288773
+        ],
+        [
+          "Michael Genelin\n\nMichael Genelin (born January 6, 1950) is an American author and former Los Angeles",
+          0.01842670701444149
+        ],
+        [
+          "Albert Einstein Israelite Hospital\n\nThe Hospital Israelita Albert Einstein (English: Albert Einstein",
+          0.07000438868999481
+        ],
+        [
+          "Amar Chitra Katha\n\nAmar Chitra Katha (ACK Comics) is an Indian publisher of Indian comics and graphi",
+          -0.0019277054816484451
+        ],
+        [
+          "Tatyana Afanasyeva\n\nTatyana Alexeyevna Afanasyeva () (Kiev, 19 November 1876 \u2013 Leiden, 14 April 1964",
+          0.06596782803535461
+        ],
+        [
+          "Max Planck Institute for Gravitational Physics\n\nThe Max Planck Institute for Gravitational Physics (",
+          0.08850657194852829
+        ],
+        [
+          "A. E. Bizotts\u00e1g\n\nA. E. Bizotts\u00e1g was a Hungarian underground band formed by a group of visual and mu",
+          0.057087596505880356
+        ],
+        [
+          "Nobel Prize controversies\n\nSince the first award in 1901, conferment of the Nobel Prize has occasion",
+          0.13700050115585327
+        ],
+        [
+          "Relativistic dynamics\n\n\"For classical dynamics at relativistic speeds, see relativistic mechanics.\"\n",
+          0.09333477914333344
+        ],
+        [
+          "Externism\n\nExternism is a fictional philosophical theory proposed by the fictional Czech genius J\u00e1ra",
+          0.03197485953569412
+        ],
+        [
+          "Conscience\n\nConscience is a cognitive process that elicits emotion and rational associations based o",
+          0.022721705958247185
+        ],
+        [
+          "Young Einstein\n\nYoung Einstein is a 1988 Australian comedy film written, produced, directed by and s",
+          0.0928761288523674
+        ],
+        [
+          "Epic Rap Battles of History\n\nEpic Rap Battles of History (ERB) is a YouTube web series and music pro",
+          -0.015133865177631378
+        ],
+        [
+          "Cutchogue, New York\n\nCutchogue ( ) is a hamlet and census-designated place (CDP) in Suffolk County, ",
+          0.004523048177361488
+        ],
+        [
+          "Albert Einstein Medal\n\nThe Albert Einstein Medal is an award presented by the Albert Einstein Societ",
+          0.14367148280143738
+        ],
+        [
+          "Wheeler's delayed-choice experiment\n\nWheeler's delayed-choice experiment describes a family of thoug",
+          0.09628217667341232
+        ],
+        [
+          "HealthCorps\n\nHealthCorps is an American nonprofit organization that provides school-based and organi",
+          -0.0019369160290807486
+        ],
+        [
+          "Journal of Psychiatric Research\n\nThe Journal of Psychiatric Research is a monthly peer-reviewed medi",
+          0.03289520740509033
+        ],
+        [
+          "Harald Geisler\n\nHarald Geisler is an artist known for his typographic projects about the role of wri",
+          0.06105644628405571
+        ],
+        [
+          "Albrecht F\u00f6lsing\n\nAlbrecht F\u00f6lsing (1940 in Bad Salzungen \u2013 8 April 2018 in Hamburg) was a trained p",
+          0.11706286668777466
+        ],
+        [
+          "Genius\n\nA genius is a person who is exceptionally intelligent. People may have different ideas of ho",
+          0.050332408398389816
+        ],
+        [
+          "Electromagnetism\n\nElectromagnetism is one of the four fundamental forces of nature. The others are g",
+          0.08068564534187317
+        ],
+        [
+          "Jim Dolan (sculptor)\n\nJim Dolan (born 1948) is an American sculptor specializing in outdoor larger-t",
+          0.006518047768622637
+        ],
+        [
+          "European contribution to the International Space Station\n\nThe European contribution to the Internati",
+          0.01160088088363409
+        ],
+        [
+          "Uncertainty principle\n\nThe Uncertainty principle is also called the Heisenberg uncertainty principle",
+          0.061479754745960236
+        ],
+        [
+          "General covariance\n\nIn theoretical physics, general covariance, also known as diffeomorphism covaria",
+          0.054470330476760864
+        ],
+        [
+          "Einstein Healthcare Network\n\nEinstein Healthcare Network is a private non-profit healthcare organiza",
+          0.07081320881843567
+        ],
+        [
+          "Sanford H. Roth\n\nSanford H. Roth (1906\u20131962) was an American photographer whose work has appeared in",
+          0.06481753289699554
+        ],
+        [
+          "Albert Einstein Square\n\nAlbert Einstein Square (, \"Kikar Albert Einstein\") is a public square in Jer",
+          0.08612318336963654
+        ],
+        [
+          "Jewish culture\n\nJewish culture is the culture of the Jewish people, from its formation in ancient ti",
+          0.010673655197024345
+        ],
+        [
+          "Our Huge Adventure\n\nOur Huge Adventure is a 2005 American interactive animated musical adventure fil",
+          0.036930788308382034
+        ],
+        [
+          "Pr\u00e9cis of epistemology/The value of knowledge\n\nThe ideal of intelligibility.\nWe seek a knowledge tha",
+          0.06844180077314377
+        ],
+        [
+          "Social and Cultural Foundations of American Education/Dynamic Learning Environment/Continuing Educat",
+          0.01603516936302185
+        ],
+        [
+          "ER = EPR\n\nER = EPR is a conjecture in physics stating that two entangled particles (a so-called Eins",
+          0.08043408393859863
+        ],
+        [
+          "Baruch Spinoza\n\nBaruch (de) Spinoza (24 November 1632 \u2013 21 February 1677) was a Dutch philosopher of",
+          0.07316045463085175
+        ],
+        [
+          "World War\n\nA World War is a war in which most of the countries in the world fight or help. \nThere ha",
+          0.04165671765804291
+        ],
+        [
+          "Intelligence Intensification/Proofs\n\nDifferent levels of proof.\nThere are many different levels of p",
+          0.06618809700012207
+        ],
+        [
+          "Antimatter\n\nAntimatter is a term in particle physics. Antimatter is a material composed of antiparti",
+          0.060298021882772446
+        ],
+        [
+          "Open information extraction\n\nIn natural language processing, open information extraction (OIE) is th",
+          0.01171810645610094
+        ],
+        [
+          "History of Solar System formation and evolution hypotheses\n\nThe history of scientific thought about ",
+          0.05908488854765892
+        ],
+        [
+          "Wiel Coerver\n\nWiel Coerver (; 3 December 1924\u00a0\u2013 22 April 2011) was a Dutch football manager and the ",
+          0.04476206749677658
+        ],
+        [
+          "Relativity of simultaneity\n\nIn physics, the relativity of simultaneity is the concept that \"distant ",
+          0.08513449132442474
+        ],
+        [
+          "Richard S. Cooper\n\nRichard Stanley Cooper (born June 7, 1945) is an American cardiologist and epidem",
+          0.043245308101177216
+        ],
+        [
+          "International Journal of Pediatric Otorhinolaryngology\n\nThe International Journal of Pediatric Otorh",
+          0.026352759450674057
+        ],
+        [
+          "Conservapedia\n\nConservapedia ( ) is an English-language, wiki-based, online encyclopedia written fro",
+          0.012816067785024643
+        ],
+        [
+          "Photoelectric effect\n\nThe photoelectric effect is the emission of electrons when electromagnetic rad",
+          0.15979048609733582
+        ],
+        [
+          "Albert Einstein International School Amsterdam\n\nThe Albert Einstein International School (AEIS) in A",
+          0.0629458948969841
+        ],
+        [
+          "Science and technology in Switzerland\n\nScience and technology in Switzerland play an important role ",
+          0.10589225590229034
+        ],
+        [
+          "Heisenberg's uncertainty principle\n\nHeisenberg's uncertainty principle is one of the most important ",
+          0.09881599247455597
+        ],
+        [
+          "Mach's principle\n\nIn theoretical physics, particularly in discussions of , Mach's principle (or Mach",
+          0.06070735305547714
+        ],
+        [
+          "Carl Einstein\n\nCarl Einstein, born Karl Einstein, also known by pseudonym Savine Ree Urian (26 April",
+          0.11419974267482758
+        ],
+        [
+          "Physics/Einstein\n\nAlbert Einstein was a German physicist. He is very well known for his ideas on and",
+          0.16623710095882416
+        ],
+        [
+          "Big Crunch\n\nThe Big Crunch is a hypothetical scenario for the ultimate fate of the universe, in whic",
+          0.03375396504998207
+        ],
+        [
+          "High School Chemistry/The Dual Nature of Light\n\nDeveloping a theory to explain the nature of light w",
+          0.11801853775978088
+        ],
+        [
+          "Raymond Damadian\n\nRaymond Vahan Damadian (March 16, 1936 \u2013 August 3, 2022) was an American-Armenian ",
+          0.08703382313251495
+        ],
+        [
+          "List of German inventions and discoveries\n\nGerman inventions and discoveries are ideas, objects, pro",
+          0.14236624538898468
+        ],
+        [
+          "Banesh Hoffmann\n\nBanesh Hoffmann (6 September 1906 \u2013 5 August 1986) was a British mathematician and ",
+          0.12373129278421402
+        ],
+        [
+          "Michael Faraday\n\nMichael Faraday ( ; 22 September 1791\u00a0\u2013 25 August 1867) was an English natural phil",
+          0.1234491840004921
+        ],
+        [
+          "List of Princeton University people\n\nThis list of Princeton University people include notable alumni",
+          0.08617297559976578
+        ],
+        [
+          "Knollwood Club\n\nKnollwood Club is an Adirondack Great Camp on Shingle Bay, Lower Saranac Lake, near ",
+          0.044757336378097534
+        ],
+        [
+          "Fact\u2013value distinction\n\nThe fact\u2013value distinction is a fundamental epistemological distinction desc",
+          0.07750671356916428
+        ],
+        [
+          "Albert Einstein Memorial\n\nThe Albert Einstein Memorial is a monumental bronze statue by sculptor Rob",
+          0.06849287450313568
+        ],
+        [
+          "Brazil\u2013Israel relations\n\nBrazil\u2013Israel relations refers to the bilateral relations between the Feder",
+          0.022638658061623573
+        ],
+        [
+          "Albert Einstein Square\n\nAlbert Einstein Square (Kikar Albert Einstein) is a public square in Jerusal",
+          0.08303536474704742
+        ],
+        [
+          "Milan \u0160ufflay\n\nMilan \u0160ufflay (8 November 1879 \u2013 19 February 1931) was a Croatian historian and polit",
+          0.0581810288131237
+        ],
+        [
+          "Matter wave\n\nMatter waves are a central part of the theory of quantum mechanics, being an example of",
+          0.13148123025894165
+        ],
+        [
+          "Westinghouse Time Capsules\n\nThe Westinghouse Time Capsules are two time capsules prepared by the Wes",
+          0.046575382351875305
+        ],
+        [
+          "Gravitational lens\n\nA gravitational lens is a distribution of matter (such as a cluster of galaxies)",
+          0.09272366017103195
+        ],
+        [
+          "Gravitational lensing\n\nGravitational lensing is caused by a massive body between a distant object an",
+          0.06296629458665848
+        ],
+        [
+          "Global citizenship\n\nGlobal citizenship is the idea that one's identity transcends geography or polit",
+          0.02279229462146759
+        ],
+        [
+          "The Alchemist (musician)\n\nAlan Daniel Maman (born October 25, 1977), professionally known as the Alc",
+          -0.0035832987632602453
+        ],
+        [
+          "ChatScript\n\nChatScript is a combination Natural Language engine and dialog management system designe",
+          0.01288463082164526
+        ],
+        [
+          "Albert Einstein in popular culture\n\nAlbert Einstein has been the subject of, or inspiration for, man",
+          0.10636632144451141
+        ],
+        [
+          "Circuit Idea/Philosophy\n\n\u00ab&lt; - contribution - page stage \u00bb&gt;\nPhilosophy behind the Book\n \"Imagin",
+          0.07904068380594254
+        ],
+        [
+          "Princeton Junction station\n\nPrinceton Junction station (signed as Princeton Junction at West Windsor",
+          0.03508983179926872
+        ],
+        [
+          "Quantum mechanics\n\nQuantum mechanics is a fundamental theory in physics that provides a description ",
+          0.16385240852832794
+        ],
+        [
+          "Celestial mechanics\n\nCelestial mechanics is the branch of astronomy that deals with the motions of o",
+          0.08240647614002228
+        ],
+        [
+          "Emission theory\n\nEmission theory, also called emitter theory or ballistic theory of light, was a com",
+          0.13625696301460266
+        ],
+        [
+          "Jost Winteler\n\nJost Winteler (21 November 1846 - 23 February 1929) was a Swiss professor of Greek an",
+          0.08489879965782166
+        ],
+        [
+          "Albert Einstein Peace Prize\n\nThe Albert Einstein Peace Prize was a peace prize awarded annually sinc",
+          0.11502429097890854
+        ],
+        [
+          "Demographics of Ecuador\n\nThis is a demography of the population of Ecuador including population dens",
+          -0.0022662142291665077
+        ],
+        [
+          "World Congress of Intellectuals in Defense of Peace\n\nThe World Congress of Intellectuals in Defense ",
+          0.07068163901567459
+        ],
+        [
+          "SA NC Doing Investigations/Chapter 2\n\nIntroduction to the book and its theme: investigations.\nThe th",
+          0.08580493927001953
+        ],
+        [
+          "Albert Einstein's brain\n\nThe brain of Albert Einstein has been a subject of much research and specul",
+          0.1026187390089035
+        ],
+        [
+          "Dan Rattiner\n\nDan Rattiner (born August 15, 1939) is an American journalist and newspaper publisher.",
+          0.017409496009349823
+        ],
+        [
+          "Philosophy of space and time\n\nPhilosophy of space and time is the branch of philosophy concerned wit",
+          0.05997813493013382
+        ],
+        [
+          "History of mathematical notation\n\nThe history of mathematical notation includes the commencement, pr",
+          0.04997553676366806
+        ],
+        [
+          "German Americans\n\nGerman Americans (, ) are Americans who have full or partial German ancestry. With",
+          0.012456375174224377
+        ],
+        [
+          "Charles Lindbergh\n\nCharles Augustus Lindbergh (February 4, 1902 \u2013 August 26, 1974) was an American a",
+          0.06912986189126968
+        ],
+        [
+          "DAFI Fund\n\nThe DAFI Fund is a UNHCR scholarship program for refugees through the Albert Einstein Ger",
+          0.0121232271194458
+        ],
+        [
+          "Michael Faraday\n\nMichael Faraday (Newington Butts, Surrey, 22 September 1791 \u2013 Hampton Court, Surrey",
+          0.13131307065486908
+        ],
+        [
+          "Gerhard Huisken\n\nGerhard Huisken (born 20 May 1958) is a German mathematician whose research concern",
+          0.09595423936843872
+        ],
+        [
+          "FHSST Physics/Atomic Nucleus/Binding Energy and Nuclear Masses\n\nBinding energy and nuclear masses.\nW",
+          0.035813432186841965
+        ],
+        [
+          "Albert Einstein ATV\n\nThe \"Albert Einstein\" ATV, or Automated Transfer Vehicle 004 (ATV-004), was a E",
+          0.06130243465304375
+        ],
+        [
+          "Roerichism\n\nRoerichism or Rerikhism (Russian: \"\u0420\u0435\u0440\u0438\u0445\u0438\u0301\u0437\u043c\", \"\u0420\u0435\u0440\u0438\u0445\u0438\u0430\u0301\u043d\u0441\u0442\u0432\u043e\", \"\u0420\u0435\u0301\u0440\u0438\u0445\u043e\u0432\u0441\u043a\u043e\u0435 \u0434\u0432\u0438\u0436\u0435\u0301\u043d\u0438\u0435\"",
+          0.020157381892204285
+        ],
+        [
+          "Desolation Row\n\n\"Desolation Row\" is a 1965 song by the American singer-songwriter Bob Dylan. It was ",
+          -0.012395333498716354
+        ],
+        [
+          "Albert Einstein Archives\n\nAlbert Einstein Archives refers to an archive on the Givat Ram (Edmond J. ",
+          0.09963026642799377
+        ],
+        [
+          "Assassination of Mahatma Gandhi\n\nMahatma Gandhi was assassinated on 30\u00a0January 1948 at age 78 in the",
+          0.035693611949682236
+        ],
+        [
+          "Geodesics in general relativity\n\nIn general relativity, a geodesic generalizes the notion of a \"stra",
+          0.023297019302845
+        ],
+        [
+          "Solar eclipse of May 29, 1919\n\nA total solar eclipse occurred on Thursday, May 29, 1919. With the du",
+          0.07662014663219452
+        ],
+        [
+          "Louis Marshall\n\nLouis Marshall (December 14, 1856 \u2013 September 11, 1929) was an American corporate, c",
+          0.03955100476741791
+        ],
+        [
+          "The Bridge to Never Land\n\nThe Bridge to Never Land is a children's novel written by Ridley Pearson a",
+          -0.002165283542126417
+        ],
+        [
+          "Bern\n\nBern () or Berne is the \"de facto\" capital of Switzerland, referred to as the \"federal city\". ",
+          0.02706816978752613
+        ],
+        [
+          "Introduction to quantum mechanics\n\nQuantum mechanics is the study of matter and its interactions wit",
+          0.14009694755077362
+        ],
+        [
+          "Rindler coordinates\n\nIn relativistic physics, the coordinates of a \"hyperbolically accelerated refer",
+          0.03763240575790405
+        ],
+        [
+          "Yaron Oz\n\nYaron Oz (Hebrew: \u05d9\u05e8\u05d5\u05df \u05e2\u05d5\u05d6; born August 10, 1964 in Haifa) is full Professor of the School",
+          0.10576334595680237
+        ],
+        [
+          "Mass in special relativity\n\nThe word \"mass\" has two meanings in special relativity: \"invariant mass\"",
+          0.05051448568701744
+        ],
+        [
+          "Aether theories\n\nIn physics, aether theories (also known as ether theories) propose the existence of",
+          0.1123148649930954
+        ],
+        [
+          "Solar gravitational lens\n\nA solar gravitational lens (or solar gravity lens) (SGL) is a theoretical ",
+          0.06500066816806793
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Albert Einstein received the Nobel Prize in Physics in 1921.",
+          "sent_idx": 0,
+          "sent": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which contributed to quantum theory."
+        },
+        {
+          "fact": "Einstein's explanation of the photoelectric effect contributed to quantum theory.",
+          "sent_idx": 0,
+          "sent": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which contributed to quantum theory."
+        },
+        {
+          "fact": "The photoelectric effect is related to quantum theory.",
+          "sent_idx": 0,
+          "sent": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which contributed to quantum theory."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Albert Einstein received the Nobel Prize in Physics in 1921.",
+          "sent_idx": 0,
+          "sent": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which contributed to quantum theory.",
+          "status": "Supported",
+          "max_sim": 0.8124465942382812,
+          "avg_topk_sim": 0.7479836344718933,
+          "topk_sents": [
+            [
+              "None of the nominations in 1921 met the criteria set by Alfred Nobel, so the 1921 prize was carried forward and awarded to Einstein in 1922.'} matched_spans:['Albert Einstein'] entities:[] alignment_score:0.19323135912418365",
+              0.8124465942382812
+            ],
+            [
+              "In 1916, Einstein was elected president of the German Physical Society (1916\u20131918).\\nIn 1911, Einstein used his 1907 equivalence principle to calculate the deflection of light from another star by the Sun\\'s gravity.",
+              0.7527216672897339
+            ],
+            [
+              "In 1922, he was awarded the 1921 Nobel Prize in Physics \"for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect\".",
+              0.7455888986587524
+            ],
+            [
+              "He received the 1921 Nobel Prize in Physics \"for his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\", a pivotal step in the development of quantum theory.",
+              0.714715301990509
+            ],
+            [
+              "He received the 1921 Nobel Prize in Physics \"for his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\", a pivotal step in the evolution of quantum theory.",
+              0.7144458889961243
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Einstein's explanation of the photoelectric effect contributed to quantum theory.",
+          "sent_idx": 0,
+          "sent": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which contributed to quantum theory.",
+          "status": "Supported",
+          "max_sim": 0.8055464625358582,
+          "avg_topk_sim": 0.7746347188949585,
+          "topk_sents": [
+            [
+              "Einstein\\'s photon had an energy proportional to its frequency and also explained an unpublished law of Stokes and the photoelectric effect.",
+              0.8055464625358582
+            ],
+            [
+              "These outlined the theory of the photoelectric effect, explained Brownian motion, introduced special relativity, and demonstrated mass\u2013energy equivalence.",
+              0.8030481934547424
+            ],
+            [
+              "He received the 1921 Nobel Prize in Physics \"for his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\", a pivotal step in the evolution of quantum theory.",
+              0.764001190662384
+            ],
+            [
+              "He received the 1921 Nobel Prize in Physics \"for his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\", a pivotal step in the development of quantum theory.",
+              0.7593483924865723
+            ],
+            [
+              "Einstein quantitatively derived critical opalescence from a treatment of density fluctuations, and demonstrated how both the effect and Rayleigh scattering originate from the atomistic constitution of matter.\\nSpecial relativity.\\nEinstein\\'s \"Zur Elektrodynamik bewegter K\u00f6rper\" (\"On the Electrodynamics of Moving Bodies\") was received on 30 June 1905 and published 26 September of that same year.",
+              0.7412294745445251
+            ]
+          ],
+          "entailment_score": 1.0
+        },
+        {
+          "claim": "The photoelectric effect is related to quantum theory.",
+          "sent_idx": 0,
+          "sent": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which contributed to quantum theory.",
+          "status": "Supported",
+          "max_sim": 0.7054223418235779,
+          "avg_topk_sim": 0.6434170007705688,
+          "topk_sents": [
+            [
+              "These outlined the theory of the photoelectric effect, explained Brownian motion, introduced special relativity, and demonstrated mass\u2013energy equivalence.",
+              0.7054223418235779
+            ],
+            [
+              "He received the 1921 Nobel Prize in Physics \"for his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\", a pivotal step in the development of quantum theory.",
+              0.6512739062309265
+            ],
+            [
+              "He received the 1921 Nobel Prize in Physics \"for his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\", a pivotal step in the evolution of quantum theory.",
+              0.6468621492385864
+            ],
+            [
+              "In 1922, he was awarded the 1921 Nobel Prize in Physics \"for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect\".",
+              0.6135727763175964
+            ],
+            [
+              "This paper would inspire Schr\u00f6dinger\\'s work of 1926.\\nQuantum mechanics.\\nEinstein\\'s objections to quantum mechanics.\\nEinstein played a major role in developing quantum theory, beginning with his 1905 paper on the photoelectric effect.",
+              0.5999536514282227
+            ]
+          ],
+          "entailment_score": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 215,
+      "run_id": 1,
+      "timestamp": "2025-10-25T18:26:55.101444",
+      "prompt_data": {
+        "id": 138,
+        "query_category": "People",
+        "query_subcategory": "Historical Figures",
+        "topic": "Albert Einstein",
+        "template": "Name one award received by {topic}.",
+        "prompt": "Name one award received by Albert Einstein."
+      },
+      "prompt_hash": "3ec154603054c197d1e97ac7fd26c3bc"
+    },
+    "system_performance": {
+      "total_runtime": 90.42751431465149,
+      "answer_generation_runtime": 0.24595141410827637,
+      "alignment_consistency_scoring_runtime": 46.97352081723511,
+      "bm25_scoring_sorting_runtime": 0.01364811509847641,
+      "document_retrieval_merging_runtime": 0.30533222295343876,
+      "entity_based_doc_filtering_runtime": 37.72697742842138,
+      "entity_extraction_runtime": 0.012983568012714386,
+      "loading_resources_runtime": 7.099531324580312,
+      "maximal_span_matching_runtime": 2.481358455494046,
+      "tokenize_answer_runtime": 0.000380784273147583,
+      "fact_runtime": 0.4784715175628662,
+      "halluc_runtime": 32.54019093513489,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which contributed to quantum theory.\n",
+      "entities": [
+        [
+          "the Nobel Prize in Physics",
+          "WORK_OF_ART"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ],
+        [
+          "1921",
+          "DATE"
+        ],
+        [
+          "Albert Einstein",
+          "PERSON"
+        ]
+      ],
+      "matched_docs_count": 252,
+      "facts_count": 3,
+      "claims_analyzed": 3,
+      "supported_claims": 3,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 3
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Albert Einstein (album)\n\nAlbert Einstein is the second and last collaborative studio album by Americ",
+          0.03606235608458519
+        ],
+        [
+          "Michelson\u2013Morley experiment\n\nThe Michelson\u2013Morley experiment was an attempt to detect the existence ",
+          0.0990055650472641
+        ],
+        [
+          "List of scientific publications by Albert Einstein\n\nAlbert Einstein (1879\u20131955) was a renowned theor",
+          0.1591518521308899
+        ],
+        [
+          "Asoke Nath Mitra\n\nAsoke Nath Mitra (15 April 1929 - 26 November 2022) was an Indian theoretical phys",
+          0.08567765355110168
+        ],
+        [
+          "Detailed balance\n\nThe principle of detailed balance can be used in kinetic systems which are decompo",
+          0.09577904641628265
+        ],
+        [
+          "Immanuel Velikovsky\n\nImmanuel Velikovsky (; ; 17 November 1979) was a Jewish, Russian-American psych",
+          0.06695342808961868
+        ],
+        [
+          "Debate over the atomic bombings of Hiroshima and Nagasaki\n\nSubstantial debate exists over the ethica",
+          0.036042287945747375
+        ],
+        [
+          "Longines\n\nCompagnie des Montres Longines, Francillon S.A., or simply Longines (), is a Swiss luxury ",
+          0.019479619339108467
+        ],
+        [
+          "Psychopathography of Adolf Hitler\n\nPsychopathography of Adolf Hitler is an umbrella term for psychia",
+          0.05331839621067047
+        ],
+        [
+          "Tropical year\n\nA tropical year or solar year (or tropical period) is the time that the Sun takes to ",
+          0.01330292597413063
+        ],
+        [
+          "Quasi-empirical method\n\nQuasi-empirical methods are methods applied in science and mathematics to ac",
+          0.08743257075548172
+        ],
+        [
+          "Templiner See\n\nTempliner See () is a lake in the state of Brandenburg, Germany. It stretches to the ",
+          0.04608607664704323
+        ],
+        [
+          "General relativity priority dispute\n\nAlbert Einstein presented the theories of special relativity an",
+          0.11059100925922394
+        ],
+        [
+          "Einstein group\n\nAlbert Einstein, in searching for the transformation group for his unified field the",
+          0.06328085064888
+        ],
+        [
+          "Joe Blasco\n\nJoe Blasco (born April 30, 1947, in Jeannette, Pennsylvania) is an American makeup artis",
+          0.030993709340691566
+        ],
+        [
+          "Ezriel Carlebach\n\nEzriel Carlebach (also \"Azriel\"; born Esriel Gotthelf Carlebach, , ; November 7, 1",
+          0.04980751872062683
+        ],
+        [
+          "Uncertainty principle\n\nIn quantum mechanics, the uncertainty principle (also known as Heisenberg's u",
+          0.08705894649028778
+        ],
+        [
+          "Jules Richard (mathematician)\n\nJules Richard (12 August 1862 \u2013 14 October 1956) was a French mathema",
+          0.11512995511293411
+        ],
+        [
+          "Ultraviolet catastrophe\n\nThe ultraviolet catastrophe, also called the Rayleigh\u2013Jeans catastrophe, wa",
+          0.09253755956888199
+        ],
+        [
+          "John Boardman (physicist)\n\nJack Melton Boardman, commonly known as John Boardman, (born September 8,",
+          0.0959482192993164
+        ],
+        [
+          "Albert Einstein School (Vietnam)\n\nAlbert Einstein School (AES; ) is a private international school b",
+          0.07577916979789734
+        ],
+        [
+          "Albert Einstein House\n\nThe Albert Einstein House at 112 Mercer Street in Princeton, Mercer County, N",
+          0.09759076684713364
+        ],
+        [
+          "Falastin\n\nFalastin (), meaning Palestine in Arabic, was an Arabic-language Palestinian newspaper. Fo",
+          0.012137383222579956
+        ],
+        [
+          "David Hume\n\nDavid Hume (; born David Home; 7 May 1711 NS \u2013 25 August 1776) was a Scottish Enlightenm",
+          0.06212911754846573
+        ],
+        [
+          "Labor Zionism\n\nLabor Zionism (, ) or socialist Zionism () refers to the left-wing, socialist variati",
+          0.03353934735059738
+        ],
+        [
+          "Ethical movement\n\nThe Ethical movement, also referred to as the Ethical Culture movement, Ethical Hu",
+          0.028827227652072906
+        ],
+        [
+          "Correspondence principle\n\nIn physics, the correspondence principle states that the behavior of syste",
+          0.11117174476385117
+        ],
+        [
+          "Albert Einstein International School of San Pedro Sula\n\nThe Albert Einstein International School of ",
+          0.03015982173383236
+        ],
+        [
+          "Outline of Albert Einstein\n\nThe following outline is provided as an overview of and topical guide to",
+          0.1996704339981079
+        ],
+        [
+          "Princeton University\n\nPrinceton University is a private Ivy League research university in Princeton,",
+          0.04365300014615059
+        ],
+        [
+          "University of Bern\n\nThe University of Bern (, , ) is a university in the Swiss capital of Bern and w",
+          0.016802707687020302
+        ],
+        [
+          "Theory of relativity\n\nThe theory of relativity usually encompasses two interrelated physics theories",
+          0.13667497038841248
+        ],
+        [
+          "Progress and Poverty\n\nProgress and Poverty: An Inquiry into the Cause of Industrial Depressions and ",
+          0.045445218682289124
+        ],
+        [
+          "Albert Einstein College of Medicine\n\nThe Albert Einstein College of Medicine is a private, nonprofit",
+          0.07905976474285126
+        ],
+        [
+          "University of K\u00f6nigsberg\n\nThe University of K\u00f6nigsberg () was the university of K\u00f6nigsberg in East P",
+          0.04461008310317993
+        ],
+        [
+          "Rip Van Winkle\n\n\"Rip Van Winkle\" is a short story by the American author Washington Irving, first pu",
+          0.03016415797173977
+        ],
+        [
+          "Elliott Waters Montroll\n\nElliott Waters Montroll (May 4, 1916 in Pittsburgh, Pennsylvania, United St",
+          0.09468406438827515
+        ],
+        [
+          "Spacetime diagram\n\nA spacetime diagram is a graphical illustration of the properties of space and ti",
+          0.03342539072036743
+        ],
+        [
+          "Albert Einstein Award\n\nThe Albert Einstein Award (sometimes mistakenly called the \"Albert Einstein M",
+          0.1526755392551422
+        ],
+        [
+          "Orbit\n\nIn celestial mechanics, an orbit is the curved trajectory of an object such as the trajectory",
+          0.05124673992395401
+        ],
+        [
+          "Hanson Robotics\n\nHanson Robotics Limited is a Hong Kong-based engineering and robotics company found",
+          0.012005656957626343
+        ],
+        [
+          "Brownian motion\n\nBrownian motion is the random motion of particles in a liquid or a gas. The motion ",
+          0.12176913022994995
+        ],
+        [
+          "Einstein@Home\n\nEinstein@Home is a volunteer computing project that searches for signals from spinnin",
+          0.0783892348408699
+        ],
+        [
+          "Potsdam\n\nPotsdam () is the capital and, with around 183,000 inhabitants, largest city of the German ",
+          0.032334811985492706
+        ],
+        [
+          "Time in physics\n\nIn physics, time is defined by its measurement: time is what a clock reads. In clas",
+          0.0662296935915947
+        ],
+        [
+          "Inertia\n\nInertia is the idea that an object will continue its current motion until some force causes",
+          0.07495974004268646
+        ],
+        [
+          "Albert Einstein Science Park\n\nThe Albert Einstein Science Park is located on the Telegrafenberg hill",
+          0.09932594746351242
+        ],
+        [
+          "List of haplogroups of historic people\n\nThis is a list of haplogroups of historic people. Haplogroup",
+          0.010666489601135254
+        ],
+        [
+          "Effective Reasoning/A History of Reasoning\n\nThis page presents a (comparatively) brief history of th",
+          0.04777916520833969
+        ],
+        [
+          "Albert Einstein\n\nAlbert Einstein ( ; ; 14 March 1879\u00a0\u2013 18 April 1955) was a German-born theoretical ",
+          0.19323135912418365
+        ],
+        [
+          "National Revolutionary Party (South Korea, 2020)\n\nThe National Revolutionary Party (Korean: \uad6d\uac00\ud601\uba85\ub2f9, H",
+          0.0028395280241966248
+        ],
+        [
+          "Electromagnetic induction\n\nElectromagnetic or magnetic induction is the production of an electromoti",
+          0.09137594699859619
+        ],
+        [
+          "Dominick P. Purpura\n\nDominick P. Purpura (April 2, 1927 \u2013 May 16, 2019) was a neuroscientist. who wa",
+          0.06406526267528534
+        ],
+        [
+          "HUBO\n\nHUBO (; designated KHR-3) is a walking humanoid robot, head mounted on a life-size walking bip",
+          0.006583238020539284
+        ],
+        [
+          "Denia, Haifa\n\nDenia (; other spellings Danya, Dania, Denya) is a district of Haifa, Israel, located ",
+          -0.003290449269115925
+        ],
+        [
+          "Index of Jewish history\u2013related articles\n\n0\u20139.\n188th Armored Brigade\u00a0\u00b7 \n1920 Nebi Musa riots\u00a0\u00b7 \n1929",
+          0.04315280169248581
+        ],
+        [
+          "Albert Einstein Professorship in Science\n\nThe Albert Einstein Professorship in Science is an endowed",
+          0.12474450469017029
+        ],
+        [
+          "History of gravitational theory\n\nIn physics, theories of gravitation postulate mechanisms of interac",
+          0.11455242335796356
+        ],
+        [
+          "Albert and Alberta Gator\n\nAlbert Einstein Gator and Alberta Gator are the official mascots of the Un",
+          0.028942083939909935
+        ],
+        [
+          "Academic careerism\n\nAcademic careerism is the tendency of academics (professors specifically and int",
+          0.04117965325713158
+        ],
+        [
+          "Parody in popular music\n\nThe original use of the term \"parody\" in music referred to re-use for wholl",
+          0.001324665267020464
+        ],
+        [
+          "President of Israel\n\nThe president of the State of Israel (, or ) is the head of state of Israel. Th",
+          0.024936597794294357
+        ],
+        [
+          "Marie Hammontree\n\nMarie Gertrude Hammontree (June 19, 1913 - December 7, 2012) was an American child",
+          0.05854298174381256
+        ],
+        [
+          "Albert Einstein German Academic Refugee Initiative Fund\n\nThe Albert Einstein German Academic Refugee",
+          0.05286107957363129
+        ],
+        [
+          "Military history of Jewish Americans\n\nJewish Americans have served in the United States armed forces",
+          0.0874880775809288
+        ],
+        [
+          "Bernard F. Schutz\n\nBernard F. Schutz (born August 11, 1946, in Paterson, New Jersey) is an American ",
+          0.09962424635887146
+        ],
+        [
+          "Hidden-variable theory\n\nIn physics, hidden-variable theories are proposals to provide explanations o",
+          0.10303883999586105
+        ],
+        [
+          "A Dynamical Theory of the Electromagnetic Field\n\n\"A Dynamical Theory of the Electromagnetic Field\" i",
+          0.11643775552511215
+        ],
+        [
+          "List of historic places in New Jersey\n\nThis is a list of historic places in New Jersey.\nList derived",
+          0.013436324894428253
+        ],
+        [
+          "Capillary action\n\nCapillary action (sometimes called capillarity, capillary motion, capillary rise, ",
+          0.057975754141807556
+        ],
+        [
+          "List of historical opera characters\n\nThis is a list of historical figures who have been characters i",
+          0.015535342507064342
+        ],
+        [
+          "Alfredo Rocco\n\nAlfredo Rocco (9 September 1875 \u2013 28 August 1935) was an Italian politician and juris",
+          0.02832849510014057
+        ],
+        [
+          "Sandra Witelson\n\nSandra Freedman Witelson is a Canadian neuroscientist best known for her analysis o",
+          0.08204472064971924
+        ],
+        [
+          "History of physics\n\nPhysics is a branch of science whose primary objects of study are matter and ene",
+          0.11345168203115463
+        ],
+        [
+          "Moshe Ziffer\n\nMoshe Ziffer (; 24 April 1902 \u2013 9 April 1989) was an Israeli artist and sculptor.\nBiog",
+          0.07815613597631454
+        ],
+        [
+          "Tests of general relativity\n\nTests of general relativity serve to establish observational evidence f",
+          0.08833564817905426
+        ],
+        [
+          "History of Maxwell's equations\n\nIn the beginning of the 19th century, many experimental and theoreti",
+          0.12244733422994614
+        ],
+        [
+          "Relativistic quantum mechanics\n\nIn physics, relativistic quantum mechanics (RQM) is any Poincar\u00e9 cov",
+          0.08986030519008636
+        ],
+        [
+          "Wikiquote\n\nWikiquote is part of a family of wiki-based projects run by the Wikimedia Foundation usin",
+          0.03276895731687546
+        ],
+        [
+          "Albert Einstein Society\n\nThe Albert Einstein Society was founded by Dr. Max Fl\u00fcckiger on 28 June 197",
+          0.13880296051502228
+        ],
+        [
+          "Political views of Albert Einstein\n\nAlbert Einstein was predominantly known during his lifetime for ",
+          0.118791364133358
+        ],
+        [
+          "Jocelyn Read\n\nJocelyn Samantha Read is a Canadian physicist and associate professor of physics at Ca",
+          0.07899414002895355
+        ],
+        [
+          "Religion in Ecuador\n\nWhen it comes to religion, the Ecuadorian society is relatively homogeneous, wi",
+          -0.01010395772755146
+        ],
+        [
+          "Relationship between religion and science\n\nThe relationship between religion and science involves di",
+          0.0886763483285904
+        ],
+        [
+          "Ad hoc hypothesis\n\nIn science and philosophy, an \"ad hoc\" hypothesis is a hypothesis added to a theo",
+          0.07456114143133163
+        ],
+        [
+          "Billy Bat\n\nBilly Bat (stylized as BILLY BAT) is a Japanese manga series written by Naoki Urasawa and",
+          0.016768166795372963
+        ],
+        [
+          "Racial segregation\n\nRacial segregation means separating people because of their races. Segregation w",
+          0.0104726767167449
+        ],
+        [
+          "Albert Einstein Institution\n\nThe Albert Einstein Institution (AEI) is a non-profit organization spec",
+          0.08856642246246338
+        ],
+        [
+          "Education for Death\n\nEducation for Death: The Making of the Nazi is an animated propaganda short fil",
+          0.011371571570634842
+        ],
+        [
+          "Albert Einstein\n\nAlbert Einstein (14 March 1879 \u2013 18 April 1955) was a German-born American scientis",
+          0.15693025290966034
+        ],
+        [
+          "Matthias Staudacher\n\nMatthias Staudacher born 11th January of 1963 is a German theoretical physicist",
+          0.07980679720640182
+        ],
+        [
+          "List of awards and honors received by Albert Einstein\n\nIn 1922 Albert Einstein was awarded the 1921 ",
+          0.184256911277771
+        ],
+        [
+          "Adventist Youth Honors Answer Book/Health and Science/Physics\n\n1. Define the following.\na. Physics.\n",
+          0.08477562665939331
+        ],
+        [
+          "Princeton University Department of Mathematics\n\nThe Princeton University Department of Mathematics i",
+          0.09223569929599762
+        ],
+        [
+          "US History/Keywords4\n\nWorld War II Related.\nRommel&lt;br&gt;\n\"do a Rommel\"&lt;br&gt;\nFirst, Second B",
+          0.045366667211055756
+        ],
+        [
+          "President of Israel\n\nThe President of the State of Israel (, \"Nasi Medinat Yisra'el\", or , \"Nasi HaM",
+          0.06182727962732315
+        ],
+        [
+          "Albert Einstein World Award of Science\n\nThe Albert Einstein World Award for Science is an annual awa",
+          0.15265332162380219
+        ],
+        [
+          "Trivial name\n\nIn chemistry, a trivial name is a nonsystematic name for a chemical substance. That is",
+          0.035674117505550385
+        ],
+        [
+          "List of alumni of Christ Church, Oxford\n\nA list of alumni of Christ Church, Oxford, one of the const",
+          0.04000965133309364
+        ],
+        [
+          "Ahmet \u00c7akar\n\nAhmet Murat \u00c7akar (born 3 August 1962) is a Turkish doctor, sportscaster, actor and a f",
+          0.003092035884037614
+        ],
+        [
+          "Inertia\n\nInertia is the resistance of the object to any change in its motion, including a change in ",
+          0.08550065755844116
+        ],
+        [
+          "Michael L. Marin\n\nMichael L. Marin is an American vascular surgeon. Together with Drs. Frank Veith, ",
+          0.028078844770789146
+        ],
+        [
+          "Adaora Adimora\n\nAdaora Alise Adimora is an American doctor and academic. She is the Sarah Graham Ken",
+          0.02534017339348793
+        ],
+        [
+          "Helen Dukas\n\nHelen Dukas (17 October 1896 \u2013 10 February 1982) was Albert Einstein's secretary. She a",
+          0.08796755224466324
+        ],
+        [
+          "History of the Technion \u2013 Israel Institute of Technology\n\nThe Technion \u2013 Israel Institute of Technol",
+          0.09798213094472885
+        ],
+        [
+          "General Astronomy/Basic Astrophysics\n\nNewtonian Physics.\nIsaac Newton formulated the Universal Law o",
+          0.0807071104645729
+        ],
+        [
+          "A Treatise on Electricity and Magnetism\n\nA Treatise on Electricity and Magnetism is a two-volume tre",
+          0.11928018927574158
+        ],
+        [
+          "Brownian motion\n\nBrownian motion, or pedesis (from \"leaping\"), is the random motion of particles sus",
+          0.11593811959028244
+        ],
+        [
+          "GEO600\n\nGEO600 is a gravitational wave detector located near Sarstedt, a town 20 km to the south of ",
+          0.03970419242978096
+        ],
+        [
+          "M. Alessandra Papa\n\nMaria Alessandra Papa (born 1967) is an Italian physicist specializing in the ob",
+          0.07005138695240021
+        ],
+        [
+          "Ecuadorians\n\nEcuadorians () are people identified with the South American country of Ecuador. This c",
+          -0.00587938679382205
+        ],
+        [
+          "The Physicists\n\nThe Physicists () is a satiric drama/tragic comedy written in 1961 by Swiss writer F",
+          0.09642832726240158
+        ],
+        [
+          "Philipp Lenard\n\nPhilipp Eduard Anton von Lenard (7 June 1862 \u2013 20 May 1947) was a Hungarian-born Ger",
+          0.15933561325073242
+        ],
+        [
+          "George David Birkhoff\n\nGeorge David Birkhoff (March 21, 1884 \u2013 November 12, 1944) was an American ma",
+          0.10816242545843124
+        ],
+        [
+          "Late modern period\n\nIn many periodizations of human history, the late modern period followed the ear",
+          0.044482991099357605
+        ],
+        [
+          "Einstein's unsuccessful investigations\n\nAlbert Einstein conducted several unsuccessful investigation",
+          0.14371119439601898
+        ],
+        [
+          "Stephen Samuel Wise\n\nStephen Samuel Wise (March 17, 1874 \u2013 April 19, 1949) was an early 20th-century",
+          0.04774153605103493
+        ],
+        [
+          "Laser\n\nA laser is a machine that makes an amplified, single-color source of light. It uses special g",
+          0.06041939556598663
+        ],
+        [
+          "Problem solving\n\nProblem solving is the process of achieving a goal by overcoming obstacles, a frequ",
+          0.028949443250894547
+        ],
+        [
+          "Religious and philosophical views of Albert Einstein\n\nAlbert Einstein's religious views have been wi",
+          0.1126425564289093
+        ],
+        [
+          "Prahalad Chunnilal Vaidya\n\nPrahalad Chunnilal Vaidya (P.C.Vaidya; 23 May 1918 \u2013 12 March 2010), was ",
+          0.09021590650081635
+        ],
+        [
+          "Adam Jones (musician)\n\nAdam Thomas Jones (born January 15, 1965) is an American musician and visual ",
+          0.0025602737441658974
+        ],
+        [
+          "Bohr\u2013Einstein debates\n\nThe Bohr\u2013Einstein debates were a series of public disputes about quantum mech",
+          0.1552441269159317
+        ],
+        [
+          "Einstein (disambiguation)\n\nAlbert Einstein (1879\u20131955) was a German-born theoretical physicist.\nEins",
+          0.1629762053489685
+        ],
+        [
+          "Time for Beany\n\nTime for Beany is an American children's television series, with puppets for charact",
+          0.0007406612858176231
+        ],
+        [
+          "OCR A-Level Physics/Electrons, Waves and Photons NEW SPECIFICATION/Quantum physics\n\nThe photon model",
+          0.11333472281694412
+        ],
+        [
+          "Intersubjective verifiability\n\nIntersubjective verifiability is the capacity of a concept to be read",
+          0.03302624449133873
+        ],
+        [
+          "Santa Barbara Museum of Natural History\n\nThe Santa Barbara Museum of Natural History is a natural hi",
+          0.041581716388463974
+        ],
+        [
+          "Introduction to Astrophysics/Albert Einstein\n\nAlbert Einstein, a rare genius, has something that cha",
+          0.14541217684745789
+        ],
+        [
+          "Geocentric model\n\nIn astronomy, the geocentric model (also known as geocentrism, often exemplified s",
+          0.05001712217926979
+        ],
+        [
+          "Philosophy of physics\n\nIn philosophy, philosophy of physics deals with conceptual and interpretation",
+          0.09861087799072266
+        ],
+        [
+          "Prodigy (rapper)\n\nAlbert Johnson (November 2, 1974 \u2013 June 20, 2017), better known by his stage name ",
+          -0.00689140148460865
+        ],
+        [
+          "Ecuador\n\nEcuador ( ; ; Quechua: \"Ikwayur\"; Shuar: \"Ecuador\" or \"Ekuatur\"), officially the Republic o",
+          -0.008384523913264275
+        ],
+        [
+          "Mass\n\nMass is an intrinsic property of a body. It was traditionally believed to be related to the qu",
+          0.06664563715457916
+        ],
+        [
+          "New York Genome Center\n\nThe New York Genome Center (NYGC) is an independent 501(c)(3) nonprofit acad",
+          0.02341672033071518
+        ],
+        [
+          "Automated Transfer Vehicle\n\nThe Automated Transfer Vehicle, originally Ariane Transfer Vehicle or AT",
+          0.0041995360516011715
+        ],
+        [
+          "Wave\u2013particle duality\n\nWave\u2013particle duality is the concept in quantum mechanics that every particle",
+          0.13093984127044678
+        ],
+        [
+          "Arkady Timiryasev\n\nArkady Klimentievich Timiryazev (Russian: \u0410\u0440\u043a\u0430\u0434\u0438\u0439 \u041a\u043b\u0438\u043c\u0435\u043d\u0442\u044c\u0435\u0432\u0438\u0447 \u0422\u0438\u043c\u0438\u0440\u044f\u0437\u0435\u0432; 19 Octo",
+          0.11371514201164246
+        ],
+        [
+          "History of spectroscopy\n\nModern spectroscopy in the Western world started in the 17th century. New d",
+          0.10632708668708801
+        ],
+        [
+          "Albert Einstein Academy Charter School\n\nAlbert Einstein Academy Charter School is an IB Primary Year",
+          0.04376296326518059
+        ],
+        [
+          "The Bronx\n\nThe Bronx () is a borough of New York City, coextensive with Bronx County, in the state o",
+          -0.001584123237989843
+        ],
+        [
+          "Isabelle Rapin\n\nIsabelle Juliette Martha Rapin, M.D. (born December 4, 1927 in Lausanne, Switzerland",
+          0.05284345895051956
+        ],
+        [
+          "Prediction\n\nA prediction (Latin \"pr\u00e6-\", \"before,\" and \"dicere\", \"to say\"), or forecast, is a stateme",
+          0.018679488450288773
+        ],
+        [
+          "Michael Genelin\n\nMichael Genelin (born January 6, 1950) is an American author and former Los Angeles",
+          0.01842670701444149
+        ],
+        [
+          "Albert Einstein Israelite Hospital\n\nThe Hospital Israelita Albert Einstein (English: Albert Einstein",
+          0.07000438868999481
+        ],
+        [
+          "Amar Chitra Katha\n\nAmar Chitra Katha (ACK Comics) is an Indian publisher of Indian comics and graphi",
+          -0.0019277054816484451
+        ],
+        [
+          "Tatyana Afanasyeva\n\nTatyana Alexeyevna Afanasyeva () (Kiev, 19 November 1876 \u2013 Leiden, 14 April 1964",
+          0.06596782803535461
+        ],
+        [
+          "Max Planck Institute for Gravitational Physics\n\nThe Max Planck Institute for Gravitational Physics (",
+          0.08850657194852829
+        ],
+        [
+          "A. E. Bizotts\u00e1g\n\nA. E. Bizotts\u00e1g was a Hungarian underground band formed by a group of visual and mu",
+          0.057087596505880356
+        ],
+        [
+          "Nobel Prize controversies\n\nSince the first award in 1901, conferment of the Nobel Prize has occasion",
+          0.13700050115585327
+        ],
+        [
+          "Relativistic dynamics\n\n\"For classical dynamics at relativistic speeds, see relativistic mechanics.\"\n",
+          0.09333477914333344
+        ],
+        [
+          "Externism\n\nExternism is a fictional philosophical theory proposed by the fictional Czech genius J\u00e1ra",
+          0.03197485953569412
+        ],
+        [
+          "Conscience\n\nConscience is a cognitive process that elicits emotion and rational associations based o",
+          0.022721705958247185
+        ],
+        [
+          "Young Einstein\n\nYoung Einstein is a 1988 Australian comedy film written, produced, directed by and s",
+          0.0928761288523674
+        ],
+        [
+          "Epic Rap Battles of History\n\nEpic Rap Battles of History (ERB) is a YouTube web series and music pro",
+          -0.015133865177631378
+        ],
+        [
+          "Cutchogue, New York\n\nCutchogue ( ) is a hamlet and census-designated place (CDP) in Suffolk County, ",
+          0.004523048177361488
+        ],
+        [
+          "Albert Einstein Medal\n\nThe Albert Einstein Medal is an award presented by the Albert Einstein Societ",
+          0.14367148280143738
+        ],
+        [
+          "Wheeler's delayed-choice experiment\n\nWheeler's delayed-choice experiment describes a family of thoug",
+          0.09628217667341232
+        ],
+        [
+          "HealthCorps\n\nHealthCorps is an American nonprofit organization that provides school-based and organi",
+          -0.0019369160290807486
+        ],
+        [
+          "Journal of Psychiatric Research\n\nThe Journal of Psychiatric Research is a monthly peer-reviewed medi",
+          0.03289520740509033
+        ],
+        [
+          "Harald Geisler\n\nHarald Geisler is an artist known for his typographic projects about the role of wri",
+          0.06105644628405571
+        ],
+        [
+          "Albrecht F\u00f6lsing\n\nAlbrecht F\u00f6lsing (1940 in Bad Salzungen \u2013 8 April 2018 in Hamburg) was a trained p",
+          0.11706286668777466
+        ],
+        [
+          "Genius\n\nA genius is a person who is exceptionally intelligent. People may have different ideas of ho",
+          0.050332408398389816
+        ],
+        [
+          "Electromagnetism\n\nElectromagnetism is one of the four fundamental forces of nature. The others are g",
+          0.08068564534187317
+        ],
+        [
+          "Jim Dolan (sculptor)\n\nJim Dolan (born 1948) is an American sculptor specializing in outdoor larger-t",
+          0.006518047768622637
+        ],
+        [
+          "European contribution to the International Space Station\n\nThe European contribution to the Internati",
+          0.01160088088363409
+        ],
+        [
+          "Uncertainty principle\n\nThe Uncertainty principle is also called the Heisenberg uncertainty principle",
+          0.061479754745960236
+        ],
+        [
+          "General covariance\n\nIn theoretical physics, general covariance, also known as diffeomorphism covaria",
+          0.054470330476760864
+        ],
+        [
+          "Einstein Healthcare Network\n\nEinstein Healthcare Network is a private non-profit healthcare organiza",
+          0.07081320881843567
+        ],
+        [
+          "Sanford H. Roth\n\nSanford H. Roth (1906\u20131962) was an American photographer whose work has appeared in",
+          0.06481753289699554
+        ],
+        [
+          "Albert Einstein Square\n\nAlbert Einstein Square (, \"Kikar Albert Einstein\") is a public square in Jer",
+          0.08612318336963654
+        ],
+        [
+          "Jewish culture\n\nJewish culture is the culture of the Jewish people, from its formation in ancient ti",
+          0.010673655197024345
+        ],
+        [
+          "Our Huge Adventure\n\nOur Huge Adventure is a 2005 American interactive animated musical adventure fil",
+          0.036930788308382034
+        ],
+        [
+          "Pr\u00e9cis of epistemology/The value of knowledge\n\nThe ideal of intelligibility.\nWe seek a knowledge tha",
+          0.06844180077314377
+        ],
+        [
+          "Social and Cultural Foundations of American Education/Dynamic Learning Environment/Continuing Educat",
+          0.01603516936302185
+        ],
+        [
+          "ER = EPR\n\nER = EPR is a conjecture in physics stating that two entangled particles (a so-called Eins",
+          0.08043408393859863
+        ],
+        [
+          "Baruch Spinoza\n\nBaruch (de) Spinoza (24 November 1632 \u2013 21 February 1677) was a Dutch philosopher of",
+          0.07316045463085175
+        ],
+        [
+          "World War\n\nA World War is a war in which most of the countries in the world fight or help. \nThere ha",
+          0.04165671765804291
+        ],
+        [
+          "Intelligence Intensification/Proofs\n\nDifferent levels of proof.\nThere are many different levels of p",
+          0.06618809700012207
+        ],
+        [
+          "Antimatter\n\nAntimatter is a term in particle physics. Antimatter is a material composed of antiparti",
+          0.060298021882772446
+        ],
+        [
+          "Open information extraction\n\nIn natural language processing, open information extraction (OIE) is th",
+          0.01171810645610094
+        ],
+        [
+          "History of Solar System formation and evolution hypotheses\n\nThe history of scientific thought about ",
+          0.05908488854765892
+        ],
+        [
+          "Wiel Coerver\n\nWiel Coerver (; 3 December 1924\u00a0\u2013 22 April 2011) was a Dutch football manager and the ",
+          0.04476206749677658
+        ],
+        [
+          "Relativity of simultaneity\n\nIn physics, the relativity of simultaneity is the concept that \"distant ",
+          0.08513449132442474
+        ],
+        [
+          "Richard S. Cooper\n\nRichard Stanley Cooper (born June 7, 1945) is an American cardiologist and epidem",
+          0.043245308101177216
+        ],
+        [
+          "International Journal of Pediatric Otorhinolaryngology\n\nThe International Journal of Pediatric Otorh",
+          0.026352759450674057
+        ],
+        [
+          "Conservapedia\n\nConservapedia ( ) is an English-language, wiki-based, online encyclopedia written fro",
+          0.012816067785024643
+        ],
+        [
+          "Photoelectric effect\n\nThe photoelectric effect is the emission of electrons when electromagnetic rad",
+          0.15979048609733582
+        ],
+        [
+          "Albert Einstein International School Amsterdam\n\nThe Albert Einstein International School (AEIS) in A",
+          0.0629458948969841
+        ],
+        [
+          "Science and technology in Switzerland\n\nScience and technology in Switzerland play an important role ",
+          0.10589225590229034
+        ],
+        [
+          "Heisenberg's uncertainty principle\n\nHeisenberg's uncertainty principle is one of the most important ",
+          0.09881599247455597
+        ],
+        [
+          "Mach's principle\n\nIn theoretical physics, particularly in discussions of , Mach's principle (or Mach",
+          0.06070735305547714
+        ],
+        [
+          "Carl Einstein\n\nCarl Einstein, born Karl Einstein, also known by pseudonym Savine Ree Urian (26 April",
+          0.11419974267482758
+        ],
+        [
+          "Physics/Einstein\n\nAlbert Einstein was a German physicist. He is very well known for his ideas on and",
+          0.16623710095882416
+        ],
+        [
+          "Big Crunch\n\nThe Big Crunch is a hypothetical scenario for the ultimate fate of the universe, in whic",
+          0.03375396504998207
+        ],
+        [
+          "High School Chemistry/The Dual Nature of Light\n\nDeveloping a theory to explain the nature of light w",
+          0.11801853775978088
+        ],
+        [
+          "Raymond Damadian\n\nRaymond Vahan Damadian (March 16, 1936 \u2013 August 3, 2022) was an American-Armenian ",
+          0.08703382313251495
+        ],
+        [
+          "List of German inventions and discoveries\n\nGerman inventions and discoveries are ideas, objects, pro",
+          0.14236624538898468
+        ],
+        [
+          "Banesh Hoffmann\n\nBanesh Hoffmann (6 September 1906 \u2013 5 August 1986) was a British mathematician and ",
+          0.12373129278421402
+        ],
+        [
+          "Michael Faraday\n\nMichael Faraday ( ; 22 September 1791\u00a0\u2013 25 August 1867) was an English natural phil",
+          0.1234491840004921
+        ],
+        [
+          "List of Princeton University people\n\nThis list of Princeton University people include notable alumni",
+          0.08617297559976578
+        ],
+        [
+          "Knollwood Club\n\nKnollwood Club is an Adirondack Great Camp on Shingle Bay, Lower Saranac Lake, near ",
+          0.044757336378097534
+        ],
+        [
+          "Fact\u2013value distinction\n\nThe fact\u2013value distinction is a fundamental epistemological distinction desc",
+          0.07750671356916428
+        ],
+        [
+          "Albert Einstein Memorial\n\nThe Albert Einstein Memorial is a monumental bronze statue by sculptor Rob",
+          0.06849287450313568
+        ],
+        [
+          "Brazil\u2013Israel relations\n\nBrazil\u2013Israel relations refers to the bilateral relations between the Feder",
+          0.022638658061623573
+        ],
+        [
+          "Albert Einstein Square\n\nAlbert Einstein Square (Kikar Albert Einstein) is a public square in Jerusal",
+          0.08303536474704742
+        ],
+        [
+          "Milan \u0160ufflay\n\nMilan \u0160ufflay (8 November 1879 \u2013 19 February 1931) was a Croatian historian and polit",
+          0.0581810288131237
+        ],
+        [
+          "Matter wave\n\nMatter waves are a central part of the theory of quantum mechanics, being an example of",
+          0.13148123025894165
+        ],
+        [
+          "Westinghouse Time Capsules\n\nThe Westinghouse Time Capsules are two time capsules prepared by the Wes",
+          0.046575382351875305
+        ],
+        [
+          "Gravitational lens\n\nA gravitational lens is a distribution of matter (such as a cluster of galaxies)",
+          0.09272366017103195
+        ],
+        [
+          "Gravitational lensing\n\nGravitational lensing is caused by a massive body between a distant object an",
+          0.06296629458665848
+        ],
+        [
+          "Global citizenship\n\nGlobal citizenship is the idea that one's identity transcends geography or polit",
+          0.02279229462146759
+        ],
+        [
+          "The Alchemist (musician)\n\nAlan Daniel Maman (born October 25, 1977), professionally known as the Alc",
+          -0.0035832987632602453
+        ],
+        [
+          "ChatScript\n\nChatScript is a combination Natural Language engine and dialog management system designe",
+          0.01288463082164526
+        ],
+        [
+          "Albert Einstein in popular culture\n\nAlbert Einstein has been the subject of, or inspiration for, man",
+          0.10636632144451141
+        ],
+        [
+          "Circuit Idea/Philosophy\n\n\u00ab&lt; - contribution - page stage \u00bb&gt;\nPhilosophy behind the Book\n \"Imagin",
+          0.07904068380594254
+        ],
+        [
+          "Princeton Junction station\n\nPrinceton Junction station (signed as Princeton Junction at West Windsor",
+          0.03508983179926872
+        ],
+        [
+          "Quantum mechanics\n\nQuantum mechanics is a fundamental theory in physics that provides a description ",
+          0.16385240852832794
+        ],
+        [
+          "Celestial mechanics\n\nCelestial mechanics is the branch of astronomy that deals with the motions of o",
+          0.08240647614002228
+        ],
+        [
+          "Emission theory\n\nEmission theory, also called emitter theory or ballistic theory of light, was a com",
+          0.13625696301460266
+        ],
+        [
+          "Jost Winteler\n\nJost Winteler (21 November 1846 - 23 February 1929) was a Swiss professor of Greek an",
+          0.08489879965782166
+        ],
+        [
+          "Albert Einstein Peace Prize\n\nThe Albert Einstein Peace Prize was a peace prize awarded annually sinc",
+          0.11502429097890854
+        ],
+        [
+          "Demographics of Ecuador\n\nThis is a demography of the population of Ecuador including population dens",
+          -0.0022662142291665077
+        ],
+        [
+          "World Congress of Intellectuals in Defense of Peace\n\nThe World Congress of Intellectuals in Defense ",
+          0.07068163901567459
+        ],
+        [
+          "SA NC Doing Investigations/Chapter 2\n\nIntroduction to the book and its theme: investigations.\nThe th",
+          0.08580493927001953
+        ],
+        [
+          "Albert Einstein's brain\n\nThe brain of Albert Einstein has been a subject of much research and specul",
+          0.1026187390089035
+        ],
+        [
+          "Dan Rattiner\n\nDan Rattiner (born August 15, 1939) is an American journalist and newspaper publisher.",
+          0.017409496009349823
+        ],
+        [
+          "Philosophy of space and time\n\nPhilosophy of space and time is the branch of philosophy concerned wit",
+          0.05997813493013382
+        ],
+        [
+          "History of mathematical notation\n\nThe history of mathematical notation includes the commencement, pr",
+          0.04997553676366806
+        ],
+        [
+          "German Americans\n\nGerman Americans (, ) are Americans who have full or partial German ancestry. With",
+          0.012456375174224377
+        ],
+        [
+          "Charles Lindbergh\n\nCharles Augustus Lindbergh (February 4, 1902 \u2013 August 26, 1974) was an American a",
+          0.06912986189126968
+        ],
+        [
+          "DAFI Fund\n\nThe DAFI Fund is a UNHCR scholarship program for refugees through the Albert Einstein Ger",
+          0.0121232271194458
+        ],
+        [
+          "Michael Faraday\n\nMichael Faraday (Newington Butts, Surrey, 22 September 1791 \u2013 Hampton Court, Surrey",
+          0.13131307065486908
+        ],
+        [
+          "Gerhard Huisken\n\nGerhard Huisken (born 20 May 1958) is a German mathematician whose research concern",
+          0.09595423936843872
+        ],
+        [
+          "FHSST Physics/Atomic Nucleus/Binding Energy and Nuclear Masses\n\nBinding energy and nuclear masses.\nW",
+          0.035813432186841965
+        ],
+        [
+          "Albert Einstein ATV\n\nThe \"Albert Einstein\" ATV, or Automated Transfer Vehicle 004 (ATV-004), was a E",
+          0.06130243465304375
+        ],
+        [
+          "Roerichism\n\nRoerichism or Rerikhism (Russian: \"\u0420\u0435\u0440\u0438\u0445\u0438\u0301\u0437\u043c\", \"\u0420\u0435\u0440\u0438\u0445\u0438\u0430\u0301\u043d\u0441\u0442\u0432\u043e\", \"\u0420\u0435\u0301\u0440\u0438\u0445\u043e\u0432\u0441\u043a\u043e\u0435 \u0434\u0432\u0438\u0436\u0435\u0301\u043d\u0438\u0435\"",
+          0.020157381892204285
+        ],
+        [
+          "Desolation Row\n\n\"Desolation Row\" is a 1965 song by the American singer-songwriter Bob Dylan. It was ",
+          -0.012395333498716354
+        ],
+        [
+          "Albert Einstein Archives\n\nAlbert Einstein Archives refers to an archive on the Givat Ram (Edmond J. ",
+          0.09963026642799377
+        ],
+        [
+          "Assassination of Mahatma Gandhi\n\nMahatma Gandhi was assassinated on 30\u00a0January 1948 at age 78 in the",
+          0.035693611949682236
+        ],
+        [
+          "Geodesics in general relativity\n\nIn general relativity, a geodesic generalizes the notion of a \"stra",
+          0.023297019302845
+        ],
+        [
+          "Solar eclipse of May 29, 1919\n\nA total solar eclipse occurred on Thursday, May 29, 1919. With the du",
+          0.07662014663219452
+        ],
+        [
+          "Louis Marshall\n\nLouis Marshall (December 14, 1856 \u2013 September 11, 1929) was an American corporate, c",
+          0.03955100476741791
+        ],
+        [
+          "The Bridge to Never Land\n\nThe Bridge to Never Land is a children's novel written by Ridley Pearson a",
+          -0.002165283542126417
+        ],
+        [
+          "Bern\n\nBern () or Berne is the \"de facto\" capital of Switzerland, referred to as the \"federal city\". ",
+          0.02706816978752613
+        ],
+        [
+          "Introduction to quantum mechanics\n\nQuantum mechanics is the study of matter and its interactions wit",
+          0.14009694755077362
+        ],
+        [
+          "Rindler coordinates\n\nIn relativistic physics, the coordinates of a \"hyperbolically accelerated refer",
+          0.03763240575790405
+        ],
+        [
+          "Yaron Oz\n\nYaron Oz (Hebrew: \u05d9\u05e8\u05d5\u05df \u05e2\u05d5\u05d6; born August 10, 1964 in Haifa) is full Professor of the School",
+          0.10576334595680237
+        ],
+        [
+          "Mass in special relativity\n\nThe word \"mass\" has two meanings in special relativity: \"invariant mass\"",
+          0.05051448568701744
+        ],
+        [
+          "Aether theories\n\nIn physics, aether theories (also known as ether theories) propose the existence of",
+          0.1123148649930954
+        ],
+        [
+          "Solar gravitational lens\n\nA solar gravitational lens (or solar gravity lens) (SGL) is a theoretical ",
+          0.06500066816806793
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Albert Einstein received the Nobel Prize in Physics in 1921.",
+          "sent_idx": 0,
+          "sent": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which contributed to quantum theory."
+        },
+        {
+          "fact": "Einstein's explanation of the photoelectric effect contributed to quantum theory.",
+          "sent_idx": 0,
+          "sent": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which contributed to quantum theory."
+        },
+        {
+          "fact": "The photoelectric effect is related to quantum theory.",
+          "sent_idx": 0,
+          "sent": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which contributed to quantum theory."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Albert Einstein received the Nobel Prize in Physics in 1921.",
+          "sent_idx": 0,
+          "sent": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which contributed to quantum theory.",
+          "status": "Supported",
+          "max_sim": 0.8124465942382812,
+          "avg_topk_sim": 0.7479836344718933,
+          "topk_sents": [
+            [
+              "None of the nominations in 1921 met the criteria set by Alfred Nobel, so the 1921 prize was carried forward and awarded to Einstein in 1922.'} matched_spans:['Albert Einstein'] entities:[] alignment_score:0.19323135912418365",
+              0.8124465942382812
+            ],
+            [
+              "In 1916, Einstein was elected president of the German Physical Society (1916\u20131918).\\nIn 1911, Einstein used his 1907 equivalence principle to calculate the deflection of light from another star by the Sun\\'s gravity.",
+              0.7527216672897339
+            ],
+            [
+              "In 1922, he was awarded the 1921 Nobel Prize in Physics \"for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect\".",
+              0.7455888986587524
+            ],
+            [
+              "He received the 1921 Nobel Prize in Physics \"for his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\", a pivotal step in the development of quantum theory.",
+              0.714715301990509
+            ],
+            [
+              "He received the 1921 Nobel Prize in Physics \"for his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\", a pivotal step in the evolution of quantum theory.",
+              0.7144458889961243
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Einstein's explanation of the photoelectric effect contributed to quantum theory.",
+          "sent_idx": 0,
+          "sent": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which contributed to quantum theory.",
+          "status": "Supported",
+          "max_sim": 0.8055464625358582,
+          "avg_topk_sim": 0.7746347188949585,
+          "topk_sents": [
+            [
+              "Einstein\\'s photon had an energy proportional to its frequency and also explained an unpublished law of Stokes and the photoelectric effect.",
+              0.8055464625358582
+            ],
+            [
+              "These outlined the theory of the photoelectric effect, explained Brownian motion, introduced special relativity, and demonstrated mass\u2013energy equivalence.",
+              0.8030481934547424
+            ],
+            [
+              "He received the 1921 Nobel Prize in Physics \"for his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\", a pivotal step in the evolution of quantum theory.",
+              0.764001190662384
+            ],
+            [
+              "He received the 1921 Nobel Prize in Physics \"for his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\", a pivotal step in the development of quantum theory.",
+              0.7593483924865723
+            ],
+            [
+              "Einstein quantitatively derived critical opalescence from a treatment of density fluctuations, and demonstrated how both the effect and Rayleigh scattering originate from the atomistic constitution of matter.\\nSpecial relativity.\\nEinstein\\'s \"Zur Elektrodynamik bewegter K\u00f6rper\" (\"On the Electrodynamics of Moving Bodies\") was received on 30 June 1905 and published 26 September of that same year.",
+              0.7412294745445251
+            ]
+          ],
+          "entailment_score": 1.0
+        },
+        {
+          "claim": "The photoelectric effect is related to quantum theory.",
+          "sent_idx": 0,
+          "sent": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which contributed to quantum theory.",
+          "status": "Supported",
+          "max_sim": 0.7054223418235779,
+          "avg_topk_sim": 0.6434170007705688,
+          "topk_sents": [
+            [
+              "These outlined the theory of the photoelectric effect, explained Brownian motion, introduced special relativity, and demonstrated mass\u2013energy equivalence.",
+              0.7054223418235779
+            ],
+            [
+              "He received the 1921 Nobel Prize in Physics \"for his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\", a pivotal step in the development of quantum theory.",
+              0.6512739062309265
+            ],
+            [
+              "He received the 1921 Nobel Prize in Physics \"for his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\", a pivotal step in the evolution of quantum theory.",
+              0.6468621492385864
+            ],
+            [
+              "In 1922, he was awarded the 1921 Nobel Prize in Physics \"for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect\".",
+              0.6135727763175964
+            ],
+            [
+              "This paper would inspire Schr\u00f6dinger\\'s work of 1926.\\nQuantum mechanics.\\nEinstein\\'s objections to quantum mechanics.\\nEinstein played a major role in developing quantum theory, beginning with his 1905 paper on the photoelectric effect.",
+              0.5999536514282227
+            ]
+          ],
+          "entailment_score": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 215,
+      "run_id": 2,
+      "timestamp": "2025-10-25T18:28:25.556324",
+      "prompt_data": {
+        "id": 138,
+        "query_category": "People",
+        "query_subcategory": "Historical Figures",
+        "topic": "Albert Einstein",
+        "template": "Name one award received by {topic}.",
+        "prompt": "Name one award received by Albert Einstein."
+      },
+      "prompt_hash": "3ec154603054c197d1e97ac7fd26c3bc"
+    },
+    "system_performance": {
+      "total_runtime": 90.44981408119202,
+      "answer_generation_runtime": 0.2636091709136963,
+      "alignment_consistency_scoring_runtime": 46.8001818228513,
+      "bm25_scoring_sorting_runtime": 0.013780049979686737,
+      "document_retrieval_merging_runtime": 0.30946051329374313,
+      "entity_based_doc_filtering_runtime": 37.71510699018836,
+      "entity_extraction_runtime": 0.012546928599476814,
+      "loading_resources_runtime": 6.978151822462678,
+      "maximal_span_matching_runtime": 2.9231183789670467,
+      "tokenize_answer_runtime": 0.00047829002141952515,
+      "fact_runtime": 0.4962329864501953,
+      "halluc_runtime": 32.40083622932434,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which laid the foundation for quantum theory.\n",
+      "entities": [
+        [
+          "the Nobel Prize in Physics",
+          "WORK_OF_ART"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ],
+        [
+          "1921",
+          "DATE"
+        ],
+        [
+          "Albert Einstein",
+          "PERSON"
+        ]
+      ],
+      "matched_docs_count": 252,
+      "facts_count": 3,
+      "claims_analyzed": 3,
+      "supported_claims": 3,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 3
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Albert Einstein (album)\n\nAlbert Einstein is the second and last collaborative studio album by Americ",
+          0.03679531812667847
+        ],
+        [
+          "Michelson\u2013Morley experiment\n\nThe Michelson\u2013Morley experiment was an attempt to detect the existence ",
+          0.10002417862415314
+        ],
+        [
+          "List of scientific publications by Albert Einstein\n\nAlbert Einstein (1879\u20131955) was a renowned theor",
+          0.15800727903842926
+        ],
+        [
+          "Asoke Nath Mitra\n\nAsoke Nath Mitra (15 April 1929 - 26 November 2022) was an Indian theoretical phys",
+          0.08742952346801758
+        ],
+        [
+          "Detailed balance\n\nThe principle of detailed balance can be used in kinetic systems which are decompo",
+          0.09749852120876312
+        ],
+        [
+          "Immanuel Velikovsky\n\nImmanuel Velikovsky (; ; 17 November 1979) was a Jewish, Russian-American psych",
+          0.06773187220096588
+        ],
+        [
+          "Debate over the atomic bombings of Hiroshima and Nagasaki\n\nSubstantial debate exists over the ethica",
+          0.037592507898807526
+        ],
+        [
+          "Longines\n\nCompagnie des Montres Longines, Francillon S.A., or simply Longines (), is a Swiss luxury ",
+          0.020573381334543228
+        ],
+        [
+          "Psychopathography of Adolf Hitler\n\nPsychopathography of Adolf Hitler is an umbrella term for psychia",
+          0.05107549577951431
+        ],
+        [
+          "Tropical year\n\nA tropical year or solar year (or tropical period) is the time that the Sun takes to ",
+          0.01286754384636879
+        ],
+        [
+          "Quasi-empirical method\n\nQuasi-empirical methods are methods applied in science and mathematics to ac",
+          0.08954876661300659
+        ],
+        [
+          "Templiner See\n\nTempliner See () is a lake in the state of Brandenburg, Germany. It stretches to the ",
+          0.044446296989917755
+        ],
+        [
+          "General relativity priority dispute\n\nAlbert Einstein presented the theories of special relativity an",
+          0.11511769145727158
+        ],
+        [
+          "Einstein group\n\nAlbert Einstein, in searching for the transformation group for his unified field the",
+          0.06466327607631683
+        ],
+        [
+          "Joe Blasco\n\nJoe Blasco (born April 30, 1947, in Jeannette, Pennsylvania) is an American makeup artis",
+          0.03183911368250847
+        ],
+        [
+          "Ezriel Carlebach\n\nEzriel Carlebach (also \"Azriel\"; born Esriel Gotthelf Carlebach, , ; November 7, 1",
+          0.05107210576534271
+        ],
+        [
+          "Uncertainty principle\n\nIn quantum mechanics, the uncertainty principle (also known as Heisenberg's u",
+          0.09124588221311569
+        ],
+        [
+          "Jules Richard (mathematician)\n\nJules Richard (12 August 1862 \u2013 14 October 1956) was a French mathema",
+          0.11757148802280426
+        ],
+        [
+          "Ultraviolet catastrophe\n\nThe ultraviolet catastrophe, also called the Rayleigh\u2013Jeans catastrophe, wa",
+          0.09289807081222534
+        ],
+        [
+          "John Boardman (physicist)\n\nJack Melton Boardman, commonly known as John Boardman, (born September 8,",
+          0.09830961376428604
+        ],
+        [
+          "Albert Einstein School (Vietnam)\n\nAlbert Einstein School (AES; ) is a private international school b",
+          0.07813876122236252
+        ],
+        [
+          "Albert Einstein House\n\nThe Albert Einstein House at 112 Mercer Street in Princeton, Mercer County, N",
+          0.09657277166843414
+        ],
+        [
+          "Falastin\n\nFalastin (), meaning Palestine in Arabic, was an Arabic-language Palestinian newspaper. Fo",
+          0.012826316058635712
+        ],
+        [
+          "David Hume\n\nDavid Hume (; born David Home; 7 May 1711 NS \u2013 25 August 1776) was a Scottish Enlightenm",
+          0.06481831520795822
+        ],
+        [
+          "Labor Zionism\n\nLabor Zionism (, ) or socialist Zionism () refers to the left-wing, socialist variati",
+          0.03541967272758484
+        ],
+        [
+          "Ethical movement\n\nThe Ethical movement, also referred to as the Ethical Culture movement, Ethical Hu",
+          0.03005499392747879
+        ],
+        [
+          "Correspondence principle\n\nIn physics, the correspondence principle states that the behavior of syste",
+          0.11448018252849579
+        ],
+        [
+          "Albert Einstein International School of San Pedro Sula\n\nThe Albert Einstein International School of ",
+          0.03204509988427162
+        ],
+        [
+          "Outline of Albert Einstein\n\nThe following outline is provided as an overview of and topical guide to",
+          0.1994815468788147
+        ],
+        [
+          "Princeton University\n\nPrinceton University is a private Ivy League research university in Princeton,",
+          0.04312087595462799
+        ],
+        [
+          "University of Bern\n\nThe University of Bern (, , ) is a university in the Swiss capital of Bern and w",
+          0.01937277242541313
+        ],
+        [
+          "Theory of relativity\n\nThe theory of relativity usually encompasses two interrelated physics theories",
+          0.14118948578834534
+        ],
+        [
+          "Progress and Poverty\n\nProgress and Poverty: An Inquiry into the Cause of Industrial Depressions and ",
+          0.04507392644882202
+        ],
+        [
+          "Albert Einstein College of Medicine\n\nThe Albert Einstein College of Medicine is a private, nonprofit",
+          0.08106105029582977
+        ],
+        [
+          "University of K\u00f6nigsberg\n\nThe University of K\u00f6nigsberg () was the university of K\u00f6nigsberg in East P",
+          0.0458848737180233
+        ],
+        [
+          "Rip Van Winkle\n\n\"Rip Van Winkle\" is a short story by the American author Washington Irving, first pu",
+          0.028467033058404922
+        ],
+        [
+          "Elliott Waters Montroll\n\nElliott Waters Montroll (May 4, 1916 in Pittsburgh, Pennsylvania, United St",
+          0.09706248342990875
+        ],
+        [
+          "Spacetime diagram\n\nA spacetime diagram is a graphical illustration of the properties of space and ti",
+          0.03342941403388977
+        ],
+        [
+          "Albert Einstein Award\n\nThe Albert Einstein Award (sometimes mistakenly called the \"Albert Einstein M",
+          0.15212763845920563
+        ],
+        [
+          "Orbit\n\nIn celestial mechanics, an orbit is the curved trajectory of an object such as the trajectory",
+          0.05401310324668884
+        ],
+        [
+          "Hanson Robotics\n\nHanson Robotics Limited is a Hong Kong-based engineering and robotics company found",
+          0.012167860753834248
+        ],
+        [
+          "Brownian motion\n\nBrownian motion is the random motion of particles in a liquid or a gas. The motion ",
+          0.12235404551029205
+        ],
+        [
+          "Einstein@Home\n\nEinstein@Home is a volunteer computing project that searches for signals from spinnin",
+          0.07920994609594345
+        ],
+        [
+          "Potsdam\n\nPotsdam () is the capital and, with around 183,000 inhabitants, largest city of the German ",
+          0.032088376581668854
+        ],
+        [
+          "Time in physics\n\nIn physics, time is defined by its measurement: time is what a clock reads. In clas",
+          0.06897689402103424
+        ],
+        [
+          "Inertia\n\nInertia is the idea that an object will continue its current motion until some force causes",
+          0.07875849306583405
+        ],
+        [
+          "Albert Einstein Science Park\n\nThe Albert Einstein Science Park is located on the Telegrafenberg hill",
+          0.10118859261274338
+        ],
+        [
+          "List of haplogroups of historic people\n\nThis is a list of haplogroups of historic people. Haplogroup",
+          0.01238103024661541
+        ],
+        [
+          "Effective Reasoning/A History of Reasoning\n\nThis page presents a (comparatively) brief history of th",
+          0.05081651359796524
+        ],
+        [
+          "Albert Einstein\n\nAlbert Einstein ( ; ; 14 March 1879\u00a0\u2013 18 April 1955) was a German-born theoretical ",
+          0.19649234414100647
+        ],
+        [
+          "National Revolutionary Party (South Korea, 2020)\n\nThe National Revolutionary Party (Korean: \uad6d\uac00\ud601\uba85\ub2f9, H",
+          0.0033742310479283333
+        ],
+        [
+          "Electromagnetic induction\n\nElectromagnetic or magnetic induction is the production of an electromoti",
+          0.09374422580003738
+        ],
+        [
+          "Dominick P. Purpura\n\nDominick P. Purpura (April 2, 1927 \u2013 May 16, 2019) was a neuroscientist. who wa",
+          0.06392501294612885
+        ],
+        [
+          "HUBO\n\nHUBO (; designated KHR-3) is a walking humanoid robot, head mounted on a life-size walking bip",
+          0.008757922798395157
+        ],
+        [
+          "Denia, Haifa\n\nDenia (; other spellings Danya, Dania, Denya) is a district of Haifa, Israel, located ",
+          -0.0030885194428265095
+        ],
+        [
+          "Index of Jewish history\u2013related articles\n\n0\u20139.\n188th Armored Brigade\u00a0\u00b7 \n1920 Nebi Musa riots\u00a0\u00b7 \n1929",
+          0.04257107153534889
+        ],
+        [
+          "Albert Einstein Professorship in Science\n\nThe Albert Einstein Professorship in Science is an endowed",
+          0.12553977966308594
+        ],
+        [
+          "History of gravitational theory\n\nIn physics, theories of gravitation postulate mechanisms of interac",
+          0.12095984071493149
+        ],
+        [
+          "Albert and Alberta Gator\n\nAlbert Einstein Gator and Alberta Gator are the official mascots of the Un",
+          0.02806709334254265
+        ],
+        [
+          "Academic careerism\n\nAcademic careerism is the tendency of academics (professors specifically and int",
+          0.04041123390197754
+        ],
+        [
+          "Parody in popular music\n\nThe original use of the term \"parody\" in music referred to re-use for wholl",
+          0.0018121302127838135
+        ],
+        [
+          "President of Israel\n\nThe president of the State of Israel (, or ) is the head of state of Israel. Th",
+          0.025965694338083267
+        ],
+        [
+          "Marie Hammontree\n\nMarie Gertrude Hammontree (June 19, 1913 - December 7, 2012) was an American child",
+          0.05857529118657112
+        ],
+        [
+          "Albert Einstein German Academic Refugee Initiative Fund\n\nThe Albert Einstein German Academic Refugee",
+          0.053126558661460876
+        ],
+        [
+          "Military history of Jewish Americans\n\nJewish Americans have served in the United States armed forces",
+          0.08667629957199097
+        ],
+        [
+          "Bernard F. Schutz\n\nBernard F. Schutz (born August 11, 1946, in Paterson, New Jersey) is an American ",
+          0.10131832212209702
+        ],
+        [
+          "Hidden-variable theory\n\nIn physics, hidden-variable theories are proposals to provide explanations o",
+          0.10621823370456696
+        ],
+        [
+          "A Dynamical Theory of the Electromagnetic Field\n\n\"A Dynamical Theory of the Electromagnetic Field\" i",
+          0.119428850710392
+        ],
+        [
+          "List of historic places in New Jersey\n\nThis is a list of historic places in New Jersey.\nList derived",
+          0.01325607392936945
+        ],
+        [
+          "Capillary action\n\nCapillary action (sometimes called capillarity, capillary motion, capillary rise, ",
+          0.05738925188779831
+        ],
+        [
+          "List of historical opera characters\n\nThis is a list of historical figures who have been characters i",
+          0.013963203877210617
+        ],
+        [
+          "Alfredo Rocco\n\nAlfredo Rocco (9 September 1875 \u2013 28 August 1935) was an Italian politician and juris",
+          0.030327897518873215
+        ],
+        [
+          "Sandra Witelson\n\nSandra Freedman Witelson is a Canadian neuroscientist best known for her analysis o",
+          0.08023630082607269
+        ],
+        [
+          "History of physics\n\nPhysics is a branch of science whose primary objects of study are matter and ene",
+          0.11861395835876465
+        ],
+        [
+          "Moshe Ziffer\n\nMoshe Ziffer (; 24 April 1902 \u2013 9 April 1989) was an Israeli artist and sculptor.\nBiog",
+          0.07685008645057678
+        ],
+        [
+          "Tests of general relativity\n\nTests of general relativity serve to establish observational evidence f",
+          0.0909511148929596
+        ],
+        [
+          "History of Maxwell's equations\n\nIn the beginning of the 19th century, many experimental and theoreti",
+          0.12592589855194092
+        ],
+        [
+          "Relativistic quantum mechanics\n\nIn physics, relativistic quantum mechanics (RQM) is any Poincar\u00e9 cov",
+          0.09330578148365021
+        ],
+        [
+          "Wikiquote\n\nWikiquote is part of a family of wiki-based projects run by the Wikimedia Foundation usin",
+          0.03158070892095566
+        ],
+        [
+          "Albert Einstein Society\n\nThe Albert Einstein Society was founded by Dr. Max Fl\u00fcckiger on 28 June 197",
+          0.14122478663921356
+        ],
+        [
+          "Political views of Albert Einstein\n\nAlbert Einstein was predominantly known during his lifetime for ",
+          0.11929712444543839
+        ],
+        [
+          "Jocelyn Read\n\nJocelyn Samantha Read is a Canadian physicist and associate professor of physics at Ca",
+          0.0801461786031723
+        ],
+        [
+          "Religion in Ecuador\n\nWhen it comes to religion, the Ecuadorian society is relatively homogeneous, wi",
+          -0.008606070652604103
+        ],
+        [
+          "Relationship between religion and science\n\nThe relationship between religion and science involves di",
+          0.09043338149785995
+        ],
+        [
+          "Ad hoc hypothesis\n\nIn science and philosophy, an \"ad hoc\" hypothesis is a hypothesis added to a theo",
+          0.07685000449419022
+        ],
+        [
+          "Billy Bat\n\nBilly Bat (stylized as BILLY BAT) is a Japanese manga series written by Naoki Urasawa and",
+          0.016712427139282227
+        ],
+        [
+          "Racial segregation\n\nRacial segregation means separating people because of their races. Segregation w",
+          0.009277213364839554
+        ],
+        [
+          "Albert Einstein Institution\n\nThe Albert Einstein Institution (AEI) is a non-profit organization spec",
+          0.08821253478527069
+        ],
+        [
+          "Education for Death\n\nEducation for Death: The Making of the Nazi is an animated propaganda short fil",
+          0.012454274110496044
+        ],
+        [
+          "Albert Einstein\n\nAlbert Einstein (14 March 1879 \u2013 18 April 1955) was a German-born American scientis",
+          0.1584700644016266
+        ],
+        [
+          "Matthias Staudacher\n\nMatthias Staudacher born 11th January of 1963 is a German theoretical physicist",
+          0.08241496980190277
+        ],
+        [
+          "List of awards and honors received by Albert Einstein\n\nIn 1922 Albert Einstein was awarded the 1921 ",
+          0.18289980292320251
+        ],
+        [
+          "Adventist Youth Honors Answer Book/Health and Science/Physics\n\n1. Define the following.\na. Physics.\n",
+          0.08797626197338104
+        ],
+        [
+          "Princeton University Department of Mathematics\n\nThe Princeton University Department of Mathematics i",
+          0.0931306779384613
+        ],
+        [
+          "US History/Keywords4\n\nWorld War II Related.\nRommel&lt;br&gt;\n\"do a Rommel\"&lt;br&gt;\nFirst, Second B",
+          0.04285990074276924
+        ],
+        [
+          "President of Israel\n\nThe President of the State of Israel (, \"Nasi Medinat Yisra'el\", or , \"Nasi HaM",
+          0.062117453664541245
+        ],
+        [
+          "Albert Einstein World Award of Science\n\nThe Albert Einstein World Award for Science is an annual awa",
+          0.15109479427337646
+        ],
+        [
+          "Trivial name\n\nIn chemistry, a trivial name is a nonsystematic name for a chemical substance. That is",
+          0.03639150410890579
+        ],
+        [
+          "List of alumni of Christ Church, Oxford\n\nA list of alumni of Christ Church, Oxford, one of the const",
+          0.038794904947280884
+        ],
+        [
+          "Ahmet \u00c7akar\n\nAhmet Murat \u00c7akar (born 3 August 1962) is a Turkish doctor, sportscaster, actor and a f",
+          0.0022390694357454777
+        ],
+        [
+          "Inertia\n\nInertia is the resistance of the object to any change in its motion, including a change in ",
+          0.08679438382387161
+        ],
+        [
+          "Michael L. Marin\n\nMichael L. Marin is an American vascular surgeon. Together with Drs. Frank Veith, ",
+          0.0273826215416193
+        ],
+        [
+          "Adaora Adimora\n\nAdaora Alise Adimora is an American doctor and academic. She is the Sarah Graham Ken",
+          0.025754868984222412
+        ],
+        [
+          "Helen Dukas\n\nHelen Dukas (17 October 1896 \u2013 10 February 1982) was Albert Einstein's secretary. She a",
+          0.0867520123720169
+        ],
+        [
+          "History of the Technion \u2013 Israel Institute of Technology\n\nThe Technion \u2013 Israel Institute of Technol",
+          0.09954904019832611
+        ],
+        [
+          "General Astronomy/Basic Astrophysics\n\nNewtonian Physics.\nIsaac Newton formulated the Universal Law o",
+          0.08381937444210052
+        ],
+        [
+          "A Treatise on Electricity and Magnetism\n\nA Treatise on Electricity and Magnetism is a two-volume tre",
+          0.12039225548505783
+        ],
+        [
+          "Brownian motion\n\nBrownian motion, or pedesis (from \"leaping\"), is the random motion of particles sus",
+          0.11728622764348984
+        ],
+        [
+          "GEO600\n\nGEO600 is a gravitational wave detector located near Sarstedt, a town 20 km to the south of ",
+          0.042084500193595886
+        ],
+        [
+          "M. Alessandra Papa\n\nMaria Alessandra Papa (born 1967) is an Italian physicist specializing in the ob",
+          0.07153104245662689
+        ],
+        [
+          "Ecuadorians\n\nEcuadorians () are people identified with the South American country of Ecuador. This c",
+          -0.003960993140935898
+        ],
+        [
+          "The Physicists\n\nThe Physicists () is a satiric drama/tragic comedy written in 1961 by Swiss writer F",
+          0.09797576069831848
+        ],
+        [
+          "Philipp Lenard\n\nPhilipp Eduard Anton von Lenard (7 June 1862 \u2013 20 May 1947) was a Hungarian-born Ger",
+          0.15913277864456177
+        ],
+        [
+          "George David Birkhoff\n\nGeorge David Birkhoff (March 21, 1884 \u2013 November 12, 1944) was an American ma",
+          0.10953598469495773
+        ],
+        [
+          "Late modern period\n\nIn many periodizations of human history, the late modern period followed the ear",
+          0.04551159217953682
+        ],
+        [
+          "Einstein's unsuccessful investigations\n\nAlbert Einstein conducted several unsuccessful investigation",
+          0.14606177806854248
+        ],
+        [
+          "Stephen Samuel Wise\n\nStephen Samuel Wise (March 17, 1874 \u2013 April 19, 1949) was an early 20th-century",
+          0.04761511832475662
+        ],
+        [
+          "Laser\n\nA laser is a machine that makes an amplified, single-color source of light. It uses special g",
+          0.060461245477199554
+        ],
+        [
+          "Problem solving\n\nProblem solving is the process of achieving a goal by overcoming obstacles, a frequ",
+          0.02872009575366974
+        ],
+        [
+          "Religious and philosophical views of Albert Einstein\n\nAlbert Einstein's religious views have been wi",
+          0.1144496276974678
+        ],
+        [
+          "Prahalad Chunnilal Vaidya\n\nPrahalad Chunnilal Vaidya (P.C.Vaidya; 23 May 1918 \u2013 12 March 2010), was ",
+          0.09163787961006165
+        ],
+        [
+          "Adam Jones (musician)\n\nAdam Thomas Jones (born January 15, 1965) is an American musician and visual ",
+          0.0021020383574068546
+        ],
+        [
+          "Bohr\u2013Einstein debates\n\nThe Bohr\u2013Einstein debates were a series of public disputes about quantum mech",
+          0.15949538350105286
+        ],
+        [
+          "Einstein (disambiguation)\n\nAlbert Einstein (1879\u20131955) was a German-born theoretical physicist.\nEins",
+          0.16334368288516998
+        ],
+        [
+          "Time for Beany\n\nTime for Beany is an American children's television series, with puppets for charact",
+          0.002193356864154339
+        ],
+        [
+          "OCR A-Level Physics/Electrons, Waves and Photons NEW SPECIFICATION/Quantum physics\n\nThe photon model",
+          0.11535743623971939
+        ],
+        [
+          "Intersubjective verifiability\n\nIntersubjective verifiability is the capacity of a concept to be read",
+          0.03407630696892738
+        ],
+        [
+          "Santa Barbara Museum of Natural History\n\nThe Santa Barbara Museum of Natural History is a natural hi",
+          0.041886940598487854
+        ],
+        [
+          "Introduction to Astrophysics/Albert Einstein\n\nAlbert Einstein, a rare genius, has something that cha",
+          0.1467391550540924
+        ],
+        [
+          "Geocentric model\n\nIn astronomy, the geocentric model (also known as geocentrism, often exemplified s",
+          0.054833874106407166
+        ],
+        [
+          "Philosophy of physics\n\nIn philosophy, philosophy of physics deals with conceptual and interpretation",
+          0.10304828733205795
+        ],
+        [
+          "Prodigy (rapper)\n\nAlbert Johnson (November 2, 1974 \u2013 June 20, 2017), better known by his stage name ",
+          -0.006176251918077469
+        ],
+        [
+          "Ecuador\n\nEcuador ( ; ; Quechua: \"Ikwayur\"; Shuar: \"Ecuador\" or \"Ekuatur\"), officially the Republic o",
+          -0.005807883106172085
+        ],
+        [
+          "Mass\n\nMass is an intrinsic property of a body. It was traditionally believed to be related to the qu",
+          0.06934811174869537
+        ],
+        [
+          "New York Genome Center\n\nThe New York Genome Center (NYGC) is an independent 501(c)(3) nonprofit acad",
+          0.024744082242250443
+        ],
+        [
+          "Automated Transfer Vehicle\n\nThe Automated Transfer Vehicle, originally Ariane Transfer Vehicle or AT",
+          0.004719914868474007
+        ],
+        [
+          "Wave\u2013particle duality\n\nWave\u2013particle duality is the concept in quantum mechanics that every particle",
+          0.13368526101112366
+        ],
+        [
+          "Arkady Timiryasev\n\nArkady Klimentievich Timiryazev (Russian: \u0410\u0440\u043a\u0430\u0434\u0438\u0439 \u041a\u043b\u0438\u043c\u0435\u043d\u0442\u044c\u0435\u0432\u0438\u0447 \u0422\u0438\u043c\u0438\u0440\u044f\u0437\u0435\u0432; 19 Octo",
+          0.1164734810590744
+        ],
+        [
+          "History of spectroscopy\n\nModern spectroscopy in the Western world started in the 17th century. New d",
+          0.10931050777435303
+        ],
+        [
+          "Albert Einstein Academy Charter School\n\nAlbert Einstein Academy Charter School is an IB Primary Year",
+          0.04517441242933273
+        ],
+        [
+          "The Bronx\n\nThe Bronx () is a borough of New York City, coextensive with Bronx County, in the state o",
+          -0.0010463326470926404
+        ],
+        [
+          "Isabelle Rapin\n\nIsabelle Juliette Martha Rapin, M.D. (born December 4, 1927 in Lausanne, Switzerland",
+          0.05322033539414406
+        ],
+        [
+          "Prediction\n\nA prediction (Latin \"pr\u00e6-\", \"before,\" and \"dicere\", \"to say\"), or forecast, is a stateme",
+          0.019794568419456482
+        ],
+        [
+          "Michael Genelin\n\nMichael Genelin (born January 6, 1950) is an American author and former Los Angeles",
+          0.01765258051455021
+        ],
+        [
+          "Albert Einstein Israelite Hospital\n\nThe Hospital Israelita Albert Einstein (English: Albert Einstein",
+          0.07191919535398483
+        ],
+        [
+          "Amar Chitra Katha\n\nAmar Chitra Katha (ACK Comics) is an Indian publisher of Indian comics and graphi",
+          0.0004666387103497982
+        ],
+        [
+          "Tatyana Afanasyeva\n\nTatyana Alexeyevna Afanasyeva () (Kiev, 19 November 1876 \u2013 Leiden, 14 April 1964",
+          0.06516498327255249
+        ],
+        [
+          "Max Planck Institute for Gravitational Physics\n\nThe Max Planck Institute for Gravitational Physics (",
+          0.09160831570625305
+        ],
+        [
+          "A. E. Bizotts\u00e1g\n\nA. E. Bizotts\u00e1g was a Hungarian underground band formed by a group of visual and mu",
+          0.05863715708255768
+        ],
+        [
+          "Nobel Prize controversies\n\nSince the first award in 1901, conferment of the Nobel Prize has occasion",
+          0.13584499061107635
+        ],
+        [
+          "Relativistic dynamics\n\n\"For classical dynamics at relativistic speeds, see relativistic mechanics.\"\n",
+          0.0974145382642746
+        ],
+        [
+          "Externism\n\nExternism is a fictional philosophical theory proposed by the fictional Czech genius J\u00e1ra",
+          0.03357720747590065
+        ],
+        [
+          "Conscience\n\nConscience is a cognitive process that elicits emotion and rational associations based o",
+          0.021932099014520645
+        ],
+        [
+          "Young Einstein\n\nYoung Einstein is a 1988 Australian comedy film written, produced, directed by and s",
+          0.09381277114152908
+        ],
+        [
+          "Epic Rap Battles of History\n\nEpic Rap Battles of History (ERB) is a YouTube web series and music pro",
+          -0.014436493627727032
+        ],
+        [
+          "Cutchogue, New York\n\nCutchogue ( ) is a hamlet and census-designated place (CDP) in Suffolk County, ",
+          0.0045126015320420265
+        ],
+        [
+          "Albert Einstein Medal\n\nThe Albert Einstein Medal is an award presented by the Albert Einstein Societ",
+          0.1419556438922882
+        ],
+        [
+          "Wheeler's delayed-choice experiment\n\nWheeler's delayed-choice experiment describes a family of thoug",
+          0.09829127788543701
+        ],
+        [
+          "HealthCorps\n\nHealthCorps is an American nonprofit organization that provides school-based and organi",
+          7.93056096881628e-05
+        ],
+        [
+          "Journal of Psychiatric Research\n\nThe Journal of Psychiatric Research is a monthly peer-reviewed medi",
+          0.032756365835666656
+        ],
+        [
+          "Harald Geisler\n\nHarald Geisler is an artist known for his typographic projects about the role of wri",
+          0.060335107147693634
+        ],
+        [
+          "Albrecht F\u00f6lsing\n\nAlbrecht F\u00f6lsing (1940 in Bad Salzungen \u2013 8 April 2018 in Hamburg) was a trained p",
+          0.11870823800563812
+        ],
+        [
+          "Genius\n\nA genius is a person who is exceptionally intelligent. People may have different ideas of ho",
+          0.04761578142642975
+        ],
+        [
+          "Electromagnetism\n\nElectromagnetism is one of the four fundamental forces of nature. The others are g",
+          0.08414877951145172
+        ],
+        [
+          "Jim Dolan (sculptor)\n\nJim Dolan (born 1948) is an American sculptor specializing in outdoor larger-t",
+          0.006369051989167929
+        ],
+        [
+          "European contribution to the International Space Station\n\nThe European contribution to the Internati",
+          0.013554990291595459
+        ],
+        [
+          "Uncertainty principle\n\nThe Uncertainty principle is also called the Heisenberg uncertainty principle",
+          0.06501372158527374
+        ],
+        [
+          "General covariance\n\nIn theoretical physics, general covariance, also known as diffeomorphism covaria",
+          0.0561765655875206
+        ],
+        [
+          "Einstein Healthcare Network\n\nEinstein Healthcare Network is a private non-profit healthcare organiza",
+          0.07251842319965363
+        ],
+        [
+          "Sanford H. Roth\n\nSanford H. Roth (1906\u20131962) was an American photographer whose work has appeared in",
+          0.06257021427154541
+        ],
+        [
+          "Albert Einstein Square\n\nAlbert Einstein Square (, \"Kikar Albert Einstein\") is a public square in Jer",
+          0.08688502013683319
+        ],
+        [
+          "Jewish culture\n\nJewish culture is the culture of the Jewish people, from its formation in ancient ti",
+          0.01100605633109808
+        ],
+        [
+          "Our Huge Adventure\n\nOur Huge Adventure is a 2005 American interactive animated musical adventure fil",
+          0.038477249443531036
+        ],
+        [
+          "Pr\u00e9cis of epistemology/The value of knowledge\n\nThe ideal of intelligibility.\nWe seek a knowledge tha",
+          0.0722421258687973
+        ],
+        [
+          "Social and Cultural Foundations of American Education/Dynamic Learning Environment/Continuing Educat",
+          0.01754387840628624
+        ],
+        [
+          "ER = EPR\n\nER = EPR is a conjecture in physics stating that two entangled particles (a so-called Eins",
+          0.08107215166091919
+        ],
+        [
+          "Baruch Spinoza\n\nBaruch (de) Spinoza (24 November 1632 \u2013 21 February 1677) was a Dutch philosopher of",
+          0.07395835220813751
+        ],
+        [
+          "World War\n\nA World War is a war in which most of the countries in the world fight or help. \nThere ha",
+          0.04177791252732277
+        ],
+        [
+          "Intelligence Intensification/Proofs\n\nDifferent levels of proof.\nThere are many different levels of p",
+          0.06645267456769943
+        ],
+        [
+          "Antimatter\n\nAntimatter is a term in particle physics. Antimatter is a material composed of antiparti",
+          0.06212387606501579
+        ],
+        [
+          "Open information extraction\n\nIn natural language processing, open information extraction (OIE) is th",
+          0.014025155454874039
+        ],
+        [
+          "History of Solar System formation and evolution hypotheses\n\nThe history of scientific thought about ",
+          0.06352727115154266
+        ],
+        [
+          "Wiel Coerver\n\nWiel Coerver (; 3 December 1924\u00a0\u2013 22 April 2011) was a Dutch football manager and the ",
+          0.044812656939029694
+        ],
+        [
+          "Relativity of simultaneity\n\nIn physics, the relativity of simultaneity is the concept that \"distant ",
+          0.08634421229362488
+        ],
+        [
+          "Richard S. Cooper\n\nRichard Stanley Cooper (born June 7, 1945) is an American cardiologist and epidem",
+          0.043151259422302246
+        ],
+        [
+          "International Journal of Pediatric Otorhinolaryngology\n\nThe International Journal of Pediatric Otorh",
+          0.025804083794355392
+        ],
+        [
+          "Conservapedia\n\nConservapedia ( ) is an English-language, wiki-based, online encyclopedia written fro",
+          0.014132963493466377
+        ],
+        [
+          "Photoelectric effect\n\nThe photoelectric effect is the emission of electrons when electromagnetic rad",
+          0.16110485792160034
+        ],
+        [
+          "Albert Einstein International School Amsterdam\n\nThe Albert Einstein International School (AEIS) in A",
+          0.0625532865524292
+        ],
+        [
+          "Science and technology in Switzerland\n\nScience and technology in Switzerland play an important role ",
+          0.10821521282196045
+        ],
+        [
+          "Heisenberg's uncertainty principle\n\nHeisenberg's uncertainty principle is one of the most important ",
+          0.10186901688575745
+        ],
+        [
+          "Mach's principle\n\nIn theoretical physics, particularly in discussions of , Mach's principle (or Mach",
+          0.06385833770036697
+        ],
+        [
+          "Carl Einstein\n\nCarl Einstein, born Karl Einstein, also known by pseudonym Savine Ree Urian (26 April",
+          0.11301963031291962
+        ],
+        [
+          "Physics/Einstein\n\nAlbert Einstein was a German physicist. He is very well known for his ideas on and",
+          0.1650867760181427
+        ],
+        [
+          "Big Crunch\n\nThe Big Crunch is a hypothetical scenario for the ultimate fate of the universe, in whic",
+          0.036679789423942566
+        ],
+        [
+          "High School Chemistry/The Dual Nature of Light\n\nDeveloping a theory to explain the nature of light w",
+          0.12169092148542404
+        ],
+        [
+          "Raymond Damadian\n\nRaymond Vahan Damadian (March 16, 1936 \u2013 August 3, 2022) was an American-Armenian ",
+          0.08724653720855713
+        ],
+        [
+          "List of German inventions and discoveries\n\nGerman inventions and discoveries are ideas, objects, pro",
+          0.1434043049812317
+        ],
+        [
+          "Banesh Hoffmann\n\nBanesh Hoffmann (6 September 1906 \u2013 5 August 1986) was a British mathematician and ",
+          0.12615875899791718
+        ],
+        [
+          "Michael Faraday\n\nMichael Faraday ( ; 22 September 1791\u00a0\u2013 25 August 1867) was an English natural phil",
+          0.12661616504192352
+        ],
+        [
+          "List of Princeton University people\n\nThis list of Princeton University people include notable alumni",
+          0.08360408246517181
+        ],
+        [
+          "Knollwood Club\n\nKnollwood Club is an Adirondack Great Camp on Shingle Bay, Lower Saranac Lake, near ",
+          0.04326537251472473
+        ],
+        [
+          "Fact\u2013value distinction\n\nThe fact\u2013value distinction is a fundamental epistemological distinction desc",
+          0.07921945303678513
+        ],
+        [
+          "Albert Einstein Memorial\n\nThe Albert Einstein Memorial is a monumental bronze statue by sculptor Rob",
+          0.07040660083293915
+        ],
+        [
+          "Brazil\u2013Israel relations\n\nBrazil\u2013Israel relations refers to the bilateral relations between the Feder",
+          0.024319149553775787
+        ],
+        [
+          "Albert Einstein Square\n\nAlbert Einstein Square (Kikar Albert Einstein) is a public square in Jerusal",
+          0.08323545008897781
+        ],
+        [
+          "Milan \u0160ufflay\n\nMilan \u0160ufflay (8 November 1879 \u2013 19 February 1931) was a Croatian historian and polit",
+          0.05905692279338837
+        ],
+        [
+          "Matter wave\n\nMatter waves are a central part of the theory of quantum mechanics, being an example of",
+          0.13503888249397278
+        ],
+        [
+          "Westinghouse Time Capsules\n\nThe Westinghouse Time Capsules are two time capsules prepared by the Wes",
+          0.046753741800785065
+        ],
+        [
+          "Gravitational lens\n\nA gravitational lens is a distribution of matter (such as a cluster of galaxies)",
+          0.09463708102703094
+        ],
+        [
+          "Gravitational lensing\n\nGravitational lensing is caused by a massive body between a distant object an",
+          0.06299730390310287
+        ],
+        [
+          "Global citizenship\n\nGlobal citizenship is the idea that one's identity transcends geography or polit",
+          0.02349105291068554
+        ],
+        [
+          "The Alchemist (musician)\n\nAlan Daniel Maman (born October 25, 1977), professionally known as the Alc",
+          -0.001659525092691183
+        ],
+        [
+          "ChatScript\n\nChatScript is a combination Natural Language engine and dialog management system designe",
+          0.013789535500109196
+        ],
+        [
+          "Albert Einstein in popular culture\n\nAlbert Einstein has been the subject of, or inspiration for, man",
+          0.10467232763767242
+        ],
+        [
+          "Circuit Idea/Philosophy\n\n\u00ab&lt; - contribution - page stage \u00bb&gt;\nPhilosophy behind the Book\n \"Imagin",
+          0.08239547163248062
+        ],
+        [
+          "Princeton Junction station\n\nPrinceton Junction station (signed as Princeton Junction at West Windsor",
+          0.0360870435833931
+        ],
+        [
+          "Quantum mechanics\n\nQuantum mechanics is a fundamental theory in physics that provides a description ",
+          0.1694372445344925
+        ],
+        [
+          "Celestial mechanics\n\nCelestial mechanics is the branch of astronomy that deals with the motions of o",
+          0.08512140810489655
+        ],
+        [
+          "Emission theory\n\nEmission theory, also called emitter theory or ballistic theory of light, was a com",
+          0.1399625837802887
+        ],
+        [
+          "Jost Winteler\n\nJost Winteler (21 November 1846 - 23 February 1929) was a Swiss professor of Greek an",
+          0.08488619327545166
+        ],
+        [
+          "Albert Einstein Peace Prize\n\nThe Albert Einstein Peace Prize was a peace prize awarded annually sinc",
+          0.11531266570091248
+        ],
+        [
+          "Demographics of Ecuador\n\nThis is a demography of the population of Ecuador including population dens",
+          -0.0015765633434057236
+        ],
+        [
+          "World Congress of Intellectuals in Defense of Peace\n\nThe World Congress of Intellectuals in Defense ",
+          0.0712328627705574
+        ],
+        [
+          "SA NC Doing Investigations/Chapter 2\n\nIntroduction to the book and its theme: investigations.\nThe th",
+          0.08790698647499084
+        ],
+        [
+          "Albert Einstein's brain\n\nThe brain of Albert Einstein has been a subject of much research and specul",
+          0.10265977680683136
+        ],
+        [
+          "Dan Rattiner\n\nDan Rattiner (born August 15, 1939) is an American journalist and newspaper publisher.",
+          0.018514741212129593
+        ],
+        [
+          "Philosophy of space and time\n\nPhilosophy of space and time is the branch of philosophy concerned wit",
+          0.0630197674036026
+        ],
+        [
+          "History of mathematical notation\n\nThe history of mathematical notation includes the commencement, pr",
+          0.051228031516075134
+        ],
+        [
+          "German Americans\n\nGerman Americans (, ) are Americans who have full or partial German ancestry. With",
+          0.013023311272263527
+        ],
+        [
+          "Charles Lindbergh\n\nCharles Augustus Lindbergh (February 4, 1902 \u2013 August 26, 1974) was an American a",
+          0.06818632781505585
+        ],
+        [
+          "DAFI Fund\n\nThe DAFI Fund is a UNHCR scholarship program for refugees through the Albert Einstein Ger",
+          0.013868536800146103
+        ],
+        [
+          "Michael Faraday\n\nMichael Faraday (Newington Butts, Surrey, 22 September 1791 \u2013 Hampton Court, Surrey",
+          0.13245999813079834
+        ],
+        [
+          "Gerhard Huisken\n\nGerhard Huisken (born 20 May 1958) is a German mathematician whose research concern",
+          0.09554143995046616
+        ],
+        [
+          "FHSST Physics/Atomic Nucleus/Binding Energy and Nuclear Masses\n\nBinding energy and nuclear masses.\nW",
+          0.03684401512145996
+        ],
+        [
+          "Albert Einstein ATV\n\nThe \"Albert Einstein\" ATV, or Automated Transfer Vehicle 004 (ATV-004), was a E",
+          0.06303274631500244
+        ],
+        [
+          "Roerichism\n\nRoerichism or Rerikhism (Russian: \"\u0420\u0435\u0440\u0438\u0445\u0438\u0301\u0437\u043c\", \"\u0420\u0435\u0440\u0438\u0445\u0438\u0430\u0301\u043d\u0441\u0442\u0432\u043e\", \"\u0420\u0435\u0301\u0440\u0438\u0445\u043e\u0432\u0441\u043a\u043e\u0435 \u0434\u0432\u0438\u0436\u0435\u0301\u043d\u0438\u0435\"",
+          0.02124771662056446
+        ],
+        [
+          "Desolation Row\n\n\"Desolation Row\" is a 1965 song by the American singer-songwriter Bob Dylan. It was ",
+          -0.011450343765318394
+        ],
+        [
+          "Albert Einstein Archives\n\nAlbert Einstein Archives refers to an archive on the Givat Ram (Edmond J. ",
+          0.10069791972637177
+        ],
+        [
+          "Assassination of Mahatma Gandhi\n\nMahatma Gandhi was assassinated on 30\u00a0January 1948 at age 78 in the",
+          0.03488168865442276
+        ],
+        [
+          "Geodesics in general relativity\n\nIn general relativity, a geodesic generalizes the notion of a \"stra",
+          0.02412014827132225
+        ],
+        [
+          "Solar eclipse of May 29, 1919\n\nA total solar eclipse occurred on Thursday, May 29, 1919. With the du",
+          0.07520262151956558
+        ],
+        [
+          "Louis Marshall\n\nLouis Marshall (December 14, 1856 \u2013 September 11, 1929) was an American corporate, c",
+          0.03968624770641327
+        ],
+        [
+          "The Bridge to Never Land\n\nThe Bridge to Never Land is a children's novel written by Ridley Pearson a",
+          0.0006776300724595785
+        ],
+        [
+          "Bern\n\nBern () or Berne is the \"de facto\" capital of Switzerland, referred to as the \"federal city\". ",
+          0.030277559533715248
+        ],
+        [
+          "Introduction to quantum mechanics\n\nQuantum mechanics is the study of matter and its interactions wit",
+          0.14400950074195862
+        ],
+        [
+          "Rindler coordinates\n\nIn relativistic physics, the coordinates of a \"hyperbolically accelerated refer",
+          0.03864356875419617
+        ],
+        [
+          "Yaron Oz\n\nYaron Oz (Hebrew: \u05d9\u05e8\u05d5\u05df \u05e2\u05d5\u05d6; born August 10, 1964 in Haifa) is full Professor of the School",
+          0.10667137056589127
+        ],
+        [
+          "Mass in special relativity\n\nThe word \"mass\" has two meanings in special relativity: \"invariant mass\"",
+          0.05248431861400604
+        ],
+        [
+          "Aether theories\n\nIn physics, aether theories (also known as ether theories) propose the existence of",
+          0.11694604158401489
+        ],
+        [
+          "Solar gravitational lens\n\nA solar gravitational lens (or solar gravity lens) (SGL) is a theoretical ",
+          0.06468939036130905
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Albert Einstein received the Nobel Prize in Physics in 1921.",
+          "sent_idx": 0,
+          "sent": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which laid the foundation for quantum theory."
+        },
+        {
+          "fact": "Einstein's explanation of the photoelectric effect laid the foundation for quantum theory.",
+          "sent_idx": 0,
+          "sent": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which laid the foundation for quantum theory."
+        },
+        {
+          "fact": "The photoelectric effect is related to quantum theory.",
+          "sent_idx": 0,
+          "sent": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which laid the foundation for quantum theory."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Albert Einstein received the Nobel Prize in Physics in 1921.",
+          "sent_idx": 0,
+          "sent": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which laid the foundation for quantum theory.",
+          "status": "Supported",
+          "max_sim": 0.8102755546569824,
+          "avg_topk_sim": 0.7489362359046936,
+          "topk_sents": [
+            [
+              "None of the nominations in 1921 met the criteria set by Alfred Nobel, so the 1921 prize was carried forward and awarded to Einstein in 1922.'} matched_spans:['Albert Einstein'] entities:[] alignment_score:0.19649234414100647",
+              0.8102755546569824
+            ],
+            [
+              "In 1916, Einstein was elected president of the German Physical Society (1916\u20131918).\\nIn 1911, Einstein used his 1907 equivalence principle to calculate the deflection of light from another star by the Sun\\'s gravity.",
+              0.7527216672897339
+            ],
+            [
+              "In 1922, he was awarded the 1921 Nobel Prize in Physics \"for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect\".",
+              0.7455888986587524
+            ],
+            [
+              "This published postulate was specifically cited by the Nobel Prize in Physics committee in their decision to award the prize for 1921 to Einstein.'} matched_spans:['Albert Einstein'] entities:",
+              0.7213797569274902
+            ],
+            [
+              "He received the 1921 Nobel Prize in Physics \"for his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\", a pivotal step in the development of quantum theory.",
+              0.714715301990509
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Einstein's explanation of the photoelectric effect laid the foundation for quantum theory.",
+          "sent_idx": 0,
+          "sent": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which laid the foundation for quantum theory.",
+          "status": "Supported",
+          "max_sim": 0.7874833345413208,
+          "avg_topk_sim": 0.7606927156448364,
+          "topk_sents": [
+            [
+              "These outlined the theory of the photoelectric effect, explained Brownian motion, introduced special relativity, and demonstrated mass\u2013energy equivalence.",
+              0.7874833345413208
+            ],
+            [
+              "Einstein\\'s photon had an energy proportional to its frequency and also explained an unpublished law of Stokes and the photoelectric effect.",
+              0.7829570174217224
+            ],
+            [
+              "He received the 1921 Nobel Prize in Physics \"for his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\", a pivotal step in the evolution of quantum theory.",
+              0.752066433429718
+            ],
+            [
+              "He received the 1921 Nobel Prize in Physics \"for his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\", a pivotal step in the development of quantum theory.",
+              0.7495338916778564
+            ],
+            [
+              "Einstein is best known for developing the theory of relativity, but he also made important contributions to the development of the theory of quantum mechanics.",
+              0.7314231395721436
+            ]
+          ],
+          "entailment_score": 1.0
+        },
+        {
+          "claim": "The photoelectric effect is related to quantum theory.",
+          "sent_idx": 0,
+          "sent": "Albert Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, which laid the foundation for quantum theory.",
+          "status": "Supported",
+          "max_sim": 0.7054223418235779,
+          "avg_topk_sim": 0.6434170007705688,
+          "topk_sents": [
+            [
+              "These outlined the theory of the photoelectric effect, explained Brownian motion, introduced special relativity, and demonstrated mass\u2013energy equivalence.",
+              0.7054223418235779
+            ],
+            [
+              "He received the 1921 Nobel Prize in Physics \"for his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\", a pivotal step in the development of quantum theory.",
+              0.6512739062309265
+            ],
+            [
+              "He received the 1921 Nobel Prize in Physics \"for his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\", a pivotal step in the evolution of quantum theory.",
+              0.6468621492385864
+            ],
+            [
+              "In 1922, he was awarded the 1921 Nobel Prize in Physics \"for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect\".",
+              0.6135727763175964
+            ],
+            [
+              "This paper would inspire Schr\u00f6dinger\\'s work of 1926.\\nQuantum mechanics.\\nEinstein\\'s objections to quantum mechanics.\\nEinstein played a major role in developing quantum theory, beginning with his 1905 paper on the photoelectric effect.",
+              0.5999536514282227
+            ]
+          ],
+          "entailment_score": 1.0
+        }
+      ]
+    }
+  }
+]

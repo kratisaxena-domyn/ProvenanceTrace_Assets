@@ -1,0 +1,1051 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 59,
+      "run_id": 0,
+      "timestamp": "2025-10-24T20:49:16.710622",
+      "prompt_data": {
+        "id": 176,
+        "query_category": "People",
+        "query_subcategory": "Celebrities",
+        "topic": "Leonardo DiCaprio",
+        "template": "In what year was {topic} born?",
+        "prompt": "In what year was Leonardo DiCaprio born?"
+      },
+      "prompt_hash": "352f57d86b88fc35eb0a236285ff74e6"
+    },
+    "system_performance": {
+      "total_runtime": 49.704389333724976,
+      "answer_generation_runtime": 0.13181328773498535,
+      "alignment_consistency_scoring_runtime": 33.75614115409553,
+      "bm25_scoring_sorting_runtime": 0.01352112926542759,
+      "document_retrieval_merging_runtime": 0.6564599499106407,
+      "entity_based_doc_filtering_runtime": 29.736003732308745,
+      "entity_extraction_runtime": 0.01034218817949295,
+      "loading_resources_runtime": 7.2568418700248,
+      "maximal_span_matching_runtime": 0.2051711454987526,
+      "tokenize_answer_runtime": 0.0003466438502073288,
+      "fact_runtime": 0.20836758613586426,
+      "halluc_runtime": 7.338592767715454,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Leonardo DiCaprio was born in 1974.\n",
+      "entities": [
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "1974",
+          "DATE"
+        ],
+        [
+          "Leonardo DiCaprio",
+          "PERSON"
+        ]
+      ],
+      "matched_docs_count": 62,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 0,
+      "unsupported_claims": 1,
+      "support_rate": 0.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Dallas\u2013Fort Worth Film Critics Association Awards 2015\n\nThe 21st Dallas\u2013Fort Worth Film Critics Asso",
+          0.059582002460956573
+        ],
+        [
+          "Federal Reserve Bank Building (Boston)\n\nThe Federal Reserve Bank Building is the fifth tallest build",
+          0.046638596802949905
+        ],
+        [
+          "San Diego Film Critics Society Awards 2015\n\nThe 20th San Diego Film Critics Society Awards were anno",
+          0.04636115953326225
+        ],
+        [
+          "Django (1966 film)\n\nDjango ( ) is a 1966 Italian Spaghetti Western film directed and co-written by S",
+          0.039039548486471176
+        ],
+        [
+          "Hullabaloo (TV series)\n\nHullabaloo was an American musical variety series that ran on NBC from Janua",
+          0.011955002322793007
+        ],
+        [
+          "The Man from U.N.C.L.E.\n\nThe Man from U.N.C.L.E. is an American spy fiction television series produc",
+          0.0018421842250972986
+        ],
+        [
+          "Quentin Tarantino\n\nQuentin Jerome Tarantino (; born March 27, 1963) is an American film director, wr",
+          0.0629090741276741
+        ],
+        [
+          "Leonardo DiCaprio filmography\n\nLeonardo DiCaprio is an American actor who began his career performin",
+          0.11712628602981567
+        ],
+        [
+          "Show Your Love (song)\n\n\"Show Your Love\" is a song recorded by South Korean boy group BtoB 4U, releas",
+          -0.007936578243970871
+        ],
+        [
+          "Concrete, Washington\n\nConcrete is a town in north-central Skagit County, Washington, United States. ",
+          -0.010141787119209766
+        ],
+        [
+          "Gary Grubbs\n\nGary Grubbs (born November 14, 1949) is an American character actor who has appeared in",
+          0.04371307045221329
+        ],
+        [
+          "Moulin Rouge!\n\nMoulin Rouge! (, ) is a 2001 jukebox musical romantic drama film directed, produced, ",
+          0.0440400168299675
+        ],
+        [
+          "Hocus Pocus (1993 film)\n\nHocus Pocus is a 1993 American fantasy comedy film that follows a villainou",
+          0.015588836744427681
+        ],
+        [
+          "Thom Hartmann\n\nThomas Carl Hartmann (born May 7, 1951) is an American radio personality, author, for",
+          0.021804044023156166
+        ],
+        [
+          "The Beach (film)\n\nThe Beach is a 2000 adventure drama film directed by Danny Boyle, from a screenpla",
+          0.06616958975791931
+        ],
+        [
+          "Michael Caine\n\nSir Michael Caine (born Maurice Joseph Micklewhite; 14 March 1933) is an English acto",
+          0.07459507882595062
+        ],
+        [
+          "Romeo + Juliet\n\nWilliam Shakespeare's Romeo + Juliet (often shortened to Romeo + Juliet) is a 1996 r",
+          0.05833229422569275
+        ],
+        [
+          "Global Green USA\n\nGlobal Green is the American affiliate of Green Cross International, an internatio",
+          0.03846387937664986
+        ],
+        [
+          "Martin Sheen\n\nRam\u00f3n Antonio Gerardo Est\u00e9vez (born August 3, 1940), known professionally as Martin Sh",
+          0.05338331684470177
+        ],
+        [
+          "Growing Pains\n\nGrowing Pains is an American television sitcom created by Neal Marlens that aired on ",
+          0.011105630546808243
+        ],
+        [
+          "The Departed\n\nThe Departed is a 2006 American crime drama thriller movie. It is directed by Martin S",
+          0.07153572142124176
+        ],
+        [
+          "What's Eating Gilbert Grape\n\nThe movie What's Eating Gilbert Grape is a 1993 romantic comedy-drama. ",
+          0.06325630098581314
+        ],
+        [
+          "Jarhead (film)\n\nJarhead is a 2005 American biographical war drama film based on U.S. Marine Anthony ",
+          0.04124445468187332
+        ],
+        [
+          "The Devil in the White City\n\nThe Devil in the White City: Murder, Magic, and Madness at the Fair Tha",
+          0.023108378052711487
+        ],
+        [
+          "Martin Scorsese and Leonardo DiCaprio\n\nMartin Scorsese and Leonardo DiCaprio are frequent collaborat",
+          0.12170407921075821
+        ],
+        [
+          "The Basketball Diaries (film)\n\nThe Basketball Diaries is a 1995 American biographical\u00a0crime\u00a0drama\u00a0fi",
+          0.03814707323908806
+        ],
+        [
+          "Lancer (TV series)\n\nLancer is an American Western series that aired Tuesdays at 7:30 pm (EST) on CBS",
+          0.026080895215272903
+        ],
+        [
+          "Sergey Burunov\n\nSergey Aleksandrovich Burunov () is a Russian actor.\nHe has appeared in more than 60",
+          0.07544713467359543
+        ],
+        [
+          "Marion Cotillard\n\nMarion Cotillard (; born 30 September 1975) is a French actress. Known for her rol",
+          0.06545685231685638
+        ],
+        [
+          "Titanic in popular culture\n\nThe RMS \"Titanic\" has played a prominent role in popular culture since h",
+          0.02273758500814438
+        ],
+        [
+          "Baruch Marzel\n\nBaruch Meir Marzel (, born 23 April 1959) is an Israeli politician and activist. He i",
+          0.030611742287874222
+        ],
+        [
+          "Stephanie Kurtzuba\n\nStephanie Kurtzuba (born March 20, 1972) is an American film, television, and th",
+          0.019229568541049957
+        ],
+        [
+          "J. Edgar\n\nJ. Edgar is a 2011 American biographical drama film based on the career of FBI director J.",
+          0.0371251106262207
+        ],
+        [
+          "The Man in the Iron Mask (1998 film)\n\nThe Man in the Iron Mask is a 1998 American action drama film ",
+          0.03687893599271774
+        ],
+        [
+          "Fourth wall\n\nThe fourth wall is a performance convention in which an invisible, imaginary wall separ",
+          0.0022538010962307453
+        ],
+        [
+          "Wikibooks:AutoWikiBrowser/Typos\n\nNew Additions.\n&lt;Typo word=\"-ality\" find=\"\\b([A-Za-z]*)aili?t(?&l",
+          0.0022123046219348907
+        ],
+        [
+          "Kissing You (Des'ree song)\n\n\"Kissing You\" (or \"I'm Kissing You\") is a song by British singer Des'ree",
+          0.02359061688184738
+        ],
+        [
+          "Caligula (film)\n\nCaligula () is a 1979 erotic historical drama film focusing on the rise and fall of",
+          0.029664186760783195
+        ],
+        [
+          "Leonardo DiCaprio\n\nLeonardo Wilhelm DiCaprio (, ; ; born November 11, 1974) is an American actor and",
+          0.13845139741897583
+        ],
+        [
+          "Kate Winslet\n\nKate Elizabeth Winslet (; born 5 October 1975) is an English actress. Known for her wo",
+          0.048517316579818726
+        ],
+        [
+          "Total Eclipse (film)\n\nTotal Eclipse is a 1995 erotic historic drama film directed by Agnieszka Holla",
+          0.06419239193201065
+        ],
+        [
+          "Leonardo DiCaprio\n\nLeonardo Wilhelm DiCaprio (; ; born November 11, 1974) is an American Celebrity, ",
+          0.1394137740135193
+        ],
+        [
+          "Peter Youngblood Hills\n\nPeter Youngblood Hills (born 28 January 1978) is an Anglo-American actor. He",
+          0.06220026686787605
+        ],
+        [
+          "Alexandrea Owens-Sarno\n\nAlexandrea Owens-Sarno (born November 9, 1988) is an American actress. She i",
+          0.06288109719753265
+        ],
+        [
+          "Romeo (Shakespeare)\n\nRomeo is the son of Lord and Lady Montague in William Shakespeare's play Romeo ",
+          0.04055006057024002
+        ],
+        [
+          "1998 MTV Movie Awards\n\nThe 1998 MTV Movie Awards were hosted by Samuel L. Jackson.\nAwards.\nBest Movi",
+          0.02106904238462448
+        ],
+        [
+          "2019\u201320 Australian bushfire season\n\nThe 201920 Australian bushfire season or Black Summer was a peri",
+          -0.006211312487721443
+        ],
+        [
+          "Literary Criticism/Shakespeare Our Contemporary\n\nIntroduction.\nShakespeare Our Contemporary is the t",
+          -0.0036026090383529663
+        ],
+        [
+          "John C. Reilly\n\nJohn Christopher Reilly (born May 24, 1965) is an American actor, comedian, musician",
+          0.04429994523525238
+        ],
+        [
+          "Mark Bego\n\nMark Joseph Bego (born on September 23, 1952, in Pontiac, Michigan) is an author known fo",
+          0.049024298787117004
+        ],
+        [
+          "Gofer\n\nA gofer, go-fer or gopher is an employee who specializes in the delivery of special items to ",
+          -0.010534939356148243
+        ],
+        [
+          "Scattershot (book)\n\nScattershot: My Bipolar Family is a 2008 memoir, written by American writer, car",
+          0.008746186271309853
+        ],
+        [
+          "Rao's\n\nRao's () is a Southern Italian restaurant founded in 1896. It is located at 455 East 114th St",
+          0.029528429731726646
+        ],
+        [
+          "The Departed\n\nThe Departed is a 2006 American epic crime thriller film directed by Martin Scorsese a",
+          0.0762481838464737
+        ],
+        [
+          "Yasun\u00ed-ITT Initiative\n\nThe Yasun\u00ed-ITT Initiative was a project that attempted to keep over a billion",
+          -0.005947933532297611
+        ],
+        [
+          "Dick Grayson (1989 film series character)\n\nDick Grayson, better known by his superhero alias Robin, ",
+          0.02084031142294407
+        ],
+        [
+          "List of accolades received by Django Unchained\n\n\"Django Unchained\" is a 2012 American western film w",
+          0.04093484580516815
+        ],
+        [
+          "Once Upon a Time in Hollywood\n\nOnce Upon a Time in Hollywood is a 2019 American comedy-drama film wr",
+          0.06288628280162811
+        ],
+        [
+          "Deerfield Academy\n\nDeerfield Academy is an elite coeducational boarding preparatory school in Deerfi",
+          0.01831360161304474
+        ],
+        [
+          "Don't Look Up (soundtrack)\n\nDon't Look Up (Soundtrack from the Netflix Film) is the soundtrack to th",
+          0.03465558588504791
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Leonardo DiCaprio was born in 1974.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio was born in 1974."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Leonardo DiCaprio was born in 1974.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio was born in 1974.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5627738237380981,
+          "avg_topk_sim": 0.5044289827346802,
+          "topk_sents": [
+            [
+              "Text: Leonardo DiCaprio filmography\\n\\nLeonardo DiCaprio is an American actor who began his career performing as a child on television.",
+              0.5627738237380981
+            ],
+            [
+              "DiCaprio played Tobias \"Toby\" Wolff opposite Robert De Niro in the biographical coming-of-age drama \"This Boy\\'s Life\" in 1993.",
+              0.5126622915267944
+            ],
+            [
+              "text equals Leonardo DiCaprio filmography\\n\\nLeonardo DiCaprio is an American actor who began his career performing as a child on television.",
+              0.4984881281852722
+            ],
+            [
+              "text is Leonardo DiCaprio filmography\\n\\nLeonardo DiCaprio is an American actor who began his career performing as a child on television.",
+              0.4982655644416809
+            ],
+            [
+              "For his portrayal of Hughes in the former, DiCaprio won the Golden Globe Award for Best Actor\\xa0\u2013 Motion Picture Drama and garnered his first nomination for the Academy Award for Best Actor.\\nDiCaprio produced the environmental documentary \"The 11th Hour\" and the comedy drama \"Gardener of Eden\" in 2007.",
+              0.4499552249908447
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 59,
+      "run_id": 1,
+      "timestamp": "2025-10-24T20:50:06.123910",
+      "prompt_data": {
+        "id": 176,
+        "query_category": "People",
+        "query_subcategory": "Celebrities",
+        "topic": "Leonardo DiCaprio",
+        "template": "In what year was {topic} born?",
+        "prompt": "In what year was Leonardo DiCaprio born?"
+      },
+      "prompt_hash": "352f57d86b88fc35eb0a236285ff74e6"
+    },
+    "system_performance": {
+      "total_runtime": 49.41248941421509,
+      "answer_generation_runtime": 0.12938356399536133,
+      "alignment_consistency_scoring_runtime": 33.55260480567813,
+      "bm25_scoring_sorting_runtime": 0.015029653906822205,
+      "document_retrieval_merging_runtime": 0.6346878800541162,
+      "entity_based_doc_filtering_runtime": 29.614542964845896,
+      "entity_extraction_runtime": 0.009379392489790916,
+      "loading_resources_runtime": 7.058856297284365,
+      "maximal_span_matching_runtime": 0.2083419393748045,
+      "tokenize_answer_runtime": 0.00030046701431274414,
+      "fact_runtime": 0.19190001487731934,
+      "halluc_runtime": 7.4787843227386475,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Leonardo DiCaprio was born in 1974.\n",
+      "entities": [
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "1974",
+          "DATE"
+        ],
+        [
+          "Leonardo DiCaprio",
+          "PERSON"
+        ]
+      ],
+      "matched_docs_count": 62,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 0,
+      "unsupported_claims": 1,
+      "support_rate": 0.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Dallas\u2013Fort Worth Film Critics Association Awards 2015\n\nThe 21st Dallas\u2013Fort Worth Film Critics Asso",
+          0.059582002460956573
+        ],
+        [
+          "Federal Reserve Bank Building (Boston)\n\nThe Federal Reserve Bank Building is the fifth tallest build",
+          0.046638596802949905
+        ],
+        [
+          "San Diego Film Critics Society Awards 2015\n\nThe 20th San Diego Film Critics Society Awards were anno",
+          0.04636115953326225
+        ],
+        [
+          "Django (1966 film)\n\nDjango ( ) is a 1966 Italian Spaghetti Western film directed and co-written by S",
+          0.039039548486471176
+        ],
+        [
+          "Hullabaloo (TV series)\n\nHullabaloo was an American musical variety series that ran on NBC from Janua",
+          0.011955002322793007
+        ],
+        [
+          "The Man from U.N.C.L.E.\n\nThe Man from U.N.C.L.E. is an American spy fiction television series produc",
+          0.0018421842250972986
+        ],
+        [
+          "Quentin Tarantino\n\nQuentin Jerome Tarantino (; born March 27, 1963) is an American film director, wr",
+          0.0629090741276741
+        ],
+        [
+          "Leonardo DiCaprio filmography\n\nLeonardo DiCaprio is an American actor who began his career performin",
+          0.11712628602981567
+        ],
+        [
+          "Show Your Love (song)\n\n\"Show Your Love\" is a song recorded by South Korean boy group BtoB 4U, releas",
+          -0.007936578243970871
+        ],
+        [
+          "Concrete, Washington\n\nConcrete is a town in north-central Skagit County, Washington, United States. ",
+          -0.010141787119209766
+        ],
+        [
+          "Gary Grubbs\n\nGary Grubbs (born November 14, 1949) is an American character actor who has appeared in",
+          0.04371307045221329
+        ],
+        [
+          "Moulin Rouge!\n\nMoulin Rouge! (, ) is a 2001 jukebox musical romantic drama film directed, produced, ",
+          0.0440400168299675
+        ],
+        [
+          "Hocus Pocus (1993 film)\n\nHocus Pocus is a 1993 American fantasy comedy film that follows a villainou",
+          0.015588836744427681
+        ],
+        [
+          "Thom Hartmann\n\nThomas Carl Hartmann (born May 7, 1951) is an American radio personality, author, for",
+          0.021804044023156166
+        ],
+        [
+          "The Beach (film)\n\nThe Beach is a 2000 adventure drama film directed by Danny Boyle, from a screenpla",
+          0.06616958975791931
+        ],
+        [
+          "Michael Caine\n\nSir Michael Caine (born Maurice Joseph Micklewhite; 14 March 1933) is an English acto",
+          0.07459507882595062
+        ],
+        [
+          "Romeo + Juliet\n\nWilliam Shakespeare's Romeo + Juliet (often shortened to Romeo + Juliet) is a 1996 r",
+          0.05833229422569275
+        ],
+        [
+          "Global Green USA\n\nGlobal Green is the American affiliate of Green Cross International, an internatio",
+          0.03846387937664986
+        ],
+        [
+          "Martin Sheen\n\nRam\u00f3n Antonio Gerardo Est\u00e9vez (born August 3, 1940), known professionally as Martin Sh",
+          0.05338331684470177
+        ],
+        [
+          "Growing Pains\n\nGrowing Pains is an American television sitcom created by Neal Marlens that aired on ",
+          0.011105630546808243
+        ],
+        [
+          "The Departed\n\nThe Departed is a 2006 American crime drama thriller movie. It is directed by Martin S",
+          0.07153572142124176
+        ],
+        [
+          "What's Eating Gilbert Grape\n\nThe movie What's Eating Gilbert Grape is a 1993 romantic comedy-drama. ",
+          0.06325630098581314
+        ],
+        [
+          "Jarhead (film)\n\nJarhead is a 2005 American biographical war drama film based on U.S. Marine Anthony ",
+          0.04124445468187332
+        ],
+        [
+          "The Devil in the White City\n\nThe Devil in the White City: Murder, Magic, and Madness at the Fair Tha",
+          0.023108378052711487
+        ],
+        [
+          "Martin Scorsese and Leonardo DiCaprio\n\nMartin Scorsese and Leonardo DiCaprio are frequent collaborat",
+          0.12170407921075821
+        ],
+        [
+          "The Basketball Diaries (film)\n\nThe Basketball Diaries is a 1995 American biographical\u00a0crime\u00a0drama\u00a0fi",
+          0.03814707323908806
+        ],
+        [
+          "Lancer (TV series)\n\nLancer is an American Western series that aired Tuesdays at 7:30 pm (EST) on CBS",
+          0.026080895215272903
+        ],
+        [
+          "Sergey Burunov\n\nSergey Aleksandrovich Burunov () is a Russian actor.\nHe has appeared in more than 60",
+          0.07544713467359543
+        ],
+        [
+          "Marion Cotillard\n\nMarion Cotillard (; born 30 September 1975) is a French actress. Known for her rol",
+          0.06545685231685638
+        ],
+        [
+          "Titanic in popular culture\n\nThe RMS \"Titanic\" has played a prominent role in popular culture since h",
+          0.02273758500814438
+        ],
+        [
+          "Baruch Marzel\n\nBaruch Meir Marzel (, born 23 April 1959) is an Israeli politician and activist. He i",
+          0.030611742287874222
+        ],
+        [
+          "Stephanie Kurtzuba\n\nStephanie Kurtzuba (born March 20, 1972) is an American film, television, and th",
+          0.019229568541049957
+        ],
+        [
+          "J. Edgar\n\nJ. Edgar is a 2011 American biographical drama film based on the career of FBI director J.",
+          0.0371251106262207
+        ],
+        [
+          "The Man in the Iron Mask (1998 film)\n\nThe Man in the Iron Mask is a 1998 American action drama film ",
+          0.03687893599271774
+        ],
+        [
+          "Fourth wall\n\nThe fourth wall is a performance convention in which an invisible, imaginary wall separ",
+          0.0022538010962307453
+        ],
+        [
+          "Wikibooks:AutoWikiBrowser/Typos\n\nNew Additions.\n&lt;Typo word=\"-ality\" find=\"\\b([A-Za-z]*)aili?t(?&l",
+          0.0022123046219348907
+        ],
+        [
+          "Kissing You (Des'ree song)\n\n\"Kissing You\" (or \"I'm Kissing You\") is a song by British singer Des'ree",
+          0.02359061688184738
+        ],
+        [
+          "Caligula (film)\n\nCaligula () is a 1979 erotic historical drama film focusing on the rise and fall of",
+          0.029664186760783195
+        ],
+        [
+          "Leonardo DiCaprio\n\nLeonardo Wilhelm DiCaprio (, ; ; born November 11, 1974) is an American actor and",
+          0.13845139741897583
+        ],
+        [
+          "Kate Winslet\n\nKate Elizabeth Winslet (; born 5 October 1975) is an English actress. Known for her wo",
+          0.048517316579818726
+        ],
+        [
+          "Total Eclipse (film)\n\nTotal Eclipse is a 1995 erotic historic drama film directed by Agnieszka Holla",
+          0.06419239193201065
+        ],
+        [
+          "Leonardo DiCaprio\n\nLeonardo Wilhelm DiCaprio (; ; born November 11, 1974) is an American Celebrity, ",
+          0.1394137740135193
+        ],
+        [
+          "Peter Youngblood Hills\n\nPeter Youngblood Hills (born 28 January 1978) is an Anglo-American actor. He",
+          0.06220026686787605
+        ],
+        [
+          "Alexandrea Owens-Sarno\n\nAlexandrea Owens-Sarno (born November 9, 1988) is an American actress. She i",
+          0.06288109719753265
+        ],
+        [
+          "Romeo (Shakespeare)\n\nRomeo is the son of Lord and Lady Montague in William Shakespeare's play Romeo ",
+          0.04055006057024002
+        ],
+        [
+          "1998 MTV Movie Awards\n\nThe 1998 MTV Movie Awards were hosted by Samuel L. Jackson.\nAwards.\nBest Movi",
+          0.02106904238462448
+        ],
+        [
+          "2019\u201320 Australian bushfire season\n\nThe 201920 Australian bushfire season or Black Summer was a peri",
+          -0.006211312487721443
+        ],
+        [
+          "Literary Criticism/Shakespeare Our Contemporary\n\nIntroduction.\nShakespeare Our Contemporary is the t",
+          -0.0036026090383529663
+        ],
+        [
+          "John C. Reilly\n\nJohn Christopher Reilly (born May 24, 1965) is an American actor, comedian, musician",
+          0.04429994523525238
+        ],
+        [
+          "Mark Bego\n\nMark Joseph Bego (born on September 23, 1952, in Pontiac, Michigan) is an author known fo",
+          0.049024298787117004
+        ],
+        [
+          "Gofer\n\nA gofer, go-fer or gopher is an employee who specializes in the delivery of special items to ",
+          -0.010534939356148243
+        ],
+        [
+          "Scattershot (book)\n\nScattershot: My Bipolar Family is a 2008 memoir, written by American writer, car",
+          0.008746186271309853
+        ],
+        [
+          "Rao's\n\nRao's () is a Southern Italian restaurant founded in 1896. It is located at 455 East 114th St",
+          0.029528429731726646
+        ],
+        [
+          "The Departed\n\nThe Departed is a 2006 American epic crime thriller film directed by Martin Scorsese a",
+          0.0762481838464737
+        ],
+        [
+          "Yasun\u00ed-ITT Initiative\n\nThe Yasun\u00ed-ITT Initiative was a project that attempted to keep over a billion",
+          -0.005947933532297611
+        ],
+        [
+          "Dick Grayson (1989 film series character)\n\nDick Grayson, better known by his superhero alias Robin, ",
+          0.02084031142294407
+        ],
+        [
+          "List of accolades received by Django Unchained\n\n\"Django Unchained\" is a 2012 American western film w",
+          0.04093484580516815
+        ],
+        [
+          "Once Upon a Time in Hollywood\n\nOnce Upon a Time in Hollywood is a 2019 American comedy-drama film wr",
+          0.06288628280162811
+        ],
+        [
+          "Deerfield Academy\n\nDeerfield Academy is an elite coeducational boarding preparatory school in Deerfi",
+          0.01831360161304474
+        ],
+        [
+          "Don't Look Up (soundtrack)\n\nDon't Look Up (Soundtrack from the Netflix Film) is the soundtrack to th",
+          0.03465558588504791
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Leonardo DiCaprio was born in 1974.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio was born in 1974."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Leonardo DiCaprio was born in 1974.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio was born in 1974.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5627738237380981,
+          "avg_topk_sim": 0.5044289827346802,
+          "topk_sents": [
+            [
+              "Text: Leonardo DiCaprio filmography\\n\\nLeonardo DiCaprio is an American actor who began his career performing as a child on television.",
+              0.5627738237380981
+            ],
+            [
+              "DiCaprio played Tobias \"Toby\" Wolff opposite Robert De Niro in the biographical coming-of-age drama \"This Boy\\'s Life\" in 1993.",
+              0.5126622915267944
+            ],
+            [
+              "text equals Leonardo DiCaprio filmography\\n\\nLeonardo DiCaprio is an American actor who began his career performing as a child on television.",
+              0.4984881281852722
+            ],
+            [
+              "text is Leonardo DiCaprio filmography\\n\\nLeonardo DiCaprio is an American actor who began his career performing as a child on television.",
+              0.4982655644416809
+            ],
+            [
+              "For his portrayal of Hughes in the former, DiCaprio won the Golden Globe Award for Best Actor\\xa0\u2013 Motion Picture Drama and garnered his first nomination for the Academy Award for Best Actor.\\nDiCaprio produced the environmental documentary \"The 11th Hour\" and the comedy drama \"Gardener of Eden\" in 2007.",
+              0.4499552249908447
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 59,
+      "run_id": 2,
+      "timestamp": "2025-10-24T20:50:55.688011",
+      "prompt_data": {
+        "id": 176,
+        "query_category": "People",
+        "query_subcategory": "Celebrities",
+        "topic": "Leonardo DiCaprio",
+        "template": "In what year was {topic} born?",
+        "prompt": "In what year was Leonardo DiCaprio born?"
+      },
+      "prompt_hash": "352f57d86b88fc35eb0a236285ff74e6"
+    },
+    "system_performance": {
+      "total_runtime": 49.56327700614929,
+      "answer_generation_runtime": 0.16431832313537598,
+      "alignment_consistency_scoring_runtime": 33.95196173340082,
+      "bm25_scoring_sorting_runtime": 0.011001871898770332,
+      "document_retrieval_merging_runtime": 0.33308467641472816,
+      "entity_based_doc_filtering_runtime": 29.714480137452483,
+      "entity_extraction_runtime": 0.009957270696759224,
+      "loading_resources_runtime": 6.969572722911835,
+      "maximal_span_matching_runtime": 0.2754051052033901,
+      "tokenize_answer_runtime": 0.0002976059913635254,
+      "fact_runtime": 0.2424767017364502,
+      "halluc_runtime": 7.465910196304321,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Leonardo DiCaprio was born on November 11, 1974.\n",
+      "entities": [
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "November 11, 1974",
+          "DATE"
+        ],
+        [
+          "Leonardo DiCaprio",
+          "PERSON"
+        ]
+      ],
+      "matched_docs_count": 61,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 0,
+      "unsupported_claims": 1,
+      "support_rate": 0.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Dallas\u2013Fort Worth Film Critics Association Awards 2015\n\nThe 21st Dallas\u2013Fort Worth Film Critics Asso",
+          0.06283210217952728
+        ],
+        [
+          "Federal Reserve Bank Building (Boston)\n\nThe Federal Reserve Bank Building is the fifth tallest build",
+          0.04972603917121887
+        ],
+        [
+          "San Diego Film Critics Society Awards 2015\n\nThe 20th San Diego Film Critics Society Awards were anno",
+          0.05543709173798561
+        ],
+        [
+          "Django (1966 film)\n\nDjango ( ) is a 1966 Italian Spaghetti Western film directed and co-written by S",
+          0.03566007316112518
+        ],
+        [
+          "Hullabaloo (TV series)\n\nHullabaloo was an American musical variety series that ran on NBC from Janua",
+          -0.0006175725720822811
+        ],
+        [
+          "The Man from U.N.C.L.E.\n\nThe Man from U.N.C.L.E. is an American spy fiction television series produc",
+          -6.189558189362288e-05
+        ],
+        [
+          "Quentin Tarantino\n\nQuentin Jerome Tarantino (; born March 27, 1963) is an American film director, wr",
+          0.05997028946876526
+        ],
+        [
+          "Leonardo DiCaprio filmography\n\nLeonardo DiCaprio is an American actor who began his career performin",
+          0.1291079819202423
+        ],
+        [
+          "Show Your Love (song)\n\n\"Show Your Love\" is a song recorded by South Korean boy group BtoB 4U, releas",
+          -0.009841489605605602
+        ],
+        [
+          "Concrete, Washington\n\nConcrete is a town in north-central Skagit County, Washington, United States. ",
+          -0.002507684286683798
+        ],
+        [
+          "Gary Grubbs\n\nGary Grubbs (born November 14, 1949) is an American character actor who has appeared in",
+          0.05202994495630264
+        ],
+        [
+          "Moulin Rouge!\n\nMoulin Rouge! (, ) is a 2001 jukebox musical romantic drama film directed, produced, ",
+          0.05683315172791481
+        ],
+        [
+          "Hocus Pocus (1993 film)\n\nHocus Pocus is a 1993 American fantasy comedy film that follows a villainou",
+          0.022577986121177673
+        ],
+        [
+          "Thom Hartmann\n\nThomas Carl Hartmann (born May 7, 1951) is an American radio personality, author, for",
+          0.01621018722653389
+        ],
+        [
+          "The Beach (film)\n\nThe Beach is a 2000 adventure drama film directed by Danny Boyle, from a screenpla",
+          0.07862287759780884
+        ],
+        [
+          "Michael Caine\n\nSir Michael Caine (born Maurice Joseph Micklewhite; 14 March 1933) is an English acto",
+          0.07092269510030746
+        ],
+        [
+          "Romeo + Juliet\n\nWilliam Shakespeare's Romeo + Juliet (often shortened to Romeo + Juliet) is a 1996 r",
+          0.06843781471252441
+        ],
+        [
+          "Global Green USA\n\nGlobal Green is the American affiliate of Green Cross International, an internatio",
+          0.02861897088587284
+        ],
+        [
+          "Martin Sheen\n\nRam\u00f3n Antonio Gerardo Est\u00e9vez (born August 3, 1940), known professionally as Martin Sh",
+          0.052297383546829224
+        ],
+        [
+          "Growing Pains\n\nGrowing Pains is an American television sitcom created by Neal Marlens that aired on ",
+          0.02014933153986931
+        ],
+        [
+          "The Departed\n\nThe Departed is a 2006 American crime drama thriller movie. It is directed by Martin S",
+          0.07403620332479477
+        ],
+        [
+          "What's Eating Gilbert Grape\n\nThe movie What's Eating Gilbert Grape is a 1993 romantic comedy-drama. ",
+          0.06437338143587112
+        ],
+        [
+          "Jarhead (film)\n\nJarhead is a 2005 American biographical war drama film based on U.S. Marine Anthony ",
+          0.04224782809615135
+        ],
+        [
+          "The Devil in the White City\n\nThe Devil in the White City: Murder, Magic, and Madness at the Fair Tha",
+          0.025249425321817398
+        ],
+        [
+          "Martin Scorsese and Leonardo DiCaprio\n\nMartin Scorsese and Leonardo DiCaprio are frequent collaborat",
+          0.12842389941215515
+        ],
+        [
+          "The Basketball Diaries (film)\n\nThe Basketball Diaries is a 1995 American biographical\u00a0crime\u00a0drama\u00a0fi",
+          0.04722801595926285
+        ],
+        [
+          "Lancer (TV series)\n\nLancer is an American Western series that aired Tuesdays at 7:30 pm (EST) on CBS",
+          0.025129083544015884
+        ],
+        [
+          "Sergey Burunov\n\nSergey Aleksandrovich Burunov () is a Russian actor.\nHe has appeared in more than 60",
+          0.08772227168083191
+        ],
+        [
+          "Marion Cotillard\n\nMarion Cotillard (; born 30 September 1975) is a French actress. Known for her rol",
+          0.06749411672353745
+        ],
+        [
+          "Titanic in popular culture\n\nThe RMS \"Titanic\" has played a prominent role in popular culture since h",
+          0.03580956161022186
+        ],
+        [
+          "Baruch Marzel\n\nBaruch Meir Marzel (, born 23 April 1959) is an Israeli politician and activist. He i",
+          0.03453155234456062
+        ],
+        [
+          "Stephanie Kurtzuba\n\nStephanie Kurtzuba (born March 20, 1972) is an American film, television, and th",
+          0.03203682601451874
+        ],
+        [
+          "J. Edgar\n\nJ. Edgar is a 2011 American biographical drama film based on the career of FBI director J.",
+          0.057311221957206726
+        ],
+        [
+          "The Man in the Iron Mask (1998 film)\n\nThe Man in the Iron Mask is a 1998 American action drama film ",
+          0.042206134647130966
+        ],
+        [
+          "Fourth wall\n\nThe fourth wall is a performance convention in which an invisible, imaginary wall separ",
+          -0.009685820899903774
+        ],
+        [
+          "Wikibooks:AutoWikiBrowser/Typos\n\nNew Additions.\n&lt;Typo word=\"-ality\" find=\"\\b([A-Za-z]*)aili?t(?&l",
+          -0.005552209448069334
+        ],
+        [
+          "Kissing You (Des'ree song)\n\n\"Kissing You\" (or \"I'm Kissing You\") is a song by British singer Des'ree",
+          0.030351562425494194
+        ],
+        [
+          "Caligula (film)\n\nCaligula () is a 1979 erotic historical drama film focusing on the rise and fall of",
+          0.03433247655630112
+        ],
+        [
+          "Leonardo DiCaprio\n\nLeonardo Wilhelm DiCaprio (, ; ; born November 11, 1974) is an American actor and",
+          0.14748433232307434
+        ],
+        [
+          "Kate Winslet\n\nKate Elizabeth Winslet (; born 5 October 1975) is an English actress. Known for her wo",
+          0.060567598789930344
+        ],
+        [
+          "Total Eclipse (film)\n\nTotal Eclipse is a 1995 erotic historic drama film directed by Agnieszka Holla",
+          0.06100916862487793
+        ],
+        [
+          "Leonardo DiCaprio\n\nLeonardo Wilhelm DiCaprio (; ; born November 11, 1974) is an American Celebrity, ",
+          0.15160667896270752
+        ],
+        [
+          "Peter Youngblood Hills\n\nPeter Youngblood Hills (born 28 January 1978) is an Anglo-American actor. He",
+          0.0684114396572113
+        ],
+        [
+          "Alexandrea Owens-Sarno\n\nAlexandrea Owens-Sarno (born November 9, 1988) is an American actress. She i",
+          0.08571323752403259
+        ],
+        [
+          "Romeo (Shakespeare)\n\nRomeo is the son of Lord and Lady Montague in William Shakespeare's play Romeo ",
+          0.04847150295972824
+        ],
+        [
+          "1998 MTV Movie Awards\n\nThe 1998 MTV Movie Awards were hosted by Samuel L. Jackson.\nAwards.\nBest Movi",
+          0.04147493839263916
+        ],
+        [
+          "2019\u201320 Australian bushfire season\n\nThe 201920 Australian bushfire season or Black Summer was a peri",
+          0.002078703371807933
+        ],
+        [
+          "Literary Criticism/Shakespeare Our Contemporary\n\nIntroduction.\nShakespeare Our Contemporary is the t",
+          -0.006570014636963606
+        ],
+        [
+          "John C. Reilly\n\nJohn Christopher Reilly (born May 24, 1965) is an American actor, comedian, musician",
+          0.05863169580698013
+        ],
+        [
+          "Mark Bego\n\nMark Joseph Bego (born on September 23, 1952, in Pontiac, Michigan) is an author known fo",
+          0.03948186710476875
+        ],
+        [
+          "Gofer\n\nA gofer, go-fer or gopher is an employee who specializes in the delivery of special items to ",
+          -0.02595612406730652
+        ],
+        [
+          "Scattershot (book)\n\nScattershot: My Bipolar Family is a 2008 memoir, written by American writer, car",
+          0.0068626501597464085
+        ],
+        [
+          "Rao's\n\nRao's () is a Southern Italian restaurant founded in 1896. It is located at 455 East 114th St",
+          0.025464892387390137
+        ],
+        [
+          "The Departed\n\nThe Departed is a 2006 American epic crime thriller film directed by Martin Scorsese a",
+          0.07917863130569458
+        ],
+        [
+          "Yasun\u00ed-ITT Initiative\n\nThe Yasun\u00ed-ITT Initiative was a project that attempted to keep over a billion",
+          -0.004441684111952782
+        ],
+        [
+          "Dick Grayson (1989 film series character)\n\nDick Grayson, better known by his superhero alias Robin, ",
+          0.030623074620962143
+        ],
+        [
+          "List of accolades received by Django Unchained\n\n\"Django Unchained\" is a 2012 American western film w",
+          0.051636308431625366
+        ],
+        [
+          "Once Upon a Time in Hollywood\n\nOnce Upon a Time in Hollywood is a 2019 American comedy-drama film wr",
+          0.06609658896923065
+        ],
+        [
+          "Deerfield Academy\n\nDeerfield Academy is an elite coeducational boarding preparatory school in Deerfi",
+          0.013984615914523602
+        ],
+        [
+          "Don't Look Up (soundtrack)\n\nDon't Look Up (Soundtrack from the Netflix Film) is the soundtrack to th",
+          0.04508243501186371
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Leonardo DiCaprio was born on November 11, 1974.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio was born on November 11, 1974."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Leonardo DiCaprio was born on November 11, 1974.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio was born on November 11, 1974.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.6080999374389648,
+          "avg_topk_sim": 0.5439305901527405,
+          "topk_sents": [
+            [
+              "Text: Leonardo DiCaprio filmography\\n\\nLeonardo DiCaprio is an American actor who began his career performing as a child on television.",
+              0.6080999374389648
+            ],
+            [
+              "DiCaprio played Tobias \"Toby\" Wolff opposite Robert De Niro in the biographical coming-of-age drama \"This Boy\\'s Life\" in 1993.",
+              0.5480495691299438
+            ],
+            [
+              "text is Leonardo DiCaprio filmography\\n\\nLeonardo DiCaprio is an American actor who began his career performing as a child on television.",
+              0.5245404243469238
+            ],
+            [
+              "text equals Leonardo DiCaprio filmography\\n\\nLeonardo DiCaprio is an American actor who began his career performing as a child on television.",
+              0.5243983268737793
+            ],
+            [
+              "DiCaprio starred with Kate Winslet in the James Cameron-directed film \"Titanic\" (1997).",
+              0.5145647525787354
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,2779 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 203,
+      "run_id": 0,
+      "timestamp": "2025-10-25T16:37:23.684161",
+      "prompt_data": {
+        "id": 162,
+        "query_category": "People",
+        "query_subcategory": "Scientists",
+        "topic": "Isaac Newton",
+        "template": "Name one award received by {topic}.",
+        "prompt": "Name one award received by Isaac Newton."
+      },
+      "prompt_hash": "dc1298222c105dd4afcc8e2f773ce37c"
+    },
+    "system_performance": {
+      "total_runtime": 81.76665353775024,
+      "answer_generation_runtime": 0.2506248950958252,
+      "alignment_consistency_scoring_runtime": 43.67511139623821,
+      "bm25_scoring_sorting_runtime": 0.01711246185004711,
+      "document_retrieval_merging_runtime": 0.6358136162161827,
+      "entity_based_doc_filtering_runtime": 36.37858268991113,
+      "entity_extraction_runtime": 0.013146776705980301,
+      "loading_resources_runtime": 7.221162308007479,
+      "maximal_span_matching_runtime": 2.738424504175782,
+      "tokenize_answer_runtime": 0.0003862716257572174,
+      "fact_runtime": 0.39803028106689453,
+      "halluc_runtime": 26.585908889770508,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Isaac Newton received the prestigious Royal Society's Copley Medal in 1705 for his original and valuable discoveries in the science of nature.\n",
+      "entities": [
+        [
+          "1705",
+          "DATE"
+        ],
+        [
+          "Copley Medal",
+          "PERSON"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ],
+        [
+          "Isaac Newton",
+          "PERSON"
+        ],
+        [
+          "Royal Society's",
+          "ORG"
+        ]
+      ],
+      "matched_docs_count": 203,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 0,
+      "unsupported_claims": 1,
+      "support_rate": 0.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Modernity\n\nModernity, a topic in the humanities and social sciences, is both a historical period (th",
+          0.026231754571199417
+        ],
+        [
+          "Isaac Newton in popular culture\n\nIsaac Newton was an English mathematician, natural philosopher, the",
+          0.159246027469635
+        ],
+        [
+          "Astronomy and religion\n\nAstronomy has been a favorite and significant component of mythology and rel",
+          0.025833427906036377
+        ],
+        [
+          "Primary color\n\nA set of primary colors or primary colours (see spelling differences) consists of col",
+          0.019754627719521523
+        ],
+        [
+          "North East Humanists\n\nThe Tyneside Group of the North East Humanists (NEH) was founded on 17 Septemb",
+          0.025297129526734352
+        ],
+        [
+          "Emission theory (vision)\n\nEmission theory or extramission theory (variants: extromission) or extromi",
+          0.06581909954547882
+        ],
+        [
+          "William Chaloner\n\nWilliam Chaloner (1650 \u2013 22 March 1699) was a serial counterfeit coiner and confid",
+          0.0781334862112999
+        ],
+        [
+          "Jacobus\n\nA Jacobus is an English gold coin of the reign of James I, worth 25 shillings. The name of ",
+          0.06766108423471451
+        ],
+        [
+          "Mountain View Whisman School District\n\nMountain View Whisman School District is a public school dist",
+          0.01049763336777687
+        ],
+        [
+          "Orbit\n\nAn orbit is the path that an object takes in space when it goes around a star, a planet, or a",
+          0.03594893962144852
+        ],
+        [
+          "J. D. Bernal\n\nJohn Desmond Bernal (; 10 May 1901\u00a0\u2013 15 September 1971) was an Irish scientist who pio",
+          0.08815121650695801
+        ],
+        [
+          "Octant (instrument)\n\nThe octant, also called a reflecting quadrant, is a reflecting instrument used ",
+          0.08127407729625702
+        ],
+        [
+          "Pi\n\nThe number (; spelled out as \"pi\") is a mathematical constant that is the ratio of a circle's ci",
+          0.05889498442411423
+        ],
+        [
+          "Birch Memorial Clock Tower\n\nThe Birch Memorial Clock Tower () is a clock tower in Ipoh, Kinta Distri",
+          0.04350370168685913
+        ],
+        [
+          "History of the telescope\n\nThe history of the telescope can be traced to before the invention of the ",
+          0.08626289665699005
+        ],
+        [
+          "Isaac N. Coggs\n\nIsaac Newton Coggs (June 5, 1920 \u2013 April 8, 1973) was an American Democratic politic",
+          0.022572478279471397
+        ],
+        [
+          "Planet Earth/1e. Earth\u2019s Motion and Spin.\n\nEarth\u2019s Rotation Each Day.\nRight now, as you are reading ",
+          0.039160165935754776
+        ],
+        [
+          "Bubble octant\n\nThe bubble octant and bubble sextant are air navigation instruments. Although an inst",
+          0.02495480328798294
+        ],
+        [
+          "History of calculus\n\nCalculus, originally called infinitesimal calculus, is a mathematical disciplin",
+          0.08053857088088989
+        ],
+        [
+          "Astrodynamics/History\n\nHistory of Astrodynamics.\nThe study of the sun, moon, and stars has been a su",
+          0.06168697774410248
+        ],
+        [
+          "Isaac Roop\n\nIsaac Newton Roop (March 13, 1822 \u2013 February 14, 1869) was a United States politician, p",
+          0.01054641604423523
+        ],
+        [
+          "Newton's theorem of revolving orbits\n\nIn classical mechanics, Newton's theorem of revolving orbits i",
+          0.10791261494159698
+        ],
+        [
+          "European History/Scientific Revolution and Enlightenment\n\nThe Age of Science of the 1600s and the En",
+          0.06378442049026489
+        ],
+        [
+          "Isaac N. Morris\n\nIsaac Newton Morris (January 22, 1812 \u2013 October 29, 1879) was a United States Repre",
+          0.029317641630768776
+        ],
+        [
+          "Dynamics\n\nDynamics is the study of forces and their effects on motion over time. It is a branch of c",
+          0.06106948107481003
+        ],
+        [
+          "Astronomical spectroscopy\n\nAstronomical spectroscopy is the science of using spectroscopy to figure ",
+          0.059137552976608276
+        ],
+        [
+          "Isaac Newton Seligman\n\nIsaac Newton Seligman (July 10, 1855 \u2013 September 30, 1917) was an American ba",
+          0.059141118079423904
+        ],
+        [
+          "Christianity and science\n\nMost scientific and technical innovations prior to the scientific revoluti",
+          0.10918132960796356
+        ],
+        [
+          "Science education in England\n\nScience education in England is generally regulated at all levels for ",
+          0.032673995941877365
+        ],
+        [
+          "Nicolas Fatio de Duillier\n\nNicolas Fatio de Duillier (also spelled Faccio or Facio; 16 February 1664",
+          0.09493574500083923
+        ],
+        [
+          "Newton (Blake)\n\nNewton is a monotype by the English poet, painter and printmaker William Blake first",
+          0.09796115756034851
+        ],
+        [
+          "Thomas Burnet\n\nThomas Burnet (c. 1635? \u2013 27 September 1715) was an English theologian and writer on ",
+          0.08772333711385727
+        ],
+        [
+          "History of Unitarianism\n\nUnitarianism, as a Christian denominational family of churches, was first d",
+          0.03575434535741806
+        ],
+        [
+          "Speculum metal\n\nSpeculum metal is a mixture of around two-thirds copper and one-third tin, making a ",
+          0.07235412299633026
+        ],
+        [
+          "Flower of Kent\n\nThe Flower of Kent is a green cultivar of cooking apple. According to the story, thi",
+          0.09983409941196442
+        ],
+        [
+          "Allaire Iron Works\n\nThe Allaire Iron Works was a leading 19th-century American marine engineering co",
+          0.0306490920484066
+        ],
+        [
+          "History of scientific method\n\nThe history of scientific method considers changes in the methodology ",
+          0.0912863165140152
+        ],
+        [
+          "Problem of Apollonius\n\nIn Euclidean plane geometry, Apollonius's problem is to construct circles tha",
+          0.04968908801674843
+        ],
+        [
+          "Isaac Newton Phelps Stokes\n\nIsaac Newton Phelps Stokes (April 11, 1867 \u2013 December 18, 1944) was an A",
+          0.06066859886050224
+        ],
+        [
+          "Physics Study Guide/Linear motion\n\nKinematics is the description of motion. The motion of a point pa",
+          0.036653418093919754
+        ],
+        [
+          "The King's School, Grantham\n\nThe King's School is a British grammar school with academy status, in t",
+          0.038799550384283066
+        ],
+        [
+          "Mechanical philosophy\n\nThe mechanical philosophy is a form of natural philosophy which compares the ",
+          0.1025601178407669
+        ],
+        [
+          "Isaac N. Arnold\n\nIsaac Newton Arnold (November 30, 1815 \u2013 April 24, 1884) was an American attorney, ",
+          0.029733486473560333
+        ],
+        [
+          "Writing of Principia Mathematica\n\nIsaac Newton composed \"Principia Mathematica\" during 1685 and 1686",
+          0.1477898508310318
+        ],
+        [
+          "Observational history of comets\n\nComets have been observed by humanity for thousands of years, but o",
+          0.053402453660964966
+        ],
+        [
+          "Standing on the shoulders of giants\n\nThe phrase \"standing on the shoulders of giants\" is a metaphor ",
+          0.061196889728307724
+        ],
+        [
+          "One Vogue\n\nOne Vogue () is a short story by Viktor Pelevin, published in 2003. \nPlot.\nThe story \"One",
+          0.03646119683980942
+        ],
+        [
+          "Gotlib\n\nMarcel Gottlieb (14 July 1934 \u2013 4 December 2016), known professionally as Gotlib, was a Fren",
+          -0.004910248797386885
+        ],
+        [
+          "James Gleick\n\nJames Gleick (; born August 1, 1954) is an American author and historian of science wh",
+          0.05811186134815216
+        ],
+        [
+          "Arthur Storer\n\nArthur Storer (1645\u20131687) was America's first colonial astronomer. He came to Calvert",
+          0.09388263523578644
+        ],
+        [
+          "Leslie Melville\n\nSir Leslie Galfreid Melville (26 March 190230 April 2002) was a renowned Australian",
+          0.056222833693027496
+        ],
+        [
+          "Kepler's laws of planetary motion\n\nIn astronomy, Kepler's laws of planetary motion, published by Joh",
+          0.08038951456546783
+        ],
+        [
+          "Orbit\n\nIn celestial mechanics, an orbit is the curved trajectory of an object such as the trajectory",
+          0.05689578503370285
+        ],
+        [
+          "Isaac N. Cox\n\nIsaac Newton Cox (August 1, 1846 \u2013 September 28, 1916) was an American businessman and",
+          0.04199337214231491
+        ],
+        [
+          "Minokamo, Gifu\n\nis a city located in Gifu, Japan. , the city had an estimated population of 56,972 a",
+          -0.01754474639892578
+        ],
+        [
+          "Pythagoras\n\nPythagoras of Samos (, or simply ; in Ionian Greek; ) was an ancient Ionian Greek philos",
+          0.06630541384220123
+        ],
+        [
+          "Noah\n\nNoah () appears as the last of the pre-Flood patriarchs in the traditions of Abrahamic religio",
+          0.017710745334625244
+        ],
+        [
+          "Astrological age\n\nAn astrological age is a time period in astrological theory which astrologers say,",
+          0.025899361819028854
+        ],
+        [
+          "History of optics\n\nOptics began with the development of lenses by the ancient Egyptians and Mesopota",
+          0.07609833776950836
+        ],
+        [
+          "Physics with Calculus/Mechanics/Fluid Mechanics\n\n\"Introduction to Fluid Mechanics\".\nWhat is Fluid Me",
+          0.0436825156211853
+        ],
+        [
+          "Total internal reflection\n\nIn physics, total internal reflection (TIR) is the phenomenon in which wa",
+          0.001322191208600998
+        ],
+        [
+          "Otto Mencke\n\nOtto Mencke (; ; 22 March 1644 \u2013 18 January 1707) was a 17th-century German philosopher",
+          0.12012739479541779
+        ],
+        [
+          "Religious views of Isaac Newton\n\nIsaac Newton (4 January 1643 \u2013 31 March 1727) was considered an ins",
+          0.12605229020118713
+        ],
+        [
+          "Morgan Library &amp; Museum\n\nThe Morgan Library &amp; Museum, formerly the Pierpont Morgan Library, ",
+          0.021093467250466347
+        ],
+        [
+          "Isaac Newton\n\nSir Isaac Newton (25 December 1642\u00a0\u2013 20 March 1726/27) was an English mathematician, p",
+          0.15529516339302063
+        ],
+        [
+          "Woolsthorpe Manor\n\nWoolsthorpe Manor in Woolsthorpe-by-Colsterworth, near Grantham, Lincolnshire, En",
+          0.1291186511516571
+        ],
+        [
+          "Blue at the Mizzen\n\nThe novel Blue at the Mizzen is the twentieth and last completed historical nove",
+          0.009378149174153805
+        ],
+        [
+          "Depth perception\n\nDepth perception is the ability to perceive distance to objects in the world using",
+          0.010595609433948994
+        ],
+        [
+          "Isaac N. Mack\n\nIsaac Newton Mack (September 1, 1838 \u2013 June 3, 1925) was a merchant and political fig",
+          0.0491844043135643
+        ],
+        [
+          "Giovanni Francisco Vigani\n\nGiovanni Francisco Vigani (c. 1650\u20131712), known also as John Francis, was",
+          0.10518325865268707
+        ],
+        [
+          "Inductive probability\n\nInductive probability attempts to give the probability of future events based",
+          0.06100313365459442
+        ],
+        [
+          "Historicist interpretations of the Book of Daniel\n\nHistoricism, a method of interpretation in Christ",
+          0.006599351763725281
+        ],
+        [
+          "Isaac N. Pearson\n\nIsaac Newton Pearson (July 27, 1842 \u2013 early 1908) was an American politician from ",
+          0.046565208584070206
+        ],
+        [
+          "Isaac Newton Lewis\n\nIsaac Newton Lewis (October 12, 1858 \u2013 November 9, 1931) was a United States Arm",
+          0.08962543308734894
+        ],
+        [
+          "The Scientific Method/Introduction to Science\n\nScience.\nModern science is broken into so many diverg",
+          0.07464318722486496
+        ],
+        [
+          "History of physics\n\nPhysics is a branch of science whose primary objects of study are matter and ene",
+          0.11073985695838928
+        ],
+        [
+          "Great Year\n\nThe term Great Year has more than one major meaning. It is defined by scientific astrono",
+          0.04138995334506035
+        ],
+        [
+          "James Clerk Maxwell\n\nJames Clerk Maxwell (13 June 1831\u00a0\u2013 5 November 1879) was a Scottish mathematici",
+          0.09602832794189453
+        ],
+        [
+          "Yerkes Observatory\n\nYerkes Observatory ( ) is an astronomical observatory located in Williams Bay, W",
+          0.028675679117441177
+        ],
+        [
+          "Isaac Newton Ragsdale\n\nIsaac Newton Ragsdale (1859\u20131937) came to Atlanta in 1880 from Dallas, Georgi",
+          0.039284247905015945
+        ],
+        [
+          "Boothby Pagnell\n\nBoothby Pagnell is a village and civil parish in the South Kesteven district of Lin",
+          0.09431669116020203
+        ],
+        [
+          "Dispersion relation\n\nIn the physical sciences and electrical engineering, dispersion relations descr",
+          0.019755035638809204
+        ],
+        [
+          "Adventist Youth Honors Answer Book/Health and Science/Physics\n\n1. Define the following.\na. Physics.\n",
+          0.08204376697540283
+        ],
+        [
+          "Fellows of the Royal Society\n\nFellowship of the Royal Society (FRS, ForMemRS and HonFRS) is an award",
+          0.14864322543144226
+        ],
+        [
+          "John Conduitt\n\nJohn Conduitt (; c. 8 March 1688 \u2013 23 May 1737), of Cranbury Park, Hampshire, was a B",
+          0.09813633561134338
+        ],
+        [
+          "Color vision\n\nColor vision, a feature of visual perception, is an ability to perceive differences be",
+          0.041474729776382446
+        ],
+        [
+          "Quarrel of the Ancients and the Moderns\n\nThe Quarrel of the Ancients and the Moderns () was a debate",
+          0.058918364346027374
+        ],
+        [
+          "Introduction to Theoretical Physics\n\nIntroduction to Theoretical Physics\n\"From First Principles to C",
+          0.09050856530666351
+        ],
+        [
+          "Quantum mechanics\n\nQuantum physics explains how the universe works at a scale smaller than atoms. It",
+          0.03849436715245247
+        ],
+        [
+          "Isaac Newton Wallop, 5th Earl of Portsmouth\n\nIsaac Newton Wallop, 5th Earl of Portsmouth DL JP(11 Ja",
+          0.130935400724411
+        ],
+        [
+          "General Astronomy/Basic Astrophysics\n\nNewtonian Physics.\nIsaac Newton formulated the Universal Law o",
+          0.08852412551641464
+        ],
+        [
+          "How We Used to Live\n\nHow We Used to Live was a long-running British educational history television s",
+          0.0032177800312638283
+        ],
+        [
+          "Giuseppe Francesco Borri\n\nGiuseppe Francesco Borri (4 May 1627, in Milan \u2013 20 August 1695, in Rome) ",
+          0.049695972353219986
+        ],
+        [
+          "Isaac Newton Harvey Beahm\n\nIsaac Newton Harvey Beahm (May 14, 1859 \u2013 November 11, 1950) was the Pres",
+          0.07504691183567047
+        ],
+        [
+          "Binomial theorem\n\nIn elementary algebra, the binomial theorem (or binomial expansion) describes the ",
+          0.06982104480266571
+        ],
+        [
+          "Rainbow\n\nA rainbow is an optical phenomenon that can occur under certain meteorological conditions. ",
+          0.0014573729131370783
+        ],
+        [
+          "Isaac Newton Watt\n\nIsaac Newton Watt (1821\u20131886) was a soldier, merchant and a Member of Parliament ",
+          0.058178167790174484
+        ],
+        [
+          "Jean-Philippe Rameau\n\nJean-Philippe Rameau (; \u2013 ) was a French composer and music theorist. Regarded",
+          0.06373916566371918
+        ],
+        [
+          "Introduction to Astrophysics/Historical Context/Isaac Newton\n\nSir Isaac Newton, FRS (pronounced /\u02c8nj",
+          0.15485921502113342
+        ],
+        [
+          "Roger Joseph Boscovich\n\nRoger Joseph Boscovich (; ; ; ;; 18 May 1711\u00a0\u2013 13 February 1787) was a physi",
+          0.06570529192686081
+        ],
+        [
+          "History of navigation\n\nThe history of navigation, or the history of seafaring, is the art of directi",
+          0.015225977636873722
+        ],
+        [
+          "Isaac Newton Group of Telescopes\n\nThe Isaac Newton Group of Telescopes or ING consists of three opti",
+          0.09001266211271286
+        ],
+        [
+          "Image-forming optical system\n\nIn optics, an image-forming optical system is a system capable of bein",
+          0.07188044488430023
+        ],
+        [
+          "Sundial\n\nA sundial is a horological device that tells the time of day (referred to as civil time in ",
+          0.023024365305900574
+        ],
+        [
+          "Newton's reflector\n\nThe first reflecting telescope built by Sir Isaac Newton in 1668 is a landmark i",
+          0.11391512304544449
+        ],
+        [
+          "General Astronomy/Properties of Light and other Electromagnetic Radiation\n\nLight is a medium of ener",
+          0.036925025284290314
+        ],
+        [
+          "Infinite-valued logic\n\nIn logic, an infinite-valued logic (or real-valued logic or infinitely-many-v",
+          0.02877853810787201
+        ],
+        [
+          "Mass\n\nMass is an intrinsic property of a body. It was traditionally believed to be related to the qu",
+          0.06438110768795013
+        ],
+        [
+          "Isaac Newton Telescope\n\nThe Isaac Newton Telescope or INT is a 2.54 m (100\u00a0in) optical telescope run",
+          0.09236447513103485
+        ],
+        [
+          "Isaac N. Power\n\nIsaac Newton Power (March 16, 1852 \u2013 May 5, 1916) was an American politician in the ",
+          0.06461348384618759
+        ],
+        [
+          "East Midlands\n\nThe East Midlands is one of nine official regions of England at the first level of IT",
+          0.0016414737328886986
+        ],
+        [
+          "Copernican Revolution\n\nThe Copernican Revolution was the paradigm shift from the Ptolemaic model of ",
+          0.08149953931570053
+        ],
+        [
+          "Isaac Newton (agriculturalist)\n\nIsaac Newton (March 31, 1800 \u2013 June 19, 1867) was an agriculturalist",
+          0.09112295508384705
+        ],
+        [
+          "Isaac Newton Van Nuys\n\nIsaac Newton Van Nuys (; November 20, 1836 \u2013 February 12, 1912) was an Americ",
+          0.03077799454331398
+        ],
+        [
+          "Cosmology\n\nCosmology () is a branch of physics and metaphysics dealing with the nature of the univer",
+          0.06670098006725311
+        ],
+        [
+          "Gaussian gravitational constant\n\nThe Gaussian gravitational constant (symbol ) is a parameter used i",
+          0.05285751447081566
+        ],
+        [
+          "Pious fraud\n\nPious fraud is used to describe fraud in religion or medicine. A pious fraud can be cou",
+          0.06446690857410431
+        ],
+        [
+          "Indigo\n\nIndigo is a shade of blue, more specifically, purplish blue or dark blue. \nIsaac Newton name",
+          0.0404980331659317
+        ],
+        [
+          "Luminiferous aether\n\nLuminiferous aether or ether (\"luminiferous\", meaning \"light-bearing\") was the ",
+          0.06633768230676651
+        ],
+        [
+          "Mechanism (philosophy)\n\nMechanism is the belief that natural wholes (principally living things) are ",
+          0.0834043025970459
+        ],
+        [
+          "Early life of Isaac Newton\n\nThe following article is part of a biography of Sir Isaac Newton, the En",
+          0.16050368547439575
+        ],
+        [
+          "Optical contact bonding\n\nOptical contact bonding is a glueless process whereby two closely conformal",
+          0.05890166759490967
+        ],
+        [
+          "Isaac Newton Phelps\n\nIsaac Newton Phelps (1802\u20131888) was a New York dry goods merchant who, after re",
+          0.047083448618650436
+        ],
+        [
+          "Isaac Newton Institute\n\nThe Isaac Newton Institute for Mathematical Sciences is an international res",
+          0.133864626288414
+        ],
+        [
+          "Isaac Wigney\n\nIsaac Newton Wigney (1795 \u2013 8 February 1844) was an English banker and Liberal Party p",
+          0.06391093879938126
+        ],
+        [
+          "I'm with You (album)\n\nI'm with You is the tenth studio album by the American rock band Red Hot Chili",
+          -0.011627512983977795
+        ],
+        [
+          "Gaia philosophy\n\nGaia philosophy (named after Gaia, Greek goddess of the Earth) is a broadly inclusi",
+          0.0844181627035141
+        ],
+        [
+          "Speed of gravity\n\nIn classical theories of gravitation, the changes in a gravitational field propaga",
+          0.03476521000266075
+        ],
+        [
+          "Rotating spheres\n\nIsaac Newton's rotating spheres argument attempts to demonstrate that true rotatio",
+          0.07184066623449326
+        ],
+        [
+          "Alchemy/Proponents\n\nIsaac Newton considered his alchemical work of far more importance than the scie",
+          0.13426825404167175
+        ],
+        [
+          "Isaac Newton's occult studies\n\nEnglish physicist and mathematician Isaac Newton produced works explo",
+          0.1393989473581314
+        ],
+        [
+          "Mayfield Grammar School\n\nMayfield Grammar School (formerly Gravesend Grammar School for Girls) is a ",
+          0.020907865837216377
+        ],
+        [
+          "ROYGBIV\n\nROYGBIV is an acronym for the sequence of hues commonly described as making up a rainbow: r",
+          0.08087459206581116
+        ],
+        [
+          "Space gun\n\nA space gun, sometimes called a Verne gun because of its appearance in \"From the Earth to",
+          0.02722828835248947
+        ],
+        [
+          "Milutin Milankovi\u0107\n\nMilutin Milankovi\u0107 (sometimes anglicised as Milankovitch; ; 28 May 1879 \u2013 12 Dec",
+          0.06888274103403091
+        ],
+        [
+          "Ike Skelton\n\nIsaac Newton Skelton IV (December 20, 1931 \u2013 October 28, 2013) was an American politici",
+          0.016836000606417656
+        ],
+        [
+          "Criticism of atheism\n\nCriticism of atheism is criticism of the concepts, validity, or impact of athe",
+          0.07826641947031021
+        ],
+        [
+          "Isaac N. Mills\n\nIsaac Newton Mills (September 10, 1851 \u2013 July 14, 1929) was an American lawyer, judg",
+          0.04731454327702522
+        ],
+        [
+          "Newt Fisher\n\nIsaac Newton \"Ike\" \"Newt\" Fisher (June 28, 1871 \u2013 February 28, 1947) was an American Ma",
+          0.01195171196013689
+        ],
+        [
+          "Newton's sine-square law of air resistance\n\nIsaac Newton's sine-squared law of air resistance is a f",
+          0.08756031095981598
+        ],
+        [
+          "John von Neumann (sculpture)\n\nJohn von Neumann, also known as John von Neumann Gargoyle and Portrait",
+          0.06534203886985779
+        ],
+        [
+          "Alien Planet\n\nAlien Planet is a 2005 docufiction TV special created for the Discovery Channel. Based",
+          0.05393902212381363
+        ],
+        [
+          "Body of light\n\nThe body of light, sometimes called the 'astral body' or the 'subtle body,' is a \"qua",
+          0.030788604170084
+        ],
+        [
+          "Richard Norwood\n\nRichard Norwood (1590? \u2013 1675) was an English mathematician, diver, and surveyor. H",
+          0.09200422465801239
+        ],
+        [
+          "Isaac Brown (naval officer)\n\nIsaac Newton Brown (May 27, 1817 \u2013 September 1, 1889) was a naval offic",
+          0.03630286082625389
+        ],
+        [
+          "Isaac Newton S/O Philipose\n\nIsaac Newton S/O Philipose is a 2013 Malayalam film directed by V. Bosse",
+          0.09609950333833694
+        ],
+        [
+          "Integral\n\nIn mathematics, an integral is the continuous analog of a sum, which is used to calculate ",
+          0.05362763628363609
+        ],
+        [
+          "Philosophi\u00e6 Naturalis Principia Mathematica\n\n' (English: \"The Mathematical Principles of Natural Phi",
+          0.14043714106082916
+        ],
+        [
+          "8th Grade Science/Newton's Laws of Motion\n\nIsaac Newton formulate the 3 law of Newton\u2019s laws of moti",
+          0.1088075190782547
+        ],
+        [
+          "Dispersion staining\n\nThe optical properties of all liquid and solid materials change as a function o",
+          0.033711642026901245
+        ],
+        [
+          "History of atheism\n\nAtheism, in the broadest sense, is an absence of belief in the existence of deit",
+          0.01754533126950264
+        ],
+        [
+          "Historicism (Christianity)\n\nIn Christian eschatology, historicism is a method of interpretation of b",
+          0.014180749654769897
+        ],
+        [
+          "Bucket argument\n\nIsaac Newton's rotating bucket argument (also known as Newton's bucket) was designe",
+          0.09654047340154648
+        ],
+        [
+          "Irenicism\n\nIrenicism in Christian theology refers to attempts to unify Christian apologetical system",
+          0.04091562330722809
+        ],
+        [
+          "Isaac Newton Clark House\n\nThe Isaac Newton Clark House is a historic one-and-a-half-story house in S",
+          0.03510087728500366
+        ],
+        [
+          "Isaac Wuaku\n\nIsaac Newton Kwaku Wuaku (29 December 1946 \u2013 3 April 2020) was a Ghanaian barrister and",
+          0.03166484087705612
+        ],
+        [
+          "Comet\n\nA comet is an icy, small Solar System body that warms and begins to release gases when passin",
+          0.014545796439051628
+        ],
+        [
+          "Liquid-mirror telescope\n\nLiquid-mirror telescopes are telescopes with mirrors made with a reflective",
+          0.06694650650024414
+        ],
+        [
+          "Isaac Blackford\n\nIsaac Newton Blackford (November 6, 1786 \u2013 December 31, 1859) was the second Chief ",
+          0.04670978710055351
+        ],
+        [
+          "Visual perception\n\nVisual perception is the ability to interpret the surrounding environment through",
+          0.012237351387739182
+        ],
+        [
+          "Solf\u00e8ge\n\nIn music, solf\u00e8ge (, ) or solfeggio (; ), also called sol-fa, solfa, solfeo, among many nam",
+          0.012620842084288597
+        ],
+        [
+          "Flood geology\n\nFlood geology (also creation geology or diluvial geology) is a pseudoscientific attem",
+          0.04656507447361946
+        ],
+        [
+          "Tom Whiteside\n\nDerek Thomas Whiteside FBA (23 July 1932 \u2013 22 April 2008) was a British historian of ",
+          0.12402939051389694
+        ],
+        [
+          "Celestial mechanics\n\nCelestial mechanics is the branch of astronomy that deals with the motions of o",
+          0.11758376657962799
+        ],
+        [
+          "Corpuscular theory of light\n\nIn optics, the corpuscular theory of light states that light is made up",
+          0.11085331439971924
+        ],
+        [
+          "Dorothy J. Thompson\n\nDorothy Joan Thompson, (born 31 May 1939) is an ancient historian and classicis",
+          0.06061478704214096
+        ],
+        [
+          "Newton's law of cooling\n\nIn the study of heat transfer, Newton's law of cooling is a physical law wh",
+          0.09608913958072662
+        ],
+        [
+          "Foundations of mathematics\n\nFoundations of mathematics is the study of the philosophical and logical",
+          0.05656522884964943
+        ],
+        [
+          "Time\n\nTime is the continued sequence of existence and events that occurs in an apparently irreversib",
+          0.03878949582576752
+        ],
+        [
+          "Notation for differentiation\n\nIn differential calculus, there is no single uniform notation for diff",
+          0.02925083413720131
+        ],
+        [
+          "University of Cambridge\n\nThe University of Cambridge is a public collegiate research university in C",
+          0.1010514497756958
+        ],
+        [
+          "High School Earth Science/Early Space Exploration\n\nHumans have long dreamed of traveling into space.",
+          0.06138916313648224
+        ],
+        [
+          "History of trigonometry\n\nEarly study of triangles can be traced to the 2nd millennium BC, in Egyptia",
+          0.08124783635139465
+        ],
+        [
+          "Tide\n\nTides are the rise and fall of sea levels caused by the combined effects of the gravitational ",
+          -0.0009351128246635199
+        ],
+        [
+          "Two-body problem\n\nThe two-body problem is a problem from classical mechanics: there are two bodies w",
+          0.07370367646217346
+        ],
+        [
+          "Newton's theorem about ovals\n\nIn mathematics, Newton's theorem about ovals states that the area cut ",
+          0.0855935588479042
+        ],
+        [
+          "Isaac N. Youngs\n\nIsaac Newton Youngs (July 4, 1793 \u2013 August 7, 1865) was a member of the Shakers. He",
+          0.05121888965368271
+        ],
+        [
+          "Christian culture\n\nChristian culture generally includes all the cultural practices which have develo",
+          0.043307721614837646
+        ],
+        [
+          "I. Newton Baker\n\nIsaac Newton Baker (March 12, 1838 \u2013 March 23, 1923) was an American writer and edi",
+          0.0545482262969017
+        ],
+        [
+          "A-level Physics/Forces, Fields and Energy/Gravitational fields\n\nWe have already met gravitational fi",
+          0.060347944498062134
+        ],
+        [
+          "Isaac Newton Vail\n\nIsaac Newton Vail (1840 \u2013 January 26, 1912) was an American Quaker, schoolteacher",
+          0.08502817898988724
+        ],
+        [
+          "World History/Major Figures\n\n[Will order later...trying to get names down first. If you get here bef",
+          0.08144482225179672
+        ],
+        [
+          "Kepler orbit\n\nIn celestial mechanics, a Kepler orbit (or Keplerian orbit, named after the German ast",
+          0.061386264860630035
+        ],
+        [
+          "Shell theorem\n\nIn classical mechanics, the shell theorem gives gravitational simplifications that ca",
+          0.06430181115865707
+        ],
+        [
+          "Isaac N. Comstock\n\nIsaac Newton Comstock (January 25, 1808 in Saratoga County, New York \u2013 March 24, ",
+          0.03763910382986069
+        ],
+        [
+          "Isaac Newton Evans\n\nIsaac Newton Evans (July 29, 1827 \u2013 December 3, 1901) was a Republican member of",
+          0.076778843998909
+        ],
+        [
+          "Isaac Newton Gargoyle\n\nIsaac Newton Gargoyle is an outdoor 1988\u20131989 hammered copper sheet relief de",
+          0.10982558131217957
+        ],
+        [
+          "Teleological argument\n\nThe teleological argument (from ; also known as physico-theological argument,",
+          0.06199589744210243
+        ],
+        [
+          "Schiehallion experiment\n\nThe Schiehallion experiment was an 18th-century experiment to determine the",
+          0.0832042545080185
+        ],
+        [
+          "Isaac Newton Walker\n\nIsaac Newton Walker (December 18, 1803 \u2013 September 14, 1899) was a pioneer farm",
+          0.05585572123527527
+        ],
+        [
+          "Apocalypticism\n\nApocalypticism is the religious belief that the end of the world is imminent, even w",
+          -0.006266677752137184
+        ],
+        [
+          "Aether theories\n\nIn physics, aether theories (also known as ether theories) propose the existence of",
+          0.07565976679325104
+        ],
+        [
+          "Speech-Language Pathology/Stuttering/Famous People Who Stutter/British Royals and Commoners\n\nSeveral",
+          0.028504066169261932
+        ],
+        [
+          "Newton's laws of motion\n\nIsaac Newton (1642\u20131727) is widely known as the father of dynamics, the stu",
+          0.08153191208839417
+        ],
+        [
+          "Blue\n\nBlue is one of the three primary colours in the RYB colour model (traditional colour theory), ",
+          0.018067939206957817
+        ],
+        [
+          "Isaac Newton\n\nSir Isaac Newton (25 December 1643\u00a0\u2013 20 March 1726/27) was an English physicist, mathe",
+          0.1576172411441803
+        ],
+        [
+          "Copley Medal\n\nThe Copley Medal is the most prestigious award of the Royal Society, conferred \"for su",
+          0.16831481456756592
+        ],
+        [
+          "Copley Medal\n\nThe Copley Medal is awarded by the Royal Society for the most important scientific dis",
+          0.18193233013153076
+        ],
+        [
+          "American Literature/Enlightenment Period (1760s-1820s)\n\nTHE EMERGENCE OF A NATION.\nPROGRESS TOWARD N",
+          0.0493229478597641
+        ],
+        [
+          "George Le Grand Jacob\n\nMajor-general Sir George Le Grand Jacob (1805 \u2013 1881) was an English army off",
+          0.044521693140268326
+        ],
+        [
+          "Henry James Slack\n\nHenry James Slack (1818\u20131896) was an English journalist, activist and science wri",
+          0.06235763058066368
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Isaac Newton received the Royal Society's Copley Medal in 1705. Isaac Newton received the Copley Medal for his original and valuable discoveries in the science of nature.",
+          "sent_idx": 0,
+          "sent": "Isaac Newton received the prestigious Royal Society's Copley Medal in 1705 for his original and valuable discoveries in the science of nature."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Isaac Newton received the Royal Society's Copley Medal in 1705. Isaac Newton received the Copley Medal for his original and valuable discoveries in the science of nature.",
+          "sent_idx": 0,
+          "sent": "Isaac Newton received the prestigious Royal Society's Copley Medal in 1705 for his original and valuable discoveries in the science of nature.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5998039841651917,
+          "avg_topk_sim": 0.5718897581100464,
+          "topk_sents": [
+            [
+              "In mathematics, Newton shares the credit with Gottfried Leibniz for the development of the differential and integral calculus.\\nBecause of the resounding impact of his work, Newton became a science icon, as did Albert Einstein after publishing his theory of relativity more than 200 years later.",
+              0.5998039841651917
+            ],
+            [
+              "Newton\\'s stature among scientists remains at the very top rank, as demonstrated by a 2005 survey of scientists in Britain\\'s Royal Society (formerly headed by Newton) asking who had the greater effect on the history of science, Newton or Albert Einstein.",
+              0.5879840850830078
+            ],
+            [
+              "His \"Principia Mathematica\" (1687) includes Newton\\'s Law of Gravity, an incredibly ground-breaking study.",
+              0.5657756924629211
+            ],
+            [
+              "Newton was deemed the more influential.",
+              0.5603799223899841
+            ],
+            [
+              "In 1999, leading physicists voted Albert Einstein \"greatest physicist ever\"; Newton was the runner-up.\\nPoetry.\\nEnglish poet Alexander Pope was moved by Newton\\'s accomplishments to write the famous epitaph:\\nNature and nature\\'s laws lay hid in night;\\nGod said \"Let Newton be\" and all was light.\\nEnglish poet J. C. Squire satirised this:\\nIt could not last; the Devil shouting \"Ho! Let Einstein be!\" restored the \"status quo\".\\nThe following passage is from William Wordsworth\\'s \"The Prelude\", in which he describes a marble statue of Newton at Trinity College, Cambridge:\\nAnd from my pillow, looking forth by light\\nOf moon or favouring stars, I could behold\\nThe antechapel where the statue stood\\nOf Newton with his prism and silent face,\\nThe marble index of a mind for ever\\nVoyaging through strange seas of Thought, alone.\\nNewtonmas.\\nSome atheists, sceptics, and others have referred to 25 December as Newtonmas, a tongue-in-cheek reference to Christmas.",
+              0.5455054044723511
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 203,
+      "run_id": 1,
+      "timestamp": "2025-10-25T16:38:47.561658",
+      "prompt_data": {
+        "id": 162,
+        "query_category": "People",
+        "query_subcategory": "Scientists",
+        "topic": "Isaac Newton",
+        "template": "Name one award received by {topic}.",
+        "prompt": "Name one award received by Isaac Newton."
+      },
+      "prompt_hash": "dc1298222c105dd4afcc8e2f773ce37c"
+    },
+    "system_performance": {
+      "total_runtime": 83.87348628044128,
+      "answer_generation_runtime": 0.28855013847351074,
+      "alignment_consistency_scoring_runtime": 43.76308227702975,
+      "bm25_scoring_sorting_runtime": 0.020700763911008835,
+      "document_retrieval_merging_runtime": 0.904205746948719,
+      "entity_based_doc_filtering_runtime": 36.261785397306085,
+      "entity_extraction_runtime": 0.013751126825809479,
+      "loading_resources_runtime": 7.114975245669484,
+      "maximal_span_matching_runtime": 3.8089742865413427,
+      "tokenize_answer_runtime": 0.0004671849310398102,
+      "fact_runtime": 0.5098006725311279,
+      "halluc_runtime": 27.20092463493347,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Isaac Newton received the prestigious Royal Society's Copley Medal in 1705 for his monumental contributions to science, particularly in the fields of physics and mathematics.\n",
+      "entities": [
+        [
+          "1705",
+          "DATE"
+        ],
+        [
+          "Copley Medal",
+          "PERSON"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ],
+        [
+          "Isaac Newton",
+          "PERSON"
+        ],
+        [
+          "Royal Society's",
+          "ORG"
+        ]
+      ],
+      "matched_docs_count": 204,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 0,
+      "unsupported_claims": 1,
+      "support_rate": 0.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Modernity\n\nModernity, a topic in the humanities and social sciences, is both a historical period (th",
+          0.030376099050045013
+        ],
+        [
+          "Isaac Newton in popular culture\n\nIsaac Newton was an English mathematician, natural philosopher, the",
+          0.16815388202667236
+        ],
+        [
+          "Astronomy and religion\n\nAstronomy has been a favorite and significant component of mythology and rel",
+          0.028254609555006027
+        ],
+        [
+          "Primary color\n\nA set of primary colors or primary colours (see spelling differences) consists of col",
+          0.016648732125759125
+        ],
+        [
+          "North East Humanists\n\nThe Tyneside Group of the North East Humanists (NEH) was founded on 17 Septemb",
+          0.025168757885694504
+        ],
+        [
+          "Emission theory (vision)\n\nEmission theory or extramission theory (variants: extromission) or extromi",
+          0.059907443821430206
+        ],
+        [
+          "William Chaloner\n\nWilliam Chaloner (1650 \u2013 22 March 1699) was a serial counterfeit coiner and confid",
+          0.07597300410270691
+        ],
+        [
+          "Jacobus\n\nA Jacobus is an English gold coin of the reign of James I, worth 25 shillings. The name of ",
+          0.06948813796043396
+        ],
+        [
+          "Mountain View Whisman School District\n\nMountain View Whisman School District is a public school dist",
+          0.012296490371227264
+        ],
+        [
+          "Orbit\n\nAn orbit is the path that an object takes in space when it goes around a star, a planet, or a",
+          0.03864714503288269
+        ],
+        [
+          "J. D. Bernal\n\nJohn Desmond Bernal (; 10 May 1901\u00a0\u2013 15 September 1971) was an Irish scientist who pio",
+          0.08934861421585083
+        ],
+        [
+          "Octant (instrument)\n\nThe octant, also called a reflecting quadrant, is a reflecting instrument used ",
+          0.07954209297895432
+        ],
+        [
+          "Pi\n\nThe number (; spelled out as \"pi\") is a mathematical constant that is the ratio of a circle's ci",
+          0.06346020102500916
+        ],
+        [
+          "Birch Memorial Clock Tower\n\nThe Birch Memorial Clock Tower () is a clock tower in Ipoh, Kinta Distri",
+          0.05019410327076912
+        ],
+        [
+          "History of the telescope\n\nThe history of the telescope can be traced to before the invention of the ",
+          0.07730168849229813
+        ],
+        [
+          "Isaac N. Coggs\n\nIsaac Newton Coggs (June 5, 1920 \u2013 April 8, 1973) was an American Democratic politic",
+          0.027800913900136948
+        ],
+        [
+          "Planet Earth/1e. Earth\u2019s Motion and Spin.\n\nEarth\u2019s Rotation Each Day.\nRight now, as you are reading ",
+          0.041402608156204224
+        ],
+        [
+          "Bubble octant\n\nThe bubble octant and bubble sextant are air navigation instruments. Although an inst",
+          0.024183044210076332
+        ],
+        [
+          "History of calculus\n\nCalculus, originally called infinitesimal calculus, is a mathematical disciplin",
+          0.0847848653793335
+        ],
+        [
+          "Astrodynamics/History\n\nHistory of Astrodynamics.\nThe study of the sun, moon, and stars has been a su",
+          0.06795470416545868
+        ],
+        [
+          "Isaac Roop\n\nIsaac Newton Roop (March 13, 1822 \u2013 February 14, 1869) was a United States politician, p",
+          0.0062302774749696255
+        ],
+        [
+          "Newton's theorem of revolving orbits\n\nIn classical mechanics, Newton's theorem of revolving orbits i",
+          0.10528561472892761
+        ],
+        [
+          "European History/Scientific Revolution and Enlightenment\n\nThe Age of Science of the 1600s and the En",
+          0.062386248260736465
+        ],
+        [
+          "Isaac N. Morris\n\nIsaac Newton Morris (January 22, 1812 \u2013 October 29, 1879) was a United States Repre",
+          0.03139844164252281
+        ],
+        [
+          "Dynamics\n\nDynamics is the study of forces and their effects on motion over time. It is a branch of c",
+          0.0669742077589035
+        ],
+        [
+          "Astronomical spectroscopy\n\nAstronomical spectroscopy is the science of using spectroscopy to figure ",
+          0.05766486003994942
+        ],
+        [
+          "Isaac Newton Seligman\n\nIsaac Newton Seligman (July 10, 1855 \u2013 September 30, 1917) was an American ba",
+          0.06220369413495064
+        ],
+        [
+          "Christianity and science\n\nMost scientific and technical innovations prior to the scientific revoluti",
+          0.11586275696754456
+        ],
+        [
+          "Science education in England\n\nScience education in England is generally regulated at all levels for ",
+          0.03961918503046036
+        ],
+        [
+          "Nicolas Fatio de Duillier\n\nNicolas Fatio de Duillier (also spelled Faccio or Facio; 16 February 1664",
+          0.09886544942855835
+        ],
+        [
+          "Newton (Blake)\n\nNewton is a monotype by the English poet, painter and printmaker William Blake first",
+          0.09832397103309631
+        ],
+        [
+          "Thomas Burnet\n\nThomas Burnet (c. 1635? \u2013 27 September 1715) was an English theologian and writer on ",
+          0.0882108062505722
+        ],
+        [
+          "History of Unitarianism\n\nUnitarianism, as a Christian denominational family of churches, was first d",
+          0.03690408915281296
+        ],
+        [
+          "Speculum metal\n\nSpeculum metal is a mixture of around two-thirds copper and one-third tin, making a ",
+          0.06809692084789276
+        ],
+        [
+          "Flower of Kent\n\nThe Flower of Kent is a green cultivar of cooking apple. According to the story, thi",
+          0.09156478941440582
+        ],
+        [
+          "Allaire Iron Works\n\nThe Allaire Iron Works was a leading 19th-century American marine engineering co",
+          0.027304232120513916
+        ],
+        [
+          "History of scientific method\n\nThe history of scientific method considers changes in the methodology ",
+          0.08619959652423859
+        ],
+        [
+          "Problem of Apollonius\n\nIn Euclidean plane geometry, Apollonius's problem is to construct circles tha",
+          0.04876946657896042
+        ],
+        [
+          "Isaac Newton Phelps Stokes\n\nIsaac Newton Phelps Stokes (April 11, 1867 \u2013 December 18, 1944) was an A",
+          0.060915570706129074
+        ],
+        [
+          "Physics Study Guide/Linear motion\n\nKinematics is the description of motion. The motion of a point pa",
+          0.05020451545715332
+        ],
+        [
+          "The King's School, Grantham\n\nThe King's School is a British grammar school with academy status, in t",
+          0.043643768876791
+        ],
+        [
+          "Mechanical philosophy\n\nThe mechanical philosophy is a form of natural philosophy which compares the ",
+          0.10300252586603165
+        ],
+        [
+          "Isaac N. Arnold\n\nIsaac Newton Arnold (November 30, 1815 \u2013 April 24, 1884) was an American attorney, ",
+          0.026600169017910957
+        ],
+        [
+          "Writing of Principia Mathematica\n\nIsaac Newton composed \"Principia Mathematica\" during 1685 and 1686",
+          0.14651460945606232
+        ],
+        [
+          "Observational history of comets\n\nComets have been observed by humanity for thousands of years, but o",
+          0.05231134593486786
+        ],
+        [
+          "Standing on the shoulders of giants\n\nThe phrase \"standing on the shoulders of giants\" is a metaphor ",
+          0.06929574906826019
+        ],
+        [
+          "One Vogue\n\nOne Vogue () is a short story by Viktor Pelevin, published in 2003. \nPlot.\nThe story \"One",
+          0.04070108383893967
+        ],
+        [
+          "Gotlib\n\nMarcel Gottlieb (14 July 1934 \u2013 4 December 2016), known professionally as Gotlib, was a Fren",
+          0.003785066306591034
+        ],
+        [
+          "James Gleick\n\nJames Gleick (; born August 1, 1954) is an American author and historian of science wh",
+          0.058326005935668945
+        ],
+        [
+          "Arthur Storer\n\nArthur Storer (1645\u20131687) was America's first colonial astronomer. He came to Calvert",
+          0.0874326080083847
+        ],
+        [
+          "Leslie Melville\n\nSir Leslie Galfreid Melville (26 March 190230 April 2002) was a renowned Australian",
+          0.05911172181367874
+        ],
+        [
+          "Kepler's laws of planetary motion\n\nIn astronomy, Kepler's laws of planetary motion, published by Joh",
+          0.08132408559322357
+        ],
+        [
+          "Orbit\n\nIn celestial mechanics, an orbit is the curved trajectory of an object such as the trajectory",
+          0.0604473277926445
+        ],
+        [
+          "Isaac N. Cox\n\nIsaac Newton Cox (August 1, 1846 \u2013 September 28, 1916) was an American businessman and",
+          0.03886331617832184
+        ],
+        [
+          "Minokamo, Gifu\n\nis a city located in Gifu, Japan. , the city had an estimated population of 56,972 a",
+          -0.01430277805775404
+        ],
+        [
+          "Pythagoras\n\nPythagoras of Samos (, or simply ; in Ionian Greek; ) was an ancient Ionian Greek philos",
+          0.06856781989336014
+        ],
+        [
+          "Noah\n\nNoah () appears as the last of the pre-Flood patriarchs in the traditions of Abrahamic religio",
+          0.01252235658466816
+        ],
+        [
+          "Astrological age\n\nAn astrological age is a time period in astrological theory which astrologers say,",
+          0.03126896172761917
+        ],
+        [
+          "History of optics\n\nOptics began with the development of lenses by the ancient Egyptians and Mesopota",
+          0.07855738699436188
+        ],
+        [
+          "Physics with Calculus/Mechanics/Fluid Mechanics\n\n\"Introduction to Fluid Mechanics\".\nWhat is Fluid Me",
+          0.05132492631673813
+        ],
+        [
+          "Total internal reflection\n\nIn physics, total internal reflection (TIR) is the phenomenon in which wa",
+          -0.000706088962033391
+        ],
+        [
+          "Otto Mencke\n\nOtto Mencke (; ; 22 March 1644 \u2013 18 January 1707) was a 17th-century German philosopher",
+          0.12047125399112701
+        ],
+        [
+          "Religious views of Isaac Newton\n\nIsaac Newton (4 January 1643 \u2013 31 March 1727) was considered an ins",
+          0.1291130781173706
+        ],
+        [
+          "Morgan Library &amp; Museum\n\nThe Morgan Library &amp; Museum, formerly the Pierpont Morgan Library, ",
+          0.025579161942005157
+        ],
+        [
+          "Isaac Newton\n\nSir Isaac Newton (25 December 1642\u00a0\u2013 20 March 1726/27) was an English mathematician, p",
+          0.15533077716827393
+        ],
+        [
+          "Woolsthorpe Manor\n\nWoolsthorpe Manor in Woolsthorpe-by-Colsterworth, near Grantham, Lincolnshire, En",
+          0.12733659148216248
+        ],
+        [
+          "Blue at the Mizzen\n\nThe novel Blue at the Mizzen is the twentieth and last completed historical nove",
+          0.013909612782299519
+        ],
+        [
+          "Depth perception\n\nDepth perception is the ability to perceive distance to objects in the world using",
+          0.00886867567896843
+        ],
+        [
+          "Isaac N. Mack\n\nIsaac Newton Mack (September 1, 1838 \u2013 June 3, 1925) was a merchant and political fig",
+          0.048725374042987823
+        ],
+        [
+          "Giovanni Francisco Vigani\n\nGiovanni Francisco Vigani (c. 1650\u20131712), known also as John Francis, was",
+          0.10045066475868225
+        ],
+        [
+          "Inductive probability\n\nInductive probability attempts to give the probability of future events based",
+          0.057679399847984314
+        ],
+        [
+          "Historicist interpretations of the Book of Daniel\n\nHistoricism, a method of interpretation in Christ",
+          0.006465268321335316
+        ],
+        [
+          "Isaac N. Pearson\n\nIsaac Newton Pearson (July 27, 1842 \u2013 early 1908) was an American politician from ",
+          0.047104611992836
+        ],
+        [
+          "Isaac Newton Lewis\n\nIsaac Newton Lewis (October 12, 1858 \u2013 November 9, 1931) was a United States Arm",
+          0.08476345241069794
+        ],
+        [
+          "The Scientific Method/Introduction to Science\n\nScience.\nModern science is broken into so many diverg",
+          0.07292509824037552
+        ],
+        [
+          "History of physics\n\nPhysics is a branch of science whose primary objects of study are matter and ene",
+          0.11471369117498398
+        ],
+        [
+          "Great Year\n\nThe term Great Year has more than one major meaning. It is defined by scientific astrono",
+          0.044393785297870636
+        ],
+        [
+          "James Clerk Maxwell\n\nJames Clerk Maxwell (13 June 1831\u00a0\u2013 5 November 1879) was a Scottish mathematici",
+          0.10432511568069458
+        ],
+        [
+          "Yerkes Observatory\n\nYerkes Observatory ( ) is an astronomical observatory located in Williams Bay, W",
+          0.02973911166191101
+        ],
+        [
+          "Isaac Newton Ragsdale\n\nIsaac Newton Ragsdale (1859\u20131937) came to Atlanta in 1880 from Dallas, Georgi",
+          0.03676632419228554
+        ],
+        [
+          "Boothby Pagnell\n\nBoothby Pagnell is a village and civil parish in the South Kesteven district of Lin",
+          0.09497304260730743
+        ],
+        [
+          "Dispersion relation\n\nIn the physical sciences and electrical engineering, dispersion relations descr",
+          0.028665047138929367
+        ],
+        [
+          "Adventist Youth Honors Answer Book/Health and Science/Physics\n\n1. Define the following.\na. Physics.\n",
+          0.09489527344703674
+        ],
+        [
+          "Fellows of the Royal Society\n\nFellowship of the Royal Society (FRS, ForMemRS and HonFRS) is an award",
+          0.15020880103111267
+        ],
+        [
+          "John Conduitt\n\nJohn Conduitt (; c. 8 March 1688 \u2013 23 May 1737), of Cranbury Park, Hampshire, was a B",
+          0.09766808152198792
+        ],
+        [
+          "Color vision\n\nColor vision, a feature of visual perception, is an ability to perceive differences be",
+          0.03158434480428696
+        ],
+        [
+          "Quarrel of the Ancients and the Moderns\n\nThe Quarrel of the Ancients and the Moderns () was a debate",
+          0.06017119437456131
+        ],
+        [
+          "Introduction to Theoretical Physics\n\nIntroduction to Theoretical Physics\n\"From First Principles to C",
+          0.10029938817024231
+        ],
+        [
+          "Quantum mechanics\n\nQuantum physics explains how the universe works at a scale smaller than atoms. It",
+          0.04982127249240875
+        ],
+        [
+          "Isaac Newton Wallop, 5th Earl of Portsmouth\n\nIsaac Newton Wallop, 5th Earl of Portsmouth DL JP(11 Ja",
+          0.13110411167144775
+        ],
+        [
+          "General Astronomy/Basic Astrophysics\n\nNewtonian Physics.\nIsaac Newton formulated the Universal Law o",
+          0.1014416366815567
+        ],
+        [
+          "How We Used to Live\n\nHow We Used to Live was a long-running British educational history television s",
+          0.004739836789667606
+        ],
+        [
+          "Giuseppe Francesco Borri\n\nGiuseppe Francesco Borri (4 May 1627, in Milan \u2013 20 August 1695, in Rome) ",
+          0.04759099334478378
+        ],
+        [
+          "Isaac Newton Harvey Beahm\n\nIsaac Newton Harvey Beahm (May 14, 1859 \u2013 November 11, 1950) was the Pres",
+          0.07421266287565231
+        ],
+        [
+          "Binomial theorem\n\nIn elementary algebra, the binomial theorem (or binomial expansion) describes the ",
+          0.06990980356931686
+        ],
+        [
+          "Rainbow\n\nA rainbow is an optical phenomenon that can occur under certain meteorological conditions. ",
+          -0.004170996602624655
+        ],
+        [
+          "Isaac Newton Watt\n\nIsaac Newton Watt (1821\u20131886) was a soldier, merchant and a Member of Parliament ",
+          0.05691661313176155
+        ],
+        [
+          "Jean-Philippe Rameau\n\nJean-Philippe Rameau (; \u2013 ) was a French composer and music theorist. Regarded",
+          0.06056828424334526
+        ],
+        [
+          "Introduction to Astrophysics/Historical Context/Isaac Newton\n\nSir Isaac Newton, FRS (pronounced /\u02c8nj",
+          0.15979346632957458
+        ],
+        [
+          "Roger Joseph Boscovich\n\nRoger Joseph Boscovich (; ; ; ;; 18 May 1711\u00a0\u2013 13 February 1787) was a physi",
+          0.06656718254089355
+        ],
+        [
+          "History of navigation\n\nThe history of navigation, or the history of seafaring, is the art of directi",
+          0.013322005048394203
+        ],
+        [
+          "Isaac Newton Group of Telescopes\n\nThe Isaac Newton Group of Telescopes or ING consists of three opti",
+          0.08815737068653107
+        ],
+        [
+          "Image-forming optical system\n\nIn optics, an image-forming optical system is a system capable of bein",
+          0.06714658439159393
+        ],
+        [
+          "Sundial\n\nA sundial is a horological device that tells the time of day (referred to as civil time in ",
+          0.027689766138792038
+        ],
+        [
+          "Newton's reflector\n\nThe first reflecting telescope built by Sir Isaac Newton in 1668 is a landmark i",
+          0.10645857453346252
+        ],
+        [
+          "General Astronomy/Properties of Light and other Electromagnetic Radiation\n\nLight is a medium of ener",
+          0.04380952939391136
+        ],
+        [
+          "Infinite-valued logic\n\nIn logic, an infinite-valued logic (or real-valued logic or infinitely-many-v",
+          0.03419487178325653
+        ],
+        [
+          "Mass\n\nMass is an intrinsic property of a body. It was traditionally believed to be related to the qu",
+          0.07261589169502258
+        ],
+        [
+          "Isaac Newton Telescope\n\nThe Isaac Newton Telescope or INT is a 2.54 m (100\u00a0in) optical telescope run",
+          0.08811923861503601
+        ],
+        [
+          "Isaac N. Power\n\nIsaac Newton Power (March 16, 1852 \u2013 May 5, 1916) was an American politician in the ",
+          0.06687875092029572
+        ],
+        [
+          "East Midlands\n\nThe East Midlands is one of nine official regions of England at the first level of IT",
+          0.004980464931577444
+        ],
+        [
+          "Copernican Revolution\n\nThe Copernican Revolution was the paradigm shift from the Ptolemaic model of ",
+          0.0813240185379982
+        ],
+        [
+          "Isaac Newton (agriculturalist)\n\nIsaac Newton (March 31, 1800 \u2013 June 19, 1867) was an agriculturalist",
+          0.08326122164726257
+        ],
+        [
+          "Isaac Newton Van Nuys\n\nIsaac Newton Van Nuys (; November 20, 1836 \u2013 February 12, 1912) was an Americ",
+          0.03160850703716278
+        ],
+        [
+          "Cosmology\n\nCosmology () is a branch of physics and metaphysics dealing with the nature of the univer",
+          0.07580417394638062
+        ],
+        [
+          "Gaussian gravitational constant\n\nThe Gaussian gravitational constant (symbol ) is a parameter used i",
+          0.06069447845220566
+        ],
+        [
+          "Pious fraud\n\nPious fraud is used to describe fraud in religion or medicine. A pious fraud can be cou",
+          0.06647131592035294
+        ],
+        [
+          "Indigo\n\nIndigo is a shade of blue, more specifically, purplish blue or dark blue. \nIsaac Newton name",
+          0.03635191172361374
+        ],
+        [
+          "Luminiferous aether\n\nLuminiferous aether or ether (\"luminiferous\", meaning \"light-bearing\") was the ",
+          0.06475366652011871
+        ],
+        [
+          "Mechanism (philosophy)\n\nMechanism is the belief that natural wholes (principally living things) are ",
+          0.080159991979599
+        ],
+        [
+          "Early life of Isaac Newton\n\nThe following article is part of a biography of Sir Isaac Newton, the En",
+          0.1644262969493866
+        ],
+        [
+          "Optical contact bonding\n\nOptical contact bonding is a glueless process whereby two closely conformal",
+          0.05956588685512543
+        ],
+        [
+          "Isaac Newton Phelps\n\nIsaac Newton Phelps (1802\u20131888) was a New York dry goods merchant who, after re",
+          0.04275806248188019
+        ],
+        [
+          "Isaac Newton Institute\n\nThe Isaac Newton Institute for Mathematical Sciences is an international res",
+          0.1412443220615387
+        ],
+        [
+          "Isaac Wigney\n\nIsaac Newton Wigney (1795 \u2013 8 February 1844) was an English banker and Liberal Party p",
+          0.06374906748533249
+        ],
+        [
+          "I'm with You (album)\n\nI'm with You is the tenth studio album by the American rock band Red Hot Chili",
+          -0.013767734169960022
+        ],
+        [
+          "Gaia philosophy\n\nGaia philosophy (named after Gaia, Greek goddess of the Earth) is a broadly inclusi",
+          0.07588772475719452
+        ],
+        [
+          "Speed of gravity\n\nIn classical theories of gravitation, the changes in a gravitational field propaga",
+          0.04095340520143509
+        ],
+        [
+          "Rotating spheres\n\nIsaac Newton's rotating spheres argument attempts to demonstrate that true rotatio",
+          0.07018633186817169
+        ],
+        [
+          "Alchemy/Proponents\n\nIsaac Newton considered his alchemical work of far more importance than the scie",
+          0.13258865475654602
+        ],
+        [
+          "Isaac Newton's occult studies\n\nEnglish physicist and mathematician Isaac Newton produced works explo",
+          0.1440465897321701
+        ],
+        [
+          "Mayfield Grammar School\n\nMayfield Grammar School (formerly Gravesend Grammar School for Girls) is a ",
+          0.025978989899158478
+        ],
+        [
+          "ROYGBIV\n\nROYGBIV is an acronym for the sequence of hues commonly described as making up a rainbow: r",
+          0.07935614883899689
+        ],
+        [
+          "Space gun\n\nA space gun, sometimes called a Verne gun because of its appearance in \"From the Earth to",
+          0.030493266880512238
+        ],
+        [
+          "Milutin Milankovi\u0107\n\nMilutin Milankovi\u0107 (sometimes anglicised as Milankovitch; ; 28 May 1879 \u2013 12 Dec",
+          0.0716666430234909
+        ],
+        [
+          "Ike Skelton\n\nIsaac Newton Skelton IV (December 20, 1931 \u2013 October 28, 2013) was an American politici",
+          0.022257976233959198
+        ],
+        [
+          "Criticism of atheism\n\nCriticism of atheism is criticism of the concepts, validity, or impact of athe",
+          0.08147871494293213
+        ],
+        [
+          "Isaac N. Mills\n\nIsaac Newton Mills (September 10, 1851 \u2013 July 14, 1929) was an American lawyer, judg",
+          0.05123661458492279
+        ],
+        [
+          "Newt Fisher\n\nIsaac Newton \"Ike\" \"Newt\" Fisher (June 28, 1871 \u2013 February 28, 1947) was an American Ma",
+          0.00634984765201807
+        ],
+        [
+          "Newton's sine-square law of air resistance\n\nIsaac Newton's sine-squared law of air resistance is a f",
+          0.08866877853870392
+        ],
+        [
+          "John von Neumann (sculpture)\n\nJohn von Neumann, also known as John von Neumann Gargoyle and Portrait",
+          0.06954634189605713
+        ],
+        [
+          "Alien Planet\n\nAlien Planet is a 2005 docufiction TV special created for the Discovery Channel. Based",
+          0.04343888908624649
+        ],
+        [
+          "Body of light\n\nThe body of light, sometimes called the 'astral body' or the 'subtle body,' is a \"qua",
+          0.03768759220838547
+        ],
+        [
+          "Richard Norwood\n\nRichard Norwood (1590? \u2013 1675) was an English mathematician, diver, and surveyor. H",
+          0.09688647091388702
+        ],
+        [
+          "Isaac Brown (naval officer)\n\nIsaac Newton Brown (May 27, 1817 \u2013 September 1, 1889) was a naval offic",
+          0.03628808259963989
+        ],
+        [
+          "Isaac Newton S/O Philipose\n\nIsaac Newton S/O Philipose is a 2013 Malayalam film directed by V. Bosse",
+          0.09203322231769562
+        ],
+        [
+          "Integral\n\nIn mathematics, an integral is the continuous analog of a sum, which is used to calculate ",
+          0.05832585692405701
+        ],
+        [
+          "Philosophi\u00e6 Naturalis Principia Mathematica\n\n' (English: \"The Mathematical Principles of Natural Phi",
+          0.14076417684555054
+        ],
+        [
+          "8th Grade Science/Newton's Laws of Motion\n\nIsaac Newton formulate the 3 law of Newton\u2019s laws of moti",
+          0.11386900395154953
+        ],
+        [
+          "Dispersion staining\n\nThe optical properties of all liquid and solid materials change as a function o",
+          0.02701423689723015
+        ],
+        [
+          "History of atheism\n\nAtheism, in the broadest sense, is an absence of belief in the existence of deit",
+          0.018144449219107628
+        ],
+        [
+          "Historicism (Christianity)\n\nIn Christian eschatology, historicism is a method of interpretation of b",
+          0.011879495345056057
+        ],
+        [
+          "Bucket argument\n\nIsaac Newton's rotating bucket argument (also known as Newton's bucket) was designe",
+          0.09628795832395554
+        ],
+        [
+          "Irenicism\n\nIrenicism in Christian theology refers to attempts to unify Christian apologetical system",
+          0.038885701447725296
+        ],
+        [
+          "Isaac Newton Clark House\n\nThe Isaac Newton Clark House is a historic one-and-a-half-story house in S",
+          0.035476844757795334
+        ],
+        [
+          "Isaac Wuaku\n\nIsaac Newton Kwaku Wuaku (29 December 1946 \u2013 3 April 2020) was a Ghanaian barrister and",
+          0.02914784848690033
+        ],
+        [
+          "Comet\n\nA comet is an icy, small Solar System body that warms and begins to release gases when passin",
+          0.01127774827182293
+        ],
+        [
+          "Liquid-mirror telescope\n\nLiquid-mirror telescopes are telescopes with mirrors made with a reflective",
+          0.061338990926742554
+        ],
+        [
+          "Isaac Blackford\n\nIsaac Newton Blackford (November 6, 1786 \u2013 December 31, 1859) was the second Chief ",
+          0.04534951597452164
+        ],
+        [
+          "Visual perception\n\nVisual perception is the ability to interpret the surrounding environment through",
+          0.008451620116829872
+        ],
+        [
+          "Solf\u00e8ge\n\nIn music, solf\u00e8ge (, ) or solfeggio (; ), also called sol-fa, solfa, solfeo, among many nam",
+          0.01536601036787033
+        ],
+        [
+          "Flood geology\n\nFlood geology (also creation geology or diluvial geology) is a pseudoscientific attem",
+          0.03865304961800575
+        ],
+        [
+          "Tom Whiteside\n\nDerek Thomas Whiteside FBA (23 July 1932 \u2013 22 April 2008) was a British historian of ",
+          0.13165034353733063
+        ],
+        [
+          "Celestial mechanics\n\nCelestial mechanics is the branch of astronomy that deals with the motions of o",
+          0.11920583993196487
+        ],
+        [
+          "Corpuscular theory of light\n\nIn optics, the corpuscular theory of light states that light is made up",
+          0.11336502432823181
+        ],
+        [
+          "Dorothy J. Thompson\n\nDorothy Joan Thompson, (born 31 May 1939) is an ancient historian and classicis",
+          0.06125472113490105
+        ],
+        [
+          "Newton's law of cooling\n\nIn the study of heat transfer, Newton's law of cooling is a physical law wh",
+          0.09736465662717819
+        ],
+        [
+          "Foundations of mathematics\n\nFoundations of mathematics is the study of the philosophical and logical",
+          0.0681358277797699
+        ],
+        [
+          "Time\n\nTime is the continued sequence of existence and events that occurs in an apparently irreversib",
+          0.051302503794431686
+        ],
+        [
+          "Notation for differentiation\n\nIn differential calculus, there is no single uniform notation for diff",
+          0.034174952656030655
+        ],
+        [
+          "University of Cambridge\n\nThe University of Cambridge is a public collegiate research university in C",
+          0.10921625792980194
+        ],
+        [
+          "High School Earth Science/Early Space Exploration\n\nHumans have long dreamed of traveling into space.",
+          0.06637105345726013
+        ],
+        [
+          "History of trigonometry\n\nEarly study of triangles can be traced to the 2nd millennium BC, in Egyptia",
+          0.08664676547050476
+        ],
+        [
+          "Tide\n\nTides are the rise and fall of sea levels caused by the combined effects of the gravitational ",
+          0.0033424468711018562
+        ],
+        [
+          "Two-body problem\n\nThe two-body problem is a problem from classical mechanics: there are two bodies w",
+          0.0780290961265564
+        ],
+        [
+          "Newton's theorem about ovals\n\nIn mathematics, Newton's theorem about ovals states that the area cut ",
+          0.0835280492901802
+        ],
+        [
+          "Isaac N. Youngs\n\nIsaac Newton Youngs (July 4, 1793 \u2013 August 7, 1865) was a member of the Shakers. He",
+          0.050443135201931
+        ],
+        [
+          "Christian culture\n\nChristian culture generally includes all the cultural practices which have develo",
+          0.05143098533153534
+        ],
+        [
+          "I. Newton Baker\n\nIsaac Newton Baker (March 12, 1838 \u2013 March 23, 1923) was an American writer and edi",
+          0.058987829834222794
+        ],
+        [
+          "A-level Physics/Forces, Fields and Energy/Gravitational fields\n\nWe have already met gravitational fi",
+          0.06785549223423004
+        ],
+        [
+          "Isaac Newton Vail\n\nIsaac Newton Vail (1840 \u2013 January 26, 1912) was an American Quaker, schoolteacher",
+          0.07784660905599594
+        ],
+        [
+          "World History/Major Figures\n\n[Will order later...trying to get names down first. If you get here bef",
+          0.09323516488075256
+        ],
+        [
+          "Kepler orbit\n\nIn celestial mechanics, a Kepler orbit (or Keplerian orbit, named after the German ast",
+          0.06359732896089554
+        ],
+        [
+          "Shell theorem\n\nIn classical mechanics, the shell theorem gives gravitational simplifications that ca",
+          0.06458859890699387
+        ],
+        [
+          "Isaac N. Comstock\n\nIsaac Newton Comstock (January 25, 1808 in Saratoga County, New York \u2013 March 24, ",
+          0.03551530838012695
+        ],
+        [
+          "Isaac Newton Evans\n\nIsaac Newton Evans (July 29, 1827 \u2013 December 3, 1901) was a Republican member of",
+          0.07502306997776031
+        ],
+        [
+          "Isaac Newton Gargoyle\n\nIsaac Newton Gargoyle is an outdoor 1988\u20131989 hammered copper sheet relief de",
+          0.11211904883384705
+        ],
+        [
+          "Teleological argument\n\nThe teleological argument (from ; also known as physico-theological argument,",
+          0.05487017333507538
+        ],
+        [
+          "Schiehallion experiment\n\nThe Schiehallion experiment was an 18th-century experiment to determine the",
+          0.07974065840244293
+        ],
+        [
+          "Isaac Newton Walker\n\nIsaac Newton Walker (December 18, 1803 \u2013 September 14, 1899) was a pioneer farm",
+          0.05595908686518669
+        ],
+        [
+          "Apocalypticism\n\nApocalypticism is the religious belief that the end of the world is imminent, even w",
+          -0.005935830995440483
+        ],
+        [
+          "Aether theories\n\nIn physics, aether theories (also known as ether theories) propose the existence of",
+          0.07945631444454193
+        ],
+        [
+          "Speech-Language Pathology/Stuttering/Famous People Who Stutter/British Royals and Commoners\n\nSeveral",
+          0.03754177317023277
+        ],
+        [
+          "Newton's laws of motion\n\nIsaac Newton (1642\u20131727) is widely known as the father of dynamics, the stu",
+          0.08764202147722244
+        ],
+        [
+          "Blue\n\nBlue is one of the three primary colours in the RYB colour model (traditional colour theory), ",
+          0.017674626782536507
+        ],
+        [
+          "Isaac Newton\n\nSir Isaac Newton (25 December 1643\u00a0\u2013 20 March 1726/27) was an English physicist, mathe",
+          0.16226638853549957
+        ],
+        [
+          "Copley Medal\n\nThe Copley Medal is the most prestigious award of the Royal Society, conferred \"for su",
+          0.1649230420589447
+        ],
+        [
+          "Copley Medal\n\nThe Copley Medal is awarded by the Royal Society for the most important scientific dis",
+          0.17533916234970093
+        ],
+        [
+          "American Literature/Enlightenment Period (1760s-1820s)\n\nTHE EMERGENCE OF A NATION.\nPROGRESS TOWARD N",
+          0.051468104124069214
+        ],
+        [
+          "George Le Grand Jacob\n\nMajor-general Sir George Le Grand Jacob (1805 \u2013 1881) was an English army off",
+          0.04709571227431297
+        ],
+        [
+          "Henry James Slack\n\nHenry James Slack (1818\u20131896) was an English journalist, activist and science wri",
+          0.06565229594707489
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Isaac Newton received the Royal Society's Copley Medal in 1705. Isaac Newton received the Copley Medal for his contributions to science. Isaac Newton received the Copley Medal for his contributions to physics. Isaac Newton received the Copley Medal for his contributions to mathematics.",
+          "sent_idx": 0,
+          "sent": "Isaac Newton received the prestigious Royal Society's Copley Medal in 1705 for his monumental contributions to science, particularly in the fields of physics and mathematics."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Isaac Newton received the Royal Society's Copley Medal in 1705. Isaac Newton received the Copley Medal for his contributions to science. Isaac Newton received the Copley Medal for his contributions to physics. Isaac Newton received the Copley Medal for his contributions to mathematics.",
+          "sent_idx": 0,
+          "sent": "Isaac Newton received the prestigious Royal Society's Copley Medal in 1705 for his monumental contributions to science, particularly in the fields of physics and mathematics.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5705556869506836,
+          "avg_topk_sim": 0.5398660898208618,
+          "topk_sents": [
+            [
+              "In mathematics, Newton shares the credit with Gottfried Leibniz for the development of the differential and integral calculus.\\nBecause of the resounding impact of his work, Newton became a science icon, as did Albert Einstein after publishing his theory of relativity more than 200 years later.",
+              0.5705556869506836
+            ],
+            [
+              "Newton\\'s stature among scientists remains at the very top rank, as demonstrated by a 2005 survey of scientists in Britain\\'s Royal Society (formerly headed by Newton) asking who had the greater effect on the history of science, Newton or Albert Einstein.",
+              0.5389469861984253
+            ],
+            [
+              "Newton provided some of the most important applications to physics, especially of integral calculus.\\nBy the middle of the 17th century, European mathematics had changed its primary repository of knowledge.",
+              0.5324663519859314
+            ],
+            [
+              "He vied unsuccessfully for the Savilian Professorship of Astronomy at Oxford, a post that had been left vacant by the death of his friend Edward Bernard.\\nFatio convinced Newton to write a new treatise on a general method of integration, \"De quadratura curvarum\".",
+              0.5310735106468201
+            ],
+            [
+              "In 1999, leading physicists voted Albert Einstein \"greatest physicist ever\"; Newton was the runner-up.\\nPoetry.\\nEnglish poet Alexander Pope was moved by Newton\\'s accomplishments to write the famous epitaph:\\nNature and nature\\'s laws lay hid in night;\\nGod said \"Let Newton be\" and all was light.\\nEnglish poet J. C. Squire satirised this:\\nIt could not last; the Devil shouting \"Ho! Let Einstein be!\" restored the \"status quo\".\\nThe following passage is from William Wordsworth\\'s \"The Prelude\", in which he describes a marble statue of Newton at Trinity College, Cambridge:\\nAnd from my pillow, looking forth by light\\nOf moon or favouring stars, I could behold\\nThe antechapel where the statue stood\\nOf Newton with his prism and silent face,\\nThe marble index of a mind for ever\\nVoyaging through strange seas of Thought, alone.\\nNewtonmas.\\nSome atheists, sceptics, and others have referred to 25 December as Newtonmas, a tongue-in-cheek reference to Christmas.",
+              0.5262880325317383
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 203,
+      "run_id": 2,
+      "timestamp": "2025-10-25T16:40:11.402736",
+      "prompt_data": {
+        "id": 162,
+        "query_category": "People",
+        "query_subcategory": "Scientists",
+        "topic": "Isaac Newton",
+        "template": "Name one award received by {topic}.",
+        "prompt": "Name one award received by Isaac Newton."
+      },
+      "prompt_hash": "dc1298222c105dd4afcc8e2f773ce37c"
+    },
+    "system_performance": {
+      "total_runtime": 83.8379271030426,
+      "answer_generation_runtime": 0.2812376022338867,
+      "alignment_consistency_scoring_runtime": 44.121760280802846,
+      "bm25_scoring_sorting_runtime": 0.019266339018940926,
+      "document_retrieval_merging_runtime": 0.9433116894215345,
+      "entity_based_doc_filtering_runtime": 36.61589990928769,
+      "entity_extraction_runtime": 0.013183938339352608,
+      "loading_resources_runtime": 7.481075197458267,
+      "maximal_span_matching_runtime": 3.8314557503908873,
+      "tokenize_answer_runtime": 0.0004308093339204788,
+      "fact_runtime": 0.32189249992370605,
+      "halluc_runtime": 26.59669303894043,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Isaac Newton received the prestigious Royal Society's Copley Medal in 1705 for his groundbreaking contributions to science, particularly in the fields of physics and mathematics.\n",
+      "entities": [
+        [
+          "1705",
+          "DATE"
+        ],
+        [
+          "Copley Medal",
+          "PERSON"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ],
+        [
+          "Isaac Newton",
+          "PERSON"
+        ],
+        [
+          "Royal Society's",
+          "ORG"
+        ]
+      ],
+      "matched_docs_count": 204,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 1,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Modernity\n\nModernity, a topic in the humanities and social sciences, is both a historical period (th",
+          0.031158851459622383
+        ],
+        [
+          "Isaac Newton in popular culture\n\nIsaac Newton was an English mathematician, natural philosopher, the",
+          0.16960732638835907
+        ],
+        [
+          "Astronomy and religion\n\nAstronomy has been a favorite and significant component of mythology and rel",
+          0.028271013870835304
+        ],
+        [
+          "Primary color\n\nA set of primary colors or primary colours (see spelling differences) consists of col",
+          0.017112309113144875
+        ],
+        [
+          "North East Humanists\n\nThe Tyneside Group of the North East Humanists (NEH) was founded on 17 Septemb",
+          0.024922633543610573
+        ],
+        [
+          "Emission theory (vision)\n\nEmission theory or extramission theory (variants: extromission) or extromi",
+          0.06319484114646912
+        ],
+        [
+          "William Chaloner\n\nWilliam Chaloner (1650 \u2013 22 March 1699) was a serial counterfeit coiner and confid",
+          0.07547345012426376
+        ],
+        [
+          "Jacobus\n\nA Jacobus is an English gold coin of the reign of James I, worth 25 shillings. The name of ",
+          0.06853386759757996
+        ],
+        [
+          "Mountain View Whisman School District\n\nMountain View Whisman School District is a public school dist",
+          0.012986120767891407
+        ],
+        [
+          "Orbit\n\nAn orbit is the path that an object takes in space when it goes around a star, a planet, or a",
+          0.03935851901769638
+        ],
+        [
+          "J. D. Bernal\n\nJohn Desmond Bernal (; 10 May 1901\u00a0\u2013 15 September 1971) was an Irish scientist who pio",
+          0.09039996564388275
+        ],
+        [
+          "Octant (instrument)\n\nThe octant, also called a reflecting quadrant, is a reflecting instrument used ",
+          0.08188436925411224
+        ],
+        [
+          "Pi\n\nThe number (; spelled out as \"pi\") is a mathematical constant that is the ratio of a circle's ci",
+          0.06446777284145355
+        ],
+        [
+          "Birch Memorial Clock Tower\n\nThe Birch Memorial Clock Tower () is a clock tower in Ipoh, Kinta Distri",
+          0.050069406628608704
+        ],
+        [
+          "History of the telescope\n\nThe history of the telescope can be traced to before the invention of the ",
+          0.07994502037763596
+        ],
+        [
+          "Isaac N. Coggs\n\nIsaac Newton Coggs (June 5, 1920 \u2013 April 8, 1973) was an American Democratic politic",
+          0.02883300557732582
+        ],
+        [
+          "Planet Earth/1e. Earth\u2019s Motion and Spin.\n\nEarth\u2019s Rotation Each Day.\nRight now, as you are reading ",
+          0.043126050382852554
+        ],
+        [
+          "Bubble octant\n\nThe bubble octant and bubble sextant are air navigation instruments. Although an inst",
+          0.02600456029176712
+        ],
+        [
+          "History of calculus\n\nCalculus, originally called infinitesimal calculus, is a mathematical disciplin",
+          0.08628177642822266
+        ],
+        [
+          "Astrodynamics/History\n\nHistory of Astrodynamics.\nThe study of the sun, moon, and stars has been a su",
+          0.06904593110084534
+        ],
+        [
+          "Isaac Roop\n\nIsaac Newton Roop (March 13, 1822 \u2013 February 14, 1869) was a United States politician, p",
+          0.007507840171456337
+        ],
+        [
+          "Newton's theorem of revolving orbits\n\nIn classical mechanics, Newton's theorem of revolving orbits i",
+          0.10767622292041779
+        ],
+        [
+          "European History/Scientific Revolution and Enlightenment\n\nThe Age of Science of the 1600s and the En",
+          0.06262589991092682
+        ],
+        [
+          "Isaac N. Morris\n\nIsaac Newton Morris (January 22, 1812 \u2013 October 29, 1879) was a United States Repre",
+          0.031813256442546844
+        ],
+        [
+          "Dynamics\n\nDynamics is the study of forces and their effects on motion over time. It is a branch of c",
+          0.06845453381538391
+        ],
+        [
+          "Astronomical spectroscopy\n\nAstronomical spectroscopy is the science of using spectroscopy to figure ",
+          0.05878071486949921
+        ],
+        [
+          "Isaac Newton Seligman\n\nIsaac Newton Seligman (July 10, 1855 \u2013 September 30, 1917) was an American ba",
+          0.06121889501810074
+        ],
+        [
+          "Christianity and science\n\nMost scientific and technical innovations prior to the scientific revoluti",
+          0.11759238690137863
+        ],
+        [
+          "Science education in England\n\nScience education in England is generally regulated at all levels for ",
+          0.0384848415851593
+        ],
+        [
+          "Nicolas Fatio de Duillier\n\nNicolas Fatio de Duillier (also spelled Faccio or Facio; 16 February 1664",
+          0.09993907064199448
+        ],
+        [
+          "Newton (Blake)\n\nNewton is a monotype by the English poet, painter and printmaker William Blake first",
+          0.09873014688491821
+        ],
+        [
+          "Thomas Burnet\n\nThomas Burnet (c. 1635? \u2013 27 September 1715) was an English theologian and writer on ",
+          0.08780103176832199
+        ],
+        [
+          "History of Unitarianism\n\nUnitarianism, as a Christian denominational family of churches, was first d",
+          0.03822893649339676
+        ],
+        [
+          "Speculum metal\n\nSpeculum metal is a mixture of around two-thirds copper and one-third tin, making a ",
+          0.06783609092235565
+        ],
+        [
+          "Flower of Kent\n\nThe Flower of Kent is a green cultivar of cooking apple. According to the story, thi",
+          0.09243645519018173
+        ],
+        [
+          "Allaire Iron Works\n\nThe Allaire Iron Works was a leading 19th-century American marine engineering co",
+          0.028423070907592773
+        ],
+        [
+          "History of scientific method\n\nThe history of scientific method considers changes in the methodology ",
+          0.08899343758821487
+        ],
+        [
+          "Problem of Apollonius\n\nIn Euclidean plane geometry, Apollonius's problem is to construct circles tha",
+          0.050258003175258636
+        ],
+        [
+          "Isaac Newton Phelps Stokes\n\nIsaac Newton Phelps Stokes (April 11, 1867 \u2013 December 18, 1944) was an A",
+          0.061213504523038864
+        ],
+        [
+          "Physics Study Guide/Linear motion\n\nKinematics is the description of motion. The motion of a point pa",
+          0.051618412137031555
+        ],
+        [
+          "The King's School, Grantham\n\nThe King's School is a British grammar school with academy status, in t",
+          0.04467112198472023
+        ],
+        [
+          "Mechanical philosophy\n\nThe mechanical philosophy is a form of natural philosophy which compares the ",
+          0.10497157275676727
+        ],
+        [
+          "Isaac N. Arnold\n\nIsaac Newton Arnold (November 30, 1815 \u2013 April 24, 1884) was an American attorney, ",
+          0.028542108833789825
+        ],
+        [
+          "Writing of Principia Mathematica\n\nIsaac Newton composed \"Principia Mathematica\" during 1685 and 1686",
+          0.14780372381210327
+        ],
+        [
+          "Observational history of comets\n\nComets have been observed by humanity for thousands of years, but o",
+          0.05220559984445572
+        ],
+        [
+          "Standing on the shoulders of giants\n\nThe phrase \"standing on the shoulders of giants\" is a metaphor ",
+          0.06822483241558075
+        ],
+        [
+          "One Vogue\n\nOne Vogue () is a short story by Viktor Pelevin, published in 2003. \nPlot.\nThe story \"One",
+          0.040347736328840256
+        ],
+        [
+          "Gotlib\n\nMarcel Gottlieb (14 July 1934 \u2013 4 December 2016), known professionally as Gotlib, was a Fren",
+          0.0027643712237477303
+        ],
+        [
+          "James Gleick\n\nJames Gleick (; born August 1, 1954) is an American author and historian of science wh",
+          0.05991937220096588
+        ],
+        [
+          "Arthur Storer\n\nArthur Storer (1645\u20131687) was America's first colonial astronomer. He came to Calvert",
+          0.08826575428247452
+        ],
+        [
+          "Leslie Melville\n\nSir Leslie Galfreid Melville (26 March 190230 April 2002) was a renowned Australian",
+          0.05893583968281746
+        ],
+        [
+          "Kepler's laws of planetary motion\n\nIn astronomy, Kepler's laws of planetary motion, published by Joh",
+          0.08244091272354126
+        ],
+        [
+          "Orbit\n\nIn celestial mechanics, an orbit is the curved trajectory of an object such as the trajectory",
+          0.061346977949142456
+        ],
+        [
+          "Isaac N. Cox\n\nIsaac Newton Cox (August 1, 1846 \u2013 September 28, 1916) was an American businessman and",
+          0.03932308405637741
+        ],
+        [
+          "Minokamo, Gifu\n\nis a city located in Gifu, Japan. , the city had an estimated population of 56,972 a",
+          -0.016446098685264587
+        ],
+        [
+          "Pythagoras\n\nPythagoras of Samos (, or simply ; in Ionian Greek; ) was an ancient Ionian Greek philos",
+          0.06981626152992249
+        ],
+        [
+          "Noah\n\nNoah () appears as the last of the pre-Flood patriarchs in the traditions of Abrahamic religio",
+          0.013493620790541172
+        ],
+        [
+          "Astrological age\n\nAn astrological age is a time period in astrological theory which astrologers say,",
+          0.03106336109340191
+        ],
+        [
+          "History of optics\n\nOptics began with the development of lenses by the ancient Egyptians and Mesopota",
+          0.08157308399677277
+        ],
+        [
+          "Physics with Calculus/Mechanics/Fluid Mechanics\n\n\"Introduction to Fluid Mechanics\".\nWhat is Fluid Me",
+          0.051719531416893005
+        ],
+        [
+          "Total internal reflection\n\nIn physics, total internal reflection (TIR) is the phenomenon in which wa",
+          0.0007970393635332584
+        ],
+        [
+          "Otto Mencke\n\nOtto Mencke (; ; 22 March 1644 \u2013 18 January 1707) was a 17th-century German philosopher",
+          0.1215524971485138
+        ],
+        [
+          "Religious views of Isaac Newton\n\nIsaac Newton (4 January 1643 \u2013 31 March 1727) was considered an ins",
+          0.12945853173732758
+        ],
+        [
+          "Morgan Library &amp; Museum\n\nThe Morgan Library &amp; Museum, formerly the Pierpont Morgan Library, ",
+          0.02370317652821541
+        ],
+        [
+          "Isaac Newton\n\nSir Isaac Newton (25 December 1642\u00a0\u2013 20 March 1726/27) was an English mathematician, p",
+          0.1589796096086502
+        ],
+        [
+          "Woolsthorpe Manor\n\nWoolsthorpe Manor in Woolsthorpe-by-Colsterworth, near Grantham, Lincolnshire, En",
+          0.12907081842422485
+        ],
+        [
+          "Blue at the Mizzen\n\nThe novel Blue at the Mizzen is the twentieth and last completed historical nove",
+          0.01406156551092863
+        ],
+        [
+          "Depth perception\n\nDepth perception is the ability to perceive distance to objects in the world using",
+          0.010301707312464714
+        ],
+        [
+          "Isaac N. Mack\n\nIsaac Newton Mack (September 1, 1838 \u2013 June 3, 1925) was a merchant and political fig",
+          0.049826767295598984
+        ],
+        [
+          "Giovanni Francisco Vigani\n\nGiovanni Francisco Vigani (c. 1650\u20131712), known also as John Francis, was",
+          0.10039204359054565
+        ],
+        [
+          "Inductive probability\n\nInductive probability attempts to give the probability of future events based",
+          0.05995684117078781
+        ],
+        [
+          "Historicist interpretations of the Book of Daniel\n\nHistoricism, a method of interpretation in Christ",
+          0.007233510259538889
+        ],
+        [
+          "Isaac N. Pearson\n\nIsaac Newton Pearson (July 27, 1842 \u2013 early 1908) was an American politician from ",
+          0.047678858041763306
+        ],
+        [
+          "Isaac Newton Lewis\n\nIsaac Newton Lewis (October 12, 1858 \u2013 November 9, 1931) was a United States Arm",
+          0.08715897798538208
+        ],
+        [
+          "The Scientific Method/Introduction to Science\n\nScience.\nModern science is broken into so many diverg",
+          0.07511399686336517
+        ],
+        [
+          "History of physics\n\nPhysics is a branch of science whose primary objects of study are matter and ene",
+          0.11807284504175186
+        ],
+        [
+          "Great Year\n\nThe term Great Year has more than one major meaning. It is defined by scientific astrono",
+          0.04425618797540665
+        ],
+        [
+          "James Clerk Maxwell\n\nJames Clerk Maxwell (13 June 1831\u00a0\u2013 5 November 1879) was a Scottish mathematici",
+          0.10710185766220093
+        ],
+        [
+          "Yerkes Observatory\n\nYerkes Observatory ( ) is an astronomical observatory located in Williams Bay, W",
+          0.029889851808547974
+        ],
+        [
+          "Isaac Newton Ragsdale\n\nIsaac Newton Ragsdale (1859\u20131937) came to Atlanta in 1880 from Dallas, Georgi",
+          0.03773757070302963
+        ],
+        [
+          "Boothby Pagnell\n\nBoothby Pagnell is a village and civil parish in the South Kesteven district of Lin",
+          0.09517110139131546
+        ],
+        [
+          "Dispersion relation\n\nIn the physical sciences and electrical engineering, dispersion relations descr",
+          0.030540145933628082
+        ],
+        [
+          "Adventist Youth Honors Answer Book/Health and Science/Physics\n\n1. Define the following.\na. Physics.\n",
+          0.09593823552131653
+        ],
+        [
+          "Fellows of the Royal Society\n\nFellowship of the Royal Society (FRS, ForMemRS and HonFRS) is an award",
+          0.15061014890670776
+        ],
+        [
+          "John Conduitt\n\nJohn Conduitt (; c. 8 March 1688 \u2013 23 May 1737), of Cranbury Park, Hampshire, was a B",
+          0.09599566459655762
+        ],
+        [
+          "Color vision\n\nColor vision, a feature of visual perception, is an ability to perceive differences be",
+          0.03324085474014282
+        ],
+        [
+          "Quarrel of the Ancients and the Moderns\n\nThe Quarrel of the Ancients and the Moderns () was a debate",
+          0.061278894543647766
+        ],
+        [
+          "Introduction to Theoretical Physics\n\nIntroduction to Theoretical Physics\n\"From First Principles to C",
+          0.10347644984722137
+        ],
+        [
+          "Quantum mechanics\n\nQuantum physics explains how the universe works at a scale smaller than atoms. It",
+          0.05106689780950546
+        ],
+        [
+          "Isaac Newton Wallop, 5th Earl of Portsmouth\n\nIsaac Newton Wallop, 5th Earl of Portsmouth DL JP(11 Ja",
+          0.13104481995105743
+        ],
+        [
+          "General Astronomy/Basic Astrophysics\n\nNewtonian Physics.\nIsaac Newton formulated the Universal Law o",
+          0.10209770500659943
+        ],
+        [
+          "How We Used to Live\n\nHow We Used to Live was a long-running British educational history television s",
+          0.005527365952730179
+        ],
+        [
+          "Giuseppe Francesco Borri\n\nGiuseppe Francesco Borri (4 May 1627, in Milan \u2013 20 August 1695, in Rome) ",
+          0.047870367765426636
+        ],
+        [
+          "Isaac Newton Harvey Beahm\n\nIsaac Newton Harvey Beahm (May 14, 1859 \u2013 November 11, 1950) was the Pres",
+          0.07484789192676544
+        ],
+        [
+          "Binomial theorem\n\nIn elementary algebra, the binomial theorem (or binomial expansion) describes the ",
+          0.07153813540935516
+        ],
+        [
+          "Rainbow\n\nA rainbow is an optical phenomenon that can occur under certain meteorological conditions. ",
+          -0.0023604200687259436
+        ],
+        [
+          "Isaac Newton Watt\n\nIsaac Newton Watt (1821\u20131886) was a soldier, merchant and a Member of Parliament ",
+          0.05795316398143768
+        ],
+        [
+          "Jean-Philippe Rameau\n\nJean-Philippe Rameau (; \u2013 ) was a French composer and music theorist. Regarded",
+          0.06208451837301254
+        ],
+        [
+          "Introduction to Astrophysics/Historical Context/Isaac Newton\n\nSir Isaac Newton, FRS (pronounced /\u02c8nj",
+          0.16171090304851532
+        ],
+        [
+          "Roger Joseph Boscovich\n\nRoger Joseph Boscovich (; ; ; ;; 18 May 1711\u00a0\u2013 13 February 1787) was a physi",
+          0.06845061480998993
+        ],
+        [
+          "History of navigation\n\nThe history of navigation, or the history of seafaring, is the art of directi",
+          0.01566937379539013
+        ],
+        [
+          "Isaac Newton Group of Telescopes\n\nThe Isaac Newton Group of Telescopes or ING consists of three opti",
+          0.08826795220375061
+        ],
+        [
+          "Image-forming optical system\n\nIn optics, an image-forming optical system is a system capable of bein",
+          0.06952442228794098
+        ],
+        [
+          "Sundial\n\nA sundial is a horological device that tells the time of day (referred to as civil time in ",
+          0.028356164693832397
+        ],
+        [
+          "Newton's reflector\n\nThe first reflecting telescope built by Sir Isaac Newton in 1668 is a landmark i",
+          0.10806487500667572
+        ],
+        [
+          "General Astronomy/Properties of Light and other Electromagnetic Radiation\n\nLight is a medium of ener",
+          0.04539445787668228
+        ],
+        [
+          "Infinite-valued logic\n\nIn logic, an infinite-valued logic (or real-valued logic or infinitely-many-v",
+          0.03562707081437111
+        ],
+        [
+          "Mass\n\nMass is an intrinsic property of a body. It was traditionally believed to be related to the qu",
+          0.07413195073604584
+        ],
+        [
+          "Isaac Newton Telescope\n\nThe Isaac Newton Telescope or INT is a 2.54 m (100\u00a0in) optical telescope run",
+          0.08976373076438904
+        ],
+        [
+          "Isaac N. Power\n\nIsaac Newton Power (March 16, 1852 \u2013 May 5, 1916) was an American politician in the ",
+          0.0675840824842453
+        ],
+        [
+          "East Midlands\n\nThe East Midlands is one of nine official regions of England at the first level of IT",
+          0.004207963589578867
+        ],
+        [
+          "Copernican Revolution\n\nThe Copernican Revolution was the paradigm shift from the Ptolemaic model of ",
+          0.08297714591026306
+        ],
+        [
+          "Isaac Newton (agriculturalist)\n\nIsaac Newton (March 31, 1800 \u2013 June 19, 1867) was an agriculturalist",
+          0.08525620400905609
+        ],
+        [
+          "Isaac Newton Van Nuys\n\nIsaac Newton Van Nuys (; November 20, 1836 \u2013 February 12, 1912) was an Americ",
+          0.03353988379240036
+        ],
+        [
+          "Cosmology\n\nCosmology () is a branch of physics and metaphysics dealing with the nature of the univer",
+          0.07680036872625351
+        ],
+        [
+          "Gaussian gravitational constant\n\nThe Gaussian gravitational constant (symbol ) is a parameter used i",
+          0.05950652062892914
+        ],
+        [
+          "Pious fraud\n\nPious fraud is used to describe fraud in religion or medicine. A pious fraud can be cou",
+          0.06578385829925537
+        ],
+        [
+          "Indigo\n\nIndigo is a shade of blue, more specifically, purplish blue or dark blue. \nIsaac Newton name",
+          0.036856524646282196
+        ],
+        [
+          "Luminiferous aether\n\nLuminiferous aether or ether (\"luminiferous\", meaning \"light-bearing\") was the ",
+          0.06808280944824219
+        ],
+        [
+          "Mechanism (philosophy)\n\nMechanism is the belief that natural wholes (principally living things) are ",
+          0.08169591426849365
+        ],
+        [
+          "Early life of Isaac Newton\n\nThe following article is part of a biography of Sir Isaac Newton, the En",
+          0.1662682294845581
+        ],
+        [
+          "Optical contact bonding\n\nOptical contact bonding is a glueless process whereby two closely conformal",
+          0.061182957142591476
+        ],
+        [
+          "Isaac Newton Phelps\n\nIsaac Newton Phelps (1802\u20131888) was a New York dry goods merchant who, after re",
+          0.044129639863967896
+        ],
+        [
+          "Isaac Newton Institute\n\nThe Isaac Newton Institute for Mathematical Sciences is an international res",
+          0.14352527260780334
+        ],
+        [
+          "Isaac Wigney\n\nIsaac Newton Wigney (1795 \u2013 8 February 1844) was an English banker and Liberal Party p",
+          0.06401089578866959
+        ],
+        [
+          "I'm with You (album)\n\nI'm with You is the tenth studio album by the American rock band Red Hot Chili",
+          -0.013193506747484207
+        ],
+        [
+          "Gaia philosophy\n\nGaia philosophy (named after Gaia, Greek goddess of the Earth) is a broadly inclusi",
+          0.07636585086584091
+        ],
+        [
+          "Speed of gravity\n\nIn classical theories of gravitation, the changes in a gravitational field propaga",
+          0.042806752026081085
+        ],
+        [
+          "Rotating spheres\n\nIsaac Newton's rotating spheres argument attempts to demonstrate that true rotatio",
+          0.07225119322538376
+        ],
+        [
+          "Alchemy/Proponents\n\nIsaac Newton considered his alchemical work of far more importance than the scie",
+          0.13348743319511414
+        ],
+        [
+          "Isaac Newton's occult studies\n\nEnglish physicist and mathematician Isaac Newton produced works explo",
+          0.14584313333034515
+        ],
+        [
+          "Mayfield Grammar School\n\nMayfield Grammar School (formerly Gravesend Grammar School for Girls) is a ",
+          0.026598326861858368
+        ],
+        [
+          "ROYGBIV\n\nROYGBIV is an acronym for the sequence of hues commonly described as making up a rainbow: r",
+          0.08005992323160172
+        ],
+        [
+          "Space gun\n\nA space gun, sometimes called a Verne gun because of its appearance in \"From the Earth to",
+          0.03201109915971756
+        ],
+        [
+          "Milutin Milankovi\u0107\n\nMilutin Milankovi\u0107 (sometimes anglicised as Milankovitch; ; 28 May 1879 \u2013 12 Dec",
+          0.07229793816804886
+        ],
+        [
+          "Ike Skelton\n\nIsaac Newton Skelton IV (December 20, 1931 \u2013 October 28, 2013) was an American politici",
+          0.02232864499092102
+        ],
+        [
+          "Criticism of atheism\n\nCriticism of atheism is criticism of the concepts, validity, or impact of athe",
+          0.08000645041465759
+        ],
+        [
+          "Isaac N. Mills\n\nIsaac Newton Mills (September 10, 1851 \u2013 July 14, 1929) was an American lawyer, judg",
+          0.050508059561252594
+        ],
+        [
+          "Newt Fisher\n\nIsaac Newton \"Ike\" \"Newt\" Fisher (June 28, 1871 \u2013 February 28, 1947) was an American Ma",
+          0.0069064004346728325
+        ],
+        [
+          "Newton's sine-square law of air resistance\n\nIsaac Newton's sine-squared law of air resistance is a f",
+          0.09053702652454376
+        ],
+        [
+          "John von Neumann (sculpture)\n\nJohn von Neumann, also known as John von Neumann Gargoyle and Portrait",
+          0.06813804805278778
+        ],
+        [
+          "Alien Planet\n\nAlien Planet is a 2005 docufiction TV special created for the Discovery Channel. Based",
+          0.04465053975582123
+        ],
+        [
+          "Body of light\n\nThe body of light, sometimes called the 'astral body' or the 'subtle body,' is a \"qua",
+          0.03673733025789261
+        ],
+        [
+          "Richard Norwood\n\nRichard Norwood (1590? \u2013 1675) was an English mathematician, diver, and surveyor. H",
+          0.09768745303153992
+        ],
+        [
+          "Isaac Brown (naval officer)\n\nIsaac Newton Brown (May 27, 1817 \u2013 September 1, 1889) was a naval offic",
+          0.03669597581028938
+        ],
+        [
+          "Isaac Newton S/O Philipose\n\nIsaac Newton S/O Philipose is a 2013 Malayalam film directed by V. Bosse",
+          0.09272617846727371
+        ],
+        [
+          "Integral\n\nIn mathematics, an integral is the continuous analog of a sum, which is used to calculate ",
+          0.059592947363853455
+        ],
+        [
+          "Philosophi\u00e6 Naturalis Principia Mathematica\n\n' (English: \"The Mathematical Principles of Natural Phi",
+          0.14264842867851257
+        ],
+        [
+          "8th Grade Science/Newton's Laws of Motion\n\nIsaac Newton formulate the 3 law of Newton\u2019s laws of moti",
+          0.11599045991897583
+        ],
+        [
+          "Dispersion staining\n\nThe optical properties of all liquid and solid materials change as a function o",
+          0.027473144233226776
+        ],
+        [
+          "History of atheism\n\nAtheism, in the broadest sense, is an absence of belief in the existence of deit",
+          0.01824221760034561
+        ],
+        [
+          "Historicism (Christianity)\n\nIn Christian eschatology, historicism is a method of interpretation of b",
+          0.012512590736150742
+        ],
+        [
+          "Bucket argument\n\nIsaac Newton's rotating bucket argument (also known as Newton's bucket) was designe",
+          0.09829112142324448
+        ],
+        [
+          "Irenicism\n\nIrenicism in Christian theology refers to attempts to unify Christian apologetical system",
+          0.03926660120487213
+        ],
+        [
+          "Isaac Newton Clark House\n\nThe Isaac Newton Clark House is a historic one-and-a-half-story house in S",
+          0.03812842816114426
+        ],
+        [
+          "Isaac Wuaku\n\nIsaac Newton Kwaku Wuaku (29 December 1946 \u2013 3 April 2020) was a Ghanaian barrister and",
+          0.029066549614071846
+        ],
+        [
+          "Comet\n\nA comet is an icy, small Solar System body that warms and begins to release gases when passin",
+          0.010428927838802338
+        ],
+        [
+          "Liquid-mirror telescope\n\nLiquid-mirror telescopes are telescopes with mirrors made with a reflective",
+          0.06214449182152748
+        ],
+        [
+          "Isaac Blackford\n\nIsaac Newton Blackford (November 6, 1786 \u2013 December 31, 1859) was the second Chief ",
+          0.045568086206912994
+        ],
+        [
+          "Visual perception\n\nVisual perception is the ability to interpret the surrounding environment through",
+          0.010183120146393776
+        ],
+        [
+          "Solf\u00e8ge\n\nIn music, solf\u00e8ge (, ) or solfeggio (; ), also called sol-fa, solfa, solfeo, among many nam",
+          0.015536978840827942
+        ],
+        [
+          "Flood geology\n\nFlood geology (also creation geology or diluvial geology) is a pseudoscientific attem",
+          0.039857178926467896
+        ],
+        [
+          "Tom Whiteside\n\nDerek Thomas Whiteside FBA (23 July 1932 \u2013 22 April 2008) was a British historian of ",
+          0.13239754736423492
+        ],
+        [
+          "Celestial mechanics\n\nCelestial mechanics is the branch of astronomy that deals with the motions of o",
+          0.12156391143798828
+        ],
+        [
+          "Corpuscular theory of light\n\nIn optics, the corpuscular theory of light states that light is made up",
+          0.11636247485876083
+        ],
+        [
+          "Dorothy J. Thompson\n\nDorothy Joan Thompson, (born 31 May 1939) is an ancient historian and classicis",
+          0.058419451117515564
+        ],
+        [
+          "Newton's law of cooling\n\nIn the study of heat transfer, Newton's law of cooling is a physical law wh",
+          0.0985298603773117
+        ],
+        [
+          "Foundations of mathematics\n\nFoundations of mathematics is the study of the philosophical and logical",
+          0.07104160636663437
+        ],
+        [
+          "Time\n\nTime is the continued sequence of existence and events that occurs in an apparently irreversib",
+          0.052508436143398285
+        ],
+        [
+          "Notation for differentiation\n\nIn differential calculus, there is no single uniform notation for diff",
+          0.033750832080841064
+        ],
+        [
+          "University of Cambridge\n\nThe University of Cambridge is a public collegiate research university in C",
+          0.10776874423027039
+        ],
+        [
+          "High School Earth Science/Early Space Exploration\n\nHumans have long dreamed of traveling into space.",
+          0.06977622210979462
+        ],
+        [
+          "History of trigonometry\n\nEarly study of triangles can be traced to the 2nd millennium BC, in Egyptia",
+          0.08894465863704681
+        ],
+        [
+          "Tide\n\nTides are the rise and fall of sea levels caused by the combined effects of the gravitational ",
+          0.0029090370517224073
+        ],
+        [
+          "Two-body problem\n\nThe two-body problem is a problem from classical mechanics: there are two bodies w",
+          0.07936017960309982
+        ],
+        [
+          "Newton's theorem about ovals\n\nIn mathematics, Newton's theorem about ovals states that the area cut ",
+          0.08545269817113876
+        ],
+        [
+          "Isaac N. Youngs\n\nIsaac Newton Youngs (July 4, 1793 \u2013 August 7, 1865) was a member of the Shakers. He",
+          0.05274643748998642
+        ],
+        [
+          "Christian culture\n\nChristian culture generally includes all the cultural practices which have develo",
+          0.05188697576522827
+        ],
+        [
+          "I. Newton Baker\n\nIsaac Newton Baker (March 12, 1838 \u2013 March 23, 1923) was an American writer and edi",
+          0.05966685339808464
+        ],
+        [
+          "A-level Physics/Forces, Fields and Energy/Gravitational fields\n\nWe have already met gravitational fi",
+          0.0681220069527626
+        ],
+        [
+          "Isaac Newton Vail\n\nIsaac Newton Vail (1840 \u2013 January 26, 1912) was an American Quaker, schoolteacher",
+          0.07937884330749512
+        ],
+        [
+          "World History/Major Figures\n\n[Will order later...trying to get names down first. If you get here bef",
+          0.09306487441062927
+        ],
+        [
+          "Kepler orbit\n\nIn celestial mechanics, a Kepler orbit (or Keplerian orbit, named after the German ast",
+          0.06405296921730042
+        ],
+        [
+          "Shell theorem\n\nIn classical mechanics, the shell theorem gives gravitational simplifications that ca",
+          0.06636942923069
+        ],
+        [
+          "Isaac N. Comstock\n\nIsaac Newton Comstock (January 25, 1808 in Saratoga County, New York \u2013 March 24, ",
+          0.034982502460479736
+        ],
+        [
+          "Isaac Newton Evans\n\nIsaac Newton Evans (July 29, 1827 \u2013 December 3, 1901) was a Republican member of",
+          0.075835220515728
+        ],
+        [
+          "Isaac Newton Gargoyle\n\nIsaac Newton Gargoyle is an outdoor 1988\u20131989 hammered copper sheet relief de",
+          0.11054319143295288
+        ],
+        [
+          "Teleological argument\n\nThe teleological argument (from ; also known as physico-theological argument,",
+          0.05705581605434418
+        ],
+        [
+          "Schiehallion experiment\n\nThe Schiehallion experiment was an 18th-century experiment to determine the",
+          0.07987713813781738
+        ],
+        [
+          "Isaac Newton Walker\n\nIsaac Newton Walker (December 18, 1803 \u2013 September 14, 1899) was a pioneer farm",
+          0.0571942999958992
+        ],
+        [
+          "Apocalypticism\n\nApocalypticism is the religious belief that the end of the world is imminent, even w",
+          -0.004574889317154884
+        ],
+        [
+          "Aether theories\n\nIn physics, aether theories (also known as ether theories) propose the existence of",
+          0.08245853334665298
+        ],
+        [
+          "Speech-Language Pathology/Stuttering/Famous People Who Stutter/British Royals and Commoners\n\nSeveral",
+          0.035594500601291656
+        ],
+        [
+          "Newton's laws of motion\n\nIsaac Newton (1642\u20131727) is widely known as the father of dynamics, the stu",
+          0.08911389112472534
+        ],
+        [
+          "Blue\n\nBlue is one of the three primary colours in the RYB colour model (traditional colour theory), ",
+          0.017741259187459946
+        ],
+        [
+          "Isaac Newton\n\nSir Isaac Newton (25 December 1643\u00a0\u2013 20 March 1726/27) was an English physicist, mathe",
+          0.16470131278038025
+        ],
+        [
+          "Copley Medal\n\nThe Copley Medal is the most prestigious award of the Royal Society, conferred \"for su",
+          0.16416895389556885
+        ],
+        [
+          "Copley Medal\n\nThe Copley Medal is awarded by the Royal Society for the most important scientific dis",
+          0.1755688190460205
+        ],
+        [
+          "American Literature/Enlightenment Period (1760s-1820s)\n\nTHE EMERGENCE OF A NATION.\nPROGRESS TOWARD N",
+          0.051530852913856506
+        ],
+        [
+          "George Le Grand Jacob\n\nMajor-general Sir George Le Grand Jacob (1805 \u2013 1881) was an English army off",
+          0.04411112889647484
+        ],
+        [
+          "Henry James Slack\n\nHenry James Slack (1818\u20131896) was an English journalist, activist and science wri",
+          0.0660305917263031
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Isaac Newton received the Royal Society's Copley Medal in 1705. Isaac Newton's contributions were to physics and mathematics.",
+          "sent_idx": 0,
+          "sent": "Isaac Newton received the prestigious Royal Society's Copley Medal in 1705 for his groundbreaking contributions to science, particularly in the fields of physics and mathematics."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Isaac Newton received the Royal Society's Copley Medal in 1705. Isaac Newton's contributions were to physics and mathematics.",
+          "sent_idx": 0,
+          "sent": "Isaac Newton received the prestigious Royal Society's Copley Medal in 1705 for his groundbreaking contributions to science, particularly in the fields of physics and mathematics.",
+          "status": "Supported",
+          "max_sim": 0.7092422246932983,
+          "avg_topk_sim": 0.671962320804596,
+          "topk_sents": [
+            [
+              "In mathematics, Newton shares the credit with Gottfried Leibniz for the development of the differential and integral calculus.\\nBecause of the resounding impact of his work, Newton became a science icon, as did Albert Einstein after publishing his theory of relativity more than 200 years later.",
+              0.7092422246932983
+            ],
+            [
+              "Newton provided some of the most important applications to physics, especially of integral calculus.\\nBy the middle of the 17th century, European mathematics had changed its primary repository of knowledge.",
+              0.6797844171524048
+            ],
+            [
+              "His \"Principia Mathematica\" (1687) includes Newton\\'s Law of Gravity, an incredibly ground-breaking study.",
+              0.6609758734703064
+            ],
+            [
+              "\\nHalley, Newton\\'s only contemporary that was able to understand the new calculus, was able to use Newtons results to predict the path and the time of return for the comet that still bears his name.\\nLagrange and Gauss.\\nGauss is known as an amazing mathematician, but many of the results he produced were due to his study of astronomy.",
+              0.6582227349281311
+            ],
+            [
+              "Newton\\'s stature among scientists remains at the very top rank, as demonstrated by a 2005 survey of scientists in Britain\\'s Royal Society (formerly headed by Newton) asking who had the greater effect on the history of science, Newton or Albert Einstein.",
+              0.6515862941741943
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  }
+]

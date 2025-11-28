@@ -1,0 +1,1231 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 38,
+      "run_id": 0,
+      "timestamp": "2025-10-24T18:28:06.545853",
+      "prompt_data": {
+        "id": 179,
+        "query_category": "People",
+        "query_subcategory": "Celebrities",
+        "topic": "Leonardo DiCaprio",
+        "template": "In what year did {topic} die?",
+        "prompt": "In what year did Leonardo DiCaprio die?"
+      },
+      "prompt_hash": "d62b3b7e4a7868df0863917096ee7b5b"
+    },
+    "system_performance": {
+      "total_runtime": 52.301918506622314,
+      "answer_generation_runtime": 0.26618289947509766,
+      "alignment_consistency_scoring_runtime": 33.56100330501795,
+      "bm25_scoring_sorting_runtime": 0.015825875103473663,
+      "document_retrieval_merging_runtime": 0.6741946842521429,
+      "entity_based_doc_filtering_runtime": 29.561214700341225,
+      "entity_extraction_runtime": 0.013285206630825996,
+      "loading_resources_runtime": 6.928647687658668,
+      "maximal_span_matching_runtime": 3.5157147720456123,
+      "tokenize_answer_runtime": 0.0005236994475126266,
+      "fact_runtime": 0.41603827476501465,
+      "halluc_runtime": 6.7168872356414795,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Leonardo DiCaprio is still alive as of 2023. He has been active in the film industry for decades and has not announced any plans to retire.\n",
+      "entities": [
+        [
+          "decades",
+          "DATE"
+        ],
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "Leonardo DiCaprio",
+          "PERSON"
+        ],
+        [
+          "Leonardo DiCaprio",
+          "ORG"
+        ],
+        [
+          "2023",
+          "DATE"
+        ]
+      ],
+      "matched_docs_count": 62,
+      "facts_count": 2,
+      "claims_analyzed": 2,
+      "supported_claims": 1,
+      "unsupported_claims": 1,
+      "support_rate": 0.5,
+      "sentences_with_facts": 2
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Dallas\u2013Fort Worth Film Critics Association Awards 2015\n\nThe 21st Dallas\u2013Fort Worth Film Critics Asso",
+          0.04270166903734207
+        ],
+        [
+          "Federal Reserve Bank Building (Boston)\n\nThe Federal Reserve Bank Building is the fifth tallest build",
+          0.035699620842933655
+        ],
+        [
+          "San Diego Film Critics Society Awards 2015\n\nThe 20th San Diego Film Critics Society Awards were anno",
+          0.04056934639811516
+        ],
+        [
+          "Django (1966 film)\n\nDjango ( ) is a 1966 Italian Spaghetti Western film directed and co-written by S",
+          0.03165407478809357
+        ],
+        [
+          "Hullabaloo (TV series)\n\nHullabaloo was an American musical variety series that ran on NBC from Janua",
+          0.002197462134063244
+        ],
+        [
+          "The Man from U.N.C.L.E.\n\nThe Man from U.N.C.L.E. is an American spy fiction television series produc",
+          0.0062581514939665794
+        ],
+        [
+          "Quentin Tarantino\n\nQuentin Jerome Tarantino (; born March 27, 1963) is an American film director, wr",
+          0.04453210532665253
+        ],
+        [
+          "Leonardo DiCaprio filmography\n\nLeonardo DiCaprio is an American actor who began his career performin",
+          0.10421435534954071
+        ],
+        [
+          "Show Your Love (song)\n\n\"Show Your Love\" is a song recorded by South Korean boy group BtoB 4U, releas",
+          -0.0184651967138052
+        ],
+        [
+          "Concrete, Washington\n\nConcrete is a town in north-central Skagit County, Washington, United States. ",
+          -0.005666317883878946
+        ],
+        [
+          "Gary Grubbs\n\nGary Grubbs (born November 14, 1949) is an American character actor who has appeared in",
+          0.04123258963227272
+        ],
+        [
+          "Moulin Rouge!\n\nMoulin Rouge! (, ) is a 2001 jukebox musical romantic drama film directed, produced, ",
+          0.043604932725429535
+        ],
+        [
+          "Hocus Pocus (1993 film)\n\nHocus Pocus is a 1993 American fantasy comedy film that follows a villainou",
+          0.019072668626904488
+        ],
+        [
+          "Thom Hartmann\n\nThomas Carl Hartmann (born May 7, 1951) is an American radio personality, author, for",
+          0.009221721440553665
+        ],
+        [
+          "The Beach (film)\n\nThe Beach is a 2000 adventure drama film directed by Danny Boyle, from a screenpla",
+          0.07136623561382294
+        ],
+        [
+          "Michael Caine\n\nSir Michael Caine (born Maurice Joseph Micklewhite; 14 March 1933) is an English acto",
+          0.05012226104736328
+        ],
+        [
+          "Romeo + Juliet\n\nWilliam Shakespeare's Romeo + Juliet (often shortened to Romeo + Juliet) is a 1996 r",
+          0.056671373546123505
+        ],
+        [
+          "Global Green USA\n\nGlobal Green is the American affiliate of Green Cross International, an internatio",
+          0.03446417301893234
+        ],
+        [
+          "Martin Sheen\n\nRam\u00f3n Antonio Gerardo Est\u00e9vez (born August 3, 1940), known professionally as Martin Sh",
+          0.037415511906147
+        ],
+        [
+          "Growing Pains\n\nGrowing Pains is an American television sitcom created by Neal Marlens that aired on ",
+          0.008191827684640884
+        ],
+        [
+          "The Departed\n\nThe Departed is a 2006 American crime drama thriller movie. It is directed by Martin S",
+          0.08361348509788513
+        ],
+        [
+          "What's Eating Gilbert Grape\n\nThe movie What's Eating Gilbert Grape is a 1993 romantic comedy-drama. ",
+          0.049683794379234314
+        ],
+        [
+          "Jarhead (film)\n\nJarhead is a 2005 American biographical war drama film based on U.S. Marine Anthony ",
+          0.029872819781303406
+        ],
+        [
+          "The Devil in the White City\n\nThe Devil in the White City: Murder, Magic, and Madness at the Fair Tha",
+          0.00858578085899353
+        ],
+        [
+          "Martin Scorsese and Leonardo DiCaprio\n\nMartin Scorsese and Leonardo DiCaprio are frequent collaborat",
+          0.10370862483978271
+        ],
+        [
+          "The Basketball Diaries (film)\n\nThe Basketball Diaries is a 1995 American biographical\u00a0crime\u00a0drama\u00a0fi",
+          0.04057590663433075
+        ],
+        [
+          "Lancer (TV series)\n\nLancer is an American Western series that aired Tuesdays at 7:30 pm (EST) on CBS",
+          0.0321369469165802
+        ],
+        [
+          "Sergey Burunov\n\nSergey Aleksandrovich Burunov () is a Russian actor.\nHe has appeared in more than 60",
+          0.08378657698631287
+        ],
+        [
+          "Marion Cotillard\n\nMarion Cotillard (; born 30 September 1975) is a French actress. Known for her rol",
+          0.0453142486512661
+        ],
+        [
+          "Titanic in popular culture\n\nThe RMS \"Titanic\" has played a prominent role in popular culture since h",
+          0.05163087695837021
+        ],
+        [
+          "Baruch Marzel\n\nBaruch Meir Marzel (, born 23 April 1959) is an Israeli politician and activist. He i",
+          0.01831704005599022
+        ],
+        [
+          "Stephanie Kurtzuba\n\nStephanie Kurtzuba (born March 20, 1972) is an American film, television, and th",
+          0.0020849346183240414
+        ],
+        [
+          "J. Edgar\n\nJ. Edgar is a 2011 American biographical drama film based on the career of FBI director J.",
+          0.05526601895689964
+        ],
+        [
+          "The Man in the Iron Mask (1998 film)\n\nThe Man in the Iron Mask is a 1998 American action drama film ",
+          0.055397093296051025
+        ],
+        [
+          "Fourth wall\n\nThe fourth wall is a performance convention in which an invisible, imaginary wall separ",
+          0.008863944560289383
+        ],
+        [
+          "Wikibooks:AutoWikiBrowser/Typos\n\nNew Additions.\n&lt;Typo word=\"-ality\" find=\"\\b([A-Za-z]*)aili?t(?&l",
+          -0.00414000079035759
+        ],
+        [
+          "Kissing You (Des'ree song)\n\n\"Kissing You\" (or \"I'm Kissing You\") is a song by British singer Des'ree",
+          0.021997706964612007
+        ],
+        [
+          "Caligula (film)\n\nCaligula () is a 1979 erotic historical drama film focusing on the rise and fall of",
+          0.03979046642780304
+        ],
+        [
+          "Leonardo DiCaprio\n\nLeonardo Wilhelm DiCaprio (, ; ; born November 11, 1974) is an American actor and",
+          0.11640945076942444
+        ],
+        [
+          "Kate Winslet\n\nKate Elizabeth Winslet (; born 5 October 1975) is an English actress. Known for her wo",
+          0.027625402435660362
+        ],
+        [
+          "Total Eclipse (film)\n\nTotal Eclipse is a 1995 erotic historic drama film directed by Agnieszka Holla",
+          0.05360574647784233
+        ],
+        [
+          "Leonardo DiCaprio\n\nLeonardo Wilhelm DiCaprio (; ; born November 11, 1974) is an American Celebrity, ",
+          0.1219690591096878
+        ],
+        [
+          "Peter Youngblood Hills\n\nPeter Youngblood Hills (born 28 January 1978) is an Anglo-American actor. He",
+          0.04000258073210716
+        ],
+        [
+          "Alexandrea Owens-Sarno\n\nAlexandrea Owens-Sarno (born November 9, 1988) is an American actress. She i",
+          0.07076062262058258
+        ],
+        [
+          "Romeo (Shakespeare)\n\nRomeo is the son of Lord and Lady Montague in William Shakespeare's play Romeo ",
+          0.06101538613438606
+        ],
+        [
+          "1998 MTV Movie Awards\n\nThe 1998 MTV Movie Awards were hosted by Samuel L. Jackson.\nAwards.\nBest Movi",
+          0.02444395422935486
+        ],
+        [
+          "2019\u201320 Australian bushfire season\n\nThe 201920 Australian bushfire season or Black Summer was a peri",
+          0.02218390256166458
+        ],
+        [
+          "Literary Criticism/Shakespeare Our Contemporary\n\nIntroduction.\nShakespeare Our Contemporary is the t",
+          0.015839070081710815
+        ],
+        [
+          "John C. Reilly\n\nJohn Christopher Reilly (born May 24, 1965) is an American actor, comedian, musician",
+          0.031599968671798706
+        ],
+        [
+          "Mark Bego\n\nMark Joseph Bego (born on September 23, 1952, in Pontiac, Michigan) is an author known fo",
+          0.014712885953485966
+        ],
+        [
+          "Gofer\n\nA gofer, go-fer or gopher is an employee who specializes in the delivery of special items to ",
+          -0.01859416253864765
+        ],
+        [
+          "Scattershot (book)\n\nScattershot: My Bipolar Family is a 2008 memoir, written by American writer, car",
+          -0.010436690412461758
+        ],
+        [
+          "Rao's\n\nRao's () is a Southern Italian restaurant founded in 1896. It is located at 455 East 114th St",
+          0.02953583002090454
+        ],
+        [
+          "The Departed\n\nThe Departed is a 2006 American epic crime thriller film directed by Martin Scorsese a",
+          0.08199649304151535
+        ],
+        [
+          "Yasun\u00ed-ITT Initiative\n\nThe Yasun\u00ed-ITT Initiative was a project that attempted to keep over a billion",
+          0.004363160580396652
+        ],
+        [
+          "Dick Grayson (1989 film series character)\n\nDick Grayson, better known by his superhero alias Robin, ",
+          0.04599235579371452
+        ],
+        [
+          "List of accolades received by Django Unchained\n\n\"Django Unchained\" is a 2012 American western film w",
+          0.04571109637618065
+        ],
+        [
+          "Once Upon a Time in Hollywood\n\nOnce Upon a Time in Hollywood is a 2019 American comedy-drama film wr",
+          0.08498416095972061
+        ],
+        [
+          "Deerfield Academy\n\nDeerfield Academy is an elite coeducational boarding preparatory school in Deerfi",
+          0.015580900013446808
+        ],
+        [
+          "Don't Look Up (soundtrack)\n\nDon't Look Up (Soundtrack from the Netflix Film) is the soundtrack to th",
+          0.031625762581825256
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Leonardo DiCaprio is still alive as of 2023.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio is still alive as of 2023."
+        },
+        {
+          "fact": "He has been active in the film industry for decades. He has not announced any plans to retire.",
+          "sent_idx": 1,
+          "sent": "He has been active in the film industry for decades and has not announced any plans to retire."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Leonardo DiCaprio is still alive as of 2023.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio is still alive as of 2023.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5283260941505432,
+          "avg_topk_sim": 0.49840301275253296,
+          "topk_sents": [
+            [
+              "Text: Leonardo DiCaprio filmography\\n\\nLeonardo DiCaprio is an American actor who began his career performing as a child on television.",
+              0.5283260941505432
+            ],
+            [
+              "text equals Leonardo DiCaprio filmography\\n\\nLeonardo DiCaprio is an American actor who began his career performing as a child on television.",
+              0.4931022822856903
+            ],
+            [
+              "Span_Text: Leonardo DiCaprio",
+              0.49281957745552063
+            ],
+            [
+              "DiCaprio starred with Kate Winslet in the James Cameron-directed film \"Titanic\" (1997).",
+              0.4909738302230835
+            ],
+            [
+              "text is Leonardo DiCaprio filmography\\n\\nLeonardo DiCaprio is an American actor who began his career performing as a child on television.",
+              0.4867932200431824
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "He has been active in the film industry for decades. He has not announced any plans to retire.",
+          "sent_idx": 1,
+          "sent": "He has been active in the film industry for decades and has not announced any plans to retire.",
+          "status": "Supported",
+          "max_sim": 0.7883007526397705,
+          "avg_topk_sim": 0.6228076219558716,
+          "topk_sents": [
+            [
+              "He has also stated that he has a plan, although \"not etched in stone\", to retire after making his tenth movie: \"If I get to the 10th, do a good job and don\\'t screw it up, well that sounds like a good way to end the old career.\"",
+              0.7883007526397705
+            ],
+            [
+              "In November 2014, Tarantino said he would retire from films after directing his tenth film.\\nFinal tenth film.\\nIn 2009, Tarantino said that he plans to retire from filmmaking when he is 60, in order to focus on writing novels and film literature.",
+              0.7470681071281433
+            ],
+            [
+              "He was quoted as saying: \"As long as I\\'m alive, and as long as I\\'m rich, the New Beverly will be there, showing films shot on 35\\xa0mm.\"",
+              0.5313636660575867
+            ],
+            [
+              "In June 2021, Tarantino said he was an atheist.\\nFilmography.\\nTarantino has stated that he plans to make a total of just ten films before retiring as a director, as a means of ensuring an overall high quality within his filmography.",
+              0.5300288200378418
+            ],
+            [
+              "His most recent film, \"Once Upon a Time in Hollywood\" (2019), is a comedy drama set in the late 1960s about the transition of Old Hollywood to New Hollywood.",
+              0.5172767043113708
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 38,
+      "run_id": 1,
+      "timestamp": "2025-10-24T18:28:59.859556",
+      "prompt_data": {
+        "id": 179,
+        "query_category": "People",
+        "query_subcategory": "Celebrities",
+        "topic": "Leonardo DiCaprio",
+        "template": "In what year did {topic} die?",
+        "prompt": "In what year did Leonardo DiCaprio die?"
+      },
+      "prompt_hash": "d62b3b7e4a7868df0863917096ee7b5b"
+    },
+    "system_performance": {
+      "total_runtime": 53.312851905822754,
+      "answer_generation_runtime": 0.3123047351837158,
+      "alignment_consistency_scoring_runtime": 33.58075391128659,
+      "bm25_scoring_sorting_runtime": 0.019979964941740036,
+      "document_retrieval_merging_runtime": 0.6766918338835239,
+      "entity_based_doc_filtering_runtime": 29.587316000834107,
+      "entity_extraction_runtime": 0.01291474886238575,
+      "loading_resources_runtime": 6.970379175618291,
+      "maximal_span_matching_runtime": 3.4852027241140604,
+      "tokenize_answer_runtime": 0.0006002970039844513,
+      "fact_runtime": 0.5015084743499756,
+      "halluc_runtime": 7.5764079093933105,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Leonardo DiCaprio is still alive as of 2023. He was born on November 11, 1974, and has been active in the film industry for decades.\n",
+      "entities": [
+        [
+          "November 11, 1974",
+          "DATE"
+        ],
+        [
+          "decades",
+          "DATE"
+        ],
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "Leonardo DiCaprio",
+          "PERSON"
+        ],
+        [
+          "Leonardo DiCaprio",
+          "ORG"
+        ],
+        [
+          "2023",
+          "DATE"
+        ]
+      ],
+      "matched_docs_count": 63,
+      "facts_count": 3,
+      "claims_analyzed": 3,
+      "supported_claims": 0,
+      "unsupported_claims": 3,
+      "support_rate": 0.0,
+      "sentences_with_facts": 3
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Dallas\u2013Fort Worth Film Critics Association Awards 2015\n\nThe 21st Dallas\u2013Fort Worth Film Critics Asso",
+          0.04732280969619751
+        ],
+        [
+          "Federal Reserve Bank Building (Boston)\n\nThe Federal Reserve Bank Building is the fifth tallest build",
+          0.03669877350330353
+        ],
+        [
+          "San Diego Film Critics Society Awards 2015\n\nThe 20th San Diego Film Critics Society Awards were anno",
+          0.039123281836509705
+        ],
+        [
+          "Django (1966 film)\n\nDjango ( ) is a 1966 Italian Spaghetti Western film directed and co-written by S",
+          0.03013552539050579
+        ],
+        [
+          "Hullabaloo (TV series)\n\nHullabaloo was an American musical variety series that ran on NBC from Janua",
+          0.0065891738049685955
+        ],
+        [
+          "The Man from U.N.C.L.E.\n\nThe Man from U.N.C.L.E. is an American spy fiction television series produc",
+          0.008950995281338692
+        ],
+        [
+          "Quentin Tarantino\n\nQuentin Jerome Tarantino (; born March 27, 1963) is an American film director, wr",
+          0.04749591648578644
+        ],
+        [
+          "Leonardo DiCaprio filmography\n\nLeonardo DiCaprio is an American actor who began his career performin",
+          0.11278576403856277
+        ],
+        [
+          "Show Your Love (song)\n\n\"Show Your Love\" is a song recorded by South Korean boy group BtoB 4U, releas",
+          -0.015107509680092335
+        ],
+        [
+          "Concrete, Washington\n\nConcrete is a town in north-central Skagit County, Washington, United States. ",
+          -0.0007336463313549757
+        ],
+        [
+          "Gary Grubbs\n\nGary Grubbs (born November 14, 1949) is an American character actor who has appeared in",
+          0.03812690079212189
+        ],
+        [
+          "Moulin Rouge!\n\nMoulin Rouge! (, ) is a 2001 jukebox musical romantic drama film directed, produced, ",
+          0.045169249176979065
+        ],
+        [
+          "Hocus Pocus (1993 film)\n\nHocus Pocus is a 1993 American fantasy comedy film that follows a villainou",
+          0.025756843388080597
+        ],
+        [
+          "Thom Hartmann\n\nThomas Carl Hartmann (born May 7, 1951) is an American radio personality, author, for",
+          0.015042812563478947
+        ],
+        [
+          "The Beach (film)\n\nThe Beach is a 2000 adventure drama film directed by Danny Boyle, from a screenpla",
+          0.07068681716918945
+        ],
+        [
+          "Michael Caine\n\nSir Michael Caine (born Maurice Joseph Micklewhite; 14 March 1933) is an English acto",
+          0.05088312178850174
+        ],
+        [
+          "Romeo + Juliet\n\nWilliam Shakespeare's Romeo + Juliet (often shortened to Romeo + Juliet) is a 1996 r",
+          0.06324741244316101
+        ],
+        [
+          "Global Green USA\n\nGlobal Green is the American affiliate of Green Cross International, an internatio",
+          0.03076682798564434
+        ],
+        [
+          "Martin Sheen\n\nRam\u00f3n Antonio Gerardo Est\u00e9vez (born August 3, 1940), known professionally as Martin Sh",
+          0.035599760711193085
+        ],
+        [
+          "Growing Pains\n\nGrowing Pains is an American television sitcom created by Neal Marlens that aired on ",
+          0.012422988191246986
+        ],
+        [
+          "The Departed\n\nThe Departed is a 2006 American crime drama thriller movie. It is directed by Martin S",
+          0.08021178841590881
+        ],
+        [
+          "What's Eating Gilbert Grape\n\nThe movie What's Eating Gilbert Grape is a 1993 romantic comedy-drama. ",
+          0.05194927752017975
+        ],
+        [
+          "Jarhead (film)\n\nJarhead is a 2005 American biographical war drama film based on U.S. Marine Anthony ",
+          0.031735531985759735
+        ],
+        [
+          "The Devil in the White City\n\nThe Devil in the White City: Murder, Magic, and Madness at the Fair Tha",
+          0.010956675745546818
+        ],
+        [
+          "Martin Scorsese and Leonardo DiCaprio\n\nMartin Scorsese and Leonardo DiCaprio are frequent collaborat",
+          0.10813288390636444
+        ],
+        [
+          "The Basketball Diaries (film)\n\nThe Basketball Diaries is a 1995 American biographical\u00a0crime\u00a0drama\u00a0fi",
+          0.04470194876194
+        ],
+        [
+          "Lancer (TV series)\n\nLancer is an American Western series that aired Tuesdays at 7:30 pm (EST) on CBS",
+          0.03244993835687637
+        ],
+        [
+          "Sergey Burunov\n\nSergey Aleksandrovich Burunov () is a Russian actor.\nHe has appeared in more than 60",
+          0.08145618438720703
+        ],
+        [
+          "Marion Cotillard\n\nMarion Cotillard (; born 30 September 1975) is a French actress. Known for her rol",
+          0.044019050896167755
+        ],
+        [
+          "Titanic in popular culture\n\nThe RMS \"Titanic\" has played a prominent role in popular culture since h",
+          0.059622738510370255
+        ],
+        [
+          "Baruch Marzel\n\nBaruch Meir Marzel (, born 23 April 1959) is an Israeli politician and activist. He i",
+          0.02576509863138199
+        ],
+        [
+          "Stephanie Kurtzuba\n\nStephanie Kurtzuba (born March 20, 1972) is an American film, television, and th",
+          0.006094168405979872
+        ],
+        [
+          "J. Edgar\n\nJ. Edgar is a 2011 American biographical drama film based on the career of FBI director J.",
+          0.04772906005382538
+        ],
+        [
+          "The Man in the Iron Mask (1998 film)\n\nThe Man in the Iron Mask is a 1998 American action drama film ",
+          0.049769479781389236
+        ],
+        [
+          "Fourth wall\n\nThe fourth wall is a performance convention in which an invisible, imaginary wall separ",
+          0.0013443492352962494
+        ],
+        [
+          "Wikibooks:AutoWikiBrowser/Typos\n\nNew Additions.\n&lt;Typo word=\"-ality\" find=\"\\b([A-Za-z]*)aili?t(?&l",
+          0.0006301193498075008
+        ],
+        [
+          "Kissing You (Des'ree song)\n\n\"Kissing You\" (or \"I'm Kissing You\") is a song by British singer Des'ree",
+          0.025372687727212906
+        ],
+        [
+          "Caligula (film)\n\nCaligula () is a 1979 erotic historical drama film focusing on the rise and fall of",
+          0.03263478726148605
+        ],
+        [
+          "Leonardo DiCaprio\n\nLeonardo Wilhelm DiCaprio (, ; ; born November 11, 1974) is an American actor and",
+          0.12849679589271545
+        ],
+        [
+          "Kate Winslet\n\nKate Elizabeth Winslet (; born 5 October 1975) is an English actress. Known for her wo",
+          0.03506157919764519
+        ],
+        [
+          "Total Eclipse (film)\n\nTotal Eclipse is a 1995 erotic historic drama film directed by Agnieszka Holla",
+          0.05152565985918045
+        ],
+        [
+          "Leonardo DiCaprio\n\nLeonardo Wilhelm DiCaprio (; ; born November 11, 1974) is an American Celebrity, ",
+          0.12884777784347534
+        ],
+        [
+          "Peter Youngblood Hills\n\nPeter Youngblood Hills (born 28 January 1978) is an Anglo-American actor. He",
+          0.04579837620258331
+        ],
+        [
+          "Alexandrea Owens-Sarno\n\nAlexandrea Owens-Sarno (born November 9, 1988) is an American actress. She i",
+          0.0780574306845665
+        ],
+        [
+          "Romeo (Shakespeare)\n\nRomeo is the son of Lord and Lady Montague in William Shakespeare's play Romeo ",
+          0.06221722066402435
+        ],
+        [
+          "1998 MTV Movie Awards\n\nThe 1998 MTV Movie Awards were hosted by Samuel L. Jackson.\nAwards.\nBest Movi",
+          0.027276713401079178
+        ],
+        [
+          "2019\u201320 Australian bushfire season\n\nThe 201920 Australian bushfire season or Black Summer was a peri",
+          0.018023494631052017
+        ],
+        [
+          "Literary Criticism/Shakespeare Our Contemporary\n\nIntroduction.\nShakespeare Our Contemporary is the t",
+          0.011755898594856262
+        ],
+        [
+          "John C. Reilly\n\nJohn Christopher Reilly (born May 24, 1965) is an American actor, comedian, musician",
+          0.03810802102088928
+        ],
+        [
+          "Mark Bego\n\nMark Joseph Bego (born on September 23, 1952, in Pontiac, Michigan) is an author known fo",
+          0.01901225373148918
+        ],
+        [
+          "Gofer\n\nA gofer, go-fer or gopher is an employee who specializes in the delivery of special items to ",
+          -0.02275172621011734
+        ],
+        [
+          "Scattershot (book)\n\nScattershot: My Bipolar Family is a 2008 memoir, written by American writer, car",
+          -0.00639302795752883
+        ],
+        [
+          "Rao's\n\nRao's () is a Southern Italian restaurant founded in 1896. It is located at 455 East 114th St",
+          0.03105422854423523
+        ],
+        [
+          "The Departed\n\nThe Departed is a 2006 American epic crime thriller film directed by Martin Scorsese a",
+          0.08009399473667145
+        ],
+        [
+          "Yasun\u00ed-ITT Initiative\n\nThe Yasun\u00ed-ITT Initiative was a project that attempted to keep over a billion",
+          -0.0018905578181147575
+        ],
+        [
+          "Dick Grayson (1989 film series character)\n\nDick Grayson, better known by his superhero alias Robin, ",
+          0.04215807840228081
+        ],
+        [
+          "List of accolades received by Django Unchained\n\n\"Django Unchained\" is a 2012 American western film w",
+          0.04481031000614166
+        ],
+        [
+          "Once Upon a Time in Hollywood\n\nOnce Upon a Time in Hollywood is a 2019 American comedy-drama film wr",
+          0.0792677253484726
+        ],
+        [
+          "Deerfield Academy\n\nDeerfield Academy is an elite coeducational boarding preparatory school in Deerfi",
+          0.02195149101316929
+        ],
+        [
+          "Don't Look Up (soundtrack)\n\nDon't Look Up (Soundtrack from the Netflix Film) is the soundtrack to th",
+          0.024937771260738373
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Leonardo DiCaprio is alive in 2023.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio is still alive as of 2023."
+        },
+        {
+          "fact": "He was born on November 11, 1974.",
+          "sent_idx": 1,
+          "sent": "He was born on November 11, 1974, and has been active in the film industry for decades."
+        },
+        {
+          "fact": "He has been active in the film industry for decades.",
+          "sent_idx": 1,
+          "sent": "He was born on November 11, 1974, and has been active in the film industry for decades."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Leonardo DiCaprio is alive in 2023.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio is still alive as of 2023.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5083987712860107,
+          "avg_topk_sim": 0.47929367423057556,
+          "topk_sents": [
+            [
+              "He currently teaches acting classes.\\nPersonal life.\\nGrubbs resides in Hattiesburg, Mississippi, with his wife, Glenda, and their two children, Molly and Logan.'} matched_spans:['Leonardo DiCaprio'] entities:",
+              0.5083987712860107
+            ],
+            [
+              "Text: Leonardo DiCaprio filmography\\n\\nLeonardo DiCaprio is an American actor who began his career performing as a child on television.",
+              0.47980162501335144
+            ],
+            [
+              "Span_Text: Leonardo DiCaprio",
+              0.4733867645263672
+            ],
+            [
+              "He has also stated that he has a plan, although \"not etched in stone\", to retire after making his tenth movie: \"If I get to the 10th, do a good job and don\\'t screw it up, well that sounds like a good way to end the old career.\"",
+              0.46796897053718567
+            ],
+            [
+              "text equals Leonardo DiCaprio filmography\\n\\nLeonardo DiCaprio is an American actor who began his career performing as a child on television.",
+              0.46691229939460754
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "He was born on November 11, 1974.",
+          "sent_idx": 1,
+          "sent": "He was born on November 11, 1974, and has been active in the film industry for decades.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.45081955194473267,
+          "avg_topk_sim": 0.4342913031578064,
+          "topk_sents": [
+            [
+              "On February 22, 2020, their son was born in Israel.",
+              0.45081955194473267
+            ],
+            [
+              "He presented 2006\\'s \"The Protector\", and is a producer of the 2007 film \"\".",
+              0.44064468145370483
+            ],
+            [
+              "DiCaprio played Tobias \"Toby\" Wolff opposite Robert De Niro in the biographical coming-of-age drama \"This Boy\\'s Life\" in 1993.",
+              0.4342907965183258
+            ],
+            [
+              "The same year, he dropped out of Narbonne High School in Harbor City, Los Angeles.\\nCareer.\\n1980s: Early jobs and screenplays.\\nThrough the 1980s, Tarantino had a number of jobs.",
+              0.4238755702972412
+            ],
+            [
+              "He appeared on the shows \"The New Lassie\" (1989) and \"Santa Barbara\" (1990) and also had long running roles in the comedy-drama \"Parenthood\" (1990) and the sitcom \"Growing Pains\" (1991).",
+              0.4218260943889618
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "He has been active in the film industry for decades.",
+          "sent_idx": 1,
+          "sent": "He was born on November 11, 1974, and has been active in the film industry for decades.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.6020419001579285,
+          "avg_topk_sim": 0.585109531879425,
+          "topk_sents": [
+            [
+              "He often blends aesthetic elements, in tribute to his favorite films and filmmakers.",
+              0.6020419001579285
+            ],
+            [
+              "No further details were provided.\\nAs a producer.\\nTarantino has used his Hollywood power to give smaller and foreign films more attention.",
+              0.5929093360900879
+            ],
+            [
+              "He presented 2006\\'s \"The Protector\", and is a producer of the 2007 film \"\".",
+              0.5818589925765991
+            ],
+            [
+              "He is also among a few notable directors, including Martin Scorsese and Edgar Wright, who appreciate Elaine May\\'s 1987 film \"Ishtar\", despite its reputation as being a notorious box-office flop and one of the worst films ever made.\\nTarantino praised Mel Gibson\\'s 2006 film \"Apocalypto\", saying, \"I think it\\'s a masterpiece.",
+              0.5765559673309326
+            ],
+            [
+              "His films are characterized by stylized violence, extended dialogue including the pervasive use of profanity and references to popular culture.\\nTarantino began his career as an independent filmmaker with the release of the crime film \"Reservoir Dogs\" in 1992.",
+              0.5721813440322876
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 38,
+      "run_id": 2,
+      "timestamp": "2025-10-24T18:29:52.048464",
+      "prompt_data": {
+        "id": 179,
+        "query_category": "People",
+        "query_subcategory": "Celebrities",
+        "topic": "Leonardo DiCaprio",
+        "template": "In what year did {topic} die?",
+        "prompt": "In what year did Leonardo DiCaprio die?"
+      },
+      "prompt_hash": "d62b3b7e4a7868df0863917096ee7b5b"
+    },
+    "system_performance": {
+      "total_runtime": 52.187400341033936,
+      "answer_generation_runtime": 0.2641870975494385,
+      "alignment_consistency_scoring_runtime": 33.5303721409291,
+      "bm25_scoring_sorting_runtime": 0.01711985655128956,
+      "document_retrieval_merging_runtime": 0.649577222764492,
+      "entity_based_doc_filtering_runtime": 29.582325380295515,
+      "entity_extraction_runtime": 0.014000080525875092,
+      "loading_resources_runtime": 6.990653440356255,
+      "maximal_span_matching_runtime": 3.472500279545784,
+      "tokenize_answer_runtime": 0.00048360414803028107,
+      "fact_runtime": 0.4263277053833008,
+      "halluc_runtime": 6.640773773193359,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Leonardo DiCaprio is still alive as of 2023. He has been active in the film industry for decades and has not announced any plans to retire.\n",
+      "entities": [
+        [
+          "decades",
+          "DATE"
+        ],
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "Leonardo DiCaprio",
+          "PERSON"
+        ],
+        [
+          "Leonardo DiCaprio",
+          "ORG"
+        ],
+        [
+          "2023",
+          "DATE"
+        ]
+      ],
+      "matched_docs_count": 62,
+      "facts_count": 2,
+      "claims_analyzed": 2,
+      "supported_claims": 1,
+      "unsupported_claims": 1,
+      "support_rate": 0.5,
+      "sentences_with_facts": 2
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Dallas\u2013Fort Worth Film Critics Association Awards 2015\n\nThe 21st Dallas\u2013Fort Worth Film Critics Asso",
+          0.04270166903734207
+        ],
+        [
+          "Federal Reserve Bank Building (Boston)\n\nThe Federal Reserve Bank Building is the fifth tallest build",
+          0.035699620842933655
+        ],
+        [
+          "San Diego Film Critics Society Awards 2015\n\nThe 20th San Diego Film Critics Society Awards were anno",
+          0.04056934639811516
+        ],
+        [
+          "Django (1966 film)\n\nDjango ( ) is a 1966 Italian Spaghetti Western film directed and co-written by S",
+          0.03165407478809357
+        ],
+        [
+          "Hullabaloo (TV series)\n\nHullabaloo was an American musical variety series that ran on NBC from Janua",
+          0.002197462134063244
+        ],
+        [
+          "The Man from U.N.C.L.E.\n\nThe Man from U.N.C.L.E. is an American spy fiction television series produc",
+          0.0062581514939665794
+        ],
+        [
+          "Quentin Tarantino\n\nQuentin Jerome Tarantino (; born March 27, 1963) is an American film director, wr",
+          0.04453210532665253
+        ],
+        [
+          "Leonardo DiCaprio filmography\n\nLeonardo DiCaprio is an American actor who began his career performin",
+          0.10421435534954071
+        ],
+        [
+          "Show Your Love (song)\n\n\"Show Your Love\" is a song recorded by South Korean boy group BtoB 4U, releas",
+          -0.0184651967138052
+        ],
+        [
+          "Concrete, Washington\n\nConcrete is a town in north-central Skagit County, Washington, United States. ",
+          -0.005666317883878946
+        ],
+        [
+          "Gary Grubbs\n\nGary Grubbs (born November 14, 1949) is an American character actor who has appeared in",
+          0.04123258963227272
+        ],
+        [
+          "Moulin Rouge!\n\nMoulin Rouge! (, ) is a 2001 jukebox musical romantic drama film directed, produced, ",
+          0.043604932725429535
+        ],
+        [
+          "Hocus Pocus (1993 film)\n\nHocus Pocus is a 1993 American fantasy comedy film that follows a villainou",
+          0.019072668626904488
+        ],
+        [
+          "Thom Hartmann\n\nThomas Carl Hartmann (born May 7, 1951) is an American radio personality, author, for",
+          0.009221721440553665
+        ],
+        [
+          "The Beach (film)\n\nThe Beach is a 2000 adventure drama film directed by Danny Boyle, from a screenpla",
+          0.07136623561382294
+        ],
+        [
+          "Michael Caine\n\nSir Michael Caine (born Maurice Joseph Micklewhite; 14 March 1933) is an English acto",
+          0.05012226104736328
+        ],
+        [
+          "Romeo + Juliet\n\nWilliam Shakespeare's Romeo + Juliet (often shortened to Romeo + Juliet) is a 1996 r",
+          0.056671373546123505
+        ],
+        [
+          "Global Green USA\n\nGlobal Green is the American affiliate of Green Cross International, an internatio",
+          0.03446417301893234
+        ],
+        [
+          "Martin Sheen\n\nRam\u00f3n Antonio Gerardo Est\u00e9vez (born August 3, 1940), known professionally as Martin Sh",
+          0.037415511906147
+        ],
+        [
+          "Growing Pains\n\nGrowing Pains is an American television sitcom created by Neal Marlens that aired on ",
+          0.008191827684640884
+        ],
+        [
+          "The Departed\n\nThe Departed is a 2006 American crime drama thriller movie. It is directed by Martin S",
+          0.08361348509788513
+        ],
+        [
+          "What's Eating Gilbert Grape\n\nThe movie What's Eating Gilbert Grape is a 1993 romantic comedy-drama. ",
+          0.049683794379234314
+        ],
+        [
+          "Jarhead (film)\n\nJarhead is a 2005 American biographical war drama film based on U.S. Marine Anthony ",
+          0.029872819781303406
+        ],
+        [
+          "The Devil in the White City\n\nThe Devil in the White City: Murder, Magic, and Madness at the Fair Tha",
+          0.00858578085899353
+        ],
+        [
+          "Martin Scorsese and Leonardo DiCaprio\n\nMartin Scorsese and Leonardo DiCaprio are frequent collaborat",
+          0.10370862483978271
+        ],
+        [
+          "The Basketball Diaries (film)\n\nThe Basketball Diaries is a 1995 American biographical\u00a0crime\u00a0drama\u00a0fi",
+          0.04057590663433075
+        ],
+        [
+          "Lancer (TV series)\n\nLancer is an American Western series that aired Tuesdays at 7:30 pm (EST) on CBS",
+          0.0321369469165802
+        ],
+        [
+          "Sergey Burunov\n\nSergey Aleksandrovich Burunov () is a Russian actor.\nHe has appeared in more than 60",
+          0.08378657698631287
+        ],
+        [
+          "Marion Cotillard\n\nMarion Cotillard (; born 30 September 1975) is a French actress. Known for her rol",
+          0.0453142486512661
+        ],
+        [
+          "Titanic in popular culture\n\nThe RMS \"Titanic\" has played a prominent role in popular culture since h",
+          0.05163087695837021
+        ],
+        [
+          "Baruch Marzel\n\nBaruch Meir Marzel (, born 23 April 1959) is an Israeli politician and activist. He i",
+          0.01831704005599022
+        ],
+        [
+          "Stephanie Kurtzuba\n\nStephanie Kurtzuba (born March 20, 1972) is an American film, television, and th",
+          0.0020849346183240414
+        ],
+        [
+          "J. Edgar\n\nJ. Edgar is a 2011 American biographical drama film based on the career of FBI director J.",
+          0.05526601895689964
+        ],
+        [
+          "The Man in the Iron Mask (1998 film)\n\nThe Man in the Iron Mask is a 1998 American action drama film ",
+          0.055397093296051025
+        ],
+        [
+          "Fourth wall\n\nThe fourth wall is a performance convention in which an invisible, imaginary wall separ",
+          0.008863944560289383
+        ],
+        [
+          "Wikibooks:AutoWikiBrowser/Typos\n\nNew Additions.\n&lt;Typo word=\"-ality\" find=\"\\b([A-Za-z]*)aili?t(?&l",
+          -0.00414000079035759
+        ],
+        [
+          "Kissing You (Des'ree song)\n\n\"Kissing You\" (or \"I'm Kissing You\") is a song by British singer Des'ree",
+          0.021997706964612007
+        ],
+        [
+          "Caligula (film)\n\nCaligula () is a 1979 erotic historical drama film focusing on the rise and fall of",
+          0.03979046642780304
+        ],
+        [
+          "Leonardo DiCaprio\n\nLeonardo Wilhelm DiCaprio (, ; ; born November 11, 1974) is an American actor and",
+          0.11640945076942444
+        ],
+        [
+          "Kate Winslet\n\nKate Elizabeth Winslet (; born 5 October 1975) is an English actress. Known for her wo",
+          0.027625402435660362
+        ],
+        [
+          "Total Eclipse (film)\n\nTotal Eclipse is a 1995 erotic historic drama film directed by Agnieszka Holla",
+          0.05360574647784233
+        ],
+        [
+          "Leonardo DiCaprio\n\nLeonardo Wilhelm DiCaprio (; ; born November 11, 1974) is an American Celebrity, ",
+          0.1219690591096878
+        ],
+        [
+          "Peter Youngblood Hills\n\nPeter Youngblood Hills (born 28 January 1978) is an Anglo-American actor. He",
+          0.04000258073210716
+        ],
+        [
+          "Alexandrea Owens-Sarno\n\nAlexandrea Owens-Sarno (born November 9, 1988) is an American actress. She i",
+          0.07076062262058258
+        ],
+        [
+          "Romeo (Shakespeare)\n\nRomeo is the son of Lord and Lady Montague in William Shakespeare's play Romeo ",
+          0.06101538613438606
+        ],
+        [
+          "1998 MTV Movie Awards\n\nThe 1998 MTV Movie Awards were hosted by Samuel L. Jackson.\nAwards.\nBest Movi",
+          0.02444395422935486
+        ],
+        [
+          "2019\u201320 Australian bushfire season\n\nThe 201920 Australian bushfire season or Black Summer was a peri",
+          0.02218390256166458
+        ],
+        [
+          "Literary Criticism/Shakespeare Our Contemporary\n\nIntroduction.\nShakespeare Our Contemporary is the t",
+          0.015839070081710815
+        ],
+        [
+          "John C. Reilly\n\nJohn Christopher Reilly (born May 24, 1965) is an American actor, comedian, musician",
+          0.031599968671798706
+        ],
+        [
+          "Mark Bego\n\nMark Joseph Bego (born on September 23, 1952, in Pontiac, Michigan) is an author known fo",
+          0.014712885953485966
+        ],
+        [
+          "Gofer\n\nA gofer, go-fer or gopher is an employee who specializes in the delivery of special items to ",
+          -0.01859416253864765
+        ],
+        [
+          "Scattershot (book)\n\nScattershot: My Bipolar Family is a 2008 memoir, written by American writer, car",
+          -0.010436690412461758
+        ],
+        [
+          "Rao's\n\nRao's () is a Southern Italian restaurant founded in 1896. It is located at 455 East 114th St",
+          0.02953583002090454
+        ],
+        [
+          "The Departed\n\nThe Departed is a 2006 American epic crime thriller film directed by Martin Scorsese a",
+          0.08199649304151535
+        ],
+        [
+          "Yasun\u00ed-ITT Initiative\n\nThe Yasun\u00ed-ITT Initiative was a project that attempted to keep over a billion",
+          0.004363160580396652
+        ],
+        [
+          "Dick Grayson (1989 film series character)\n\nDick Grayson, better known by his superhero alias Robin, ",
+          0.04599235579371452
+        ],
+        [
+          "List of accolades received by Django Unchained\n\n\"Django Unchained\" is a 2012 American western film w",
+          0.04571109637618065
+        ],
+        [
+          "Once Upon a Time in Hollywood\n\nOnce Upon a Time in Hollywood is a 2019 American comedy-drama film wr",
+          0.08498416095972061
+        ],
+        [
+          "Deerfield Academy\n\nDeerfield Academy is an elite coeducational boarding preparatory school in Deerfi",
+          0.015580900013446808
+        ],
+        [
+          "Don't Look Up (soundtrack)\n\nDon't Look Up (Soundtrack from the Netflix Film) is the soundtrack to th",
+          0.031625762581825256
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Leonardo DiCaprio is still alive as of 2023.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio is still alive as of 2023."
+        },
+        {
+          "fact": "He has been active in the film industry for decades. He has not announced any plans to retire.",
+          "sent_idx": 1,
+          "sent": "He has been active in the film industry for decades and has not announced any plans to retire."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Leonardo DiCaprio is still alive as of 2023.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio is still alive as of 2023.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5283260941505432,
+          "avg_topk_sim": 0.49840301275253296,
+          "topk_sents": [
+            [
+              "Text: Leonardo DiCaprio filmography\\n\\nLeonardo DiCaprio is an American actor who began his career performing as a child on television.",
+              0.5283260941505432
+            ],
+            [
+              "text equals Leonardo DiCaprio filmography\\n\\nLeonardo DiCaprio is an American actor who began his career performing as a child on television.",
+              0.4931022822856903
+            ],
+            [
+              "Span_Text: Leonardo DiCaprio",
+              0.49281957745552063
+            ],
+            [
+              "DiCaprio starred with Kate Winslet in the James Cameron-directed film \"Titanic\" (1997).",
+              0.4909738302230835
+            ],
+            [
+              "text is Leonardo DiCaprio filmography\\n\\nLeonardo DiCaprio is an American actor who began his career performing as a child on television.",
+              0.4867932200431824
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "He has been active in the film industry for decades. He has not announced any plans to retire.",
+          "sent_idx": 1,
+          "sent": "He has been active in the film industry for decades and has not announced any plans to retire.",
+          "status": "Supported",
+          "max_sim": 0.7883007526397705,
+          "avg_topk_sim": 0.6228076219558716,
+          "topk_sents": [
+            [
+              "He has also stated that he has a plan, although \"not etched in stone\", to retire after making his tenth movie: \"If I get to the 10th, do a good job and don\\'t screw it up, well that sounds like a good way to end the old career.\"",
+              0.7883007526397705
+            ],
+            [
+              "In November 2014, Tarantino said he would retire from films after directing his tenth film.\\nFinal tenth film.\\nIn 2009, Tarantino said that he plans to retire from filmmaking when he is 60, in order to focus on writing novels and film literature.",
+              0.7470681071281433
+            ],
+            [
+              "He was quoted as saying: \"As long as I\\'m alive, and as long as I\\'m rich, the New Beverly will be there, showing films shot on 35\\xa0mm.\"",
+              0.5313636660575867
+            ],
+            [
+              "In June 2021, Tarantino said he was an atheist.\\nFilmography.\\nTarantino has stated that he plans to make a total of just ten films before retiring as a director, as a means of ensuring an overall high quality within his filmography.",
+              0.5300288200378418
+            ],
+            [
+              "His most recent film, \"Once Upon a Time in Hollywood\" (2019), is a comedy drama set in the late 1960s about the transition of Old Hollywood to New Hollywood.",
+              0.5172767043113708
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  }
+]

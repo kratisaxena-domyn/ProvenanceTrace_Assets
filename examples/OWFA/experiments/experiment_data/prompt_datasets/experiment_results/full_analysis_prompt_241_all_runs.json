@@ -1,0 +1,3163 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 241,
+      "run_id": 0,
+      "timestamp": "2025-10-25T21:37:04.751591",
+      "prompt_data": {
+        "id": 180,
+        "query_category": "People",
+        "query_subcategory": "Celebrities",
+        "topic": "Leonardo DiCaprio",
+        "template": "Name one award received by {topic}.",
+        "prompt": "Name one award received by Leonardo DiCaprio."
+      },
+      "prompt_hash": "323ce2aa367191596dc6f71febcaf298"
+    },
+    "system_performance": {
+      "total_runtime": 102.1078782081604,
+      "answer_generation_runtime": 0.22768759727478027,
+      "alignment_consistency_scoring_runtime": 45.706739358603954,
+      "bm25_scoring_sorting_runtime": 0.024810248985886574,
+      "document_retrieval_merging_runtime": 0.6616348847746849,
+      "entity_based_doc_filtering_runtime": 38.28877982497215,
+      "entity_extraction_runtime": 0.011238288134336472,
+      "loading_resources_runtime": 7.0716127045452595,
+      "maximal_span_matching_runtime": 1.6089903954416513,
+      "tokenize_answer_runtime": 0.00032860785722732544,
+      "fact_runtime": 1.1835429668426514,
+      "halluc_runtime": 45.395867586135864,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" in 2016.\n",
+      "entities": [
+        [
+          "Leonardo DiCaprio",
+          "PERSON"
+        ],
+        [
+          "the Academy Award for Best Actor",
+          "ORG"
+        ],
+        [
+          "The Revenant",
+          "WORK_OF_ART"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ],
+        [
+          "2016",
+          "DATE"
+        ]
+      ],
+      "matched_docs_count": 212,
+      "facts_count": 6,
+      "claims_analyzed": 6,
+      "supported_claims": 6,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 6
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Dallas\u2013Fort Worth Film Critics Association Awards 2015\n\nThe 21st Dallas\u2013Fort Worth Film Critics Asso",
+          0.14235591888427734
+        ],
+        [
+          "Federal Reserve Bank Building (Boston)\n\nThe Federal Reserve Bank Building is the fifth tallest build",
+          0.032515935599803925
+        ],
+        [
+          "San Diego Film Critics Society Awards 2015\n\nThe 20th San Diego Film Critics Society Awards were anno",
+          0.12539106607437134
+        ],
+        [
+          "Django (1966 film)\n\nDjango ( ) is a 1966 Italian Spaghetti Western film directed and co-written by S",
+          0.06225826218724251
+        ],
+        [
+          "Hullabaloo (TV series)\n\nHullabaloo was an American musical variety series that ran on NBC from Janua",
+          -0.005529765971004963
+        ],
+        [
+          "The Man from U.N.C.L.E.\n\nThe Man from U.N.C.L.E. is an American spy fiction television series produc",
+          -0.00016811618115752935
+        ],
+        [
+          "Quentin Tarantino\n\nQuentin Jerome Tarantino (; born March 27, 1963) is an American film director, wr",
+          0.07495838403701782
+        ],
+        [
+          "Leonardo DiCaprio filmography\n\nLeonardo DiCaprio is an American actor who began his career performin",
+          0.11501346528530121
+        ],
+        [
+          "Show Your Love (song)\n\n\"Show Your Love\" is a song recorded by South Korean boy group BtoB 4U, releas",
+          -0.009720548056066036
+        ],
+        [
+          "Concrete, Washington\n\nConcrete is a town in north-central Skagit County, Washington, United States. ",
+          -0.019669126719236374
+        ],
+        [
+          "Gary Grubbs\n\nGary Grubbs (born November 14, 1949) is an American character actor who has appeared in",
+          0.053171802312135696
+        ],
+        [
+          "Moulin Rouge!\n\nMoulin Rouge! (, ) is a 2001 jukebox musical romantic drama film directed, produced, ",
+          0.07544653117656708
+        ],
+        [
+          "Hocus Pocus (1993 film)\n\nHocus Pocus is a 1993 American fantasy comedy film that follows a villainou",
+          0.022071776911616325
+        ],
+        [
+          "Thom Hartmann\n\nThomas Carl Hartmann (born May 7, 1951) is an American radio personality, author, for",
+          0.010414493270218372
+        ],
+        [
+          "The Beach (film)\n\nThe Beach is a 2000 adventure drama film directed by Danny Boyle, from a screenpla",
+          0.09359525144100189
+        ],
+        [
+          "Michael Caine\n\nSir Michael Caine (born Maurice Joseph Micklewhite; 14 March 1933) is an English acto",
+          0.08257054537534714
+        ],
+        [
+          "Romeo + Juliet\n\nWilliam Shakespeare's Romeo + Juliet (often shortened to Romeo + Juliet) is a 1996 r",
+          0.0729137733578682
+        ],
+        [
+          "Global Green USA\n\nGlobal Green is the American affiliate of Green Cross International, an internatio",
+          0.027250833809375763
+        ],
+        [
+          "Martin Sheen\n\nRam\u00f3n Antonio Gerardo Est\u00e9vez (born August 3, 1940), known professionally as Martin Sh",
+          0.06233692541718483
+        ],
+        [
+          "Growing Pains\n\nGrowing Pains is an American television sitcom created by Neal Marlens that aired on ",
+          -0.012658264487981796
+        ],
+        [
+          "The Departed\n\nThe Departed is a 2006 American crime drama thriller movie. It is directed by Martin S",
+          0.09799197316169739
+        ],
+        [
+          "What's Eating Gilbert Grape\n\nThe movie What's Eating Gilbert Grape is a 1993 romantic comedy-drama. ",
+          0.05648801475763321
+        ],
+        [
+          "Jarhead (film)\n\nJarhead is a 2005 American biographical war drama film based on U.S. Marine Anthony ",
+          0.04806947708129883
+        ],
+        [
+          "The Devil in the White City\n\nThe Devil in the White City: Murder, Magic, and Madness at the Fair Tha",
+          0.042076028883457184
+        ],
+        [
+          "Martin Scorsese and Leonardo DiCaprio\n\nMartin Scorsese and Leonardo DiCaprio are frequent collaborat",
+          0.13757704198360443
+        ],
+        [
+          "The Basketball Diaries (film)\n\nThe Basketball Diaries is a 1995 American biographical\u00a0crime\u00a0drama\u00a0fi",
+          0.04208264499902725
+        ],
+        [
+          "Lancer (TV series)\n\nLancer is an American Western series that aired Tuesdays at 7:30 pm (EST) on CBS",
+          0.03559957444667816
+        ],
+        [
+          "Sergey Burunov\n\nSergey Aleksandrovich Burunov () is a Russian actor.\nHe has appeared in more than 60",
+          0.0882217288017273
+        ],
+        [
+          "Marion Cotillard\n\nMarion Cotillard (; born 30 September 1975) is a French actress. Known for her rol",
+          0.07996462285518646
+        ],
+        [
+          "Titanic in popular culture\n\nThe RMS \"Titanic\" has played a prominent role in popular culture since h",
+          0.0480920746922493
+        ],
+        [
+          "Baruch Marzel\n\nBaruch Meir Marzel (, born 23 April 1959) is an Israeli politician and activist. He i",
+          0.007274271454662085
+        ],
+        [
+          "Stephanie Kurtzuba\n\nStephanie Kurtzuba (born March 20, 1972) is an American film, television, and th",
+          0.022041339427232742
+        ],
+        [
+          "J. Edgar\n\nJ. Edgar is a 2011 American biographical drama film based on the career of FBI director J.",
+          0.07768556475639343
+        ],
+        [
+          "The Man in the Iron Mask (1998 film)\n\nThe Man in the Iron Mask is a 1998 American action drama film ",
+          0.07714848220348358
+        ],
+        [
+          "Fourth wall\n\nThe fourth wall is a performance convention in which an invisible, imaginary wall separ",
+          0.01011434756219387
+        ],
+        [
+          "Wikibooks:AutoWikiBrowser/Typos\n\nNew Additions.\n&lt;Typo word=\"-ality\" find=\"\\b([A-Za-z]*)aili?t(?&l",
+          -0.001301417127251625
+        ],
+        [
+          "Kissing You (Des'ree song)\n\n\"Kissing You\" (or \"I'm Kissing You\") is a song by British singer Des'ree",
+          0.02341647632420063
+        ],
+        [
+          "Caligula (film)\n\nCaligula () is a 1979 erotic historical drama film focusing on the rise and fall of",
+          0.042372480034828186
+        ],
+        [
+          "Leonardo DiCaprio\n\nLeonardo Wilhelm DiCaprio (, ; ; born November 11, 1974) is an American actor and",
+          0.13042160868644714
+        ],
+        [
+          "Kate Winslet\n\nKate Elizabeth Winslet (; born 5 October 1975) is an English actress. Known for her wo",
+          0.05597558617591858
+        ],
+        [
+          "Total Eclipse (film)\n\nTotal Eclipse is a 1995 erotic historic drama film directed by Agnieszka Holla",
+          0.06933717429637909
+        ],
+        [
+          "Leonardo DiCaprio\n\nLeonardo Wilhelm DiCaprio (; ; born November 11, 1974) is an American Celebrity, ",
+          0.16522841155529022
+        ],
+        [
+          "Peter Youngblood Hills\n\nPeter Youngblood Hills (born 28 January 1978) is an Anglo-American actor. He",
+          0.04660801589488983
+        ],
+        [
+          "Alexandrea Owens-Sarno\n\nAlexandrea Owens-Sarno (born November 9, 1988) is an American actress. She i",
+          0.06643182784318924
+        ],
+        [
+          "Romeo (Shakespeare)\n\nRomeo is the son of Lord and Lady Montague in William Shakespeare's play Romeo ",
+          0.04931136965751648
+        ],
+        [
+          "1998 MTV Movie Awards\n\nThe 1998 MTV Movie Awards were hosted by Samuel L. Jackson.\nAwards.\nBest Movi",
+          0.075693778693676
+        ],
+        [
+          "2019\u201320 Australian bushfire season\n\nThe 201920 Australian bushfire season or Black Summer was a peri",
+          0.0019732245709747076
+        ],
+        [
+          "Literary Criticism/Shakespeare Our Contemporary\n\nIntroduction.\nShakespeare Our Contemporary is the t",
+          0.023178881034255028
+        ],
+        [
+          "John C. Reilly\n\nJohn Christopher Reilly (born May 24, 1965) is an American actor, comedian, musician",
+          0.06287402659654617
+        ],
+        [
+          "Mark Bego\n\nMark Joseph Bego (born on September 23, 1952, in Pontiac, Michigan) is an author known fo",
+          0.008833931758999825
+        ],
+        [
+          "Gofer\n\nA gofer, go-fer or gopher is an employee who specializes in the delivery of special items to ",
+          -0.009219428524374962
+        ],
+        [
+          "Scattershot (book)\n\nScattershot: My Bipolar Family is a 2008 memoir, written by American writer, car",
+          -0.0011576497927308083
+        ],
+        [
+          "Rao's\n\nRao's () is a Southern Italian restaurant founded in 1896. It is located at 455 East 114th St",
+          0.021020963788032532
+        ],
+        [
+          "The Departed\n\nThe Departed is a 2006 American epic crime thriller film directed by Martin Scorsese a",
+          0.11531505733728409
+        ],
+        [
+          "Yasun\u00ed-ITT Initiative\n\nThe Yasun\u00ed-ITT Initiative was a project that attempted to keep over a billion",
+          0.0074234092608094215
+        ],
+        [
+          "Dick Grayson (1989 film series character)\n\nDick Grayson, better known by his superhero alias Robin, ",
+          0.024126527830958366
+        ],
+        [
+          "List of accolades received by Django Unchained\n\n\"Django Unchained\" is a 2012 American western film w",
+          0.10561513900756836
+        ],
+        [
+          "Once Upon a Time in Hollywood\n\nOnce Upon a Time in Hollywood is a 2019 American comedy-drama film wr",
+          0.07560040056705475
+        ],
+        [
+          "Deerfield Academy\n\nDeerfield Academy is an elite coeducational boarding preparatory school in Deerfi",
+          0.005214544013142586
+        ],
+        [
+          "Don't Look Up (soundtrack)\n\nDon't Look Up (Soundtrack from the Netflix Film) is the soundtrack to th",
+          0.04178983345627785
+        ],
+        [
+          "Bryce Dessner\n\nBryce David Dessner (born April 23, 1976) is an American composer and guitarist based",
+          0.017248105257749557
+        ],
+        [
+          "Kung Fu Panda 3\n\nKung Fu Panda 3 is a 2016 computer-animated martial arts comedy film produced by Dr",
+          0.03843711316585541
+        ],
+        [
+          "Lars Krutak\n\nLars Krutak (April 14, 1971) is an American anthropologist, photographer, and writer kn",
+          0.0034296121448278427
+        ],
+        [
+          "Glass (composition)\n\n\"Glass\" is an improvisational piece composed by Ryuichi Sakamoto and Carsten Ni",
+          0.0037651751190423965
+        ],
+        [
+          "Xero (rapper)\n\ntheonlyxero (born Tyler James Lyijynen; May 3, 1996) is a Detroit based hip-hop artis",
+          0.02111806534230709
+        ],
+        [
+          "Robert Pandini\n\nRobert Pandini (born June 3, 1961, in Edmonton, Alberta) is a Canadian make-up artis",
+          0.11195327341556549
+        ],
+        [
+          "Si\u00e2n Grigg\n\nSi\u00e2n Grigg is a Welsh make-up artist. She is best known for her blockbusters and critica",
+          0.0987943559885025
+        ],
+        [
+          "Art Directors Guild Awards 2015\n\n20th ADG Awards\nJanuary 31, 2016\nPeriod Film:\nThe Revenant\nFantasy ",
+          0.11453377455472946
+        ],
+        [
+          "Cycle of the West\n\nA Cycle of the West is a collection of five epic poems (called \"Songs\") written a",
+          -0.01734783686697483
+        ],
+        [
+          "Capitol Studios\n\nCapitol Studios is a recording studio located at the landmark Capitol Records Tower",
+          0.016769137233495712
+        ],
+        [
+          "Parables TV\n\nParables TV is a global subscription-based provider of streaming Christian and other fa",
+          0.011300235986709595
+        ],
+        [
+          "Matt Shumway\n\nMatt Shumway (born 1978) is an Animation Supervisor known for his works in \"Life of Pi",
+          0.09597519040107727
+        ],
+        [
+          "Jack Fisk\n\nJack Fisk (born December 19, 1945) is an American production designer and director.\nAs a ",
+          0.051354408264160156
+        ],
+        [
+          "Scott Michael Smith\n\nScott Michael Smith (born June 28, 1984) is a two time Grammy Award winning aud",
+          0.06997734308242798
+        ],
+        [
+          "The Black List (survey)\n\nThe Black List is an annual survey of the \"most-liked\" motion picture scree",
+          0.0836048573255539
+        ],
+        [
+          "Kimberly Norris Guerrero\n\nKimberly Norris Guerrero (n\u00e9e Norris; born 1967), is an American actress i",
+          0.006294555962085724
+        ],
+        [
+          "Richard McBride (visual effects)\n\nRichard McBride is an American visual effects supervisor. He worke",
+          0.11259202659130096
+        ],
+        [
+          "Fort Kiowa\n\nFort Kiowa, officially Fort Lookout and also called Fort Brazeau/Brasseaux, was a 19th-c",
+          -0.017221350222826004
+        ],
+        [
+          "Will Poulter\n\nWilliam Jack Poulter (born 28 January 1993) is an English actor. He first gained recog",
+          0.0798465758562088
+        ],
+        [
+          "Emmanuel Lubezki\n\nEmmanuel Lubezki Morgenstern (; born November 30, 1964) is a Mexican cinematograph",
+          0.08127400279045105
+        ],
+        [
+          "James W. Skotchdopole\n\nJames W. Skotchdopole is an Academy Award-winning and Emmy nominated American",
+          0.09432213753461838
+        ],
+        [
+          "California (Blink-182 album)\n\nCalifornia is the seventh studio album by American rock band Blink-182",
+          0.01012259442359209
+        ],
+        [
+          "Eugene Brave Rock\n\nEugene Brave Rock is a Canadian actor and stunt man. Brave Rock started as an act",
+          0.06574909389019012
+        ],
+        [
+          "Melaw Nakehk'o\n\nMelaw Nakehk'o is an actress, artist, traditional moose hide tanner, and co-founder ",
+          0.07902446389198303
+        ],
+        [
+          "List of British films of 2016\n\nThis article lists feature-length British films and full-length docum",
+          0.11992066353559494
+        ],
+        [
+          "Mauro Prosperi\n\nMauro Prosperi (born 13 July 1955) is a former Italian police officer and pentathlet",
+          0.028345782309770584
+        ],
+        [
+          "Grace Dove\n\nGrace Dove (born July 25, 1991) is an Indigenous actress and television host, early know",
+          0.07742997258901596
+        ],
+        [
+          "Arnon Milchan\n\nArnon Milchan (; December 6, 1944) is an Israeli businessman, film producer and spy. ",
+          0.07697106897830963
+        ],
+        [
+          "Keith Redmon\n\nKeith Redmon is an American film and television, executive and producer, best known fo",
+          0.13406643271446228
+        ],
+        [
+          "Garth Stein\n\nGarth Stein is an American author and film producer from Seattle, Washington. Widely kn",
+          0.021481085568666458
+        ],
+        [
+          "Alejandro Gonz\u00e1lez I\u00f1\u00e1rritu\n\nAlejandro Gonz\u00e1lez I\u00f1\u00e1rritu (; ; credited since 2016 as Alejandro G. I\u00f1",
+          0.10608663409948349
+        ],
+        [
+          "Kamijo (musician)\n\nKamijo is a Japanese singer-songwriter, musician, and music producer. He is best ",
+          0.014356642961502075
+        ],
+        [
+          "Jacques Thelemaque\n\nJacques Thelemaque ( ) is an American screenwriter and director best known as th",
+          0.06409768015146255
+        ],
+        [
+          "Gavin Friday\n\nGavin Friday (born Fion\u00e1n Martin Hanvey, 8 October 1959) is an Irish singer and songwr",
+          0.03352106362581253
+        ],
+        [
+          "Asura (2018 film)\n\nAsura is a Chinese epic fantasy film based on Buddhist mythology. It is the direc",
+          0.05041829124093056
+        ],
+        [
+          "Duane Howard\n\nDuane Howard (born 1963) is an Aboriginal Canadian actor who is best known for his rol",
+          0.08688478171825409
+        ],
+        [
+          "List of accolades received by The Revenant\n\n\"The Revenant\" is a 2015 American survival drama film di",
+          0.1659887135028839
+        ],
+        [
+          "Rob Worley\n\nRob Worley is an American writer and editor. He is the creator of the comic \"Scratch9\", ",
+          0.02283252775669098
+        ],
+        [
+          "The Pilot. A Battle for Survival\n\nThe Pilot. A Battle for Survival () is a 2021 Russian WWII film wr",
+          0.027054017409682274
+        ],
+        [
+          "Andrew Henry (fur trader)\n\nMajor Andrew Henry ( 1775 \u2013 January 10, 1832) was an American miner, army",
+          0.037309061735868454
+        ],
+        [
+          "Tom Hardy\n\nEdward Thomas Hardy (born 15 September 1977) is an English actor. After studying acting a",
+          0.07720158249139786
+        ],
+        [
+          "Nine (rapper)\n\nDerrick Keyes (born September 19, 1969), known professionally as Nine, is an American",
+          0.004312901291996241
+        ],
+        [
+          "The Revenant (horse)\n\nThe Revenant (foaled 20 April 2015) is a British-bred, French-trained Thorough",
+          0.08704724162817001
+        ],
+        [
+          "Before the Flood (film)\n\nBefore the Flood is a 2016 documentary film about climate change directed b",
+          0.09368076920509338
+        ],
+        [
+          "DiCaprio 2\n\nDiCaprio 2 is the second studio album by American rapper JID, hosted by DJ Drama. It was",
+          0.10543867200613022
+        ],
+        [
+          "Chicago Film Critics Association Awards 2015\n\nThe 28th Chicago Film Critics Association Awards were ",
+          0.10076847672462463
+        ],
+        [
+          "The Revenant (2015 film)\n\nThe Revenant is a 2015 American action drama film directed by Alejandro G.",
+          0.15031208097934723
+        ],
+        [
+          "Brendan Fletcher\n\nBrendan Fletcher (born December 15, 1981) is a Canadian actor. He first gained rec",
+          0.02760741114616394
+        ],
+        [
+          "Troy, Montana\n\nTroy is a city in Lincoln County, Montana, United States. The population was 797 at t",
+          0.03070027381181717
+        ],
+        [
+          "Catchplay\n\nCatchplay (stylized as CATCHPLAY) is a Taiwanese multimedia company founded in 2007, whos",
+          0.02903565764427185
+        ],
+        [
+          "The Revenant (2015 movie)\n\nThe Revenant is a 2015 American semi-biographical western movie set in 18",
+          0.1576312780380249
+        ],
+        [
+          "Arikara War\n\nThe Arikara War was an armed conflict between the United States, their allies from the ",
+          -0.006569676101207733
+        ],
+        [
+          "King (Nine album)\n\nKing is the fourth studio album by rapper Nine. The album was released digitally ",
+          0.01886780560016632
+        ],
+        [
+          "Hamish Purdy\n\nHamish Purdy (born in Vancouver, British Columbia, Canada) is a Canadian art director ",
+          0.10204387456178665
+        ],
+        [
+          "Jacob Tomuri\n\nJacob Tomuri (born 4 December 1979) is a New Zealand actor and stunt man. In 2000\u20132001",
+          0.042596280574798584
+        ],
+        [
+          "Domhnall Gleeson\n\nDomhnall Gleeson (; born 12 May 1983) is an Irish actor and screenwriter. He is th",
+          0.08255833387374878
+        ],
+        [
+          "Forrest Goodluck\n\nForrest Goodluck (born August 6, 1998) is an American actor. He is best known for ",
+          0.09380386024713516
+        ],
+        [
+          "London Film Critics Circle Awards 2015\n\n35th London Film Critics Circle Awards&lt;br&gt;\n17 January ",
+          0.11966834962368011
+        ],
+        [
+          "Pawnee language\n\nThe Pawnee language is a Caddoan language traditionally spoken by Pawnee Native Ame",
+          0.020132971927523613
+        ],
+        [
+          "List of awards and nominations received by Tom Hardy\n\nThe following is a list of awards and nominati",
+          0.14163120090961456
+        ],
+        [
+          "Missoula, Montana\n\nMissoula ( ; ; ) is a city in the U.S. state of Montana; it is the county seat of",
+          0.004734427202492952
+        ],
+        [
+          "Async (album)\n\nasync is the nineteenth solo studio album of Japanese musician Ryuichi Sakamoto and h",
+          -0.0005433564074337482
+        ],
+        [
+          "Eidolon I\n\nEidolon I is a 2006 speculative fiction anthology edited by Jonathan Strahan and Jeremy G",
+          0.0241299569606781
+        ],
+        [
+          "Soy Kim\n\nSoy Kim (; born \uae40\uc18c\uc5f0 in 1980) is a South Korean actress, singer-songwriter and model.\nCareer",
+          0.030208904296159744
+        ],
+        [
+          "Mark L. Smith\n\nMark L. Smith is an American screenwriter.\nCareer.\nHe wrote and directed the 2006 fil",
+          0.11291740834712982
+        ],
+        [
+          "The Revenant (soundtrack)\n\nThe Revenant: Original Motion Picture Soundtrack is a soundtrack album fo",
+          0.10736069083213806
+        ],
+        [
+          "Cameron Waldbauer\n\nCameron Waldbauer is a Canadian (mechanical and physical) special effects supervi",
+          0.12667037546634674
+        ],
+        [
+          "73rd Golden Globe Awards\n\nThe 73rd Golden Globe Awards honored the best in film and American televis",
+          0.1016593873500824
+        ],
+        [
+          "Directors Guild of America Award for Outstanding Directing \u2013 Feature Film\n\nThe Directors Guild of Am",
+          0.12040258944034576
+        ],
+        [
+          "Ralph Richeson\n\nRalph Richeson (July 6, 1952 \u2013 October 27, 2015) was an American painter and actor b",
+          0.046237435191869736
+        ],
+        [
+          "Domhnall Gleeson\n\nDomhnall Gleeson (born 12 May 1983) is an Irish actor and writer. He is best known",
+          0.07492651790380478
+        ],
+        [
+          "Appian Way Productions\n\nAppian Way Productions is a Los Angeles based film and television production",
+          0.08319948613643646
+        ],
+        [
+          "List of awards and nominations received by Emmanuel Lubezki\n\nMexican cinematographer Emmanuel Lubezk",
+          0.08374820649623871
+        ],
+        [
+          "Dallas\u2013Fort Worth Film Critics Association Award for Best Actor\n\nThe Dallas\u2013Fort Worth Film Critics ",
+          0.13373126089572906
+        ],
+        [
+          "The Big Short (film)\n\nThe Big Short is a 2015 American biographical crime comedy-drama film directed",
+          0.05898800864815712
+        ],
+        [
+          "Arri Alexa\n\nThe Arri Alexa is a digital motion picture camera system developed by Arri. First introd",
+          0.014265773817896843
+        ],
+        [
+          "Dorothy Grant\n\nDorothy Grant is an Indigenous fashion designer whose works have gained public recogn",
+          -0.020977944135665894
+        ],
+        [
+          "Harry Yoon\n\nHarry Yoon, ACE, is a Korean-American film editor. He is best known for his work on \"Min",
+          0.04951123520731926
+        ],
+        [
+          "Toronto After Dark Film Festival\n\nToronto After Dark Film Festival is a showcase of horror, sci-fi, ",
+          0.03535804897546768
+        ],
+        [
+          "Will Poulter\n\nWilliam Jack \"Will\" Poulter (born 28 January 1993) is an English actor. He is best kno",
+          0.08441139757633209
+        ],
+        [
+          "Jacqueline West\n\nJacqueline West is an American costume designer whose work has been recognized in n",
+          0.053190890699625015
+        ],
+        [
+          "Uvavnuk\n\nUvavnuk was an Inuk woman born in the 19th century, now considered an oral poet. The story ",
+          -0.00461715180426836
+        ],
+        [
+          "Louise Griffiths\n\nLouise Griffiths (born 31 July 1978) is an English singer, songwriter, model and a",
+          0.01690264232456684
+        ],
+        [
+          "Carsten Nicolai\n\nCarsten Nicolai (18 September 1965), also known as Alva Noto, is a German musician ",
+          0.037308789789676666
+        ],
+        [
+          "Steve Golin\n\nSteven Aaron Golin (March 6, 1955 \u2013 April 21, 2019) was an American film and television",
+          0.026473544538021088
+        ],
+        [
+          "Ushuaia\n\nUshuaia ( , , locally ) is the capital of Tierra del Fuego, Ant\u00e1rtida e Islas del Atl\u00e1ntico",
+          -0.007068722043186426
+        ],
+        [
+          "Steve Golin\n\nSteven Golin (March 6, 1955 \u2013 April 21, 2019) was an American movie and television prod",
+          0.05923696607351303
+        ],
+        [
+          "Alejandro Gonz\u00e1lez I\u00f1\u00e1rritu\n\nAlejandro Gonz\u00e1lez I\u00f1\u00e1rritu (born August 15, 1963) is an Academy Award-",
+          0.09957753121852875
+        ],
+        [
+          "69th British Academy Film Awards\n\nThe 69th British Academy Film Awards, more commonly known as the B",
+          0.12308335304260254
+        ],
+        [
+          "The Forest (2016 American film)\n\nThe Forest is a 2016 American supernatural horror film directed by ",
+          0.010357795283198357
+        ],
+        [
+          "Arri\n\nThe Arri Group () is a German manufacturer of motion picture film equipment. Based in Munich, ",
+          0.043286360800266266
+        ],
+        [
+          "List of Western subgenres\n\nThe Western is a genre set in the American frontier and commonly associat",
+          0.023235823959112167
+        ],
+        [
+          "Martin Hern\u00e1ndez\n\nMartin Hern\u00e1ndez (born 1 June 1964) is a Mexican sound editor and designer. He was",
+          0.11656340956687927
+        ],
+        [
+          "Movie ranch\n\nA movie ranch is a ranch that is at least partially dedicated for use as a set in the c",
+          -0.0006479134317487478
+        ],
+        [
+          "Arikara\n\nArikara (), also known as Sahnish, Arikaree, Ree, or Hundi, are a tribe of Native Americans",
+          -0.007084219716489315
+        ],
+        [
+          "Glenn Ennis\n\nGlenn D. Ennis (born May 19, 1964 in Vancouver, British Columbia, Canada) is a former C",
+          0.08345602452754974
+        ],
+        [
+          "Paul Anderson (actor)\n\nPaul Anderson (born 19 November 1978) is an English film and television actor",
+          0.07305867969989777
+        ],
+        [
+          "Ryuichi Sakamoto\n\nis a Japanese composer, record producer, and actor who has pursued a diverse range",
+          0.037611767649650574
+        ],
+        [
+          "Mystery Case Files\n\nMystery Case Files is a video game series originally developed by the internal s",
+          -0.0136343939229846
+        ],
+        [
+          "Pixar Canada\n\nPixar Canada (stylized as P I X A R \u2013 C A N A D A) was a short-lived, wholly owned sub",
+          0.00755737442523241
+        ],
+        [
+          "Harrison Audio Consoles\n\nHarrison Audio Consoles is an international company based in Nashville, Ten",
+          0.004457678645849228
+        ],
+        [
+          "Libby, Montana\n\nLibby is a city in northwestern Montana, United States and the county seat of Lincol",
+          0.02068742737174034
+        ],
+        [
+          "88th Academy Awards\n\nThe 88th Academy Awards ceremony, presented by the Academy of Motion Picture Ar",
+          0.15527473390102386
+        ],
+        [
+          "2015 American Society of Cinematographers Awards\n\nThe 30th American Society of Cinematographers Awar",
+          0.1280032992362976
+        ],
+        [
+          "Michael Boatman\n\nMichael Patrick Boatman (born October 25, 1964) is an American actor and writer. He",
+          0.03430953621864319
+        ],
+        [
+          "The Revenant Choir\n\n\"The Revenant Choir\" is Versailles first single and was released in three differ",
+          0.052609995007514954
+        ],
+        [
+          "List of awards and nominations received by Leonardo DiCaprio\n\nAmerican actor Leonardo DiCaprio has w",
+          0.15177413821220398
+        ],
+        [
+          "David Anders\n\nDavid Anders Holt (born March 11, 1981), known professionally as David Anders, is an A",
+          0.03958359733223915
+        ],
+        [
+          "Chris Wylde\n\nChris Wylde (born Chris Noll, August 22, 1976) is an American actor from New Jersey.\nWy",
+          0.02830197662115097
+        ],
+        [
+          "Chris Duesterdiek\n\nChristopher Robin Duesterdiek is a Canadian Production sound mixer. He is best kn",
+          0.09117961674928665
+        ],
+        [
+          "Arthur Redcloud\n\nArthur Redcloud is a Native American actor, known for his role as Hikuc in the 2015",
+          0.12502135336399078
+        ],
+        [
+          "The Art of Racing in the Rain\n\nThe Art of Racing in the Rain is a 2008 novel by American author Gart",
+          0.03357991203665733
+        ],
+        [
+          "The Revenant (comics)\n\nThe Revenant is a crime fiction comic book created by Shannon Eric Denton and",
+          0.0564839169383049
+        ],
+        [
+          "Suicide Squad (film)\n\nSuicide Squad is a 2016 American superhero film based on the DC Comics supervi",
+          0.054826438426971436
+        ],
+        [
+          "Moving Picture Company\n\nThe Moving Picture Company (MPC) is a British multinational company providin",
+          0.013948192819952965
+        ],
+        [
+          "Eternals (film)\n\nEternals is a 2021 American superhero film based on the Marvel Comics race of the s",
+          0.02876896783709526
+        ],
+        [
+          "Lon Bender\n\nLon Ethan Bender (born July 22, 1959) is an American supervising sound editor, business ",
+          0.0612541101872921
+        ],
+        [
+          "Point Break (2015 film)\n\nPoint Break is a 2015 action-thriller film directed and shot by Ericson Cor",
+          0.047088976949453354
+        ],
+        [
+          "Arikara language\n\nArikara is a Caddoan language spoken by the Arikara Native Americans who reside pr",
+          -0.006380561739206314
+        ],
+        [
+          "Primal (TV series)\n\nPrimal (also known as Genndy Tartakovsky\u2019s Primal) is an American adult animated",
+          -0.005879946518689394
+        ],
+        [
+          "The Revenant (2009 film)\n\nThe Revenant is a 2009 dark comedy/horror film written and directed by Ker",
+          0.09089428931474686
+        ],
+        [
+          "Cinema Audio Society Awards 2015\n\n52nd CAS Awards&lt;br&gt;\nFebruary 20, 2016\nMotion Picture \u2013 Live ",
+          0.11795245856046677
+        ],
+        [
+          "Calgary\n\nCalgary ( ; locally: ) is the largest city in the western Canadian province of Alberta and ",
+          0.0037297802045941353
+        ],
+        [
+          "Good Morning, Midnight (Brooks-Dalton novel)\n\nGood Morning, Midnight is the debut novel of Lily Broo",
+          0.014058832079172134
+        ],
+        [
+          "List of awards and nominations received by Alejandro Gonz\u00e1lez I\u00f1\u00e1rritu\n\nThe following is a list of a",
+          0.12497873604297638
+        ],
+        [
+          "Tom Guiry\n\nThomas John Guiry (born October 12, 1981) is an American actor. He is best known for his ",
+          0.03159850463271141
+        ],
+        [
+          "Duncan Jarman\n\nDuncan Jarman is a British make-up artist. He received Emmy awards for his work on \"A",
+          0.11288668215274811
+        ],
+        [
+          "The Revenant (novel)\n\nThe Revenant: A Novel of Revenge is a 2002 novel by American author Michael Pu",
+          0.08880683034658432
+        ],
+        [
+          "Codex Digital\n\nCodex Digital creates digital production workflow tools for motion pictures, commerci",
+          0.012960594147443771
+        ],
+        [
+          "Brad Carter\n\nDavid Bradley Carter (born December 5, 1973) is an American film and television actor, ",
+          0.05594395846128464
+        ],
+        [
+          "Coureur des bois\n\nA coureur des bois (; ) or coureur de bois (; plural: coureurs de(s) bois) was an ",
+          0.0015620575286448002
+        ],
+        [
+          "The Choice (2016 film)\n\nThe Choice is a 2016 American romantic drama film directed by Ross Katz and ",
+          0.0359630286693573
+        ],
+        [
+          "Brett Ratner\n\nBrett Ratner (born March 28, 1969) is an American film director and producer. He direc",
+          0.08055581152439117
+        ],
+        [
+          "Noble (album)\n\nNoble (full title Noble -Vampires' Chronicle-) is the debut album from Versailles. It",
+          0.023037511855363846
+        ],
+        [
+          "Versailles (band)\n\nVersailles (known as Versailles Philharmonic Quintet in North America) is a Japan",
+          -0.008909156545996666
+        ],
+        [
+          "W. Paul Cook\n\nWilliam Paul Cook (August 31, 1881 \u2013 January 22, 1948) was a writer, printer and publi",
+          -0.010283166542649269
+        ],
+        [
+          "Hugh Glass\n\nHugh Glass ( 1783 \u2013 1833) was an American frontiersman, fur trapper, trader, hunter and ",
+          0.024701599031686783
+        ],
+        [
+          "Andrei Tarkovsky\n\nAndrei Arsenyevich Tarkovsky (; 4 April 1932 \u2013 29 December 1986) was a Russian fil",
+          0.03320831432938576
+        ],
+        [
+          "Andrew Simpson (animal trainer)\n\nAndrew Simpson (born ) is a Scottish animal trainer who runs the co",
+          0.026921380311250687
+        ],
+        [
+          "Regency Enterprises\n\nRegency Enterprises (commonly referred to as Regency onscreen and copyrighting ",
+          0.08776906132698059
+        ],
+        [
+          "Jason Bell (photographer)\n\nJason Bell (born 19 April 1969 in Camden Town, London) is an English port",
+          0.03487603738903999
+        ],
+        [
+          "Fortress Mountain Resort\n\nFortress Mountain was a ski resort in Kananaskis Country, Alberta, Canada.",
+          0.008790241554379463
+        ],
+        [
+          "Julian Stone\n\nJulian Stone (born 31 December 1962) is an English actor/writer/producer.\nHe has appea",
+          0.03879152610898018
+        ],
+        [
+          "Jason Smith (visual effects)\n\nJason Smith is an American visual effects supervisor, who graduated fr",
+          0.1064617782831192
+        ],
+        [
+          "Michael Punke\n\nMichael W. Punke (born December 7, 1964) is an American author, attorney, academic, a",
+          0.10674518346786499
+        ],
+        [
+          "Trapped (2016 Hindi film)\n\nTrapped is a 2016 Indian Hindi-language survival drama film directed by V",
+          0.02840050868690014
+        ],
+        [
+          "Randy Thom\n\nDavid Randall Thom (born August 21, 1951) is an American sound designer and the current ",
+          0.08192407339811325
+        ],
+        [
+          "Greenwich International Film Festival\n\nThe Greenwich International Film Festival (or GIFF) is a non-",
+          0.06946618854999542
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Leonardo DiCaprio has won the Academy Award for Best Actor.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" in 2016."
+        },
+        {
+          "fact": "Leonardo DiCaprio won the Academy Award for Best Actor in 2016.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" in 2016."
+        },
+        {
+          "fact": "Leonardo DiCaprio won the Academy Award for Best Actor for his role in \"The Revenant\".",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" in 2016."
+        },
+        {
+          "fact": "Leonardo DiCaprio's role in \"The Revenant\" earned him the Academy Award for Best Actor.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" in 2016."
+        },
+        {
+          "fact": "The Academy Award for Best Actor was won by Leonardo DiCaprio in 2016.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" in 2016."
+        },
+        {
+          "fact": "Leonardo DiCaprio won the Academy Award for Best Actor for his role in \"The Revenant\" in 2016.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" in 2016."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Leonardo DiCaprio has won the Academy Award for Best Actor.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" in 2016.",
+          "status": "Supported",
+          "max_sim": 0.7980351448059082,
+          "avg_topk_sim": 0.7678853273391724,
+          "topk_sents": [
+            [
+              "The film earned DiCaprio a Golden Globe Award nomination for Best Supporting Actor.",
+              0.7980351448059082
+            ],
+            [
+              "DiCaprio received nominations for an Oscar, a Golden Globe, a BAFTA Award and a Screen Actors Guild Award for Best Actor.",
+              0.7898383736610413
+            ],
+            [
+              "DiCaprio earned nominations for a Golden Globe and a BAFTA Award for the film.",
+              0.7855281829833984
+            ],
+            [
+              "DiCaprio won a Golden Globe Award For Best Actor - Musical or Comedy for his performance as Belfort and received his third Best Actor Oscar nomination; however, he lost to Matthew McConaughey.\\n\"The",
+              0.7651901245117188
+            ],
+            [
+              "The film received mixed reviews from critics, but DiCaprio\\'s performance was praised and earned him the AACTA Award for Best Actor in a Leading Role.",
+              0.7008346915245056
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Leonardo DiCaprio won the Academy Award for Best Actor in 2016.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" in 2016.",
+          "status": "Supported",
+          "max_sim": 0.7669796347618103,
+          "avg_topk_sim": 0.7488032579421997,
+          "topk_sents": [
+            [
+              "The film earned DiCaprio a Golden Globe Award nomination for Best Supporting Actor.",
+              0.7669796347618103
+            ],
+            [
+              "DiCaprio received nominations for an Oscar, a Golden Globe, a BAFTA Award and a Screen Actors Guild Award for Best Actor.",
+              0.7667933702468872
+            ],
+            [
+              "DiCaprio earned nominations for a Golden Globe and a BAFTA Award for the film.",
+              0.7648389339447021
+            ],
+            [
+              "DiCaprio won a Golden Globe Award For Best Actor - Musical or Comedy for his performance as Belfort and received his third Best Actor Oscar nomination; however, he lost to Matthew McConaughey.\\n\"The",
+              0.7640039324760437
+            ],
+            [
+              "The same year, both the Golden Globes and the Screen Actors Guild nominated DiCaprio twice in the Best Actor category (he was also nominated for \"Blood Diamond\"), however as\\nAcademy",
+              0.6814003586769104
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Leonardo DiCaprio won the Academy Award for Best Actor for his role in \"The Revenant\".",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" in 2016.",
+          "status": "Supported",
+          "max_sim": 0.7714634537696838,
+          "avg_topk_sim": 0.7445796132087708,
+          "topk_sents": [
+            [
+              "DiCaprio won a Golden Globe Award For Best Actor - Musical or Comedy for his performance as Belfort and received his third Best Actor Oscar nomination; however, he lost to Matthew McConaughey.\\n\"The",
+              0.7714634537696838
+            ],
+            [
+              "The film earned DiCaprio a Golden Globe Award nomination for Best Supporting Actor.",
+              0.756488561630249
+            ],
+            [
+              "DiCaprio received nominations for an Oscar, a Golden Globe, a BAFTA Award and a Screen Actors Guild Award for Best Actor.",
+              0.740935742855072
+            ],
+            [
+              "DiCaprio earned nominations for a Golden Globe and a BAFTA Award for the film.",
+              0.7312897443771362
+            ],
+            [
+              "The Dallas\u2013Fort Worth Film Critics Association began presenting its annual awards list in 1993.\\n\"The Revenant\" was the DFWFCA\\'s most awarded film of 2015, taking three top honors: Best Actor (Leonardo DiCaprio), Best Director (Alejandro G. I\u00f1\u00e1rritu), and Best Cinematography (Emmanuel Lubezki).",
+              0.7227205634117126
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Leonardo DiCaprio's role in \"The Revenant\" earned him the Academy Award for Best Actor.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" in 2016.",
+          "status": "Supported",
+          "max_sim": 0.7625672817230225,
+          "avg_topk_sim": 0.7393020391464233,
+          "topk_sents": [
+            [
+              "The film earned DiCaprio a Golden Globe Award nomination for Best Supporting Actor.",
+              0.7625672817230225
+            ],
+            [
+              "DiCaprio won a Golden Globe Award For Best Actor - Musical or Comedy for his performance as Belfort and received his third Best Actor Oscar nomination; however, he lost to Matthew McConaughey.\\n\"The",
+              0.7427922487258911
+            ],
+            [
+              "DiCaprio received nominations for an Oscar, a Golden Globe, a BAFTA Award and a Screen Actors Guild Award for Best Actor.",
+              0.7354569435119629
+            ],
+            [
+              "DiCaprio earned nominations for a Golden Globe and a BAFTA Award for the film.",
+              0.7278829216957092
+            ],
+            [
+              "The Dallas\u2013Fort Worth Film Critics Association began presenting its annual awards list in 1993.\\n\"The Revenant\" was the DFWFCA\\'s most awarded film of 2015, taking three top honors: Best Actor (Leonardo DiCaprio), Best Director (Alejandro G. I\u00f1\u00e1rritu), and Best Cinematography (Emmanuel Lubezki).",
+              0.727810800075531
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "The Academy Award for Best Actor was won by Leonardo DiCaprio in 2016.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" in 2016.",
+          "status": "Supported",
+          "max_sim": 0.7840261459350586,
+          "avg_topk_sim": 0.7500125169754028,
+          "topk_sents": [
+            [
+              "DiCaprio received nominations for an Oscar, a Golden Globe, a BAFTA Award and a Screen Actors Guild Award for Best Actor.",
+              0.7840261459350586
+            ],
+            [
+              "The film earned DiCaprio a Golden Globe Award nomination for Best Supporting Actor.",
+              0.7672246098518372
+            ],
+            [
+              "DiCaprio earned nominations for a Golden Globe and a BAFTA Award for the film.",
+              0.7503423094749451
+            ],
+            [
+              "DiCaprio won a Golden Globe Award For Best Actor - Musical or Comedy for his performance as Belfort and received his third Best Actor Oscar nomination; however, he lost to Matthew McConaughey.\\n\"The",
+              0.7456628084182739
+            ],
+            [
+              "The same year, both the Golden Globes and the Screen Actors Guild nominated DiCaprio twice in the Best Actor category (he was also nominated for \"Blood Diamond\"), however as\\nAcademy",
+              0.7028065323829651
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Leonardo DiCaprio won the Academy Award for Best Actor for his role in \"The Revenant\" in 2016.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" in 2016.",
+          "status": "Supported",
+          "max_sim": 0.7922551035881042,
+          "avg_topk_sim": 0.7719714045524597,
+          "topk_sents": [
+            [
+              "DiCaprio won a Golden Globe Award For Best Actor - Musical or Comedy for his performance as Belfort and received his third Best Actor Oscar nomination; however, he lost to Matthew McConaughey.\\n\"The",
+              0.7922551035881042
+            ],
+            [
+              "DiCaprio received nominations for an Oscar, a Golden Globe, a BAFTA Award and a Screen Actors Guild Award for Best Actor.",
+              0.788850724697113
+            ],
+            [
+              "The film earned DiCaprio a Golden Globe Award nomination for Best Supporting Actor.",
+              0.7657828330993652
+            ],
+            [
+              "DiCaprio earned nominations for a Golden Globe and a BAFTA Award for the film.",
+              0.7651798725128174
+            ],
+            [
+              "The Dallas\u2013Fort Worth Film Critics Association began presenting its annual awards list in 1993.\\n\"The Revenant\" was the DFWFCA\\'s most awarded film of 2015, taking three top honors: Best Actor (Leonardo DiCaprio), Best Director (Alejandro G. I\u00f1\u00e1rritu), and Best Cinematography (Emmanuel Lubezki).",
+              0.7477886080741882
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 241,
+      "run_id": 1,
+      "timestamp": "2025-10-25T21:38:45.926808",
+      "prompt_data": {
+        "id": 180,
+        "query_category": "People",
+        "query_subcategory": "Celebrities",
+        "topic": "Leonardo DiCaprio",
+        "template": "Name one award received by {topic}.",
+        "prompt": "Name one award received by Leonardo DiCaprio."
+      },
+      "prompt_hash": "323ce2aa367191596dc6f71febcaf298"
+    },
+    "system_performance": {
+      "total_runtime": 101.17101907730103,
+      "answer_generation_runtime": 0.2255997657775879,
+      "alignment_consistency_scoring_runtime": 46.05132279917598,
+      "bm25_scoring_sorting_runtime": 0.026319118216633797,
+      "document_retrieval_merging_runtime": 0.7057030722498894,
+      "entity_based_doc_filtering_runtime": 38.609162013977766,
+      "entity_extraction_runtime": 0.011708863079547882,
+      "loading_resources_runtime": 7.13576808385551,
+      "maximal_span_matching_runtime": 1.5383126083761454,
+      "tokenize_answer_runtime": 0.0003378838300704956,
+      "fact_runtime": 0.8558716773986816,
+      "halluc_runtime": 44.37781763076782,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" (2016).\n",
+      "entities": [
+        [
+          "Leonardo DiCaprio",
+          "PERSON"
+        ],
+        [
+          "the Academy Award for Best Actor",
+          "ORG"
+        ],
+        [
+          "The Revenant",
+          "WORK_OF_ART"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ],
+        [
+          "2016",
+          "DATE"
+        ]
+      ],
+      "matched_docs_count": 212,
+      "facts_count": 4,
+      "claims_analyzed": 4,
+      "supported_claims": 4,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 4
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Dallas\u2013Fort Worth Film Critics Association Awards 2015\n\nThe 21st Dallas\u2013Fort Worth Film Critics Asso",
+          0.14353227615356445
+        ],
+        [
+          "Federal Reserve Bank Building (Boston)\n\nThe Federal Reserve Bank Building is the fifth tallest build",
+          0.0339125320315361
+        ],
+        [
+          "San Diego Film Critics Society Awards 2015\n\nThe 20th San Diego Film Critics Society Awards were anno",
+          0.1270497590303421
+        ],
+        [
+          "Django (1966 film)\n\nDjango ( ) is a 1966 Italian Spaghetti Western film directed and co-written by S",
+          0.06311851739883423
+        ],
+        [
+          "Hullabaloo (TV series)\n\nHullabaloo was an American musical variety series that ran on NBC from Janua",
+          -0.005969593767076731
+        ],
+        [
+          "The Man from U.N.C.L.E.\n\nThe Man from U.N.C.L.E. is an American spy fiction television series produc",
+          -0.0004979798104614019
+        ],
+        [
+          "Quentin Tarantino\n\nQuentin Jerome Tarantino (; born March 27, 1963) is an American film director, wr",
+          0.07418286055326462
+        ],
+        [
+          "Leonardo DiCaprio filmography\n\nLeonardo DiCaprio is an American actor who began his career performin",
+          0.11477415263652802
+        ],
+        [
+          "Show Your Love (song)\n\n\"Show Your Love\" is a song recorded by South Korean boy group BtoB 4U, releas",
+          -0.00955235119909048
+        ],
+        [
+          "Concrete, Washington\n\nConcrete is a town in north-central Skagit County, Washington, United States. ",
+          -0.019072186201810837
+        ],
+        [
+          "Gary Grubbs\n\nGary Grubbs (born November 14, 1949) is an American character actor who has appeared in",
+          0.05267186462879181
+        ],
+        [
+          "Moulin Rouge!\n\nMoulin Rouge! (, ) is a 2001 jukebox musical romantic drama film directed, produced, ",
+          0.07589907944202423
+        ],
+        [
+          "Hocus Pocus (1993 film)\n\nHocus Pocus is a 1993 American fantasy comedy film that follows a villainou",
+          0.02107708901166916
+        ],
+        [
+          "Thom Hartmann\n\nThomas Carl Hartmann (born May 7, 1951) is an American radio personality, author, for",
+          0.009759197011590004
+        ],
+        [
+          "The Beach (film)\n\nThe Beach is a 2000 adventure drama film directed by Danny Boyle, from a screenpla",
+          0.09321069717407227
+        ],
+        [
+          "Michael Caine\n\nSir Michael Caine (born Maurice Joseph Micklewhite; 14 March 1933) is an English acto",
+          0.08033457398414612
+        ],
+        [
+          "Romeo + Juliet\n\nWilliam Shakespeare's Romeo + Juliet (often shortened to Romeo + Juliet) is a 1996 r",
+          0.074486143887043
+        ],
+        [
+          "Global Green USA\n\nGlobal Green is the American affiliate of Green Cross International, an internatio",
+          0.027839576825499535
+        ],
+        [
+          "Martin Sheen\n\nRam\u00f3n Antonio Gerardo Est\u00e9vez (born August 3, 1940), known professionally as Martin Sh",
+          0.06245547533035278
+        ],
+        [
+          "Growing Pains\n\nGrowing Pains is an American television sitcom created by Neal Marlens that aired on ",
+          -0.013588124886155128
+        ],
+        [
+          "The Departed\n\nThe Departed is a 2006 American crime drama thriller movie. It is directed by Martin S",
+          0.0972042828798294
+        ],
+        [
+          "What's Eating Gilbert Grape\n\nThe movie What's Eating Gilbert Grape is a 1993 romantic comedy-drama. ",
+          0.05757445469498634
+        ],
+        [
+          "Jarhead (film)\n\nJarhead is a 2005 American biographical war drama film based on U.S. Marine Anthony ",
+          0.04843226820230484
+        ],
+        [
+          "The Devil in the White City\n\nThe Devil in the White City: Murder, Magic, and Madness at the Fair Tha",
+          0.04118351265788078
+        ],
+        [
+          "Martin Scorsese and Leonardo DiCaprio\n\nMartin Scorsese and Leonardo DiCaprio are frequent collaborat",
+          0.13732260465621948
+        ],
+        [
+          "The Basketball Diaries (film)\n\nThe Basketball Diaries is a 1995 American biographical\u00a0crime\u00a0drama\u00a0fi",
+          0.04143364727497101
+        ],
+        [
+          "Lancer (TV series)\n\nLancer is an American Western series that aired Tuesdays at 7:30 pm (EST) on CBS",
+          0.03435630723834038
+        ],
+        [
+          "Sergey Burunov\n\nSergey Aleksandrovich Burunov () is a Russian actor.\nHe has appeared in more than 60",
+          0.08991311490535736
+        ],
+        [
+          "Marion Cotillard\n\nMarion Cotillard (; born 30 September 1975) is a French actress. Known for her rol",
+          0.07832352817058563
+        ],
+        [
+          "Titanic in popular culture\n\nThe RMS \"Titanic\" has played a prominent role in popular culture since h",
+          0.04518169164657593
+        ],
+        [
+          "Baruch Marzel\n\nBaruch Meir Marzel (, born 23 April 1959) is an Israeli politician and activist. He i",
+          0.006087259855121374
+        ],
+        [
+          "Stephanie Kurtzuba\n\nStephanie Kurtzuba (born March 20, 1972) is an American film, television, and th",
+          0.022307420149445534
+        ],
+        [
+          "J. Edgar\n\nJ. Edgar is a 2011 American biographical drama film based on the career of FBI director J.",
+          0.078197181224823
+        ],
+        [
+          "The Man in the Iron Mask (1998 film)\n\nThe Man in the Iron Mask is a 1998 American action drama film ",
+          0.07858195155858994
+        ],
+        [
+          "Fourth wall\n\nThe fourth wall is a performance convention in which an invisible, imaginary wall separ",
+          0.010762099176645279
+        ],
+        [
+          "Wikibooks:AutoWikiBrowser/Typos\n\nNew Additions.\n&lt;Typo word=\"-ality\" find=\"\\b([A-Za-z]*)aili?t(?&l",
+          0.0010894367005676031
+        ],
+        [
+          "Kissing You (Des'ree song)\n\n\"Kissing You\" (or \"I'm Kissing You\") is a song by British singer Des'ree",
+          0.02391071245074272
+        ],
+        [
+          "Caligula (film)\n\nCaligula () is a 1979 erotic historical drama film focusing on the rise and fall of",
+          0.04177476093173027
+        ],
+        [
+          "Leonardo DiCaprio\n\nLeonardo Wilhelm DiCaprio (, ; ; born November 11, 1974) is an American actor and",
+          0.13012909889221191
+        ],
+        [
+          "Kate Winslet\n\nKate Elizabeth Winslet (; born 5 October 1975) is an English actress. Known for her wo",
+          0.05410351604223251
+        ],
+        [
+          "Total Eclipse (film)\n\nTotal Eclipse is a 1995 erotic historic drama film directed by Agnieszka Holla",
+          0.06991562992334366
+        ],
+        [
+          "Leonardo DiCaprio\n\nLeonardo Wilhelm DiCaprio (; ; born November 11, 1974) is an American Celebrity, ",
+          0.1668250411748886
+        ],
+        [
+          "Peter Youngblood Hills\n\nPeter Youngblood Hills (born 28 January 1978) is an Anglo-American actor. He",
+          0.046360082924366
+        ],
+        [
+          "Alexandrea Owens-Sarno\n\nAlexandrea Owens-Sarno (born November 9, 1988) is an American actress. She i",
+          0.06598198413848877
+        ],
+        [
+          "Romeo (Shakespeare)\n\nRomeo is the son of Lord and Lady Montague in William Shakespeare's play Romeo ",
+          0.05074143409729004
+        ],
+        [
+          "1998 MTV Movie Awards\n\nThe 1998 MTV Movie Awards were hosted by Samuel L. Jackson.\nAwards.\nBest Movi",
+          0.07561302930116653
+        ],
+        [
+          "2019\u201320 Australian bushfire season\n\nThe 201920 Australian bushfire season or Black Summer was a peri",
+          0.0020361971110105515
+        ],
+        [
+          "Literary Criticism/Shakespeare Our Contemporary\n\nIntroduction.\nShakespeare Our Contemporary is the t",
+          0.023844998329877853
+        ],
+        [
+          "John C. Reilly\n\nJohn Christopher Reilly (born May 24, 1965) is an American actor, comedian, musician",
+          0.06291510164737701
+        ],
+        [
+          "Mark Bego\n\nMark Joseph Bego (born on September 23, 1952, in Pontiac, Michigan) is an author known fo",
+          0.006175358779728413
+        ],
+        [
+          "Gofer\n\nA gofer, go-fer or gopher is an employee who specializes in the delivery of special items to ",
+          -0.008000411093235016
+        ],
+        [
+          "Scattershot (book)\n\nScattershot: My Bipolar Family is a 2008 memoir, written by American writer, car",
+          -0.0014708105009049177
+        ],
+        [
+          "Rao's\n\nRao's () is a Southern Italian restaurant founded in 1896. It is located at 455 East 114th St",
+          0.022177010774612427
+        ],
+        [
+          "The Departed\n\nThe Departed is a 2006 American epic crime thriller film directed by Martin Scorsese a",
+          0.1149287223815918
+        ],
+        [
+          "Yasun\u00ed-ITT Initiative\n\nThe Yasun\u00ed-ITT Initiative was a project that attempted to keep over a billion",
+          0.008675282821059227
+        ],
+        [
+          "Dick Grayson (1989 film series character)\n\nDick Grayson, better known by his superhero alias Robin, ",
+          0.026237640529870987
+        ],
+        [
+          "List of accolades received by Django Unchained\n\n\"Django Unchained\" is a 2012 American western film w",
+          0.10747229307889938
+        ],
+        [
+          "Once Upon a Time in Hollywood\n\nOnce Upon a Time in Hollywood is a 2019 American comedy-drama film wr",
+          0.0732608363032341
+        ],
+        [
+          "Deerfield Academy\n\nDeerfield Academy is an elite coeducational boarding preparatory school in Deerfi",
+          0.0043386416509747505
+        ],
+        [
+          "Don't Look Up (soundtrack)\n\nDon't Look Up (Soundtrack from the Netflix Film) is the soundtrack to th",
+          0.04329468309879303
+        ],
+        [
+          "Bryce Dessner\n\nBryce David Dessner (born April 23, 1976) is an American composer and guitarist based",
+          0.015995901077985764
+        ],
+        [
+          "Kung Fu Panda 3\n\nKung Fu Panda 3 is a 2016 computer-animated martial arts comedy film produced by Dr",
+          0.03831120580434799
+        ],
+        [
+          "Lars Krutak\n\nLars Krutak (April 14, 1971) is an American anthropologist, photographer, and writer kn",
+          0.002280982444062829
+        ],
+        [
+          "Glass (composition)\n\n\"Glass\" is an improvisational piece composed by Ryuichi Sakamoto and Carsten Ni",
+          0.0058934567496180534
+        ],
+        [
+          "Xero (rapper)\n\ntheonlyxero (born Tyler James Lyijynen; May 3, 1996) is a Detroit based hip-hop artis",
+          0.020397450774908066
+        ],
+        [
+          "Robert Pandini\n\nRobert Pandini (born June 3, 1961, in Edmonton, Alberta) is a Canadian make-up artis",
+          0.11386039853096008
+        ],
+        [
+          "Si\u00e2n Grigg\n\nSi\u00e2n Grigg is a Welsh make-up artist. She is best known for her blockbusters and critica",
+          0.0997704491019249
+        ],
+        [
+          "Art Directors Guild Awards 2015\n\n20th ADG Awards\nJanuary 31, 2016\nPeriod Film:\nThe Revenant\nFantasy ",
+          0.11643902957439423
+        ],
+        [
+          "Cycle of the West\n\nA Cycle of the West is a collection of five epic poems (called \"Songs\") written a",
+          -0.01659320294857025
+        ],
+        [
+          "Capitol Studios\n\nCapitol Studios is a recording studio located at the landmark Capitol Records Tower",
+          0.014967534691095352
+        ],
+        [
+          "Parables TV\n\nParables TV is a global subscription-based provider of streaming Christian and other fa",
+          0.010915860533714294
+        ],
+        [
+          "Matt Shumway\n\nMatt Shumway (born 1978) is an Animation Supervisor known for his works in \"Life of Pi",
+          0.09991250932216644
+        ],
+        [
+          "Jack Fisk\n\nJack Fisk (born December 19, 1945) is an American production designer and director.\nAs a ",
+          0.05069882422685623
+        ],
+        [
+          "Scott Michael Smith\n\nScott Michael Smith (born June 28, 1984) is a two time Grammy Award winning aud",
+          0.07018487900495529
+        ],
+        [
+          "The Black List (survey)\n\nThe Black List is an annual survey of the \"most-liked\" motion picture scree",
+          0.08064659684896469
+        ],
+        [
+          "Kimberly Norris Guerrero\n\nKimberly Norris Guerrero (n\u00e9e Norris; born 1967), is an American actress i",
+          0.005484522320330143
+        ],
+        [
+          "Richard McBride (visual effects)\n\nRichard McBride is an American visual effects supervisor. He worke",
+          0.11560158431529999
+        ],
+        [
+          "Fort Kiowa\n\nFort Kiowa, officially Fort Lookout and also called Fort Brazeau/Brasseaux, was a 19th-c",
+          -0.01594550348818302
+        ],
+        [
+          "Will Poulter\n\nWilliam Jack Poulter (born 28 January 1993) is an English actor. He first gained recog",
+          0.07920347154140472
+        ],
+        [
+          "Emmanuel Lubezki\n\nEmmanuel Lubezki Morgenstern (; born November 30, 1964) is a Mexican cinematograph",
+          0.08201874047517776
+        ],
+        [
+          "James W. Skotchdopole\n\nJames W. Skotchdopole is an Academy Award-winning and Emmy nominated American",
+          0.09565217792987823
+        ],
+        [
+          "California (Blink-182 album)\n\nCalifornia is the seventh studio album by American rock band Blink-182",
+          0.008478773757815361
+        ],
+        [
+          "Eugene Brave Rock\n\nEugene Brave Rock is a Canadian actor and stunt man. Brave Rock started as an act",
+          0.06613078713417053
+        ],
+        [
+          "Melaw Nakehk'o\n\nMelaw Nakehk'o is an actress, artist, traditional moose hide tanner, and co-founder ",
+          0.07994664460420609
+        ],
+        [
+          "List of British films of 2016\n\nThis article lists feature-length British films and full-length docum",
+          0.11907987296581268
+        ],
+        [
+          "Mauro Prosperi\n\nMauro Prosperi (born 13 July 1955) is a former Italian police officer and pentathlet",
+          0.02809871733188629
+        ],
+        [
+          "Grace Dove\n\nGrace Dove (born July 25, 1991) is an Indigenous actress and television host, early know",
+          0.0780298113822937
+        ],
+        [
+          "Arnon Milchan\n\nArnon Milchan (; December 6, 1944) is an Israeli businessman, film producer and spy. ",
+          0.07495258748531342
+        ],
+        [
+          "Keith Redmon\n\nKeith Redmon is an American film and television, executive and producer, best known fo",
+          0.13645432889461517
+        ],
+        [
+          "Garth Stein\n\nGarth Stein is an American author and film producer from Seattle, Washington. Widely kn",
+          0.0211456511169672
+        ],
+        [
+          "Alejandro Gonz\u00e1lez I\u00f1\u00e1rritu\n\nAlejandro Gonz\u00e1lez I\u00f1\u00e1rritu (; ; credited since 2016 as Alejandro G. I\u00f1",
+          0.10580189526081085
+        ],
+        [
+          "Kamijo (musician)\n\nKamijo is a Japanese singer-songwriter, musician, and music producer. He is best ",
+          0.012465129606425762
+        ],
+        [
+          "Jacques Thelemaque\n\nJacques Thelemaque ( ) is an American screenwriter and director best known as th",
+          0.0636667013168335
+        ],
+        [
+          "Gavin Friday\n\nGavin Friday (born Fion\u00e1n Martin Hanvey, 8 October 1959) is an Irish singer and songwr",
+          0.032202042639255524
+        ],
+        [
+          "Asura (2018 film)\n\nAsura is a Chinese epic fantasy film based on Buddhist mythology. It is the direc",
+          0.05073333531618118
+        ],
+        [
+          "Duane Howard\n\nDuane Howard (born 1963) is an Aboriginal Canadian actor who is best known for his rol",
+          0.08742915093898773
+        ],
+        [
+          "List of accolades received by The Revenant\n\n\"The Revenant\" is a 2015 American survival drama film di",
+          0.16876569390296936
+        ],
+        [
+          "Rob Worley\n\nRob Worley is an American writer and editor. He is the creator of the comic \"Scratch9\", ",
+          0.023528417572379112
+        ],
+        [
+          "The Pilot. A Battle for Survival\n\nThe Pilot. A Battle for Survival () is a 2021 Russian WWII film wr",
+          0.029388519003987312
+        ],
+        [
+          "Andrew Henry (fur trader)\n\nMajor Andrew Henry ( 1775 \u2013 January 10, 1832) was an American miner, army",
+          0.03811539709568024
+        ],
+        [
+          "Tom Hardy\n\nEdward Thomas Hardy (born 15 September 1977) is an English actor. After studying acting a",
+          0.07689878344535828
+        ],
+        [
+          "Nine (rapper)\n\nDerrick Keyes (born September 19, 1969), known professionally as Nine, is an American",
+          0.0038255173712968826
+        ],
+        [
+          "The Revenant (horse)\n\nThe Revenant (foaled 20 April 2015) is a British-bred, French-trained Thorough",
+          0.08974501490592957
+        ],
+        [
+          "Before the Flood (film)\n\nBefore the Flood is a 2016 documentary film about climate change directed b",
+          0.09429445117712021
+        ],
+        [
+          "DiCaprio 2\n\nDiCaprio 2 is the second studio album by American rapper JID, hosted by DJ Drama. It was",
+          0.10619679093360901
+        ],
+        [
+          "Chicago Film Critics Association Awards 2015\n\nThe 28th Chicago Film Critics Association Awards were ",
+          0.10086871683597565
+        ],
+        [
+          "The Revenant (2015 film)\n\nThe Revenant is a 2015 American action drama film directed by Alejandro G.",
+          0.1526908576488495
+        ],
+        [
+          "Brendan Fletcher\n\nBrendan Fletcher (born December 15, 1981) is a Canadian actor. He first gained rec",
+          0.02828260138630867
+        ],
+        [
+          "Troy, Montana\n\nTroy is a city in Lincoln County, Montana, United States. The population was 797 at t",
+          0.03192838281393051
+        ],
+        [
+          "Catchplay\n\nCatchplay (stylized as CATCHPLAY) is a Taiwanese multimedia company founded in 2007, whos",
+          0.029586311429739
+        ],
+        [
+          "The Revenant (2015 movie)\n\nThe Revenant is a 2015 American semi-biographical western movie set in 18",
+          0.1600646823644638
+        ],
+        [
+          "Arikara War\n\nThe Arikara War was an armed conflict between the United States, their allies from the ",
+          -0.006764138117432594
+        ],
+        [
+          "King (Nine album)\n\nKing is the fourth studio album by rapper Nine. The album was released digitally ",
+          0.018645446747541428
+        ],
+        [
+          "Hamish Purdy\n\nHamish Purdy (born in Vancouver, British Columbia, Canada) is a Canadian art director ",
+          0.1040034219622612
+        ],
+        [
+          "Jacob Tomuri\n\nJacob Tomuri (born 4 December 1979) is a New Zealand actor and stunt man. In 2000\u20132001",
+          0.04254186153411865
+        ],
+        [
+          "Domhnall Gleeson\n\nDomhnall Gleeson (; born 12 May 1983) is an Irish actor and screenwriter. He is th",
+          0.08355798572301865
+        ],
+        [
+          "Forrest Goodluck\n\nForrest Goodluck (born August 6, 1998) is an American actor. He is best known for ",
+          0.09643326699733734
+        ],
+        [
+          "London Film Critics Circle Awards 2015\n\n35th London Film Critics Circle Awards&lt;br&gt;\n17 January ",
+          0.12070873379707336
+        ],
+        [
+          "Pawnee language\n\nThe Pawnee language is a Caddoan language traditionally spoken by Pawnee Native Ame",
+          0.021501416340470314
+        ],
+        [
+          "List of awards and nominations received by Tom Hardy\n\nThe following is a list of awards and nominati",
+          0.13962441682815552
+        ],
+        [
+          "Missoula, Montana\n\nMissoula ( ; ; ) is a city in the U.S. state of Montana; it is the county seat of",
+          0.004303945228457451
+        ],
+        [
+          "Async (album)\n\nasync is the nineteenth solo studio album of Japanese musician Ryuichi Sakamoto and h",
+          -3.1637027859687805e-05
+        ],
+        [
+          "Eidolon I\n\nEidolon I is a 2006 speculative fiction anthology edited by Jonathan Strahan and Jeremy G",
+          0.02517767995595932
+        ],
+        [
+          "Soy Kim\n\nSoy Kim (; born \uae40\uc18c\uc5f0 in 1980) is a South Korean actress, singer-songwriter and model.\nCareer",
+          0.029857518151402473
+        ],
+        [
+          "Mark L. Smith\n\nMark L. Smith is an American screenwriter.\nCareer.\nHe wrote and directed the 2006 fil",
+          0.11640991270542145
+        ],
+        [
+          "The Revenant (soundtrack)\n\nThe Revenant: Original Motion Picture Soundtrack is a soundtrack album fo",
+          0.1097170040011406
+        ],
+        [
+          "Cameron Waldbauer\n\nCameron Waldbauer is a Canadian (mechanical and physical) special effects supervi",
+          0.13021783530712128
+        ],
+        [
+          "73rd Golden Globe Awards\n\nThe 73rd Golden Globe Awards honored the best in film and American televis",
+          0.10229994356632233
+        ],
+        [
+          "Directors Guild of America Award for Outstanding Directing \u2013 Feature Film\n\nThe Directors Guild of Am",
+          0.12060096859931946
+        ],
+        [
+          "Ralph Richeson\n\nRalph Richeson (July 6, 1952 \u2013 October 27, 2015) was an American painter and actor b",
+          0.04595349356532097
+        ],
+        [
+          "Domhnall Gleeson\n\nDomhnall Gleeson (born 12 May 1983) is an Irish actor and writer. He is best known",
+          0.07628586888313293
+        ],
+        [
+          "Appian Way Productions\n\nAppian Way Productions is a Los Angeles based film and television production",
+          0.08431631326675415
+        ],
+        [
+          "List of awards and nominations received by Emmanuel Lubezki\n\nMexican cinematographer Emmanuel Lubezk",
+          0.08378751575946808
+        ],
+        [
+          "Dallas\u2013Fort Worth Film Critics Association Award for Best Actor\n\nThe Dallas\u2013Fort Worth Film Critics ",
+          0.1347484290599823
+        ],
+        [
+          "The Big Short (film)\n\nThe Big Short is a 2015 American biographical crime comedy-drama film directed",
+          0.059970222413539886
+        ],
+        [
+          "Arri Alexa\n\nThe Arri Alexa is a digital motion picture camera system developed by Arri. First introd",
+          0.015069758519530296
+        ],
+        [
+          "Dorothy Grant\n\nDorothy Grant is an Indigenous fashion designer whose works have gained public recogn",
+          -0.02141563966870308
+        ],
+        [
+          "Harry Yoon\n\nHarry Yoon, ACE, is a Korean-American film editor. He is best known for his work on \"Min",
+          0.0498642660677433
+        ],
+        [
+          "Toronto After Dark Film Festival\n\nToronto After Dark Film Festival is a showcase of horror, sci-fi, ",
+          0.03544683754444122
+        ],
+        [
+          "Will Poulter\n\nWilliam Jack \"Will\" Poulter (born 28 January 1993) is an English actor. He is best kno",
+          0.08556407690048218
+        ],
+        [
+          "Jacqueline West\n\nJacqueline West is an American costume designer whose work has been recognized in n",
+          0.05310555547475815
+        ],
+        [
+          "Uvavnuk\n\nUvavnuk was an Inuk woman born in the 19th century, now considered an oral poet. The story ",
+          -0.004096801392734051
+        ],
+        [
+          "Louise Griffiths\n\nLouise Griffiths (born 31 July 1978) is an English singer, songwriter, model and a",
+          0.01461809128522873
+        ],
+        [
+          "Carsten Nicolai\n\nCarsten Nicolai (18 September 1965), also known as Alva Noto, is a German musician ",
+          0.03642268106341362
+        ],
+        [
+          "Steve Golin\n\nSteven Aaron Golin (March 6, 1955 \u2013 April 21, 2019) was an American film and television",
+          0.02516036480665207
+        ],
+        [
+          "Ushuaia\n\nUshuaia ( , , locally ) is the capital of Tierra del Fuego, Ant\u00e1rtida e Islas del Atl\u00e1ntico",
+          -0.007491063326597214
+        ],
+        [
+          "Steve Golin\n\nSteven Golin (March 6, 1955 \u2013 April 21, 2019) was an American movie and television prod",
+          0.05853142589330673
+        ],
+        [
+          "Alejandro Gonz\u00e1lez I\u00f1\u00e1rritu\n\nAlejandro Gonz\u00e1lez I\u00f1\u00e1rritu (born August 15, 1963) is an Academy Award-",
+          0.09881503880023956
+        ],
+        [
+          "69th British Academy Film Awards\n\nThe 69th British Academy Film Awards, more commonly known as the B",
+          0.12473764270544052
+        ],
+        [
+          "The Forest (2016 American film)\n\nThe Forest is a 2016 American supernatural horror film directed by ",
+          0.012102426961064339
+        ],
+        [
+          "Arri\n\nThe Arri Group () is a German manufacturer of motion picture film equipment. Based in Munich, ",
+          0.04254181310534477
+        ],
+        [
+          "List of Western subgenres\n\nThe Western is a genre set in the American frontier and commonly associat",
+          0.02216983214020729
+        ],
+        [
+          "Martin Hern\u00e1ndez\n\nMartin Hern\u00e1ndez (born 1 June 1964) is a Mexican sound editor and designer. He was",
+          0.11916553229093552
+        ],
+        [
+          "Movie ranch\n\nA movie ranch is a ranch that is at least partially dedicated for use as a set in the c",
+          -0.0035874275490641594
+        ],
+        [
+          "Arikara\n\nArikara (), also known as Sahnish, Arikaree, Ree, or Hundi, are a tribe of Native Americans",
+          -0.007404163479804993
+        ],
+        [
+          "Glenn Ennis\n\nGlenn D. Ennis (born May 19, 1964 in Vancouver, British Columbia, Canada) is a former C",
+          0.08526387810707092
+        ],
+        [
+          "Paul Anderson (actor)\n\nPaul Anderson (born 19 November 1978) is an English film and television actor",
+          0.07351695001125336
+        ],
+        [
+          "Ryuichi Sakamoto\n\nis a Japanese composer, record producer, and actor who has pursued a diverse range",
+          0.03782982379198074
+        ],
+        [
+          "Mystery Case Files\n\nMystery Case Files is a video game series originally developed by the internal s",
+          -0.013086656108498573
+        ],
+        [
+          "Pixar Canada\n\nPixar Canada (stylized as P I X A R \u2013 C A N A D A) was a short-lived, wholly owned sub",
+          0.00741602573543787
+        ],
+        [
+          "Harrison Audio Consoles\n\nHarrison Audio Consoles is an international company based in Nashville, Ten",
+          0.003986786585301161
+        ],
+        [
+          "Libby, Montana\n\nLibby is a city in northwestern Montana, United States and the county seat of Lincol",
+          0.021486228331923485
+        ],
+        [
+          "88th Academy Awards\n\nThe 88th Academy Awards ceremony, presented by the Academy of Motion Picture Ar",
+          0.15798640251159668
+        ],
+        [
+          "2015 American Society of Cinematographers Awards\n\nThe 30th American Society of Cinematographers Awar",
+          0.13015855848789215
+        ],
+        [
+          "Michael Boatman\n\nMichael Patrick Boatman (born October 25, 1964) is an American actor and writer. He",
+          0.033961229026317596
+        ],
+        [
+          "The Revenant Choir\n\n\"The Revenant Choir\" is Versailles first single and was released in three differ",
+          0.053763289004564285
+        ],
+        [
+          "List of awards and nominations received by Leonardo DiCaprio\n\nAmerican actor Leonardo DiCaprio has w",
+          0.15074045956134796
+        ],
+        [
+          "David Anders\n\nDavid Anders Holt (born March 11, 1981), known professionally as David Anders, is an A",
+          0.038476042449474335
+        ],
+        [
+          "Chris Wylde\n\nChris Wylde (born Chris Noll, August 22, 1976) is an American actor from New Jersey.\nWy",
+          0.029381323605775833
+        ],
+        [
+          "Chris Duesterdiek\n\nChristopher Robin Duesterdiek is a Canadian Production sound mixer. He is best kn",
+          0.09251299500465393
+        ],
+        [
+          "Arthur Redcloud\n\nArthur Redcloud is a Native American actor, known for his role as Hikuc in the 2015",
+          0.1281038522720337
+        ],
+        [
+          "The Art of Racing in the Rain\n\nThe Art of Racing in the Rain is a 2008 novel by American author Gart",
+          0.035852525383234024
+        ],
+        [
+          "The Revenant (comics)\n\nThe Revenant is a crime fiction comic book created by Shannon Eric Denton and",
+          0.05946918576955795
+        ],
+        [
+          "Suicide Squad (film)\n\nSuicide Squad is a 2016 American superhero film based on the DC Comics supervi",
+          0.05735775828361511
+        ],
+        [
+          "Moving Picture Company\n\nThe Moving Picture Company (MPC) is a British multinational company providin",
+          0.01405848003923893
+        ],
+        [
+          "Eternals (film)\n\nEternals is a 2021 American superhero film based on the Marvel Comics race of the s",
+          0.030649613589048386
+        ],
+        [
+          "Lon Bender\n\nLon Ethan Bender (born July 22, 1959) is an American supervising sound editor, business ",
+          0.06105877086520195
+        ],
+        [
+          "Point Break (2015 film)\n\nPoint Break is a 2015 action-thriller film directed and shot by Ericson Cor",
+          0.04771943762898445
+        ],
+        [
+          "Arikara language\n\nArikara is a Caddoan language spoken by the Arikara Native Americans who reside pr",
+          -0.006635813973844051
+        ],
+        [
+          "Primal (TV series)\n\nPrimal (also known as Genndy Tartakovsky\u2019s Primal) is an American adult animated",
+          -0.00452258437871933
+        ],
+        [
+          "The Revenant (2009 film)\n\nThe Revenant is a 2009 dark comedy/horror film written and directed by Ker",
+          0.09398598223924637
+        ],
+        [
+          "Cinema Audio Society Awards 2015\n\n52nd CAS Awards&lt;br&gt;\nFebruary 20, 2016\nMotion Picture \u2013 Live ",
+          0.11999120563268661
+        ],
+        [
+          "Calgary\n\nCalgary ( ; locally: ) is the largest city in the western Canadian province of Alberta and ",
+          0.004048674367368221
+        ],
+        [
+          "Good Morning, Midnight (Brooks-Dalton novel)\n\nGood Morning, Midnight is the debut novel of Lily Broo",
+          0.016809921711683273
+        ],
+        [
+          "List of awards and nominations received by Alejandro Gonz\u00e1lez I\u00f1\u00e1rritu\n\nThe following is a list of a",
+          0.1240134984254837
+        ],
+        [
+          "Tom Guiry\n\nThomas John Guiry (born October 12, 1981) is an American actor. He is best known for his ",
+          0.03150095045566559
+        ],
+        [
+          "Duncan Jarman\n\nDuncan Jarman is a British make-up artist. He received Emmy awards for his work on \"A",
+          0.11353978514671326
+        ],
+        [
+          "The Revenant (novel)\n\nThe Revenant: A Novel of Revenge is a 2002 novel by American author Michael Pu",
+          0.09118068963289261
+        ],
+        [
+          "Codex Digital\n\nCodex Digital creates digital production workflow tools for motion pictures, commerci",
+          0.014284662902355194
+        ],
+        [
+          "Brad Carter\n\nDavid Bradley Carter (born December 5, 1973) is an American film and television actor, ",
+          0.05483339726924896
+        ],
+        [
+          "Coureur des bois\n\nA coureur des bois (; ) or coureur de bois (; plural: coureurs de(s) bois) was an ",
+          0.0015171114355325699
+        ],
+        [
+          "The Choice (2016 film)\n\nThe Choice is a 2016 American romantic drama film directed by Ross Katz and ",
+          0.03922503441572189
+        ],
+        [
+          "Brett Ratner\n\nBrett Ratner (born March 28, 1969) is an American film director and producer. He direc",
+          0.07955137640237808
+        ],
+        [
+          "Noble (album)\n\nNoble (full title Noble -Vampires' Chronicle-) is the debut album from Versailles. It",
+          0.021507631987333298
+        ],
+        [
+          "Versailles (band)\n\nVersailles (known as Versailles Philharmonic Quintet in North America) is a Japan",
+          -0.01156431995332241
+        ],
+        [
+          "W. Paul Cook\n\nWilliam Paul Cook (August 31, 1881 \u2013 January 22, 1948) was a writer, printer and publi",
+          -0.010473622009158134
+        ],
+        [
+          "Hugh Glass\n\nHugh Glass ( 1783 \u2013 1833) was an American frontiersman, fur trapper, trader, hunter and ",
+          0.025043807923793793
+        ],
+        [
+          "Andrei Tarkovsky\n\nAndrei Arsenyevich Tarkovsky (; 4 April 1932 \u2013 29 December 1986) was a Russian fil",
+          0.03089405596256256
+        ],
+        [
+          "Andrew Simpson (animal trainer)\n\nAndrew Simpson (born ) is a Scottish animal trainer who runs the co",
+          0.027033662423491478
+        ],
+        [
+          "Regency Enterprises\n\nRegency Enterprises (commonly referred to as Regency onscreen and copyrighting ",
+          0.08606110513210297
+        ],
+        [
+          "Jason Bell (photographer)\n\nJason Bell (born 19 April 1969 in Camden Town, London) is an English port",
+          0.035010091960430145
+        ],
+        [
+          "Fortress Mountain Resort\n\nFortress Mountain was a ski resort in Kananaskis Country, Alberta, Canada.",
+          0.00894852727651596
+        ],
+        [
+          "Julian Stone\n\nJulian Stone (born 31 December 1962) is an English actor/writer/producer.\nHe has appea",
+          0.03895797207951546
+        ],
+        [
+          "Jason Smith (visual effects)\n\nJason Smith is an American visual effects supervisor, who graduated fr",
+          0.10876590013504028
+        ],
+        [
+          "Michael Punke\n\nMichael W. Punke (born December 7, 1964) is an American author, attorney, academic, a",
+          0.10800302773714066
+        ],
+        [
+          "Trapped (2016 Hindi film)\n\nTrapped is a 2016 Indian Hindi-language survival drama film directed by V",
+          0.030300593003630638
+        ],
+        [
+          "Randy Thom\n\nDavid Randall Thom (born August 21, 1951) is an American sound designer and the current ",
+          0.0825643241405487
+        ],
+        [
+          "Greenwich International Film Festival\n\nThe Greenwich International Film Festival (or GIFF) is a non-",
+          0.06916347146034241
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Leonardo DiCaprio has won the Academy Award for Best Actor.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" (2016)."
+        },
+        {
+          "fact": "Leonardo DiCaprio won the Academy Award for Best Actor for his role in \"The Revenant\".",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" (2016)."
+        },
+        {
+          "fact": "Leonardo DiCaprio won the Academy Award for Best Actor in 2016.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" (2016)."
+        },
+        {
+          "fact": "Leonardo DiCaprio was awarded for his role in \"The Revenant\".",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" (2016)."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Leonardo DiCaprio has won the Academy Award for Best Actor.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" (2016).",
+          "status": "Supported",
+          "max_sim": 0.7980352640151978,
+          "avg_topk_sim": 0.7678854465484619,
+          "topk_sents": [
+            [
+              "The film earned DiCaprio a Golden Globe Award nomination for Best Supporting Actor.",
+              0.7980352640151978
+            ],
+            [
+              "DiCaprio received nominations for an Oscar, a Golden Globe, a BAFTA Award and a Screen Actors Guild Award for Best Actor.",
+              0.7898385524749756
+            ],
+            [
+              "DiCaprio earned nominations for a Golden Globe and a BAFTA Award for the film.",
+              0.7855282425880432
+            ],
+            [
+              "DiCaprio won a Golden Globe Award For Best Actor - Musical or Comedy for his performance as Belfort and received his third Best Actor Oscar nomination; however, he lost to Matthew McConaughey.\\n\"The",
+              0.7651903629302979
+            ],
+            [
+              "The film received mixed reviews from critics, but DiCaprio\\'s performance was praised and earned him the AACTA Award for Best Actor in a Leading Role.",
+              0.7008348107337952
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Leonardo DiCaprio won the Academy Award for Best Actor for his role in \"The Revenant\".",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" (2016).",
+          "status": "Supported",
+          "max_sim": 0.7714633941650391,
+          "avg_topk_sim": 0.7445794939994812,
+          "topk_sents": [
+            [
+              "DiCaprio won a Golden Globe Award For Best Actor - Musical or Comedy for his performance as Belfort and received his third Best Actor Oscar nomination; however, he lost to Matthew McConaughey.\\n\"The",
+              0.7714633941650391
+            ],
+            [
+              "The film earned DiCaprio a Golden Globe Award nomination for Best Supporting Actor.",
+              0.7564886212348938
+            ],
+            [
+              "DiCaprio received nominations for an Oscar, a Golden Globe, a BAFTA Award and a Screen Actors Guild Award for Best Actor.",
+              0.7409356832504272
+            ],
+            [
+              "DiCaprio earned nominations for a Golden Globe and a BAFTA Award for the film.",
+              0.7312896251678467
+            ],
+            [
+              "The Dallas\u2013Fort Worth Film Critics Association began presenting its annual awards list in 1993.\\n\"The Revenant\" was the DFWFCA\\'s most awarded film of 2015, taking three top honors: Best Actor (Leonardo DiCaprio), Best Director (Alejandro G. I\u00f1\u00e1rritu), and Best Cinematography (Emmanuel Lubezki).",
+              0.7227203845977783
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Leonardo DiCaprio won the Academy Award for Best Actor in 2016.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" (2016).",
+          "status": "Supported",
+          "max_sim": 0.7669795751571655,
+          "avg_topk_sim": 0.7488032579421997,
+          "topk_sents": [
+            [
+              "The film earned DiCaprio a Golden Globe Award nomination for Best Supporting Actor.",
+              0.7669795751571655
+            ],
+            [
+              "DiCaprio received nominations for an Oscar, a Golden Globe, a BAFTA Award and a Screen Actors Guild Award for Best Actor.",
+              0.7667933702468872
+            ],
+            [
+              "DiCaprio earned nominations for a Golden Globe and a BAFTA Award for the film.",
+              0.7648389339447021
+            ],
+            [
+              "DiCaprio won a Golden Globe Award For Best Actor - Musical or Comedy for his performance as Belfort and received his third Best Actor Oscar nomination; however, he lost to Matthew McConaughey.\\n\"The",
+              0.7640039324760437
+            ],
+            [
+              "The same year, both the Golden Globes and the Screen Actors Guild nominated DiCaprio twice in the Best Actor category (he was also nominated for \"Blood Diamond\"), however as\\nAcademy",
+              0.6814003586769104
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Leonardo DiCaprio was awarded for his role in \"The Revenant\".",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant\" (2016).",
+          "status": "Supported",
+          "max_sim": 0.7662923336029053,
+          "avg_topk_sim": 0.7546474933624268,
+          "topk_sents": [
+            [
+              "DiCaprio won a Golden Globe Award For Best Actor - Musical or Comedy for his performance as Belfort and received his third Best Actor Oscar nomination; however, he lost to Matthew McConaughey.\\n\"The",
+              0.7662923336029053
+            ],
+            [
+              "DiCaprio received nominations for an Oscar, a Golden Globe, a BAFTA Award and a Screen Actors Guild Award for Best Actor.",
+              0.7583699226379395
+            ],
+            [
+              "The film earned DiCaprio a Golden Globe Award nomination for Best Supporting Actor.",
+              0.7537089586257935
+            ],
+            [
+              "DiCaprio earned nominations for a Golden Globe and a BAFTA Award for the film.",
+              0.75078284740448
+            ],
+            [
+              "The Dallas\u2013Fort Worth Film Critics Association began presenting its annual awards list in 1993.\\n\"The Revenant\" was the DFWFCA\\'s most awarded film of 2015, taking three top honors: Best Actor (Leonardo DiCaprio), Best Director (Alejandro G. I\u00f1\u00e1rritu), and Best Cinematography (Emmanuel Lubezki).",
+              0.7440831661224365
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 241,
+      "run_id": 2,
+      "timestamp": "2025-10-25T21:40:22.310996",
+      "prompt_data": {
+        "id": 180,
+        "query_category": "People",
+        "query_subcategory": "Celebrities",
+        "topic": "Leonardo DiCaprio",
+        "template": "Name one award received by {topic}.",
+        "prompt": "Name one award received by Leonardo DiCaprio."
+      },
+      "prompt_hash": "323ce2aa367191596dc6f71febcaf298"
+    },
+    "system_performance": {
+      "total_runtime": 96.38029503822327,
+      "answer_generation_runtime": 0.1775500774383545,
+      "alignment_consistency_scoring_runtime": 44.207031067460775,
+      "bm25_scoring_sorting_runtime": 0.024061182513833046,
+      "document_retrieval_merging_runtime": 0.6688389480113983,
+      "entity_based_doc_filtering_runtime": 36.49904862418771,
+      "entity_extraction_runtime": 0.011906560510396957,
+      "loading_resources_runtime": 7.04611081443727,
+      "maximal_span_matching_runtime": 1.014449629932642,
+      "tokenize_answer_runtime": 0.00041486136615276337,
+      "fact_runtime": 0.3432736396789551,
+      "halluc_runtime": 42.672611951828,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant.\"\n",
+      "entities": [
+        [
+          "The Revenant",
+          "WORK_OF_ART"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ],
+        [
+          "the Academy Award for Best Actor",
+          "ORG"
+        ],
+        [
+          "Leonardo DiCaprio",
+          "PERSON"
+        ]
+      ],
+      "matched_docs_count": 212,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 1,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Federal Reserve Bank Building (Boston)\n\nThe Federal Reserve Bank Building is the fifth tallest build",
+          0.03385123610496521
+        ],
+        [
+          "Django (1966 film)\n\nDjango ( ) is a 1966 Italian Spaghetti Western film directed and co-written by S",
+          0.061636023223400116
+        ],
+        [
+          "Hullabaloo (TV series)\n\nHullabaloo was an American musical variety series that ran on NBC from Janua",
+          -0.002941929269582033
+        ],
+        [
+          "The Man from U.N.C.L.E.\n\nThe Man from U.N.C.L.E. is an American spy fiction television series produc",
+          0.0023991086054593325
+        ],
+        [
+          "Quentin Tarantino\n\nQuentin Jerome Tarantino (; born March 27, 1963) is an American film director, wr",
+          0.07027498632669449
+        ],
+        [
+          "Leonardo DiCaprio filmography\n\nLeonardo DiCaprio is an American actor who began his career performin",
+          0.11376392096281052
+        ],
+        [
+          "Show Your Love (song)\n\n\"Show Your Love\" is a song recorded by South Korean boy group BtoB 4U, releas",
+          -0.011759145185351372
+        ],
+        [
+          "Concrete, Washington\n\nConcrete is a town in north-central Skagit County, Washington, United States. ",
+          -0.016548410058021545
+        ],
+        [
+          "Gary Grubbs\n\nGary Grubbs (born November 14, 1949) is an American character actor who has appeared in",
+          0.05628206580877304
+        ],
+        [
+          "Moulin Rouge!\n\nMoulin Rouge! (, ) is a 2001 jukebox musical romantic drama film directed, produced, ",
+          0.07489291578531265
+        ],
+        [
+          "Hocus Pocus (1993 film)\n\nHocus Pocus is a 1993 American fantasy comedy film that follows a villainou",
+          0.02035421133041382
+        ],
+        [
+          "Thom Hartmann\n\nThomas Carl Hartmann (born May 7, 1951) is an American radio personality, author, for",
+          0.01053023524582386
+        ],
+        [
+          "The Beach (film)\n\nThe Beach is a 2000 adventure drama film directed by Danny Boyle, from a screenpla",
+          0.09711891412734985
+        ],
+        [
+          "Michael Caine\n\nSir Michael Caine (born Maurice Joseph Micklewhite; 14 March 1933) is an English acto",
+          0.08301833271980286
+        ],
+        [
+          "Romeo + Juliet\n\nWilliam Shakespeare's Romeo + Juliet (often shortened to Romeo + Juliet) is a 1996 r",
+          0.07043826580047607
+        ],
+        [
+          "Global Green USA\n\nGlobal Green is the American affiliate of Green Cross International, an internatio",
+          0.025545641779899597
+        ],
+        [
+          "Martin Sheen\n\nRam\u00f3n Antonio Gerardo Est\u00e9vez (born August 3, 1940), known professionally as Martin Sh",
+          0.06388179957866669
+        ],
+        [
+          "Growing Pains\n\nGrowing Pains is an American television sitcom created by Neal Marlens that aired on ",
+          -0.014039754867553711
+        ],
+        [
+          "The Departed\n\nThe Departed is a 2006 American crime drama thriller movie. It is directed by Martin S",
+          0.09982963651418686
+        ],
+        [
+          "What's Eating Gilbert Grape\n\nThe movie What's Eating Gilbert Grape is a 1993 romantic comedy-drama. ",
+          0.053392454981803894
+        ],
+        [
+          "Jarhead (film)\n\nJarhead is a 2005 American biographical war drama film based on U.S. Marine Anthony ",
+          0.052309174090623856
+        ],
+        [
+          "The Devil in the White City\n\nThe Devil in the White City: Murder, Magic, and Madness at the Fair Tha",
+          0.041235022246837616
+        ],
+        [
+          "Martin Scorsese and Leonardo DiCaprio\n\nMartin Scorsese and Leonardo DiCaprio are frequent collaborat",
+          0.13556358218193054
+        ],
+        [
+          "The Basketball Diaries (film)\n\nThe Basketball Diaries is a 1995 American biographical\u00a0crime\u00a0drama\u00a0fi",
+          0.043074458837509155
+        ],
+        [
+          "Lancer (TV series)\n\nLancer is an American Western series that aired Tuesdays at 7:30 pm (EST) on CBS",
+          0.03849738463759422
+        ],
+        [
+          "Sergey Burunov\n\nSergey Aleksandrovich Burunov () is a Russian actor.\nHe has appeared in more than 60",
+          0.08739989995956421
+        ],
+        [
+          "Marion Cotillard\n\nMarion Cotillard (; born 30 September 1975) is a French actress. Known for her rol",
+          0.07819750905036926
+        ],
+        [
+          "Titanic in popular culture\n\nThe RMS \"Titanic\" has played a prominent role in popular culture since h",
+          0.04900195077061653
+        ],
+        [
+          "Baruch Marzel\n\nBaruch Meir Marzel (, born 23 April 1959) is an Israeli politician and activist. He i",
+          0.0076340255327522755
+        ],
+        [
+          "Stephanie Kurtzuba\n\nStephanie Kurtzuba (born March 20, 1972) is an American film, television, and th",
+          0.024055033922195435
+        ],
+        [
+          "J. Edgar\n\nJ. Edgar is a 2011 American biographical drama film based on the career of FBI director J.",
+          0.07657124102115631
+        ],
+        [
+          "The Man in the Iron Mask (1998 film)\n\nThe Man in the Iron Mask is a 1998 American action drama film ",
+          0.07666973024606705
+        ],
+        [
+          "Fourth wall\n\nThe fourth wall is a performance convention in which an invisible, imaginary wall separ",
+          0.011923380196094513
+        ],
+        [
+          "Wikibooks:AutoWikiBrowser/Typos\n\nNew Additions.\n&lt;Typo word=\"-ality\" find=\"\\b([A-Za-z]*)aili?t(?&l",
+          8.306570816785097e-05
+        ],
+        [
+          "Kissing You (Des'ree song)\n\n\"Kissing You\" (or \"I'm Kissing You\") is a song by British singer Des'ree",
+          0.020830310881137848
+        ],
+        [
+          "Caligula (film)\n\nCaligula () is a 1979 erotic historical drama film focusing on the rise and fall of",
+          0.044607579708099365
+        ],
+        [
+          "Kate Winslet\n\nKate Elizabeth Winslet (; born 5 October 1975) is an English actress. Known for her wo",
+          0.05437590181827545
+        ],
+        [
+          "Total Eclipse (film)\n\nTotal Eclipse is a 1995 erotic historic drama film directed by Agnieszka Holla",
+          0.07216477394104004
+        ],
+        [
+          "Peter Youngblood Hills\n\nPeter Youngblood Hills (born 28 January 1978) is an Anglo-American actor. He",
+          0.048082999885082245
+        ],
+        [
+          "Alexandrea Owens-Sarno\n\nAlexandrea Owens-Sarno (born November 9, 1988) is an American actress. She i",
+          0.06829573959112167
+        ],
+        [
+          "Romeo (Shakespeare)\n\nRomeo is the son of Lord and Lady Montague in William Shakespeare's play Romeo ",
+          0.04818710684776306
+        ],
+        [
+          "1998 MTV Movie Awards\n\nThe 1998 MTV Movie Awards were hosted by Samuel L. Jackson.\nAwards.\nBest Movi",
+          0.07673622667789459
+        ],
+        [
+          "2019\u201320 Australian bushfire season\n\nThe 201920 Australian bushfire season or Black Summer was a peri",
+          -0.0014098486863076687
+        ],
+        [
+          "Literary Criticism/Shakespeare Our Contemporary\n\nIntroduction.\nShakespeare Our Contemporary is the t",
+          0.023317385464906693
+        ],
+        [
+          "John C. Reilly\n\nJohn Christopher Reilly (born May 24, 1965) is an American actor, comedian, musician",
+          0.06112859398126602
+        ],
+        [
+          "Mark Bego\n\nMark Joseph Bego (born on September 23, 1952, in Pontiac, Michigan) is an author known fo",
+          0.013804842717945576
+        ],
+        [
+          "Gofer\n\nA gofer, go-fer or gopher is an employee who specializes in the delivery of special items to ",
+          -0.00598167534917593
+        ],
+        [
+          "Scattershot (book)\n\nScattershot: My Bipolar Family is a 2008 memoir, written by American writer, car",
+          -0.000898254569619894
+        ],
+        [
+          "Rao's\n\nRao's () is a Southern Italian restaurant founded in 1896. It is located at 455 East 114th St",
+          0.02217153087258339
+        ],
+        [
+          "The Departed\n\nThe Departed is a 2006 American epic crime thriller film directed by Martin Scorsese a",
+          0.11606688797473907
+        ],
+        [
+          "Yasun\u00ed-ITT Initiative\n\nThe Yasun\u00ed-ITT Initiative was a project that attempted to keep over a billion",
+          0.007997438311576843
+        ],
+        [
+          "Dick Grayson (1989 film series character)\n\nDick Grayson, better known by his superhero alias Robin, ",
+          0.02724386565387249
+        ],
+        [
+          "List of accolades received by Django Unchained\n\n\"Django Unchained\" is a 2012 American western film w",
+          0.10146843641996384
+        ],
+        [
+          "Once Upon a Time in Hollywood\n\nOnce Upon a Time in Hollywood is a 2019 American comedy-drama film wr",
+          0.07305864989757538
+        ],
+        [
+          "Deerfield Academy\n\nDeerfield Academy is an elite coeducational boarding preparatory school in Deerfi",
+          -0.0007950421422719955
+        ],
+        [
+          "Don't Look Up (soundtrack)\n\nDon't Look Up (Soundtrack from the Netflix Film) is the soundtrack to th",
+          0.035655826330184937
+        ],
+        [
+          "Bryce Dessner\n\nBryce David Dessner (born April 23, 1976) is an American composer and guitarist based",
+          0.015588458627462387
+        ],
+        [
+          "Dallas\u2013Fort Worth Film Critics Association Awards 2015\n\nThe 21st Dallas\u2013Fort Worth Film Critics Asso",
+          0.13949280977249146
+        ],
+        [
+          "Kung Fu Panda 3\n\nKung Fu Panda 3 is a 2016 computer-animated martial arts comedy film produced by Dr",
+          0.03751499950885773
+        ],
+        [
+          "Lars Krutak\n\nLars Krutak (April 14, 1971) is an American anthropologist, photographer, and writer kn",
+          0.005314931273460388
+        ],
+        [
+          "Glass (composition)\n\n\"Glass\" is an improvisational piece composed by Ryuichi Sakamoto and Carsten Ni",
+          0.0008403086103498936
+        ],
+        [
+          "Xero (rapper)\n\ntheonlyxero (born Tyler James Lyijynen; May 3, 1996) is a Detroit based hip-hop artis",
+          0.02050357684493065
+        ],
+        [
+          "Robert Pandini\n\nRobert Pandini (born June 3, 1961, in Edmonton, Alberta) is a Canadian make-up artis",
+          0.11137808859348297
+        ],
+        [
+          "Si\u00e2n Grigg\n\nSi\u00e2n Grigg is a Welsh make-up artist. She is best known for her blockbusters and critica",
+          0.09775301069021225
+        ],
+        [
+          "Art Directors Guild Awards 2015\n\n20th ADG Awards\nJanuary 31, 2016\nPeriod Film:\nThe Revenant\nFantasy ",
+          0.11382093280553818
+        ],
+        [
+          "Cycle of the West\n\nA Cycle of the West is a collection of five epic poems (called \"Songs\") written a",
+          -0.017206545919179916
+        ],
+        [
+          "Capitol Studios\n\nCapitol Studios is a recording studio located at the landmark Capitol Records Tower",
+          0.016846295446157455
+        ],
+        [
+          "Parables TV\n\nParables TV is a global subscription-based provider of streaming Christian and other fa",
+          0.009108863770961761
+        ],
+        [
+          "Matt Shumway\n\nMatt Shumway (born 1978) is an Animation Supervisor known for his works in \"Life of Pi",
+          0.09294842928647995
+        ],
+        [
+          "Jack Fisk\n\nJack Fisk (born December 19, 1945) is an American production designer and director.\nAs a ",
+          0.04954706132411957
+        ],
+        [
+          "San Diego Film Critics Society Awards 2015\n\nThe 20th San Diego Film Critics Society Awards were anno",
+          0.12527313828468323
+        ],
+        [
+          "Scott Michael Smith\n\nScott Michael Smith (born June 28, 1984) is a two time Grammy Award winning aud",
+          0.06861662864685059
+        ],
+        [
+          "The Black List (survey)\n\nThe Black List is an annual survey of the \"most-liked\" motion picture scree",
+          0.08148543536663055
+        ],
+        [
+          "Kimberly Norris Guerrero\n\nKimberly Norris Guerrero (n\u00e9e Norris; born 1967), is an American actress i",
+          0.014324495568871498
+        ],
+        [
+          "Richard McBride (visual effects)\n\nRichard McBride is an American visual effects supervisor. He worke",
+          0.11117963492870331
+        ],
+        [
+          "Fort Kiowa\n\nFort Kiowa, officially Fort Lookout and also called Fort Brazeau/Brasseaux, was a 19th-c",
+          -0.014738556928932667
+        ],
+        [
+          "Will Poulter\n\nWilliam Jack Poulter (born 28 January 1993) is an English actor. He first gained recog",
+          0.07649680227041245
+        ],
+        [
+          "Emmanuel Lubezki\n\nEmmanuel Lubezki Morgenstern (; born November 30, 1964) is a Mexican cinematograph",
+          0.082566037774086
+        ],
+        [
+          "James W. Skotchdopole\n\nJames W. Skotchdopole is an Academy Award-winning and Emmy nominated American",
+          0.09401272982358932
+        ],
+        [
+          "California (Blink-182 album)\n\nCalifornia is the seventh studio album by American rock band Blink-182",
+          0.004994903691112995
+        ],
+        [
+          "Eugene Brave Rock\n\nEugene Brave Rock is a Canadian actor and stunt man. Brave Rock started as an act",
+          0.07111102342605591
+        ],
+        [
+          "Melaw Nakehk'o\n\nMelaw Nakehk'o is an actress, artist, traditional moose hide tanner, and co-founder ",
+          0.08036643266677856
+        ],
+        [
+          "List of British films of 2016\n\nThis article lists feature-length British films and full-length docum",
+          0.11422163248062134
+        ],
+        [
+          "Mauro Prosperi\n\nMauro Prosperi (born 13 July 1955) is a former Italian police officer and pentathlet",
+          0.031244656071066856
+        ],
+        [
+          "Grace Dove\n\nGrace Dove (born July 25, 1991) is an Indigenous actress and television host, early know",
+          0.07533988356590271
+        ],
+        [
+          "Arnon Milchan\n\nArnon Milchan (; December 6, 1944) is an Israeli businessman, film producer and spy. ",
+          0.07557526230812073
+        ],
+        [
+          "Keith Redmon\n\nKeith Redmon is an American film and television, executive and producer, best known fo",
+          0.12860184907913208
+        ],
+        [
+          "Garth Stein\n\nGarth Stein is an American author and film producer from Seattle, Washington. Widely kn",
+          0.023398103192448616
+        ],
+        [
+          "Alejandro Gonz\u00e1lez I\u00f1\u00e1rritu\n\nAlejandro Gonz\u00e1lez I\u00f1\u00e1rritu (; ; credited since 2016 as Alejandro G. I\u00f1",
+          0.10310709476470947
+        ],
+        [
+          "Kamijo (musician)\n\nKamijo is a Japanese singer-songwriter, musician, and music producer. He is best ",
+          0.013017372228205204
+        ],
+        [
+          "Jacques Thelemaque\n\nJacques Thelemaque ( ) is an American screenwriter and director best known as th",
+          0.06390248239040375
+        ],
+        [
+          "Gavin Friday\n\nGavin Friday (born Fion\u00e1n Martin Hanvey, 8 October 1959) is an Irish singer and songwr",
+          0.03521652892231941
+        ],
+        [
+          "Asura (2018 film)\n\nAsura is a Chinese epic fantasy film based on Buddhist mythology. It is the direc",
+          0.049721553921699524
+        ],
+        [
+          "Duane Howard\n\nDuane Howard (born 1963) is an Aboriginal Canadian actor who is best known for his rol",
+          0.08779776096343994
+        ],
+        [
+          "List of accolades received by The Revenant\n\n\"The Revenant\" is a 2015 American survival drama film di",
+          0.16036413609981537
+        ],
+        [
+          "Rob Worley\n\nRob Worley is an American writer and editor. He is the creator of the comic \"Scratch9\", ",
+          0.021541330963373184
+        ],
+        [
+          "The Pilot. A Battle for Survival\n\nThe Pilot. A Battle for Survival () is a 2021 Russian WWII film wr",
+          0.02920525148510933
+        ],
+        [
+          "Andrew Henry (fur trader)\n\nMajor Andrew Henry ( 1775 \u2013 January 10, 1832) was an American miner, army",
+          0.04001443088054657
+        ],
+        [
+          "Tom Hardy\n\nEdward Thomas Hardy (born 15 September 1977) is an English actor. After studying acting a",
+          0.07319589704275131
+        ],
+        [
+          "Nine (rapper)\n\nDerrick Keyes (born September 19, 1969), known professionally as Nine, is an American",
+          -9.768176823854446e-05
+        ],
+        [
+          "The Revenant (horse)\n\nThe Revenant (foaled 20 April 2015) is a British-bred, French-trained Thorough",
+          0.08098671585321426
+        ],
+        [
+          "Before the Flood (film)\n\nBefore the Flood is a 2016 documentary film about climate change directed b",
+          0.09145089983940125
+        ],
+        [
+          "DiCaprio 2\n\nDiCaprio 2 is the second studio album by American rapper JID, hosted by DJ Drama. It was",
+          0.10030952095985413
+        ],
+        [
+          "Chicago Film Critics Association Awards 2015\n\nThe 28th Chicago Film Critics Association Awards were ",
+          0.09808194637298584
+        ],
+        [
+          "The Revenant (2015 film)\n\nThe Revenant is a 2015 American action drama film directed by Alejandro G.",
+          0.14560279250144958
+        ],
+        [
+          "Brendan Fletcher\n\nBrendan Fletcher (born December 15, 1981) is a Canadian actor. He first gained rec",
+          0.029123228043317795
+        ],
+        [
+          "Troy, Montana\n\nTroy is a city in Lincoln County, Montana, United States. The population was 797 at t",
+          0.03139795362949371
+        ],
+        [
+          "Catchplay\n\nCatchplay (stylized as CATCHPLAY) is a Taiwanese multimedia company founded in 2007, whos",
+          0.029972223564982414
+        ],
+        [
+          "The Revenant (2015 movie)\n\nThe Revenant is a 2015 American semi-biographical western movie set in 18",
+          0.15125353634357452
+        ],
+        [
+          "Arikara War\n\nThe Arikara War was an armed conflict between the United States, their allies from the ",
+          -0.0036045012529939413
+        ],
+        [
+          "King (Nine album)\n\nKing is the fourth studio album by rapper Nine. The album was released digitally ",
+          0.013660147786140442
+        ],
+        [
+          "Hamish Purdy\n\nHamish Purdy (born in Vancouver, British Columbia, Canada) is a Canadian art director ",
+          0.10360623896121979
+        ],
+        [
+          "Jacob Tomuri\n\nJacob Tomuri (born 4 December 1979) is a New Zealand actor and stunt man. In 2000\u20132001",
+          0.04216013103723526
+        ],
+        [
+          "Domhnall Gleeson\n\nDomhnall Gleeson (; born 12 May 1983) is an Irish actor and screenwriter. He is th",
+          0.0806388258934021
+        ],
+        [
+          "Forrest Goodluck\n\nForrest Goodluck (born August 6, 1998) is an American actor. He is best known for ",
+          0.09505398571491241
+        ],
+        [
+          "London Film Critics Circle Awards 2015\n\n35th London Film Critics Circle Awards&lt;br&gt;\n17 January ",
+          0.11644508689641953
+        ],
+        [
+          "Pawnee language\n\nThe Pawnee language is a Caddoan language traditionally spoken by Pawnee Native Ame",
+          0.01897774636745453
+        ],
+        [
+          "List of awards and nominations received by Tom Hardy\n\nThe following is a list of awards and nominati",
+          0.13496941328048706
+        ],
+        [
+          "Missoula, Montana\n\nMissoula ( ; ; ) is a city in the U.S. state of Montana; it is the county seat of",
+          0.004405819810926914
+        ],
+        [
+          "Async (album)\n\nasync is the nineteenth solo studio album of Japanese musician Ryuichi Sakamoto and h",
+          -0.0019166781567037106
+        ],
+        [
+          "Eidolon I\n\nEidolon I is a 2006 speculative fiction anthology edited by Jonathan Strahan and Jeremy G",
+          0.02448134869337082
+        ],
+        [
+          "Soy Kim\n\nSoy Kim (; born \uae40\uc18c\uc5f0 in 1980) is a South Korean actress, singer-songwriter and model.\nCareer",
+          0.029471222311258316
+        ],
+        [
+          "Mark L. Smith\n\nMark L. Smith is an American screenwriter.\nCareer.\nHe wrote and directed the 2006 fil",
+          0.11014093458652496
+        ],
+        [
+          "The Revenant (soundtrack)\n\nThe Revenant: Original Motion Picture Soundtrack is a soundtrack album fo",
+          0.10334445536136627
+        ],
+        [
+          "Cameron Waldbauer\n\nCameron Waldbauer is a Canadian (mechanical and physical) special effects supervi",
+          0.126876562833786
+        ],
+        [
+          "73rd Golden Globe Awards\n\nThe 73rd Golden Globe Awards honored the best in film and American televis",
+          0.09621545672416687
+        ],
+        [
+          "Directors Guild of America Award for Outstanding Directing \u2013 Feature Film\n\nThe Directors Guild of Am",
+          0.11579125374555588
+        ],
+        [
+          "Ralph Richeson\n\nRalph Richeson (July 6, 1952 \u2013 October 27, 2015) was an American painter and actor b",
+          0.046222709119319916
+        ],
+        [
+          "Domhnall Gleeson\n\nDomhnall Gleeson (born 12 May 1983) is an Irish actor and writer. He is best known",
+          0.07245952636003494
+        ],
+        [
+          "Appian Way Productions\n\nAppian Way Productions is a Los Angeles based film and television production",
+          0.08278001099824905
+        ],
+        [
+          "List of awards and nominations received by Emmanuel Lubezki\n\nMexican cinematographer Emmanuel Lubezk",
+          0.084474116563797
+        ],
+        [
+          "Dallas\u2013Fort Worth Film Critics Association Award for Best Actor\n\nThe Dallas\u2013Fort Worth Film Critics ",
+          0.13488933444023132
+        ],
+        [
+          "The Big Short (film)\n\nThe Big Short is a 2015 American biographical crime comedy-drama film directed",
+          0.05731651932001114
+        ],
+        [
+          "Arri Alexa\n\nThe Arri Alexa is a digital motion picture camera system developed by Arri. First introd",
+          0.011749854311347008
+        ],
+        [
+          "Dorothy Grant\n\nDorothy Grant is an Indigenous fashion designer whose works have gained public recogn",
+          -0.0189877450466156
+        ],
+        [
+          "Harry Yoon\n\nHarry Yoon, ACE, is a Korean-American film editor. He is best known for his work on \"Min",
+          0.05095520243048668
+        ],
+        [
+          "Toronto After Dark Film Festival\n\nToronto After Dark Film Festival is a showcase of horror, sci-fi, ",
+          0.03663652390241623
+        ],
+        [
+          "Will Poulter\n\nWilliam Jack \"Will\" Poulter (born 28 January 1993) is an English actor. He is best kno",
+          0.08329339325428009
+        ],
+        [
+          "Jacqueline West\n\nJacqueline West is an American costume designer whose work has been recognized in n",
+          0.052618447691202164
+        ],
+        [
+          "Uvavnuk\n\nUvavnuk was an Inuk woman born in the 19th century, now considered an oral poet. The story ",
+          -0.0027986979112029076
+        ],
+        [
+          "Louise Griffiths\n\nLouise Griffiths (born 31 July 1978) is an English singer, songwriter, model and a",
+          0.014437099918723106
+        ],
+        [
+          "Carsten Nicolai\n\nCarsten Nicolai (18 September 1965), also known as Alva Noto, is a German musician ",
+          0.03346920758485794
+        ],
+        [
+          "Steve Golin\n\nSteven Aaron Golin (March 6, 1955 \u2013 April 21, 2019) was an American film and television",
+          0.029037099331617355
+        ],
+        [
+          "Ushuaia\n\nUshuaia ( , , locally ) is the capital of Tierra del Fuego, Ant\u00e1rtida e Islas del Atl\u00e1ntico",
+          -0.005623296834528446
+        ],
+        [
+          "Steve Golin\n\nSteven Golin (March 6, 1955 \u2013 April 21, 2019) was an American movie and television prod",
+          0.060885559767484665
+        ],
+        [
+          "Leonardo DiCaprio\n\nLeonardo Wilhelm DiCaprio (, ; ; born November 11, 1974) is an American actor and",
+          0.12745320796966553
+        ],
+        [
+          "Alejandro Gonz\u00e1lez I\u00f1\u00e1rritu\n\nAlejandro Gonz\u00e1lez I\u00f1\u00e1rritu (born August 15, 1963) is an Academy Award-",
+          0.09830422699451447
+        ],
+        [
+          "69th British Academy Film Awards\n\nThe 69th British Academy Film Awards, more commonly known as the B",
+          0.11686746031045914
+        ],
+        [
+          "The Forest (2016 American film)\n\nThe Forest is a 2016 American supernatural horror film directed by ",
+          0.009072677232325077
+        ],
+        [
+          "Arri\n\nThe Arri Group () is a German manufacturer of motion picture film equipment. Based in Munich, ",
+          0.0440017506480217
+        ],
+        [
+          "List of Western subgenres\n\nThe Western is a genre set in the American frontier and commonly associat",
+          0.02969607710838318
+        ],
+        [
+          "Martin Hern\u00e1ndez\n\nMartin Hern\u00e1ndez (born 1 June 1964) is a Mexican sound editor and designer. He was",
+          0.11624866724014282
+        ],
+        [
+          "Movie ranch\n\nA movie ranch is a ranch that is at least partially dedicated for use as a set in the c",
+          0.002675166353583336
+        ],
+        [
+          "Arikara\n\nArikara (), also known as Sahnish, Arikaree, Ree, or Hundi, are a tribe of Native Americans",
+          -0.0045014917850494385
+        ],
+        [
+          "Glenn Ennis\n\nGlenn D. Ennis (born May 19, 1964 in Vancouver, British Columbia, Canada) is a former C",
+          0.08136402815580368
+        ],
+        [
+          "Paul Anderson (actor)\n\nPaul Anderson (born 19 November 1978) is an English film and television actor",
+          0.07054281234741211
+        ],
+        [
+          "Leonardo DiCaprio\n\nLeonardo Wilhelm DiCaprio (; ; born November 11, 1974) is an American Celebrity, ",
+          0.16179247200489044
+        ],
+        [
+          "Ryuichi Sakamoto\n\nis a Japanese composer, record producer, and actor who has pursued a diverse range",
+          0.039660077542066574
+        ],
+        [
+          "Mystery Case Files\n\nMystery Case Files is a video game series originally developed by the internal s",
+          -0.015203846618533134
+        ],
+        [
+          "Pixar Canada\n\nPixar Canada (stylized as P I X A R \u2013 C A N A D A) was a short-lived, wholly owned sub",
+          0.008538302034139633
+        ],
+        [
+          "Harrison Audio Consoles\n\nHarrison Audio Consoles is an international company based in Nashville, Ten",
+          0.0025450456887483597
+        ],
+        [
+          "Libby, Montana\n\nLibby is a city in northwestern Montana, United States and the county seat of Lincol",
+          0.02000519260764122
+        ],
+        [
+          "88th Academy Awards\n\nThe 88th Academy Awards ceremony, presented by the Academy of Motion Picture Ar",
+          0.14588528871536255
+        ],
+        [
+          "2015 American Society of Cinematographers Awards\n\nThe 30th American Society of Cinematographers Awar",
+          0.12415654212236404
+        ],
+        [
+          "Michael Boatman\n\nMichael Patrick Boatman (born October 25, 1964) is an American actor and writer. He",
+          0.03820674866437912
+        ],
+        [
+          "The Revenant Choir\n\n\"The Revenant Choir\" is Versailles first single and was released in three differ",
+          0.047124166041612625
+        ],
+        [
+          "List of awards and nominations received by Leonardo DiCaprio\n\nAmerican actor Leonardo DiCaprio has w",
+          0.14744707942008972
+        ],
+        [
+          "David Anders\n\nDavid Anders Holt (born March 11, 1981), known professionally as David Anders, is an A",
+          0.03883139044046402
+        ],
+        [
+          "Chris Wylde\n\nChris Wylde (born Chris Noll, August 22, 1976) is an American actor from New Jersey.\nWy",
+          0.02708715945482254
+        ],
+        [
+          "Chris Duesterdiek\n\nChristopher Robin Duesterdiek is a Canadian Production sound mixer. He is best kn",
+          0.08969716727733612
+        ],
+        [
+          "Arthur Redcloud\n\nArthur Redcloud is a Native American actor, known for his role as Hikuc in the 2015",
+          0.12304508686065674
+        ],
+        [
+          "The Art of Racing in the Rain\n\nThe Art of Racing in the Rain is a 2008 novel by American author Gart",
+          0.03537101298570633
+        ],
+        [
+          "The Revenant (comics)\n\nThe Revenant is a crime fiction comic book created by Shannon Eric Denton and",
+          0.05452767387032509
+        ],
+        [
+          "Suicide Squad (film)\n\nSuicide Squad is a 2016 American superhero film based on the DC Comics supervi",
+          0.049154333770275116
+        ],
+        [
+          "Moving Picture Company\n\nThe Moving Picture Company (MPC) is a British multinational company providin",
+          0.015420302748680115
+        ],
+        [
+          "Eternals (film)\n\nEternals is a 2021 American superhero film based on the Marvel Comics race of the s",
+          0.026351341977715492
+        ],
+        [
+          "Lon Bender\n\nLon Ethan Bender (born July 22, 1959) is an American supervising sound editor, business ",
+          0.06290379166603088
+        ],
+        [
+          "Point Break (2015 film)\n\nPoint Break is a 2015 action-thriller film directed and shot by Ericson Cor",
+          0.04619160294532776
+        ],
+        [
+          "Arikara language\n\nArikara is a Caddoan language spoken by the Arikara Native Americans who reside pr",
+          -0.004534502048045397
+        ],
+        [
+          "Primal (TV series)\n\nPrimal (also known as Genndy Tartakovsky\u2019s Primal) is an American adult animated",
+          -0.005517235025763512
+        ],
+        [
+          "The Revenant (2009 film)\n\nThe Revenant is a 2009 dark comedy/horror film written and directed by Ker",
+          0.09173385798931122
+        ],
+        [
+          "Cinema Audio Society Awards 2015\n\n52nd CAS Awards&lt;br&gt;\nFebruary 20, 2016\nMotion Picture \u2013 Live ",
+          0.11768804490566254
+        ],
+        [
+          "Calgary\n\nCalgary ( ; locally: ) is the largest city in the western Canadian province of Alberta and ",
+          0.0022895836737006903
+        ],
+        [
+          "Good Morning, Midnight (Brooks-Dalton novel)\n\nGood Morning, Midnight is the debut novel of Lily Broo",
+          0.015287378802895546
+        ],
+        [
+          "List of awards and nominations received by Alejandro Gonz\u00e1lez I\u00f1\u00e1rritu\n\nThe following is a list of a",
+          0.12098035216331482
+        ],
+        [
+          "Tom Guiry\n\nThomas John Guiry (born October 12, 1981) is an American actor. He is best known for his ",
+          0.03230424225330353
+        ],
+        [
+          "Duncan Jarman\n\nDuncan Jarman is a British make-up artist. He received Emmy awards for his work on \"A",
+          0.11199063807725906
+        ],
+        [
+          "The Revenant (novel)\n\nThe Revenant: A Novel of Revenge is a 2002 novel by American author Michael Pu",
+          0.08963214606046677
+        ],
+        [
+          "Codex Digital\n\nCodex Digital creates digital production workflow tools for motion pictures, commerci",
+          0.011936891824007034
+        ],
+        [
+          "Brad Carter\n\nDavid Bradley Carter (born December 5, 1973) is an American film and television actor, ",
+          0.057074978947639465
+        ],
+        [
+          "Coureur des bois\n\nA coureur des bois (; ) or coureur de bois (; plural: coureurs de(s) bois) was an ",
+          0.0023689353838562965
+        ],
+        [
+          "The Choice (2016 film)\n\nThe Choice is a 2016 American romantic drama film directed by Ross Katz and ",
+          0.03609663248062134
+        ],
+        [
+          "Brett Ratner\n\nBrett Ratner (born March 28, 1969) is an American film director and producer. He direc",
+          0.07854492962360382
+        ],
+        [
+          "Noble (album)\n\nNoble (full title Noble -Vampires' Chronicle-) is the debut album from Versailles. It",
+          0.0246024988591671
+        ],
+        [
+          "Versailles (band)\n\nVersailles (known as Versailles Philharmonic Quintet in North America) is a Japan",
+          -0.010295064188539982
+        ],
+        [
+          "W. Paul Cook\n\nWilliam Paul Cook (August 31, 1881 \u2013 January 22, 1948) was a writer, printer and publi",
+          -0.012874914333224297
+        ],
+        [
+          "Hugh Glass\n\nHugh Glass ( 1783 \u2013 1833) was an American frontiersman, fur trapper, trader, hunter and ",
+          0.026418186724185944
+        ],
+        [
+          "Andrei Tarkovsky\n\nAndrei Arsenyevich Tarkovsky (; 4 April 1932 \u2013 29 December 1986) was a Russian fil",
+          0.03361843526363373
+        ],
+        [
+          "Andrew Simpson (animal trainer)\n\nAndrew Simpson (born ) is a Scottish animal trainer who runs the co",
+          0.027333758771419525
+        ],
+        [
+          "Regency Enterprises\n\nRegency Enterprises (commonly referred to as Regency onscreen and copyrighting ",
+          0.08542044460773468
+        ],
+        [
+          "Jason Bell (photographer)\n\nJason Bell (born 19 April 1969 in Camden Town, London) is an English port",
+          0.036836784332990646
+        ],
+        [
+          "Fortress Mountain Resort\n\nFortress Mountain was a ski resort in Kananaskis Country, Alberta, Canada.",
+          0.00824712123721838
+        ],
+        [
+          "Julian Stone\n\nJulian Stone (born 31 December 1962) is an English actor/writer/producer.\nHe has appea",
+          0.04043029993772507
+        ],
+        [
+          "Jason Smith (visual effects)\n\nJason Smith is an American visual effects supervisor, who graduated fr",
+          0.10396242886781693
+        ],
+        [
+          "Michael Punke\n\nMichael W. Punke (born December 7, 1964) is an American author, attorney, academic, a",
+          0.105869822204113
+        ],
+        [
+          "Trapped (2016 Hindi film)\n\nTrapped is a 2016 Indian Hindi-language survival drama film directed by V",
+          0.020724575966596603
+        ],
+        [
+          "Randy Thom\n\nDavid Randall Thom (born August 21, 1951) is an American sound designer and the current ",
+          0.08276979625225067
+        ],
+        [
+          "Greenwich International Film Festival\n\nThe Greenwich International Film Festival (or GIFF) is a non-",
+          0.06921102851629257
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Leonardo DiCaprio has won the Academy Award for Best Actor.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Leonardo DiCaprio has won the Academy Award for Best Actor.",
+          "sent_idx": 0,
+          "sent": "Leonardo DiCaprio has won the Academy Award for Best Actor for his role in \"The Revenant.",
+          "status": "Supported",
+          "max_sim": 0.7651904225349426,
+          "avg_topk_sim": 0.684124231338501,
+          "topk_sents": [
+            [
+              "DiCaprio won a Golden Globe Award For Best Actor - Musical or Comedy for his performance as Belfort and received his third Best Actor Oscar nomination; however, he lost to Matthew McConaughey.\\n\"The",
+              0.7651904225349426
+            ],
+            [
+              "The same year, both the Golden Globes and the Screen Actors Guild nominated DiCaprio twice in the Best Actor category (he was also nominated for \"Blood Diamond\"), however as\\nAcademy",
+              0.6884530782699585
+            ],
+            [
+              "DiCaprio won Favorite Actor and Claire Danes won Favorite Actress in a Romance at the 1997 Blockbuster Entertainment Awards.",
+              0.6645706295967102
+            ],
+            [
+              "The film received positive reviews and was a box office success, bolstering DiCaprio\\'s reputation as one of Hollywood\\'s preeminent talents.",
+              0.6553164124488831
+            ],
+            [
+              "For his performance as Jack Dawson, he received the MTV Movie Award for Best Male Performance and his first nomination for the Golden Globe Award for Best Actor\\xa0\u2013 Motion Picture Drama.\\nIn 2002, DiCaprio played con-artist Frank Abagnale, Jr. opposite Tom Hanks in the Steven Spielberg-directed biographical crime-drama \"Catch Me If You Can\" and also starred in the Martin Scorsese-directed historical drama \"Gangs of New York\".",
+              0.6470906138420105
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  }
+]

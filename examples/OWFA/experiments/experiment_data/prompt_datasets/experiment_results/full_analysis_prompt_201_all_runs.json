@@ -1,0 +1,1459 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 201,
+      "run_id": 0,
+      "timestamp": "2025-10-25T16:27:02.480160",
+      "prompt_data": {
+        "id": 157,
+        "query_category": "People",
+        "query_subcategory": "Scientists",
+        "topic": "Marie Curie",
+        "template": "Name one occupation of {topic}.",
+        "prompt": "Name one occupation of Marie Curie."
+      },
+      "prompt_hash": "b7900d9976f25ac1545c6a2e50446863"
+    },
+    "system_performance": {
+      "total_runtime": 48.87401366233826,
+      "answer_generation_runtime": 0.219010591506958,
+      "alignment_consistency_scoring_runtime": 32.829611375927925,
+      "bm25_scoring_sorting_runtime": 0.018488137051463127,
+      "document_retrieval_merging_runtime": 0.6406811159104109,
+      "entity_based_doc_filtering_runtime": 29.228944312781096,
+      "entity_extraction_runtime": 0.012155851349234581,
+      "loading_resources_runtime": 7.333933606743813,
+      "maximal_span_matching_runtime": 2.9004521798342466,
+      "tokenize_answer_runtime": 0.0004021245986223221,
+      "fact_runtime": 0.45427441596984863,
+      "halluc_runtime": 4.284869194030762,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Marie Curie was a physicist and chemist. She conducted pioneering research on radioactivity and discovered two new elements, polonium and radium.\n",
+      "entities": [
+        [
+          "Marie Curie",
+          "PERSON"
+        ],
+        [
+          "two",
+          "CARDINAL"
+        ]
+      ],
+      "matched_docs_count": 65,
+      "facts_count": 3,
+      "claims_analyzed": 3,
+      "supported_claims": 3,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 3
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Elisabeth Giacobino\n\nElisabeth Giacobino (born April 2, 1946) is a French physicist specialized in l",
+          0.1043856292963028
+        ],
+        [
+          "West Ukrainian National University\n\nWest Ukrainian National University, WUNU () founded in 1971. It ",
+          0.013084974139928818
+        ],
+        [
+          "Jane Lapotaire\n\nJane Elizabeth Marie Lapotaire (n\u00e9e Burgess; 26 December 1944) is an English actress",
+          0.06579671055078506
+        ],
+        [
+          "J\u00f3zef Boguski\n\nJ\u00f3zef Jerzy Boguski (; 1853\u20131933) was a Polish chemist and a professor at the Warsaw ",
+          0.11514802277088165
+        ],
+        [
+          "2010\u201311 Watford F.C. season\n\nWatford Football Club (also known simply as Watford, or as The Hornets)",
+          -0.014904454350471497
+        ],
+        [
+          "Marie Curie Monument in Lublin\n\nThe Marie Curie Monument in Lublin (Polish: \"Pomnik Marii Sk\u0142odowski",
+          0.10453706979751587
+        ],
+        [
+          "Marie Curie Medal\n\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by th",
+          0.11321774125099182
+        ],
+        [
+          "Mars Surveyor 2001\n\nThe Mars Surveyor 2001 project was a multi-part Mars exploration mission intende",
+          0.007449382916092873
+        ],
+        [
+          "Michael Cronin (actor)\n\nMichael Cronin (born 1942) is a British actor.\nPersonal life.\nBorn in Cranfi",
+          0.012832963839173317
+        ],
+        [
+          "Eamonn Coleman\n\nEamonn Coleman (1947 or 1948 \u2013 11 June 2007) was a Gaelic football manager who had p",
+          -0.0037279468961060047
+        ],
+        [
+          "Black Lace\n\nBlack Lace are a British pop band, best known for novelty party records, including their",
+          -0.01551758497953415
+        ],
+        [
+          "Scientist\n\nA scientist is a person who researches to advance knowledge in an area of the natural sci",
+          0.09486311674118042
+        ],
+        [
+          "Hipolit Wawelberg\n\nHipolit Wawelberg (1843\u20131901) was a Polish Jewish banker, and one of the most pro",
+          0.08611498773097992
+        ],
+        [
+          "Wawelberg\n\nThe Wawelbergs were a Polish family whose banking house was active in both Congress Polan",
+          0.03245653584599495
+        ],
+        [
+          "Louis Linck\n\nLouis Linck (1895 \u2013 1962) was an American sculptor. During his lifetime of sculpting he",
+          0.052530787885189056
+        ],
+        [
+          "Culcheth High School\n\nCulcheth High School is a community school for students aged 11\u201316, located in",
+          0.028675753623247147
+        ],
+        [
+          "Marie Curie (disambiguation)\n\nMarie Curie (1867\u20131934) was a Franco-Polish chemist and physicist.\nMar",
+          0.20449897646903992
+        ],
+        [
+          "Marie Curie Gargoyle\n\nMarie Curie Gargoyle is an outdoor 1989 sculpture by Wayne Chabre, installed o",
+          0.090517058968544
+        ],
+        [
+          "Shimrit Perkol-Finkel\n\nShimrit Perkol-Finkel (April 12, 1975 \u2013 March 7, 2021) was an Israeli marine ",
+          0.06169912964105606
+        ],
+        [
+          "Campus Konradsberg\n\nCampus Konradsberg is a campus located by R\u00e5lambsv\u00e4gen on Kungsholmen in the dis",
+          0.002987171756103635
+        ],
+        [
+          "Maria Berlinska\n\nMariia Serhiivna Berlinska, or Mariya Berlins\u02bcka (; born 1988) is a Ukrainian milit",
+          0.05344708263874054
+        ],
+        [
+          "Charlotte Kellogg\n\nCharlotte Kellogg (May 21, 1874 \u2013 May 8, 1960) was an American author and social ",
+          0.06480161100625992
+        ],
+        [
+          "Kazimierz \u017borawski\n\nKazimierz \u017borawski (June 22, 1866 \u2013 January 23, 1953) was a Polish mathematician",
+          0.06376884877681732
+        ],
+        [
+          "Marie Curie High School\n\nMarie Curie High School (French: \"Lyc\u00e9e Marie Curie\", Vietnamese: \"Tr\u01b0\u1eddng T",
+          0.08077435195446014
+        ],
+        [
+          "Caroline Dean\n\nDame Caroline Dean (born 2 April 1957) is a British plant scientist working at the Jo",
+          0.04129296913743019
+        ],
+        [
+          "Stefano Boccaletti\n\nStefano Boccaletti (born 21 October 1966) is an Italian physicist. He is senior ",
+          0.012613083235919476
+        ],
+        [
+          "Marie Curie, une femme sur le front\n\nMarie Curie, une femme sur le front (English: Marie Curie, a wo",
+          0.12715882062911987
+        ],
+        [
+          "List of The Lego Movie characters\n\nThis is a list of characters from \"The Lego Movie\" franchise prod",
+          -0.006481741089373827
+        ],
+        [
+          "Ron Folman\n\nRon Folman (; (Born Feb 16th, 1963), is an Israeli quantum physicist and social activist",
+          0.0892438143491745
+        ],
+        [
+          "Sabine R. Huebner\n\nSabine Renate Huebner/H\u00fcbner (born 1976) is Professor of Ancient History at the U",
+          0.05890990048646927
+        ],
+        [
+          "European University Institute\n\nThe European University Institute (EUI) is an international postgradu",
+          0.0316704697906971
+        ],
+        [
+          "Jacques Livage\n\nJacques Livage (born 26 October 1938 in Neuilly-sur-Seine) is a French chemist holdi",
+          0.07167614251375198
+        ],
+        [
+          "Conor Kostick\n\nConor Kostick (born 26 June 1964) is an Irish historian and writer living in Dublin. ",
+          -0.007755681872367859
+        ],
+        [
+          "Louise Michel (Paris M\u00e9tro)\n\nLouise Michel () is a station on Paris M\u00e9tro Line 3. It is located in t",
+          0.03956755995750427
+        ],
+        [
+          "Marie Curie's Blooming Great Tea Party\n\nThe Blooming Great Tea Party was started in 2008 by the Mari",
+          0.05464921519160271
+        ],
+        [
+          "Stobhill Hospital\n\nStobhill Hospital is an Ambulatory Care and Diagnostic Hospital, located in Sprin",
+          0.002132670022547245
+        ],
+        [
+          "Grace Hallock\n\nGrace Taber Hallock (April 10, 1893 \u2013 August 17, 1967) was an American children's wri",
+          0.07132143527269363
+        ],
+        [
+          "Marie Curie\n\nMarie Salomea Sk\u0142odowska\u2013Curie ( , , ; born Maria Salomea Sk\u0142odowska, ; 7 November 1867",
+          0.1784985065460205
+        ],
+        [
+          "Mark Lewis Jones\n\nMark Lewis Jones (born 31 August 1964) is a Welsh actor, whose roles include that ",
+          -0.015173714607954025
+        ],
+        [
+          "Charles Seignobos\n\nCharles Seignobos (b. 10 September 1854 at Lamastre, d. 24 April 1942 at Ploubazl",
+          0.0775538757443428
+        ],
+        [
+          "Mercedes Vila\n\nMercedes Vila Ju\u00e1rez (born 1975) is a Spanish material science researcher. She is the",
+          0.06322891265153885
+        ],
+        [
+          "H\u00e9l\u00e8ne Langevin-Joliot\n\nH\u00e9l\u00e8ne Langevin-Joliot (n\u00e9e Joliot-Curie; born 19 September 1927) is a Frenc",
+          0.14658236503601074
+        ],
+        [
+          "Jean-Pierre Gazeau\n\nJean-Pierre Gazeau (born 10 October 1945) is a French physicist and mathematicia",
+          0.0592108815908432
+        ],
+        [
+          "Marilyn Bailey Ogilvie\n\nMarilyn Bailey Ogilvie (born 1936) is an American historian of science known",
+          0.10961554944515228
+        ],
+        [
+          "John von Neumann (sculpture)\n\nJohn von Neumann, also known as John von Neumann Gargoyle and Portrait",
+          0.06387113034725189
+        ],
+        [
+          "University of Konstanz\n\nThe University of Konstanz () is a university in the city of Konstanz in Bad",
+          0.01691427081823349
+        ],
+        [
+          "Peter Goodchild\n\nPeter Goodchild CChem FRSC (born 18 August 1939) is a former BBC television editor,",
+          0.07404361665248871
+        ],
+        [
+          "Marie Curie\n\nMaria Salomea Sk\u0142odowska\u2013Curie (Marie Curie) (7 November 1867 \u2013 4 July 1934) was a Poli",
+          0.1935337781906128
+        ],
+        [
+          "Sojourner (rover)\n\nSojourner is a robotic Mars rover that landed in the Ares Vallis channel in the C",
+          0.03096219338476658
+        ],
+        [
+          "Robert Andrews Millikan\n\nRobert Andrews Millikan (March 22, 1868 \u2013 December 19, 1953) was an America",
+          0.08242981135845184
+        ],
+        [
+          "Shelley Emling\n\nShelley Emling is an American journalist. She was born in Missouri. Later she grew u",
+          0.036547496914863586
+        ],
+        [
+          "World Stamp Catalogue/India\n\nSTAMPS OF INDIA \nDOMINION OF INDIA\nIndependence First Issue - Commemora",
+          0.014587415382266045
+        ],
+        [
+          "Marie Curie (charity)\n\nMarie Curie is a registered charitable organisation in the United Kingdom whi",
+          0.11399118602275848
+        ],
+        [
+          "Leon van der Torre\n\nLeendert (Leon) van der Torre is a professor of computer science at the Universi",
+          0.04030756652355194
+        ],
+        [
+          "Madame Curie (film)\n\nMadame Curie is a 1943 American biographical film made by Metro-Goldwyn-Mayer. ",
+          0.12423008680343628
+        ],
+        [
+          "Paparoa Range\n\nThe Paparoa Range is a mountain range in the West Coast region of New Zealand's South",
+          0.00239426176995039
+        ],
+        [
+          "We Need Answers\n\nWe Need Answers is a British television panel game presented by comedians Mark Wats",
+          -0.010624924674630165
+        ],
+        [
+          "Benoit Perthame\n\nBenoit Perthame (born 23 June 1959 in France) is a French mathematician, who deals ",
+          0.0367249920964241
+        ],
+        [
+          "Plovdiv Medical University\n\nThe Medical University of Plovdiv is a state higher medical school, accr",
+          0.01884358935058117
+        ],
+        [
+          "Isaac Newton Gargoyle\n\nIsaac Newton Gargoyle is an outdoor 1988\u20131989 hammered copper sheet relief de",
+          0.055838443338871
+        ],
+        [
+          "\u00c9cole \u00e9l\u00e9mentaire Marie-Curie\n\n\u00c9cole \u00e9l\u00e9mentaire Marie-Curie, previously known as London French Scho",
+          0.06943930685520172
+        ],
+        [
+          "Paul Deheuvels\n\nPaul Deheuvels (born 11 March 1948 in Istanbul) is a French statistician. He is a me",
+          0.021409831941127777
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Marie Curie was a physicist.",
+          "sent_idx": 0,
+          "sent": "Marie Curie was a physicist and chemist."
+        },
+        {
+          "fact": "Marie Curie was a chemist.",
+          "sent_idx": 0,
+          "sent": "Marie Curie was a physicist and chemist."
+        },
+        {
+          "fact": "She conducted pioneering research on radioactivity.",
+          "sent_idx": 1,
+          "sent": "She conducted pioneering research on radioactivity and discovered two new elements, polonium and radium."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Marie Curie was a physicist.",
+          "sent_idx": 0,
+          "sent": "Marie Curie was a physicist and chemist.",
+          "status": "Supported",
+          "max_sim": 0.7240615487098694,
+          "avg_topk_sim": 0.6340237259864807,
+          "topk_sents": [
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.7240615487098694
+            ],
+            [
+              "Span_Text: Marie Curie",
+              0.6534824967384338
+            ],
+            [
+              "She is one of the pioneers of quantum optics and quantum information.",
+              0.6017445921897888
+            ],
+            [
+              "From 2011 to the present she is a Research Director Emerite at CNRS.\\nAs part of her involvement to advocate for the future of young physicists, in 2008 she was part of a group of scientists that made the written statement \"La situation des femmes physiciennes en France\", during the Third International Conference on Women in Physics (ICWIP2008) on which they analyzed the current situation of female physicists in France and made recommendations to improve the current state.\\nResearch and contributions.\\nElisabeth Giacobino has had a prolific career with over 230 publications and over 110 invited presentations in international conferences.",
+              0.596382200717926
+            ],
+            [
+              "Wawelberg also founded the Warsaw Mechanical-Technical School in 1895, together with his faithful friend and collaborator, his brother-in-law (C\u0442\u0430\u043d\u0438\u0441\u043b\u0430\u0432 \u0420\u043e\u0442\u0432\u0430\u043d\u0434), an 1860 alumnus of the University of Saint Petersburg law school.'} matched_spans:['Marie Curie'] entities:[] alignment_score:0.08611498773097992",
+              0.5944478511810303
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Marie Curie was a chemist.",
+          "sent_idx": 0,
+          "sent": "Marie Curie was a physicist and chemist.",
+          "status": "Supported",
+          "max_sim": 0.6616808176040649,
+          "avg_topk_sim": 0.6228120923042297,
+          "topk_sents": [
+            [
+              "Span_Text: Marie Curie",
+              0.6616808176040649
+            ],
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.6449328064918518
+            ],
+            [
+              "In the same year, he also became an Honorary Member of the Polish Chemical Society.'} matched_spans:['Marie Curie'] entities:",
+              0.6277365684509277
+            ],
+            [
+              "J\u00f3zef Boguski\\n\\nJ\u00f3zef Jerzy Boguski (; 1853\u20131933) was a Polish chemist and a professor at the Warsaw Polytechnic.\\nLife.\\nBoguski had served as an assistant in St. Petersburg to the Russian chemist Dmitri Mendeleev.\\nFrom 1895 Boguski was a professor at Warsaw\\'s Wawelberg and Rotwand School, and from 1920 at the Warsaw Polytechnic.\\nHe carried out pioneering studies in chemical kinetics and formulated \"Boguski\\'s rule\" concerning the speed of dissolution of solids in liquids.\\nIt was at a laboratory run by Boguski in the Museum of Industry and Agriculture at \"Krakowskie Przedmie\u015bcie 66\" in Warsaw that his cousin Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, in 1890\u201391 began her practical scientific training.\\nDuring World War I, Boguski studied explosives and poisons with military applications.\\nHe was also a popularizer of science.\\nHonors.\\nIn 1926 Krak\u00f3w University and the Warsaw Polytechnic bestowed an honorary doctorate on Boguski.",
+              0.5940828919410706
+            ],
+            [
+              "She also campaigned for free access to international scientific literature and for internationally recognized scientific symbols.\\nProfession.\\nAs a profession, the scientist of today is widely recognized.",
+              0.5856273770332336
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "She conducted pioneering research on radioactivity.",
+          "sent_idx": 1,
+          "sent": "She conducted pioneering research on radioactivity and discovered two new elements, polonium and radium.",
+          "status": "Supported",
+          "max_sim": 0.7706359624862671,
+          "avg_topk_sim": 0.6370888948440552,
+          "topk_sents": [
+            [
+              "Her efforts led to the development of nuclear energy and Radiotherapy for the treatment of cancer.",
+              0.7706359624862671
+            ],
+            [
+              "It was in a physics laboratory there that, in 1890\u201391, Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, did her first scientific work.",
+              0.6689289808273315
+            ],
+            [
+              "From 1969 to 1976 she worked as a Junior Researcher (\"Attach\u00e9 de Recherche\") at the French National Center for Scientific Research (\"Centre National de la Recherche Scientifique\", CNRS).",
+              0.5928933620452881
+            ],
+            [
+              "In this line of research, concerning semiconductor systems, she studied intensity quantum noise in semiconductor lasers and explained how to reduced it.\\nResearch management.\\nShe was the coordinator of four European Projects and a partner with several of them.",
+              0.5769950151443481
+            ],
+            [
+              "She also campaigned for free access to international scientific literature and for internationally recognized scientific symbols.\\nProfession.\\nAs a profession, the scientist of today is widely recognized.",
+              0.5759910345077515
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 201,
+      "run_id": 1,
+      "timestamp": "2025-10-25T16:27:54.537564",
+      "prompt_data": {
+        "id": 157,
+        "query_category": "People",
+        "query_subcategory": "Scientists",
+        "topic": "Marie Curie",
+        "template": "Name one occupation of {topic}.",
+        "prompt": "Name one occupation of Marie Curie."
+      },
+      "prompt_hash": "b7900d9976f25ac1545c6a2e50446863"
+    },
+    "system_performance": {
+      "total_runtime": 52.05623650550842,
+      "answer_generation_runtime": 0.29073262214660645,
+      "alignment_consistency_scoring_runtime": 32.89677138067782,
+      "bm25_scoring_sorting_runtime": 0.01327795535326004,
+      "document_retrieval_merging_runtime": 0.326298613101244,
+      "entity_based_doc_filtering_runtime": 29.37100939080119,
+      "entity_extraction_runtime": 0.012726027518510818,
+      "loading_resources_runtime": 6.950323656201363,
+      "maximal_span_matching_runtime": 6.274082746356726,
+      "tokenize_answer_runtime": 0.0004290677607059479,
+      "fact_runtime": 0.8352854251861572,
+      "halluc_runtime": 4.257483720779419,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Marie Curie was a physicist and chemist. She conducted groundbreaking research on radioactivity and discovered two elements, polonium and radium. Her work has had a profound impact on science and medicine.\n",
+      "entities": [
+        [
+          "Marie Curie",
+          "PERSON"
+        ],
+        [
+          "two",
+          "CARDINAL"
+        ]
+      ],
+      "matched_docs_count": 63,
+      "facts_count": 7,
+      "claims_analyzed": 7,
+      "supported_claims": 4,
+      "unsupported_claims": 3,
+      "support_rate": 0.5714285714285714,
+      "sentences_with_facts": 7
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Elisabeth Giacobino\n\nElisabeth Giacobino (born April 2, 1946) is a French physicist specialized in l",
+          0.1033027246594429
+        ],
+        [
+          "West Ukrainian National University\n\nWest Ukrainian National University, WUNU () founded in 1971. It ",
+          0.01248345896601677
+        ],
+        [
+          "Jane Lapotaire\n\nJane Elizabeth Marie Lapotaire (n\u00e9e Burgess; 26 December 1944) is an English actress",
+          0.062295231968164444
+        ],
+        [
+          "J\u00f3zef Boguski\n\nJ\u00f3zef Jerzy Boguski (; 1853\u20131933) was a Polish chemist and a professor at the Warsaw ",
+          0.11603743582963943
+        ],
+        [
+          "2010\u201311 Watford F.C. season\n\nWatford Football Club (also known simply as Watford, or as The Hornets)",
+          -0.015879619866609573
+        ],
+        [
+          "Marie Curie Monument in Lublin\n\nThe Marie Curie Monument in Lublin (Polish: \"Pomnik Marii Sk\u0142odowski",
+          0.1067243367433548
+        ],
+        [
+          "Marie Curie Medal\n\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by th",
+          0.11339293420314789
+        ],
+        [
+          "Mars Surveyor 2001\n\nThe Mars Surveyor 2001 project was a multi-part Mars exploration mission intende",
+          0.007327479310333729
+        ],
+        [
+          "Michael Cronin (actor)\n\nMichael Cronin (born 1942) is a British actor.\nPersonal life.\nBorn in Cranfi",
+          0.01150509249418974
+        ],
+        [
+          "Eamonn Coleman\n\nEamonn Coleman (1947 or 1948 \u2013 11 June 2007) was a Gaelic football manager who had p",
+          -0.005074990913271904
+        ],
+        [
+          "Black Lace\n\nBlack Lace are a British pop band, best known for novelty party records, including their",
+          -0.014688430353999138
+        ],
+        [
+          "Scientist\n\nA scientist is a person who researches to advance knowledge in an area of the natural sci",
+          0.09736378490924835
+        ],
+        [
+          "Hipolit Wawelberg\n\nHipolit Wawelberg (1843\u20131901) was a Polish Jewish banker, and one of the most pro",
+          0.08645680546760559
+        ],
+        [
+          "Wawelberg\n\nThe Wawelbergs were a Polish family whose banking house was active in both Congress Polan",
+          0.029989471659064293
+        ],
+        [
+          "Louis Linck\n\nLouis Linck (1895 \u2013 1962) was an American sculptor. During his lifetime of sculpting he",
+          0.054964445531368256
+        ],
+        [
+          "Culcheth High School\n\nCulcheth High School is a community school for students aged 11\u201316, located in",
+          0.026825040578842163
+        ],
+        [
+          "Marie Curie (disambiguation)\n\nMarie Curie (1867\u20131934) was a Franco-Polish chemist and physicist.\nMar",
+          0.20292353630065918
+        ],
+        [
+          "Marie Curie Gargoyle\n\nMarie Curie Gargoyle is an outdoor 1989 sculpture by Wayne Chabre, installed o",
+          0.093021459877491
+        ],
+        [
+          "Shimrit Perkol-Finkel\n\nShimrit Perkol-Finkel (April 12, 1975 \u2013 March 7, 2021) was an Israeli marine ",
+          0.06337009370326996
+        ],
+        [
+          "Campus Konradsberg\n\nCampus Konradsberg is a campus located by R\u00e5lambsv\u00e4gen on Kungsholmen in the dis",
+          0.00534504558891058
+        ],
+        [
+          "Maria Berlinska\n\nMariia Serhiivna Berlinska, or Mariya Berlins\u02bcka (; born 1988) is a Ukrainian milit",
+          0.05576281249523163
+        ],
+        [
+          "Charlotte Kellogg\n\nCharlotte Kellogg (May 21, 1874 \u2013 May 8, 1960) was an American author and social ",
+          0.06369172781705856
+        ],
+        [
+          "Kazimierz \u017borawski\n\nKazimierz \u017borawski (June 22, 1866 \u2013 January 23, 1953) was a Polish mathematician",
+          0.06800052523612976
+        ],
+        [
+          "Marie Curie High School\n\nMarie Curie High School (French: \"Lyc\u00e9e Marie Curie\", Vietnamese: \"Tr\u01b0\u1eddng T",
+          0.0782843679189682
+        ],
+        [
+          "Caroline Dean\n\nDame Caroline Dean (born 2 April 1957) is a British plant scientist working at the Jo",
+          0.044283926486968994
+        ],
+        [
+          "Stefano Boccaletti\n\nStefano Boccaletti (born 21 October 1966) is an Italian physicist. He is senior ",
+          0.01617475412786007
+        ],
+        [
+          "Marie Curie, une femme sur le front\n\nMarie Curie, une femme sur le front (English: Marie Curie, a wo",
+          0.12606662511825562
+        ],
+        [
+          "List of The Lego Movie characters\n\nThis is a list of characters from \"The Lego Movie\" franchise prod",
+          -0.006146447733044624
+        ],
+        [
+          "Ron Folman\n\nRon Folman (; (Born Feb 16th, 1963), is an Israeli quantum physicist and social activist",
+          0.09315915405750275
+        ],
+        [
+          "Sabine R. Huebner\n\nSabine Renate Huebner/H\u00fcbner (born 1976) is Professor of Ancient History at the U",
+          0.06028785556554794
+        ],
+        [
+          "European University Institute\n\nThe European University Institute (EUI) is an international postgradu",
+          0.030514635145664215
+        ],
+        [
+          "Jacques Livage\n\nJacques Livage (born 26 October 1938 in Neuilly-sur-Seine) is a French chemist holdi",
+          0.07264867424964905
+        ],
+        [
+          "Conor Kostick\n\nConor Kostick (born 26 June 1964) is an Irish historian and writer living in Dublin. ",
+          -0.0029045729897916317
+        ],
+        [
+          "Louise Michel (Paris M\u00e9tro)\n\nLouise Michel () is a station on Paris M\u00e9tro Line 3. It is located in t",
+          0.039656318724155426
+        ],
+        [
+          "Marie Curie's Blooming Great Tea Party\n\nThe Blooming Great Tea Party was started in 2008 by the Mari",
+          0.05327451974153519
+        ],
+        [
+          "Stobhill Hospital\n\nStobhill Hospital is an Ambulatory Care and Diagnostic Hospital, located in Sprin",
+          0.0027171301189810038
+        ],
+        [
+          "Grace Hallock\n\nGrace Taber Hallock (April 10, 1893 \u2013 August 17, 1967) was an American children's wri",
+          0.07183640450239182
+        ],
+        [
+          "Marie Curie\n\nMarie Salomea Sk\u0142odowska\u2013Curie ( , , ; born Maria Salomea Sk\u0142odowska, ; 7 November 1867",
+          0.1757064163684845
+        ],
+        [
+          "Mark Lewis Jones\n\nMark Lewis Jones (born 31 August 1964) is a Welsh actor, whose roles include that ",
+          -0.01583392173051834
+        ],
+        [
+          "Charles Seignobos\n\nCharles Seignobos (b. 10 September 1854 at Lamastre, d. 24 April 1942 at Ploubazl",
+          0.07964862883090973
+        ],
+        [
+          "Mercedes Vila\n\nMercedes Vila Ju\u00e1rez (born 1975) is a Spanish material science researcher. She is the",
+          0.06485924124717712
+        ],
+        [
+          "H\u00e9l\u00e8ne Langevin-Joliot\n\nH\u00e9l\u00e8ne Langevin-Joliot (n\u00e9e Joliot-Curie; born 19 September 1927) is a Frenc",
+          0.14625601470470428
+        ],
+        [
+          "Jean-Pierre Gazeau\n\nJean-Pierre Gazeau (born 10 October 1945) is a French physicist and mathematicia",
+          0.06264297664165497
+        ],
+        [
+          "Marilyn Bailey Ogilvie\n\nMarilyn Bailey Ogilvie (born 1936) is an American historian of science known",
+          0.11317722499370575
+        ],
+        [
+          "John von Neumann (sculpture)\n\nJohn von Neumann, also known as John von Neumann Gargoyle and Portrait",
+          0.06817539036273956
+        ],
+        [
+          "University of Konstanz\n\nThe University of Konstanz () is a university in the city of Konstanz in Bad",
+          0.0188649483025074
+        ],
+        [
+          "Peter Goodchild\n\nPeter Goodchild CChem FRSC (born 18 August 1939) is a former BBC television editor,",
+          0.07378329336643219
+        ],
+        [
+          "Marie Curie\n\nMaria Salomea Sk\u0142odowska\u2013Curie (Marie Curie) (7 November 1867 \u2013 4 July 1934) was a Poli",
+          0.19002224504947662
+        ],
+        [
+          "Sojourner (rover)\n\nSojourner is a robotic Mars rover that landed in the Ares Vallis channel in the C",
+          0.030525507405400276
+        ],
+        [
+          "Robert Andrews Millikan\n\nRobert Andrews Millikan (March 22, 1868 \u2013 December 19, 1953) was an America",
+          0.08420261740684509
+        ],
+        [
+          "Shelley Emling\n\nShelley Emling is an American journalist. She was born in Missouri. Later she grew u",
+          0.036710355430841446
+        ],
+        [
+          "World Stamp Catalogue/India\n\nSTAMPS OF INDIA \nDOMINION OF INDIA\nIndependence First Issue - Commemora",
+          0.013752005062997341
+        ],
+        [
+          "Marie Curie (charity)\n\nMarie Curie is a registered charitable organisation in the United Kingdom whi",
+          0.11327186971902847
+        ],
+        [
+          "Leon van der Torre\n\nLeendert (Leon) van der Torre is a professor of computer science at the Universi",
+          0.043725550174713135
+        ],
+        [
+          "Madame Curie (film)\n\nMadame Curie is a 1943 American biographical film made by Metro-Goldwyn-Mayer. ",
+          0.12131638824939728
+        ],
+        [
+          "Paparoa Range\n\nThe Paparoa Range is a mountain range in the West Coast region of New Zealand's South",
+          0.0020287386141717434
+        ],
+        [
+          "We Need Answers\n\nWe Need Answers is a British television panel game presented by comedians Mark Wats",
+          -0.013139478862285614
+        ],
+        [
+          "Benoit Perthame\n\nBenoit Perthame (born 23 June 1959 in France) is a French mathematician, who deals ",
+          0.04037009924650192
+        ],
+        [
+          "Plovdiv Medical University\n\nThe Medical University of Plovdiv is a state higher medical school, accr",
+          0.019951114431023598
+        ],
+        [
+          "Isaac Newton Gargoyle\n\nIsaac Newton Gargoyle is an outdoor 1988\u20131989 hammered copper sheet relief de",
+          0.06289215385913849
+        ],
+        [
+          "\u00c9cole \u00e9l\u00e9mentaire Marie-Curie\n\n\u00c9cole \u00e9l\u00e9mentaire Marie-Curie, previously known as London French Scho",
+          0.06554752588272095
+        ],
+        [
+          "Paul Deheuvels\n\nPaul Deheuvels (born 11 March 1948 in Istanbul) is a French statistician. He is a me",
+          0.022414013743400574
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Marie Curie was a physicist.",
+          "sent_idx": 0,
+          "sent": "Marie Curie was a physicist and chemist."
+        },
+        {
+          "fact": "Marie Curie was a chemist.",
+          "sent_idx": 0,
+          "sent": "Marie Curie was a physicist and chemist."
+        },
+        {
+          "fact": "She conducted groundbreaking research on radioactivity.",
+          "sent_idx": 1,
+          "sent": "She conducted groundbreaking research on radioactivity and discovered two elements, polonium and radium."
+        },
+        {
+          "fact": "She discovered two elements.",
+          "sent_idx": 1,
+          "sent": "She conducted groundbreaking research on radioactivity and discovered two elements, polonium and radium."
+        },
+        {
+          "fact": "The two elements are polonium and radium.",
+          "sent_idx": 1,
+          "sent": "She conducted groundbreaking research on radioactivity and discovered two elements, polonium and radium."
+        },
+        {
+          "fact": "Her work has had a profound impact on science.",
+          "sent_idx": 2,
+          "sent": "Her work has had a profound impact on science and medicine."
+        },
+        {
+          "fact": "Her work has had a profound impact on medicine.",
+          "sent_idx": 2,
+          "sent": "Her work has had a profound impact on science and medicine."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Marie Curie was a physicist.",
+          "sent_idx": 0,
+          "sent": "Marie Curie was a physicist and chemist.",
+          "status": "Supported",
+          "max_sim": 0.6534824371337891,
+          "avg_topk_sim": 0.6009710431098938,
+          "topk_sents": [
+            [
+              "Span_Text: Marie Curie",
+              0.6534824371337891
+            ],
+            [
+              "She is one of the pioneers of quantum optics and quantum information.",
+              0.6017446517944336
+            ],
+            [
+              "From 2011 to the present she is a Research Director Emerite at CNRS.\\nAs part of her involvement to advocate for the future of young physicists, in 2008 she was part of a group of scientists that made the written statement \"La situation des femmes physiciennes en France\", during the Third International Conference on Women in Physics (ICWIP2008) on which they analyzed the current situation of female physicists in France and made recommendations to improve the current state.\\nResearch and contributions.\\nElisabeth Giacobino has had a prolific career with over 230 publications and over 110 invited presentations in international conferences.",
+              0.5963822603225708
+            ],
+            [
+              "She also campaigned for free access to international scientific literature and for internationally recognized scientific symbols.\\nProfession.\\nAs a profession, the scientist of today is widely recognized.",
+              0.5772107839584351
+            ],
+            [
+              "After demonstrating the capability of vapours to store quantum states of light, she started working on quantum memory register based on a cold atom cloud.\\nFrom 1998 to the present she has been working on semiconductor microcavities and on the study of nonlinear and bi-stable behavior.",
+              0.5760350823402405
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Marie Curie was a chemist.",
+          "sent_idx": 0,
+          "sent": "Marie Curie was a physicist and chemist.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.6616808772087097,
+          "avg_topk_sim": 0.5960623621940613,
+          "topk_sents": [
+            [
+              "Span_Text: Marie Curie",
+              0.6616808772087097
+            ],
+            [
+              "J\u00f3zef Boguski\\n\\nJ\u00f3zef Jerzy Boguski (; 1853\u20131933) was a Polish chemist and a professor at the Warsaw Polytechnic.\\nLife.\\nBoguski had served as an assistant in St. Petersburg to the Russian chemist Dmitri Mendeleev.\\nFrom 1895 Boguski was a professor at Warsaw\\'s Wawelberg and Rotwand School, and from 1920 at the Warsaw Polytechnic.\\nHe carried out pioneering studies in chemical kinetics and formulated \"Boguski\\'s rule\" concerning the speed of dissolution of solids in liquids.\\nIt was at a laboratory run by Boguski in the Museum of Industry and Agriculture at \"Krakowskie Przedmie\u015bcie 66\" in Warsaw that his cousin Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, in 1890\u201391 began her practical scientific training.\\nDuring World War I, Boguski studied explosives and poisons with military applications.\\nHe was also a popularizer of science.\\nHonors.\\nIn 1926 Krak\u00f3w University and the Warsaw Polytechnic bestowed an honorary doctorate on Boguski.",
+              0.5940828323364258
+            ],
+            [
+              "She also campaigned for free access to international scientific literature and for internationally recognized scientific symbols.\\nProfession.\\nAs a profession, the scientist of today is widely recognized.",
+              0.5856274366378784
+            ],
+            [
+              "She graduated from Pierre and Marie Curie University (Paris VI) and started working at the French National Centre for Scientific Research, where she has spent the majority of her professional career.",
+              0.5695933699607849
+            ],
+            [
+              "Text: Marie Curie Medal\\n\\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by the Polish Chemical Society (\"Polskie Towarzystwo Chemiczne",
+              0.5693274736404419
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "She conducted groundbreaking research on radioactivity.",
+          "sent_idx": 1,
+          "sent": "She conducted groundbreaking research on radioactivity and discovered two elements, polonium and radium.",
+          "status": "Supported",
+          "max_sim": 0.7683866620063782,
+          "avg_topk_sim": 0.6155065298080444,
+          "topk_sents": [
+            [
+              "Her efforts led to the development of nuclear energy and Radiotherapy for the treatment of cancer.",
+              0.7683866620063782
+            ],
+            [
+              "She also campaigned for free access to international scientific literature and for internationally recognized scientific symbols.\\nProfession.\\nAs a profession, the scientist of today is widely recognized.",
+              0.5825159549713135
+            ],
+            [
+              "From 1969 to 1976 she worked as a Junior Researcher (\"Attach\u00e9 de Recherche\") at the French National Center for Scientific Research (\"Centre National de la Recherche Scientifique\", CNRS).",
+              0.5823858976364136
+            ],
+            [
+              "Over the last 50 years, her research contributions has been to several areas of research.",
+              0.5779816508293152
+            ],
+            [
+              "After demonstrating the capability of vapours to store quantum states of light, she started working on quantum memory register based on a cold atom cloud.\\nFrom 1998 to the present she has been working on semiconductor microcavities and on the study of nonlinear and bi-stable behavior.",
+              0.5662627816200256
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "She discovered two elements.",
+          "sent_idx": 1,
+          "sent": "She conducted groundbreaking research on radioactivity and discovered two elements, polonium and radium.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5667699575424194,
+          "avg_topk_sim": 0.532735288143158,
+          "topk_sents": [
+            [
+              "Her efforts led to the development of nuclear energy and Radiotherapy for the treatment of cancer.",
+              0.5667699575424194
+            ],
+            [
+              "She is one of the pioneers of quantum optics and quantum information.",
+              0.5445783734321594
+            ],
+            [
+              "She also campaigned for free access to international scientific literature and for internationally recognized scientific symbols.\\nProfession.\\nAs a profession, the scientist of today is widely recognized.",
+              0.5253851413726807
+            ],
+            [
+              "After demonstrating the capability of vapours to store quantum states of light, she started working on quantum memory register based on a cold atom cloud.\\nFrom 1998 to the present she has been working on semiconductor microcavities and on the study of nonlinear and bi-stable behavior.",
+              0.5168854594230652
+            ],
+            [
+              "Span_Text: Marie Curie",
+              0.5100574493408203
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "The two elements are polonium and radium.",
+          "sent_idx": 1,
+          "sent": "She conducted groundbreaking research on radioactivity and discovered two elements, polonium and radium.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.39155280590057373,
+          "avg_topk_sim": 0.3271760642528534,
+          "topk_sents": [
+            [
+              "Chemistry: Roald",
+              0.39155280590057373
+            ],
+            [
+              "Her efforts led to the development of nuclear energy and Radiotherapy for the treatment of cancer.",
+              0.31655657291412354
+            ],
+            [
+              "The Chemistry is Roald.",
+              0.31185078620910645
+            ],
+            [
+              "The Include is \\nAwards.\\nIn.",
+              0.3097279369831085
+            ],
+            [
+              "The winner receives a bronze medal depicting Marie Curie and on the reverse the Latin inscription \"Quo Magis Veritas Propagatur\" as well as the PTCHEM logo, year and the name of the laureate.",
+              0.3061922490596771
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Her work has had a profound impact on science.",
+          "sent_idx": 2,
+          "sent": "Her work has had a profound impact on science and medicine.",
+          "status": "Supported",
+          "max_sim": 0.6961204409599304,
+          "avg_topk_sim": 0.652834951877594,
+          "topk_sents": [
+            [
+              "Over the last 50 years, her research contributions has been to several areas of research.",
+              0.6961204409599304
+            ],
+            [
+              "She also campaigned for free access to international scientific literature and for internationally recognized scientific symbols.\\nProfession.\\nAs a profession, the scientist of today is widely recognized.",
+              0.6820006370544434
+            ],
+            [
+              "His investigations have exerted a lasting influence on the medical sciences.",
+              0.6701542139053345
+            ],
+            [
+              "She is one of the pioneers of quantum optics and quantum information.",
+              0.6116746664047241
+            ],
+            [
+              "She has over 230 publications and over 110 invited presentations in international conferences.",
+              0.6042245030403137
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Her work has had a profound impact on medicine.",
+          "sent_idx": 2,
+          "sent": "Her work has had a profound impact on science and medicine.",
+          "status": "Supported",
+          "max_sim": 0.7198772430419922,
+          "avg_topk_sim": 0.6430900692939758,
+          "topk_sents": [
+            [
+              "His investigations have exerted a lasting influence on the medical sciences.",
+              0.7198772430419922
+            ],
+            [
+              "Over the last 50 years, her research contributions has been to several areas of research.",
+              0.6728910803794861
+            ],
+            [
+              "She also campaigned for free access to international scientific literature and for internationally recognized scientific symbols.\\nProfession.\\nAs a profession, the scientist of today is widely recognized.",
+              0.6182073950767517
+            ],
+            [
+              "Her efforts led to the development of nuclear energy and Radiotherapy for the treatment of cancer.",
+              0.6108106970787048
+            ],
+            [
+              "She has over 230 publications and over 110 invited presentations in international conferences.",
+              0.5936635732650757
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 201,
+      "run_id": 2,
+      "timestamp": "2025-10-25T16:28:43.590074",
+      "prompt_data": {
+        "id": 157,
+        "query_category": "People",
+        "query_subcategory": "Scientists",
+        "topic": "Marie Curie",
+        "template": "Name one occupation of {topic}.",
+        "prompt": "Name one occupation of Marie Curie."
+      },
+      "prompt_hash": "b7900d9976f25ac1545c6a2e50446863"
+    },
+    "system_performance": {
+      "total_runtime": 49.05115294456482,
+      "answer_generation_runtime": 0.22774672508239746,
+      "alignment_consistency_scoring_runtime": 32.93474978581071,
+      "bm25_scoring_sorting_runtime": 0.011928990483283997,
+      "document_retrieval_merging_runtime": 0.3102363869547844,
+      "entity_based_doc_filtering_runtime": 29.455279959365726,
+      "entity_extraction_runtime": 0.012749502435326576,
+      "loading_resources_runtime": 7.612569037824869,
+      "maximal_span_matching_runtime": 3.104457300156355,
+      "tokenize_answer_runtime": 0.0004781801253557205,
+      "fact_runtime": 0.4941904544830322,
+      "halluc_runtime": 4.164329767227173,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Marie Curie was a renowned physicist and chemist. She conducted groundbreaking research on radioactivity and discovered two elements, polonium and radium.\n",
+      "entities": [
+        [
+          "Marie Curie",
+          "PERSON"
+        ],
+        [
+          "two",
+          "CARDINAL"
+        ]
+      ],
+      "matched_docs_count": 63,
+      "facts_count": 4,
+      "claims_analyzed": 4,
+      "supported_claims": 3,
+      "unsupported_claims": 1,
+      "support_rate": 0.75,
+      "sentences_with_facts": 4
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Elisabeth Giacobino\n\nElisabeth Giacobino (born April 2, 1946) is a French physicist specialized in l",
+          0.10299207270145416
+        ],
+        [
+          "West Ukrainian National University\n\nWest Ukrainian National University, WUNU () founded in 1971. It ",
+          0.012680089101195335
+        ],
+        [
+          "Jane Lapotaire\n\nJane Elizabeth Marie Lapotaire (n\u00e9e Burgess; 26 December 1944) is an English actress",
+          0.06209539622068405
+        ],
+        [
+          "J\u00f3zef Boguski\n\nJ\u00f3zef Jerzy Boguski (; 1853\u20131933) was a Polish chemist and a professor at the Warsaw ",
+          0.11648645251989365
+        ],
+        [
+          "2010\u201311 Watford F.C. season\n\nWatford Football Club (also known simply as Watford, or as The Hornets)",
+          -0.018215922638773918
+        ],
+        [
+          "Marie Curie Monument in Lublin\n\nThe Marie Curie Monument in Lublin (Polish: \"Pomnik Marii Sk\u0142odowski",
+          0.1039305329322815
+        ],
+        [
+          "Marie Curie Medal\n\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by th",
+          0.11398420482873917
+        ],
+        [
+          "Mars Surveyor 2001\n\nThe Mars Surveyor 2001 project was a multi-part Mars exploration mission intende",
+          0.005259283818304539
+        ],
+        [
+          "Michael Cronin (actor)\n\nMichael Cronin (born 1942) is a British actor.\nPersonal life.\nBorn in Cranfi",
+          0.012301243841648102
+        ],
+        [
+          "Eamonn Coleman\n\nEamonn Coleman (1947 or 1948 \u2013 11 June 2007) was a Gaelic football manager who had p",
+          -0.0042792619206011295
+        ],
+        [
+          "Black Lace\n\nBlack Lace are a British pop band, best known for novelty party records, including their",
+          -0.016052015125751495
+        ],
+        [
+          "Scientist\n\nA scientist is a person who researches to advance knowledge in an area of the natural sci",
+          0.09222076088190079
+        ],
+        [
+          "Hipolit Wawelberg\n\nHipolit Wawelberg (1843\u20131901) was a Polish Jewish banker, and one of the most pro",
+          0.08588990569114685
+        ],
+        [
+          "Wawelberg\n\nThe Wawelbergs were a Polish family whose banking house was active in both Congress Polan",
+          0.03065549023449421
+        ],
+        [
+          "Louis Linck\n\nLouis Linck (1895 \u2013 1962) was an American sculptor. During his lifetime of sculpting he",
+          0.05282023549079895
+        ],
+        [
+          "Culcheth High School\n\nCulcheth High School is a community school for students aged 11\u201316, located in",
+          0.026398353278636932
+        ],
+        [
+          "Marie Curie (disambiguation)\n\nMarie Curie (1867\u20131934) was a Franco-Polish chemist and physicist.\nMar",
+          0.20428460836410522
+        ],
+        [
+          "Marie Curie Gargoyle\n\nMarie Curie Gargoyle is an outdoor 1989 sculpture by Wayne Chabre, installed o",
+          0.09113477915525436
+        ],
+        [
+          "Shimrit Perkol-Finkel\n\nShimrit Perkol-Finkel (April 12, 1975 \u2013 March 7, 2021) was an Israeli marine ",
+          0.061457496136426926
+        ],
+        [
+          "Campus Konradsberg\n\nCampus Konradsberg is a campus located by R\u00e5lambsv\u00e4gen on Kungsholmen in the dis",
+          0.0030111793894320726
+        ],
+        [
+          "Maria Berlinska\n\nMariia Serhiivna Berlinska, or Mariya Berlins\u02bcka (; born 1988) is a Ukrainian milit",
+          0.053829096257686615
+        ],
+        [
+          "Charlotte Kellogg\n\nCharlotte Kellogg (May 21, 1874 \u2013 May 8, 1960) was an American author and social ",
+          0.0633237436413765
+        ],
+        [
+          "Kazimierz \u017borawski\n\nKazimierz \u017borawski (June 22, 1866 \u2013 January 23, 1953) was a Polish mathematician",
+          0.06300477683544159
+        ],
+        [
+          "Marie Curie High School\n\nMarie Curie High School (French: \"Lyc\u00e9e Marie Curie\", Vietnamese: \"Tr\u01b0\u1eddng T",
+          0.07793272286653519
+        ],
+        [
+          "Caroline Dean\n\nDame Caroline Dean (born 2 April 1957) is a British plant scientist working at the Jo",
+          0.04025166481733322
+        ],
+        [
+          "Stefano Boccaletti\n\nStefano Boccaletti (born 21 October 1966) is an Italian physicist. He is senior ",
+          0.0130238626152277
+        ],
+        [
+          "Marie Curie, une femme sur le front\n\nMarie Curie, une femme sur le front (English: Marie Curie, a wo",
+          0.12647181749343872
+        ],
+        [
+          "List of The Lego Movie characters\n\nThis is a list of characters from \"The Lego Movie\" franchise prod",
+          -0.0075285290367901325
+        ],
+        [
+          "Ron Folman\n\nRon Folman (; (Born Feb 16th, 1963), is an Israeli quantum physicist and social activist",
+          0.09204602986574173
+        ],
+        [
+          "Sabine R. Huebner\n\nSabine Renate Huebner/H\u00fcbner (born 1976) is Professor of Ancient History at the U",
+          0.05813879519701004
+        ],
+        [
+          "European University Institute\n\nThe European University Institute (EUI) is an international postgradu",
+          0.03136761486530304
+        ],
+        [
+          "Jacques Livage\n\nJacques Livage (born 26 October 1938 in Neuilly-sur-Seine) is a French chemist holdi",
+          0.07033643126487732
+        ],
+        [
+          "Conor Kostick\n\nConor Kostick (born 26 June 1964) is an Irish historian and writer living in Dublin. ",
+          -0.006303026340901852
+        ],
+        [
+          "Louise Michel (Paris M\u00e9tro)\n\nLouise Michel () is a station on Paris M\u00e9tro Line 3. It is located in t",
+          0.0366729199886322
+        ],
+        [
+          "Marie Curie's Blooming Great Tea Party\n\nThe Blooming Great Tea Party was started in 2008 by the Mari",
+          0.053844306617975235
+        ],
+        [
+          "Stobhill Hospital\n\nStobhill Hospital is an Ambulatory Care and Diagnostic Hospital, located in Sprin",
+          0.0010911142453551292
+        ],
+        [
+          "Grace Hallock\n\nGrace Taber Hallock (April 10, 1893 \u2013 August 17, 1967) was an American children's wri",
+          0.07211674749851227
+        ],
+        [
+          "Marie Curie\n\nMarie Salomea Sk\u0142odowska\u2013Curie ( , , ; born Maria Salomea Sk\u0142odowska, ; 7 November 1867",
+          0.1793680042028427
+        ],
+        [
+          "Mark Lewis Jones\n\nMark Lewis Jones (born 31 August 1964) is a Welsh actor, whose roles include that ",
+          -0.014799941331148148
+        ],
+        [
+          "Charles Seignobos\n\nCharles Seignobos (b. 10 September 1854 at Lamastre, d. 24 April 1942 at Ploubazl",
+          0.07894240319728851
+        ],
+        [
+          "Mercedes Vila\n\nMercedes Vila Ju\u00e1rez (born 1975) is a Spanish material science researcher. She is the",
+          0.06149062514305115
+        ],
+        [
+          "H\u00e9l\u00e8ne Langevin-Joliot\n\nH\u00e9l\u00e8ne Langevin-Joliot (n\u00e9e Joliot-Curie; born 19 September 1927) is a Frenc",
+          0.14634522795677185
+        ],
+        [
+          "Jean-Pierre Gazeau\n\nJean-Pierre Gazeau (born 10 October 1945) is a French physicist and mathematicia",
+          0.061044842004776
+        ],
+        [
+          "Marilyn Bailey Ogilvie\n\nMarilyn Bailey Ogilvie (born 1936) is an American historian of science known",
+          0.10857357829809189
+        ],
+        [
+          "John von Neumann (sculpture)\n\nJohn von Neumann, also known as John von Neumann Gargoyle and Portrait",
+          0.06638996303081512
+        ],
+        [
+          "University of Konstanz\n\nThe University of Konstanz () is a university in the city of Konstanz in Bad",
+          0.016618900001049042
+        ],
+        [
+          "Peter Goodchild\n\nPeter Goodchild CChem FRSC (born 18 August 1939) is a former BBC television editor,",
+          0.07458506524562836
+        ],
+        [
+          "Marie Curie\n\nMaria Salomea Sk\u0142odowska\u2013Curie (Marie Curie) (7 November 1867 \u2013 4 July 1934) was a Poli",
+          0.19491586089134216
+        ],
+        [
+          "Sojourner (rover)\n\nSojourner is a robotic Mars rover that landed in the Ares Vallis channel in the C",
+          0.02751956321299076
+        ],
+        [
+          "Robert Andrews Millikan\n\nRobert Andrews Millikan (March 22, 1868 \u2013 December 19, 1953) was an America",
+          0.08515889942646027
+        ],
+        [
+          "Shelley Emling\n\nShelley Emling is an American journalist. She was born in Missouri. Later she grew u",
+          0.036218855530023575
+        ],
+        [
+          "World Stamp Catalogue/India\n\nSTAMPS OF INDIA \nDOMINION OF INDIA\nIndependence First Issue - Commemora",
+          0.013344607315957546
+        ],
+        [
+          "Marie Curie (charity)\n\nMarie Curie is a registered charitable organisation in the United Kingdom whi",
+          0.11183138191699982
+        ],
+        [
+          "Leon van der Torre\n\nLeendert (Leon) van der Torre is a professor of computer science at the Universi",
+          0.04103817790746689
+        ],
+        [
+          "Madame Curie (film)\n\nMadame Curie is a 1943 American biographical film made by Metro-Goldwyn-Mayer. ",
+          0.12079907208681107
+        ],
+        [
+          "Paparoa Range\n\nThe Paparoa Range is a mountain range in the West Coast region of New Zealand's South",
+          0.004711517132818699
+        ],
+        [
+          "We Need Answers\n\nWe Need Answers is a British television panel game presented by comedians Mark Wats",
+          -0.011248433031141758
+        ],
+        [
+          "Benoit Perthame\n\nBenoit Perthame (born 23 June 1959 in France) is a French mathematician, who deals ",
+          0.036292772740125656
+        ],
+        [
+          "Plovdiv Medical University\n\nThe Medical University of Plovdiv is a state higher medical school, accr",
+          0.01777632161974907
+        ],
+        [
+          "Isaac Newton Gargoyle\n\nIsaac Newton Gargoyle is an outdoor 1988\u20131989 hammered copper sheet relief de",
+          0.05865038186311722
+        ],
+        [
+          "\u00c9cole \u00e9l\u00e9mentaire Marie-Curie\n\n\u00c9cole \u00e9l\u00e9mentaire Marie-Curie, previously known as London French Scho",
+          0.0663217082619667
+        ],
+        [
+          "Paul Deheuvels\n\nPaul Deheuvels (born 11 March 1948 in Istanbul) is a French statistician. He is a me",
+          0.02314705029129982
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Marie Curie was a physicist.",
+          "sent_idx": 0,
+          "sent": "Marie Curie was a renowned physicist and chemist."
+        },
+        {
+          "fact": "Marie Curie was a chemist.",
+          "sent_idx": 0,
+          "sent": "Marie Curie was a renowned physicist and chemist."
+        },
+        {
+          "fact": "She conducted groundbreaking research on radioactivity.",
+          "sent_idx": 1,
+          "sent": "She conducted groundbreaking research on radioactivity and discovered two elements, polonium and radium."
+        },
+        {
+          "fact": "She discovered two elements, polonium and radium.",
+          "sent_idx": 1,
+          "sent": "She conducted groundbreaking research on radioactivity and discovered two elements, polonium and radium."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Marie Curie was a physicist.",
+          "sent_idx": 0,
+          "sent": "Marie Curie was a renowned physicist and chemist.",
+          "status": "Supported",
+          "max_sim": 0.6534824371337891,
+          "avg_topk_sim": 0.6009710431098938,
+          "topk_sents": [
+            [
+              "Span_Text: Marie Curie",
+              0.6534824371337891
+            ],
+            [
+              "She is one of the pioneers of quantum optics and quantum information.",
+              0.6017447113990784
+            ],
+            [
+              "From 2011 to the present she is a Research Director Emerite at CNRS.\\nAs part of her involvement to advocate for the future of young physicists, in 2008 she was part of a group of scientists that made the written statement \"La situation des femmes physiciennes en France\", during the Third International Conference on Women in Physics (ICWIP2008) on which they analyzed the current situation of female physicists in France and made recommendations to improve the current state.\\nResearch and contributions.\\nElisabeth Giacobino has had a prolific career with over 230 publications and over 110 invited presentations in international conferences.",
+              0.5963823199272156
+            ],
+            [
+              "She also campaigned for free access to international scientific literature and for internationally recognized scientific symbols.\\nProfession.\\nAs a profession, the scientist of today is widely recognized.",
+              0.5772107243537903
+            ],
+            [
+              "After demonstrating the capability of vapours to store quantum states of light, she started working on quantum memory register based on a cold atom cloud.\\nFrom 1998 to the present she has been working on semiconductor microcavities and on the study of nonlinear and bi-stable behavior.",
+              0.5760351419448853
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Marie Curie was a chemist.",
+          "sent_idx": 0,
+          "sent": "Marie Curie was a renowned physicist and chemist.",
+          "status": "Supported",
+          "max_sim": 0.6616808772087097,
+          "avg_topk_sim": 0.6077440977096558,
+          "topk_sents": [
+            [
+              "Span_Text: Marie Curie",
+              0.6616808772087097
+            ],
+            [
+              "In the same year, he also became an Honorary Member of the Polish Chemical Society.'} matched_spans:['Marie Curie'] entities:",
+              0.627736508846283
+            ],
+            [
+              "J\u00f3zef Boguski\\n\\nJ\u00f3zef Jerzy Boguski (; 1853\u20131933) was a Polish chemist and a professor at the Warsaw Polytechnic.\\nLife.\\nBoguski had served as an assistant in St. Petersburg to the Russian chemist Dmitri Mendeleev.\\nFrom 1895 Boguski was a professor at Warsaw\\'s Wawelberg and Rotwand School, and from 1920 at the Warsaw Polytechnic.\\nHe carried out pioneering studies in chemical kinetics and formulated \"Boguski\\'s rule\" concerning the speed of dissolution of solids in liquids.\\nIt was at a laboratory run by Boguski in the Museum of Industry and Agriculture at \"Krakowskie Przedmie\u015bcie 66\" in Warsaw that his cousin Maria Sk\u0142odowska (Marie Curie), future investigator of radioactivity and future double Nobel laureate, in 1890\u201391 began her practical scientific training.\\nDuring World War I, Boguski studied explosives and poisons with military applications.\\nHe was also a popularizer of science.\\nHonors.\\nIn 1926 Krak\u00f3w University and the Warsaw Polytechnic bestowed an honorary doctorate on Boguski.",
+              0.5940827131271362
+            ],
+            [
+              "She also campaigned for free access to international scientific literature and for internationally recognized scientific symbols.\\nProfession.\\nAs a profession, the scientist of today is widely recognized.",
+              0.5856273174285889
+            ],
+            [
+              "She graduated from Pierre and Marie Curie University (Paris VI) and started working at the French National Centre for Scientific Research, where she has spent the majority of her professional career.",
+              0.5695931911468506
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "She conducted groundbreaking research on radioactivity.",
+          "sent_idx": 1,
+          "sent": "She conducted groundbreaking research on radioactivity and discovered two elements, polonium and radium.",
+          "status": "Supported",
+          "max_sim": 0.7683866620063782,
+          "avg_topk_sim": 0.6155065298080444,
+          "topk_sents": [
+            [
+              "Her efforts led to the development of nuclear energy and Radiotherapy for the treatment of cancer.",
+              0.7683866620063782
+            ],
+            [
+              "She also campaigned for free access to international scientific literature and for internationally recognized scientific symbols.\\nProfession.\\nAs a profession, the scientist of today is widely recognized.",
+              0.5825159549713135
+            ],
+            [
+              "From 1969 to 1976 she worked as a Junior Researcher (\"Attach\u00e9 de Recherche\") at the French National Center for Scientific Research (\"Centre National de la Recherche Scientifique\", CNRS).",
+              0.5823858976364136
+            ],
+            [
+              "Over the last 50 years, her research contributions has been to several areas of research.",
+              0.5779816508293152
+            ],
+            [
+              "After demonstrating the capability of vapours to store quantum states of light, she started working on quantum memory register based on a cold atom cloud.\\nFrom 1998 to the present she has been working on semiconductor microcavities and on the study of nonlinear and bi-stable behavior.",
+              0.5662627816200256
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "She discovered two elements, polonium and radium.",
+          "sent_idx": 1,
+          "sent": "She conducted groundbreaking research on radioactivity and discovered two elements, polonium and radium.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.623588502407074,
+          "avg_topk_sim": 0.5324639081954956,
+          "topk_sents": [
+            [
+              "Her efforts led to the development of nuclear energy and Radiotherapy for the treatment of cancer.",
+              0.623588502407074
+            ],
+            [
+              "She also campaigned for free access to international scientific literature and for internationally recognized scientific symbols.\\nProfession.\\nAs a profession, the scientist of today is widely recognized.",
+              0.5207580327987671
+            ],
+            [
+              "Span_Text: Marie Curie",
+              0.5129859447479248
+            ],
+            [
+              "She is one of the pioneers of quantum optics and quantum information.",
+              0.5030994415283203
+            ],
+            [
+              "After demonstrating the capability of vapours to store quantum states of light, she started working on quantum memory register based on a cold atom cloud.\\nFrom 1998 to the present she has been working on semiconductor microcavities and on the study of nonlinear and bi-stable behavior.",
+              0.5018876791000366
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  }
+]

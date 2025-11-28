@@ -1,0 +1,4547 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 133,
+      "run_id": 0,
+      "timestamp": "2025-10-25T07:25:41.317323",
+      "prompt_data": {
+        "id": 21,
+        "query_category": "History",
+        "query_subcategory": "Modern",
+        "topic": "World War II",
+        "template": "In what year did {topic} end?",
+        "prompt": "In what year did World War II end?"
+      },
+      "prompt_hash": "819be2c54afc9b619d3aad6159e73b23"
+    },
+    "system_performance": {
+      "total_runtime": 99.53957486152649,
+      "answer_generation_runtime": 0.1183781623840332,
+      "alignment_consistency_scoring_runtime": 49.806331150233746,
+      "bm25_scoring_sorting_runtime": 0.011386789381504059,
+      "document_retrieval_merging_runtime": 0.32989764027297497,
+      "entity_based_doc_filtering_runtime": 37.62205703929067,
+      "entity_extraction_runtime": 0.01014862209558487,
+      "loading_resources_runtime": 7.101560071110725,
+      "maximal_span_matching_runtime": 0.10109557211399078,
+      "tokenize_answer_runtime": 0.0002712830901145935,
+      "fact_runtime": 0.19228029251098633,
+      "halluc_runtime": 41.684884548187256,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "World War II ended in 1945.\n",
+      "entities": [
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "1945",
+          "DATE"
+        ],
+        [
+          "World War II",
+          "EVENT"
+        ]
+      ],
+      "matched_docs_count": 353,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 1,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "San Juan\u2013Chama Project\n\nThe San Juan\u2013Chama Project is a U.S. Bureau of Reclamation interbasin water ",
+          -0.008729016408324242
+        ],
+        [
+          "Douglas Niles\n\nDouglas Niles (born December 1, 1954, in Brookfield, Wisconsin) is a fantasy author a",
+          0.010675618425011635
+        ],
+        [
+          "Balmoral Show\n\nThe Balmoral Show is Northern Ireland's largest agri-food event. It takes place durin",
+          -0.0026290309615433216
+        ],
+        [
+          "Boat Carved from an Olive Stone\n\nThe Boat Carved from an Olive Stone () is a fruit pit carving of a ",
+          0.01032694336026907
+        ],
+        [
+          "Kadir Talabani\n\nKadir Talabani (born June 1, 1986) is a Norwegian-Kurdish actor born in Kirkuk, Iraq",
+          -0.00820933934301138
+        ],
+        [
+          "31st Flying Training Wing (World War II)\n\nThe 31st Flying Training Wing was a training formation of ",
+          0.07530941069126129
+        ],
+        [
+          "Angus Lennie\n\nAngus Wilson Lennie (18 April 1930 \u2013 14 September 2014) was a Scottish film and theatr",
+          0.00712978933006525
+        ],
+        [
+          "Croatia\u2013Slovenia border disputes\n\nFollowing the breakup of Yugoslavia in 1991, Slovenia and Croatia ",
+          0.011680491268634796
+        ],
+        [
+          "Daniele De Rossi\n\nDaniele De Rossi (; born 24 July 1983) is a former Italian professional footballer",
+          -0.0043841078877449036
+        ],
+        [
+          "Zulfikar Ali Bhutto\n\nZulfikar Ali Bhutto (, ; 5 January 1928 \u2013 4 April 1979) was a Pakistani barrist",
+          0.046972647309303284
+        ],
+        [
+          "Temple City, California\n\nTemple City, officially the City of Temple City, is a city in Los Angeles C",
+          0.0013846708461642265
+        ],
+        [
+          "Hearts of Iron IV\n\nHearts of Iron IV, also known as HOI4, is a grand strategy computer wargame devel",
+          0.043795861303806305
+        ],
+        [
+          "RSM Plaza\n\nRSM Plaza is a tall skyscraper in Minneapolis, Minnesota. Formerly known as McGladrey Pla",
+          -0.003722342662513256
+        ],
+        [
+          "List of Balkan Athletics Championships winners (men)\n\nThe Balkan Athletics Championships is a region",
+          0.02393651008605957
+        ],
+        [
+          "Operation Marathon (World War II)\n\nOperation Marathon in World War II helped allied airmen who had b",
+          0.05275458097457886
+        ],
+        [
+          "Burns Park (North Little Rock, Arkansas)\n\nBurns Park is a park in North Little Rock, Arkansas. The p",
+          0.005942210555076599
+        ],
+        [
+          "Malaita\n\nMalaita is the primary island of Malaita Province in Solomon Islands. Malaita is the most p",
+          0.0024089182261377573
+        ],
+        [
+          "Conversational Yiddish\n\nIntroduction.\nWelcome to the Yiddish Learning Guide.\nThere is another Wikibo",
+          0.008217637427151203
+        ],
+        [
+          "USS LST-279\n\nUSS \"Berkeley County\" (LST-279) was an built for the United States Navy during World Wa",
+          0.037111345678567886
+        ],
+        [
+          "USS LCI(L)-449\n\nUSS \"LCI(L)-449\" was an built for the United States Navy during World War II. Like m",
+          0.05857028812170029
+        ],
+        [
+          "Forbidden Journey\n\nForbidden Journey was a 1950 political thriller film situated in post-World War I",
+          0.017558623105287552
+        ],
+        [
+          "Virginia League (1948\u20131951)\n\nThe Virginia League of 1948\u20131951 was a Class D level American minor bas",
+          0.03144971281290054
+        ],
+        [
+          "William Gould Young\n\nWilliam Gould Young (July 30, 1902 \u2013 July 5, 1980) was an American physical org",
+          0.025430778041481972
+        ],
+        [
+          "Audrey Flack\n\nAudrey L. Flack (born May 30, 1931) is an American artist. Her work pioneered the art ",
+          0.029878202825784683
+        ],
+        [
+          "Cruiser\n\nA cruiser is a type of warship. Modern cruisers are generally the largest ships in a fleet ",
+          0.0333896279335022
+        ],
+        [
+          "Monterey Secondary College\n\nMonterey Secondary College is an Australian public, co-educational, seco",
+          -0.0010457560420036316
+        ],
+        [
+          "Mikhail Shumayev\n\nMikhail Petrovich Shumayev (22 April 1924 - 5 February 1995) was a Soviet nuclear ",
+          0.050946611911058426
+        ],
+        [
+          "81st Flying Training Wing (World War II)\n\nThe 81st Flying Training Wing is an inactive United States",
+          0.05573038011789322
+        ],
+        [
+          "Rat rod\n\nA rat rod, as usually known today, is a custom car with a deliberately worn-down, unfinishe",
+          0.00946199893951416
+        ],
+        [
+          "Letter sheet\n\nIn philatelic terminology a letter sheet, often written lettersheet, is a sheet of pap",
+          0.01870962604880333
+        ],
+        [
+          "Bryan Mountains\n\nThe Bryan Mountains are a small mountain range in the northwestern Sonoran Desert o",
+          -0.017395328730344772
+        ],
+        [
+          "90th Fighter Squadron\n\nThe 90th Fighter Squadron is a squadron of the United States Air Force. It is",
+          0.05058818683028221
+        ],
+        [
+          "Nash Statesman\n\nThe Nash Statesman is a full-sized automobile that was built by Nash Motors for the ",
+          0.004475155379623175
+        ],
+        [
+          "Hawthorne USO Building\n\nThe Hawthorne USO Building, at 950 E St. in Hawthorne, Nevada, was built in ",
+          0.05184096097946167
+        ],
+        [
+          "Modern architecture in Athens\n\nModern architecture in Athens flourished during two periods, between ",
+          0.0342547670006752
+        ],
+        [
+          "Stray Dog (film)\n\nis a 1949 Japanese film noir crime drama directed by Akira Kurosawa and starring T",
+          0.02005298063158989
+        ],
+        [
+          "List of Balkan Athletics Championships winners (women)\n\nThe Balkan Athletics Championships is a regi",
+          0.03110150620341301
+        ],
+        [
+          "Harrison C. Summers\n\nHarrison C. Summers (July 12, 1918 \u2013 August 3, 1983) was a United States Army s",
+          0.06918863952159882
+        ],
+        [
+          "Elektrichka\n\nElektrichka (; ) is a Soviet and Eastern bloc commuter (regional) mostly suburban elect",
+          0.004265429452061653
+        ],
+        [
+          "Mustang (military officer)\n\nMustang is a military slang term used in the United States Armed Forces ",
+          0.038677021861076355
+        ],
+        [
+          "Rowan Alexander\n\nRowan Samuel Alexander (born 28 January 1961) is a Scottish former football player ",
+          0.003437861567363143
+        ],
+        [
+          "Li'l Abner\n\nLi'l Abner is a satirical American comic strip that appeared across multiple newspapers ",
+          0.009549586102366447
+        ],
+        [
+          "Donald Trump\n\nDonald John Trump (born June 14, 1946) is an American politician, media personality, a",
+          0.001212696311995387
+        ],
+        [
+          "Route 146 Historic District\n\nThe Route 146 Historic District encompasses a historic streetscape in B",
+          0.009423652663826942
+        ],
+        [
+          "Fighter aircraft\n\nFighter aircraft are fixed-wing military aircraft designed primarily for air-to-ai",
+          0.04237619787454605
+        ],
+        [
+          "Mirella Ricciardi\n\nMirella Ricciardi (born 14 July 1931), \" is a Kenyan-born photographer and author",
+          0.017618956044316292
+        ],
+        [
+          "Commander in Chief Pacific Fleet Headquarters (World War II)\n\nCINCPAC Fleet Headquarters, also known",
+          0.03607781603932381
+        ],
+        [
+          "Escape and evasion lines (World War II)\n\nEscape and evasion lines in World War II helped people esca",
+          0.07268118858337402
+        ],
+        [
+          "Balkans campaign (World War II)\n\nThe Balkans campaign of World War II began with the Italian invasio",
+          0.06444062292575836
+        ],
+        [
+          "Maquis (World War II)\n\nThe Maquis () were rural guerrilla bands of French and Belgian Resistance fig",
+          0.0454983189702034
+        ],
+        [
+          "Forest Hills, Tennessee\n\nForest Hills is a city in Davidson County, Tennessee. The population was 5,",
+          0.0009689098224043846
+        ],
+        [
+          "Igors \u0160i\u0161kins\n\nIgors \u0160i\u0161kins (born 9 June 1959 in R\u0113zekne) is a Latvian chimney sweep and ultra-nati",
+          0.0246901698410511
+        ],
+        [
+          "65th Infantry Regiment\n\nThe 65th Infantry Regiment, nicknamed \"The Borinqueneers\" during the Korean ",
+          0.03708241134881973
+        ],
+        [
+          "Mick Exley\n\nGeorge Henry Exley (15 November 1911 \u2013 February 1990), also known by the nickname of 'Mi",
+          0.04498005658388138
+        ],
+        [
+          "Mollanepes Student Theater\n\nThe Student Theater named after Mollanepes () is located on Makhtumkuli ",
+          0.00929282046854496
+        ],
+        [
+          "The Miracle of Our Lady of Fatima\n\nThe Miracle of Our Lady of Fatima is a Warner Color feature film ",
+          0.017212482169270515
+        ],
+        [
+          "Otan Qorgaushylar Monument\n\nOtan Korgaushilar Monument (; ) is a city memorial in Nur-Sultan, the ca",
+          0.010373327881097794
+        ],
+        [
+          "78th Infantry Division (United States)\n\nThe 78th Training Division (Operations) (\"Lightning\") is a u",
+          0.07163089513778687
+        ],
+        [
+          "L\u00e9o Figu\u00e8res\n\nL\u00e9opold \"L\u00e9o\" Figu\u00e8res (27 March 1918 \u2013 1 August 2011) was a French politician and pub",
+          0.054237689822912216
+        ],
+        [
+          "Company B 1-181 Infantry\n\nCompany B 1st Battalion 181st Infantry Regiment is a rifle company in the ",
+          0.017688825726509094
+        ],
+        [
+          "Hungary\n\nHungary ( ) is a landlocked country in Central Europe. Spanning of the Carpathian Basin, it",
+          0.036538004875183105
+        ],
+        [
+          "Ella R. Hodgkins Intermediate School\n\nThe Ella R. Hodgkins Intermediate School, also known as the Ho",
+          0.014803682453930378
+        ],
+        [
+          "Ivan Ivanji\n\nIvan Ivanji (; born 24 January 1929) is a Serbian author of many internationally renown",
+          0.048163942992687225
+        ],
+        [
+          "Stuart D. Goldman\n\nStuart D. Goldman is an American historian and author. His most recent book is \"N",
+          0.06967803835868835
+        ],
+        [
+          "University of Oklahoma\n\nThe University of Oklahoma (OU) is a public research university in Norman, O",
+          -0.004055088851600885
+        ],
+        [
+          "Romanian Naval Forces\n\nThe Romanian Naval Forces () is the principle naval branch of the Romanian Ar",
+          0.010725487023591995
+        ],
+        [
+          "Procedure word\n\nProcedure words (abbreviated to prowords) are words or phrases limited to radio tele",
+          0.009576519951224327
+        ],
+        [
+          "Belarusian Republican Youth Union\n\nThe Belarusian Republican Youth Union ( (\u0411\u0420\u0421\u041c), (\u0411\u0420\u0421\u041c), translite",
+          0.018297359347343445
+        ],
+        [
+          "Lefteris Hapsiadis\n\nLefteris Hapsiadis (, born October 23, 1953) is a distinguished contemporary Gre",
+          0.0019268756732344627
+        ],
+        [
+          "Forrest Sherman-class destroyer\n\nThe 18 \"Forrest Sherman\"-class destroyers comprised the first post-",
+          0.03653933107852936
+        ],
+        [
+          "Edward Field (poet)\n\nEdward Field (born June 7, 1924) is an American poet and author.\nBiography.\nFie",
+          0.04930972307920456
+        ],
+        [
+          "Robert J. Rankin\n\nRobert James Rankin (October 23, 1915 \u2013 March 14, 2013) was a United States Air Fo",
+          0.06422533839941025
+        ],
+        [
+          "China War Memorial Medal\n\nThis China War Memorial Medal, also known as the Medal in Commemoration of",
+          0.07795020937919617
+        ],
+        [
+          "Jagdgeschwader 1 (World War II)\n\n\"Jagdgeschwader\" 1 (JG\u00a01) \"Oesau\" was a German World War II fighter",
+          0.05979934707283974
+        ],
+        [
+          "Operation Sunrise (World War II)\n\nOperation Sunrise (sometimes called the Berne incident) was a seri",
+          0.09956075251102448
+        ],
+        [
+          "Western Front (World War II)\n\nThe Western Front was a military theatre of World War II encompassing ",
+          0.11598259210586548
+        ],
+        [
+          "Great Public Schools Association of Queensland\n\nThe Great Public Schools Association of Queensland I",
+          0.024505622684955597
+        ],
+        [
+          "Shelburne Escape Line\n\nThe Shelburne Escape Line (1944) was a resistance organization in occupied Fr",
+          0.043728798627853394
+        ],
+        [
+          "Major League Baseball rosters\n\nA Major League Baseball roster is a list of players who are allowed, ",
+          0.014860675670206547
+        ],
+        [
+          "Michigan Central Railroad\n\nThe Michigan Central Railroad (reporting mark MC) was originally incorpor",
+          0.0027952457312494516
+        ],
+        [
+          "Metrorail (Miami-Dade County)\n\nMetrorail is the heavy rail rapid transit system of Miami and Miami-D",
+          -0.015742849558591843
+        ],
+        [
+          "Marysville, Washington\n\nMarysville is a city in Snohomish County, Washington, United States, part of",
+          0.003101150505244732
+        ],
+        [
+          "Trams in Rouen\n\nThere have been two separate generations of trams in Rouen. The first generation tra",
+          0.03557391092181206
+        ],
+        [
+          "Cryptonomicon\n\nCryptonomicon is a 1999 novel by American author Neal Stephenson, set in two differen",
+          0.019705696031451225
+        ],
+        [
+          "Park Place Gallery\n\nThe Park Place Gallery was a contemporary cooperative art gallery, in operation ",
+          0.022526627406477928
+        ],
+        [
+          "List of highest-grossing films\n\nFilms generate income from several revenue streams, including theatr",
+          0.0025176750496029854
+        ],
+        [
+          "Melitopol railway station\n\nMelitopol Railway station () is a railway station in the Ukrainian city M",
+          0.021922042593359947
+        ],
+        [
+          "Filling factories in the United Kingdom\n\nA filling factory was a manufacturing plant that specialise",
+          0.04534706473350525
+        ],
+        [
+          "World War II casualties\n\nWorld War II was the deadliest military conflict in history. An estimated t",
+          0.11640302836894989
+        ],
+        [
+          "Minimum of Two\n\nMinimum Of Two is the second collection of short stories by multi award-winning Aust",
+          0.004196298308670521
+        ],
+        [
+          "Paradise Palms\n\nParadise Palms is a Mid-century modern housing community in Las Vegas, Nevada locate",
+          0.007111100014299154
+        ],
+        [
+          "Ngo Dinh Diem presidential visit to Australia\n\nThe Ng\u00f4 \u0110\u00ecnh Di\u1ec7m presidential visit to Australia fro",
+          0.03697194159030914
+        ],
+        [
+          "Electronics/History/Chapter 4\n\nFrequency Spectrum\nBeam power.\nMicrowaves can be used to transmit pow",
+          0.024338725954294205
+        ],
+        [
+          "Fifty Years of Freedom\n\nFifty Years of Freedom: A Study of the Development of the Ideas of A.\u00a0S. Nei",
+          0.03568589314818382
+        ],
+        [
+          "Drosopigi, Florina\n\nDrosopigi (, before 1928: \u039c\u03c0\u03b5\u03bb\u03ba\u03b1\u03bc\u03ad\u03bd\u03b7 - \"Belkameni\"; ; ; from the Slavic: \"Bel Ka",
+          0.00948781706392765
+        ],
+        [
+          "Apocalyptic and post-apocalyptic fiction\n\nApocalyptic and post-apocalyptic fiction is a subgenre of ",
+          0.05300125479698181
+        ],
+        [
+          "Heritage railway\n\nA heritage railway or heritage railroad (US usage) is a railway operated as living",
+          0.005014410242438316
+        ],
+        [
+          "Alan Cholodenko\n\nAlan Robert Cholodenko is an American-Australian scholar, film and animation theori",
+          0.024030588567256927
+        ],
+        [
+          "Nigerian Army\n\nThe Nigerian Army (NA) is the land force of the Nigerian Armed Forces. It is governed",
+          0.032736118882894516
+        ],
+        [
+          "Ordnance QF 2-pounder\n\nThe Ordnance QF 2-pounder (QF denoting \"quick firing\"), or simply \"2 pounder ",
+          0.04729178547859192
+        ],
+        [
+          "J. F. A. McManus\n\nJoseph Forde Anthony McManus, (July 13, 1911 \u2013 March 4, 1980) was a Canadian patho",
+          0.015415849164128304
+        ],
+        [
+          "Norfolk Scope\n\nNorfolk Scope is a multi-function complex in Norfolk, Virginia, comprising an 11,000-",
+          0.022079041227698326
+        ],
+        [
+          "Socialist Republic of the Union of Burma\n\nThe Socialist Republic of the Union of Burma, known as the",
+          0.05083870887756348
+        ],
+        [
+          "Towle Silversmiths\n\nTowle Silversmiths is an American silver manufacturer.\nTowle Silversmiths was or",
+          0.026196729391813278
+        ],
+        [
+          "Felix Z. Longoria Jr.\n\nFelix Z. Longoria (April 16, 1920 \u2013 June 16, 1945) was an American soldier fr",
+          0.0724964439868927
+        ],
+        [
+          "Sili\u0219tea Gume\u0219ti\n\nSili\u0219tea Gume\u0219ti is a commune in Teleorman County, Muntenia, Romania. It is compos",
+          0.03580465167760849
+        ],
+        [
+          "History of the ambulance\n\nThe history of the ambulance begins in ancient times, with the use of cart",
+          0.004521626513451338
+        ],
+        [
+          "Pogrom\n\nA pogrom () is a violent riot incited with the aim of massacring or expelling an ethnic or r",
+          0.059764374047517776
+        ],
+        [
+          "VII Brigade, Royal Horse Artillery\n\nVII Brigade, Royal Horse Artillery was a brigade of the Royal Ho",
+          0.01631118729710579
+        ],
+        [
+          "USNS Harris County (T-LST-822)\n\nUSNS \"Harris County\" (T-LST-822) was an built for the United States ",
+          0.044375501573085785
+        ],
+        [
+          "Penrose method\n\nThe Penrose method (or square-root method) is a method devised in 1946 by Professor ",
+          0.0069377184845507145
+        ],
+        [
+          "Zemlyanka\n\nZemlyanka (Russian, , . , , ) is a North Slavic name for a dugout or \"earth-house\" which ",
+          0.04913298785686493
+        ],
+        [
+          "American Theater (World War II)\n\nThe American Theater was a theater of operations during World War\u00a0I",
+          0.08106859028339386
+        ],
+        [
+          "East African campaign (World War II)\n\nThe East African campaign (also known as the Abyssinian campai",
+          0.0790390819311142
+        ],
+        [
+          "Latin Axis (World War II)\n\nThe Latin Axis was a proposed alliance between European Latin countries d",
+          0.08960855007171631
+        ],
+        [
+          "Marshall Plan\n\nThe Marshall Plan (officially the European Recovery Program, ERP) was an American ini",
+          0.07017944008111954
+        ],
+        [
+          "History of Penang\n\nThe State of Penang, one of the most developed and urbanised Malaysian states, is",
+          0.04479020833969116
+        ],
+        [
+          "Cootamundra World War II Fuel Depot\n\nCootamundra World War II Fuel Depot is a heritage-listed former",
+          0.04346116632223129
+        ],
+        [
+          "USS Winston (AKA-94)\n\nUSS \"Winston\" (AKA-94/LKA-94) was an in service with the United States Navy fr",
+          0.07215519994497299
+        ],
+        [
+          "USS Venango (AKA-82)\n\nUSS \"Venango\" (AKA-82) was a in service with the United States Navy from 1945 ",
+          0.051673904061317444
+        ],
+        [
+          "Rail transport in the Soviet Union\n\nThe Soviet Union was heavily dependent on rail transport, not le",
+          0.028055008500814438
+        ],
+        [
+          "Time (magazine)\n\nTime (stylized in all caps) is an American news magazine based in New York City. Fo",
+          0.028006311506032944
+        ],
+        [
+          "Sainte-Livrade XIII\n\nSainte-Livrade XIII are a French Rugby league club based in Sainte-Livrade in t",
+          0.017792465165257454
+        ],
+        [
+          "Clark Veterans Cemetery\n\nClark Veterans Cemetery is located in Clark Freeport Zone, Angeles City, Ph",
+          0.051609620451927185
+        ],
+        [
+          "Douglas B-18 Bolo\n\nThe Douglas B-18 Bolo is an American heavy bomber which served with the United St",
+          0.0292031429708004
+        ],
+        [
+          "Sayyid Mir Muhammad Alim Khan\n\nEmir Sayyid Mir Muhammad Alim Khan (, 3 January 1880 \u2013 28 April 1944)",
+          -0.01486910693347454
+        ],
+        [
+          "Leonid Makhnovets\n\nLeonid Makhnovets (1919\u20131993) was a Ukrainian literary critic, historian, archaeo",
+          0.01808595471084118
+        ],
+        [
+          "Ontario Regiment\n\nThe Ontario Regiment (RCAC) is a Primary Reserve armoured reconnaissance regiment ",
+          0.02891954779624939
+        ],
+        [
+          "Herbert A. Wagner\n\nHerbert Alois Wagner (22 May 1900 \u2013 28 May 1982) was an Austrian scientist who de",
+          0.04884212091565132
+        ],
+        [
+          "Good as Gold (novel)\n\nGood as Gold is a 1979 novel, written by Joseph Heller and illustrated by Paul",
+          0.01429451908916235
+        ],
+        [
+          "Wellesley, Massachusetts\n\nWellesley () is a town in Norfolk County, Massachusetts, United States. We",
+          0.0007198813837021589
+        ],
+        [
+          "Russell Kirk\n\nRussell Amos Kirk (October 19, 1918 \u2013 April 29, 1994) was an American political theori",
+          0.027439730241894722
+        ],
+        [
+          "Martin B-26 Marauder\n\nThe Martin B-26 Marauder is an American twin-engined medium bomber that saw ex",
+          0.051945097744464874
+        ],
+        [
+          "Emma Didlake\n\nEmma Didlake (March 13, 1904 \u2013 August 16, 2015) was an African-American supercentenari",
+          0.06270899623632431
+        ],
+        [
+          "Ilton\n\nIlton is a village and civil parish in Somerset, England, situated south-east of Taunton, and",
+          0.0009407247416675091
+        ],
+        [
+          "Nylint\n\nThe Nylint Corporation was founded in 1937 by brothers Bernard and Ragnar Klint, and David N",
+          0.049496375024318695
+        ],
+        [
+          "Meir Chadash\n\nRabbi Meir Chadash (alternatively transliterated as \"Meir Chodosh\") (1898-1989) was th",
+          0.031050054356455803
+        ],
+        [
+          "Frederick Gore\n\nFrederick John Pym Gore CBE RA (8 November 1913 \u2013 31 August 2009), was an English pa",
+          0.04067867249250412
+        ],
+        [
+          "Bamberger's\n\nBamberger's was a department store chain with branches primarily in New Jersey and othe",
+          0.019852429628372192
+        ],
+        [
+          "National Soccer League (Chicago)\n\nThe National Soccer League (Chicago), formed by the merger of the ",
+          0.03838237375020981
+        ],
+        [
+          "Culture of Brooklyn\n\nBrooklyn has played a major role in various aspects of American culture includi",
+          0.023874452337622643
+        ],
+        [
+          "Stephen Budiansky\n\nStephen Budiansky (born March 3, 1957) is an American writer, historian and biogr",
+          0.04287715256214142
+        ],
+        [
+          "Soviet Census (1959)\n\nThe Soviet Census conducted in January 1959 was the first post-World War II ce",
+          0.0471731498837471
+        ],
+        [
+          "Max M\u00fcller (Catholic intellectual)\n\nMax M\u00fcller (6 September 1906 \u2013 18 October 1994) was a German phi",
+          0.05454481765627861
+        ],
+        [
+          "Operation Attila (World War II)\n\nDuring World War II, Operation Attila (named after Attila the Hun) ",
+          0.05404431000351906
+        ],
+        [
+          "Towers in the park\n\nTowers in the park is a morphology of modernist high rise apartment buildings ch",
+          0.016397986561059952
+        ],
+        [
+          "Old Isisford District Hospital\n\nOld Isisford District Hospital is a heritage-listed former public ho",
+          0.0028703848365694284
+        ],
+        [
+          "Civil defense in the United States\n\nUnited States civil defense refers to the use of civil defense i",
+          0.050362199544906616
+        ],
+        [
+          "California State University, Long Beach\n\nCalifornia State University, Long Beach (CSULB) is a public",
+          0.0018135712016373873
+        ],
+        [
+          "Hapeville, Georgia\n\nHapeville is a city in Fulton County, Georgia, United States, that is 2.5 square",
+          -0.0038088299334049225
+        ],
+        [
+          "Maryat Lee\n\nMaryat Lee (born Mary Attaway Lee; May 26, 1923 \u2013 September 18, 1989) was an American pl",
+          0.01622399315237999
+        ],
+        [
+          "Aftermath of the 2011 T\u014dhoku earthquake and tsunami\n\nThe aftermath of the 2011 T\u014dhoku earthquake and",
+          0.029428407549858093
+        ],
+        [
+          "Dmitri Bystrolyotov\n\nDmitri Aleksandrovich Bystrolyotov (January 4, 1901 \u2013 May 3, 1975) () was a Sov",
+          0.029798824340105057
+        ],
+        [
+          "Torpedo\n\nA modern torpedo is an underwater ranged weapon launched above or below the water surface, ",
+          0.02107910066843033
+        ],
+        [
+          "Karakoz Abdaliev\n\nKarakoz Abdaliev ( (1908 \u2013 October 22, 1943) was a Soviet soldier who was awarded ",
+          0.03863922506570816
+        ],
+        [
+          "Custom car\n\nA custom car is a passenger vehicle that has been either substantially altered to improv",
+          0.018688006326556206
+        ],
+        [
+          "Dick Mauney\n\nRichard Mauney (January 26, 1920 \u2013 February 6, 1970) was an American professional baseb",
+          0.036120764911174774
+        ],
+        [
+          "Lewis Blaine Hershey\n\nLewis Blaine Hershey (September 12, 1893May 20, 1977) was a United States Army",
+          0.057934291660785675
+        ],
+        [
+          "Transportation in Philadelphia\n\nTransportation in Philadelphia involves the various modes of transpo",
+          0.007935073226690292
+        ],
+        [
+          "Marzabotto\n\nMarzabotto (Medial Mountain Bolognese: ) is a small town and \"comune\" in Italian region ",
+          0.059196289628744125
+        ],
+        [
+          "Politics of Hungary\n\nPolitics of Hungary takes place in a framework of a parliamentary representativ",
+          0.004604286514222622
+        ],
+        [
+          "Maria Lioudaki\n\nMaria Lioudaki (22 November 1894 \u2013 4 December 1947) was a Greek educator, folklorist",
+          0.027316130697727203
+        ],
+        [
+          "Jadeite Cabbage\n\nThe Jadeite Cabbage () or Jadeite Cabbage with Insects is a piece of jadeite carved",
+          -0.0027696569450199604
+        ],
+        [
+          "Viktor Lensky\n\nViktor Stepanovich Lensky (; 23 February 1913\u00a0\u2013 7 March 1998) was a soviet and Russia",
+          0.053939737379550934
+        ],
+        [
+          "Operation Lilliput\n\nOperation Lilliput (World War II) was the name given to a convoy operation direc",
+          0.04844848811626434
+        ],
+        [
+          "37th Flying Training Wing (World War II)\n\nThe 37th Flying Training Wing is an inactive United States",
+          0.05937810242176056
+        ],
+        [
+          "Leo Boyle\n\nMajor General Leo Martin Boyle (July 20, 1899 \u2013 May 3, 1969) was a senior United States A",
+          0.04466451331973076
+        ],
+        [
+          "Ba\u010dki Jarak\n\nBa\u010dki Jarak () is a town located in the Temerin municipality, in the South Ba\u010dka Distri",
+          -0.003954443149268627
+        ],
+        [
+          "Kitchen Stories\n\nKitchen Stories () is a 2003 Norwegian film by Bent Hamer, director of \"Eggs\" and \"",
+          -0.01401339191943407
+        ],
+        [
+          "Spanish Americans\n\nSpanish Americans (, hispanoestadounidenses, or hispanonorteamericanos) are Ameri",
+          0.001854259055107832
+        ],
+        [
+          "Catholic Relief Services\n\nCatholic Relief Services (CRS) is the international humanitarian agency of",
+          0.0491333082318306
+        ],
+        [
+          "Boeing B-29 Superfortress\n\nThe Boeing B-29 Superfortress is an American four-engined propeller-drive",
+          0.05484075844287872
+        ],
+        [
+          "Henri Aubry\n\nHenri Aubry (\"Avricourt\", \"Thomas\") (3 March 1914 \u2013 10 November 1970) was a member of t",
+          0.05065440386533737
+        ],
+        [
+          "Baltic Sea\n\nThe Baltic Sea is an arm of the Atlantic Ocean that is enclosed by Denmark, Estonia, Fin",
+          -0.0020872317254543304
+        ],
+        [
+          "Artik\n\nArtik () is a town in the Artik Municipality of the Shirak Province of Armenia. As of the 201",
+          -0.015671314671635628
+        ],
+        [
+          "Donetsk Metallurgical Plant\n\nDonetsk Metallurgical Plant also called Donetsk Iron and Steel Works is",
+          0.0074351197108626366
+        ],
+        [
+          "Awards and decorations of the German Armed Forces\n\nThe Awards and decorations of the German Armed Fo",
+          0.08539050817489624
+        ],
+        [
+          "Chengdu\n\nChengdu (, ; simplified Chinese: \u6210\u90fd; pinyin: \"Ch\u00e9ngd\u016b\"; , ), alternatively romanized as Che",
+          0.027079999446868896
+        ],
+        [
+          "Glenn K. Otis\n\nGeneral Glenn Kay Otis (March 15, 1929 \u2013 February 21, 2013) was a United States Army ",
+          0.029860101640224457
+        ],
+        [
+          "91st Division (United States)\n\nThe 91st Infantry Division (famously nicknamed as the \"Wild West Divi",
+          0.058951981365680695
+        ],
+        [
+          "Rudolf Rocker\n\nJohann Rudolf Rocker (March 25, 1873 \u2013 September 19, 1958) was a German anarchist wri",
+          0.05787685886025429
+        ],
+        [
+          "Anarcho-syndicalism\n\nAnarcho-syndicalism is a political philosophy and anarchist school of thought t",
+          0.026450371369719505
+        ],
+        [
+          "Antarctica during World War II\n\nInternational competition extended to the continent of Antarctica du",
+          0.0804271548986435
+        ],
+        [
+          "Raymond Aubrac\n\nRaymond Aubrac (31 July 1914 \u2013 10 April 2012) was a leader of the French Resistance ",
+          0.04740513116121292
+        ],
+        [
+          "Fort Barrette Road\n\nLocated in Kapolei, Hawaii, the island of Oahu. Ft. Barrette road was constructe",
+          0.035868462175130844
+        ],
+        [
+          "Otto Gaiser\n\nOtto Gaiser (5 October 1919 \u2013 22 January 1944) was a Luftwaffe ace with 66 confirmed ki",
+          0.06178749352693558
+        ],
+        [
+          "Gnie\u017cd\u017cewo\n\nGnie\u017cd\u017cewo (, ) is a village in the administrative district of Gmina Puck, within Puck C",
+          0.05964720994234085
+        ],
+        [
+          "Calcutta (1947 film)\n\nCalcutta is a 1947 American film noir crime film directed by John Farrow, and ",
+          0.029993420466780663
+        ],
+        [
+          "Stadtbahn\n\n(; German for 'city railway'; plural ) is a German word referring to various types of urb",
+          0.038017988204956055
+        ],
+        [
+          "Human sex ratio\n\nIn anthropology and demography, the human sex ratio is the ratio of males to female",
+          0.016194980591535568
+        ],
+        [
+          "Gabe Baltazar\n\nGabriel Ruiz Hiroshi Baltazar Jr. (November 1, 1929 \u2013 June 12, 2022) was an American ",
+          0.013829803094267845
+        ],
+        [
+          "Z\u00fcndapp KS 750\n\nThe Z\u00fcndapp KS 750 is a World War II-era motorcycle and sidecar combination develope",
+          0.055306579917669296
+        ],
+        [
+          "Sacred Band (World War II)\n\nThe Sacred Band or Sacred Squadron () was a Greek special forces unit fo",
+          0.03727291524410248
+        ],
+        [
+          "Norwood, South Australia\n\nNorwood is a suburb of Adelaide, about east of the Adelaide city centre. T",
+          0.0005752007709816098
+        ],
+        [
+          "Herbert T. Levack\n\nCol. Herbert T. Levack (March 14, 1916 \u2013 January 27, 2010) was a command pilot in",
+          0.036685653030872345
+        ],
+        [
+          "Penang\n\nPenang (, ) is a Malaysian state located on the northwest coast of Peninsular Malaysia, by t",
+          0.02632198855280876
+        ],
+        [
+          "Apartment\n\nAn apartment (American English), flat (British English, Indian English, South African Eng",
+          -0.0025382856838405132
+        ],
+        [
+          "Fusionism\n\nIn American politics, fusionism is the philosophical and political combination or \"fusion",
+          0.03552728891372681
+        ],
+        [
+          "SEPTA subway\u2013surface trolley lines\n\nThe SEPTA subway\u2013surface trolley lines are a collection of five ",
+          0.016300030052661896
+        ],
+        [
+          "Romanian literature\n\nRomanian literature () is literature written by Romanian authors, although the ",
+          -0.004291307646781206
+        ],
+        [
+          "Lou Rees\n\nLewis Morgan Rees (7 January 1910 \u2013 21 December 1976) was a Welsh dual-code international ",
+          0.036429811269044876
+        ],
+        [
+          "Athletics at the 1952 Summer Olympics \u2013 Men's 1500 metres\n\nThe men's 1500 metres event at the 1952 O",
+          0.030756302177906036
+        ],
+        [
+          "38th Flying Training Wing (World War II)\n\nThe 38th Flying Training Wing is an inactive United States",
+          0.0729428306221962
+        ],
+        [
+          "Rhoda Adamson\n\nRhoda Agatha Rindge Adamson (April 20, 1893 \u2013 April 2, 1962) also known as Rhoda Agat",
+          0.0010707743931561708
+        ],
+        [
+          "Ji\u0159\u00ed Langer\n\nJi\u0159\u00ed (Georg(o)) Mordechai Langer (19 March 1894 \u2013 12 March 1943) was a Hebrew poet, sch",
+          0.043836746364831924
+        ],
+        [
+          "List of Medal of Honor recipients\n\nThe Medal of Honor was created during the American Civil War. It ",
+          0.03433016315102577
+        ],
+        [
+          "USS Abatan\n\nUSS \"Abatan\" (AW-4) was a \"Pasig\"-class distilling ship built for the United States Navy",
+          0.0367642417550087
+        ],
+        [
+          "Maywood, Illinois\n\nMaywood is a village in Proviso Township, Cook County, Illinois, United States in",
+          0.01841246336698532
+        ],
+        [
+          "Anarchism in Germany\n\nGerman individualist philosopher Max Stirner became an important early influen",
+          0.056639038026332855
+        ],
+        [
+          "Chula Vista, California\n\nThe area, along with San Diego, was inhabited by the Kumeyaay before contac",
+          0.022619381546974182
+        ],
+        [
+          "Freedom of religion in Moldova\n\nThe Constitution provides for freedom of religion, and the Governmen",
+          -0.011708702892065048
+        ],
+        [
+          "Biedrusko\n\nBiedrusko is a village in the administrative district of Gmina Suchy Las, within Pozna\u0144 C",
+          0.0461755134165287
+        ],
+        [
+          "Eastern Front (World War II)\n\nThe Eastern Front of World War II was a theatre of conflict between th",
+          0.09994526952505112
+        ],
+        [
+          "Kenny Washington (American football)\n\nKenneth Stanley Washington (August 31, 1918 \u2013 June 24, 1971) w",
+          0.008647874929010868
+        ],
+        [
+          "Politico-media complex\n\nThe politico-media complex (PMC, also referred to as the political-media com",
+          0.018803637474775314
+        ],
+        [
+          "History of Czechoslovakia (1948\u20131989)\n\nFrom the Communist coup d'\u00e9tat in February 1948 to the Velvet",
+          0.03994517773389816
+        ],
+        [
+          "Waterside (Norfolk, Virginia)\n\nThe Waterside, is a festival marketplace on the Elizabeth River in do",
+          0.003248136257752776
+        ],
+        [
+          "University of North Carolina at Charlotte\n\nThe University of North Carolina at Charlotte (UNC Charlo",
+          0.017821062356233597
+        ],
+        [
+          "Richard Cameron-Wolfe\n\nRichard Cameron-Wolfe is an American composer and pianist.\nEarly life and edu",
+          -0.00514409551396966
+        ],
+        [
+          "Narcisa de Le\u00f3n\n\nNarcisa Buencamino-De Le\u00f3n (October 29, 1877 \u2013 February 6, 1966) was a Filipino fil",
+          0.018849927932024002
+        ],
+        [
+          "Serbian Volunteer Corps (World War II)\n\nThe Serbian Volunteer Corps (, \"Srpski dobrovolja\u010dki korpus\"",
+          0.06644156575202942
+        ],
+        [
+          "Dzyhivka\n\nDzyhivka () is one of the oldest villages in central Ukraine, of Mohyliv-Podilskyi Raion o",
+          0.0009915169794112444
+        ],
+        [
+          "Turkey Night Grand Prix\n\nThe Automotive Racing Products Turkey Night Grand Prix is an annual race of",
+          0.007345672696828842
+        ],
+        [
+          "World War II (disambiguation)\n\nWorld War II was a global war that lasted from 1939 to 1945.\nWorld Wa",
+          0.17021557688713074
+        ],
+        [
+          "Charles Alston\n\nCharles Henry Alston (November 28, 1907 \u2013 April 27, 1977) was an American painter, s",
+          0.005577806383371353
+        ],
+        [
+          "Ocean View Elementary School District\n\nOcean View Elementary School District is a school district in",
+          -0.002955882577225566
+        ],
+        [
+          "Major League Baseball relocations of 1950s\u20131960s\n\nThe Major League Baseball relocations of the 1950s",
+          0.0358097217977047
+        ],
+        [
+          "List of Great Lakes museum and historic ships\n\nThis is a list of Great Lakes museum and historic shi",
+          0.012532604858279228
+        ],
+        [
+          "Decommunization in Ukraine\n\nDecommunization in Ukraine started during the dissolution of the Soviet ",
+          0.035793155431747437
+        ],
+        [
+          "RIAA equalization\n\nRIAA equalization is a specification for the recording and playback of phonograph",
+          0.00459697563201189
+        ],
+        [
+          "List of blues standards\n\nBlues standards are blues songs that have attained a high level of recognit",
+          -0.000715944916009903
+        ],
+        [
+          "Ace (military)\n\nAce, when used in the context of military propaganda, denotes a successful military ",
+          0.04108871892094612
+        ],
+        [
+          "Moonlight Over Baler\n\nMoonlight Over Baler is a 2017 Filipino historic romantic film starring Elizab",
+          0.006430397741496563
+        ],
+        [
+          "Not That Sort of Girl\n\nNot That Sort of Girl (1987) is a novel by British author Mary Wesley. The no",
+          0.02206159383058548
+        ],
+        [
+          "Cash and carry (World War II)\n\nCash and Carry was a policy by US President Franklin Delano Roosevelt",
+          0.08767741918563843
+        ],
+        [
+          "New Belgrade\n\nNew Belgrade (, ) is a municipality of the city of Belgrade. It is a planned city; its",
+          -0.006427224725484848
+        ],
+        [
+          "Joseph J. Spengler\n\nJoseph John Spengler (19 November 1902 \u2013 2 January 1991) was an American economi",
+          0.0638047456741333
+        ],
+        [
+          "Wally Scott\n\nWallace Aiken Scott (July 4, 1924 \u2013 February 8, 2003) was an American aviator and autho",
+          0.03597849979996681
+        ],
+        [
+          "Maill\u00e9, Indre-et-Loire\n\nMaill\u00e9 () is a commune in the central French department of Indre-et-Loire.\nH",
+          0.06318693608045578
+        ],
+        [
+          "Martti Ahtisaari\n\nMartti Oiva Kalevi Ahtisaari (; born 23 June 1937) is a Finnish politician, the te",
+          0.037690095603466034
+        ],
+        [
+          "Joseph A. Bevilacqua Sr.\n\nJoseph Anthony Bevilacqua Sr. (December 1, 1918 \u2013 June 21, 1989) was chief",
+          0.01048489660024643
+        ],
+        [
+          "Christy (novel)\n\nChristy (1967) is a historical fiction Christian novel by American author Catherine",
+          -0.006535885855555534
+        ],
+        [
+          "Hanshin Tigers\n\nThe Hanshin Tigers (Japanese: \u962a\u795e\u30bf\u30a4\u30ac\u30fc\u30b9 \"Hanshin Taig\u0101su\") are a Nippon Professional B",
+          0.010675766505300999
+        ],
+        [
+          "Wilhelm R\u00f6pke\n\nWilhelm R\u00f6pke (October 10, 1899\u00a0\u2013 February 12, 1966) was a German economist and socia",
+          0.07093612849712372
+        ],
+        [
+          "Canadian Corps (World War II)\n\nThe unnumbered Canadian Corps was the first corps-level military form",
+          0.0604020431637764
+        ],
+        [
+          "Theatre of the Absurd\n\nThe Theatre of the Absurd ( ) is a post\u2013World War II designation for particul",
+          -0.005067567341029644
+        ],
+        [
+          "Andur Sahadevan\n\nAndhur Sahadevan (15 October 1951 \u2013 27 March 2022) was an Indian guest lecturer, jo",
+          0.03384854272007942
+        ],
+        [
+          "John C. McManus\n\nJohn Coyne McManus (born 1965) is a military historian, author, and professor of mi",
+          0.0455397367477417
+        ],
+        [
+          "\u0218tefana Velisar Teodoreanu\n\n\u0218tefana Velisar Teodoreanu (born Maria \u0218tefana Lupa\u0219cu, also credited as",
+          0.026546120643615723
+        ],
+        [
+          "History of the Jews in Carpathian Ruthenia\n\nJews settled in Transcarpathia as early as the 15th cent",
+          0.047528207302093506
+        ],
+        [
+          "Dnipro\n\nDnipro, formerly Dnipropetrovsk (1926\u20132016), is Ukraine's fourth-largest city, with about on",
+          0.013610536232590675
+        ],
+        [
+          "Gigi Becali\n\nGeorge \"Gigi\" Becali (; born 25 June 1958) is a Romanian businessman and former politic",
+          0.007117586676031351
+        ],
+        [
+          "London in film\n\nLondon has been used frequently both as a filming location and as a film setting. Th",
+          0.021891942247748375
+        ],
+        [
+          "Elizabeth Sherman Lindsay\n\nElizabeth Sherman Lindsay ( Hoyt; 16 October 1885 \u2013 3 September 1954) was",
+          0.031701937317848206
+        ],
+        [
+          "Refugee\n\nA refugee, conventionally speaking, is a person who has lost the protection of his or her c",
+          0.028656646609306335
+        ],
+        [
+          "Cornell College-Mount Vernon Historic District\n\nThe Cornell College-Mount Vernon Historic District i",
+          0.015459362417459488
+        ],
+        [
+          "Wayland High School\n\nWayland High School is the public high school for the town of Wayland, Massachu",
+          0.012505916878581047
+        ],
+        [
+          "World History/Contributors' Corner\n\nWelcome to the World History Project's Contributor's Corner. Con",
+          0.03745711222290993
+        ],
+        [
+          "Lentis/Military Industrial Complex\n\nIntroduction.\nPhrase Origin.\nIn his farewell address on January ",
+          0.053721603006124496
+        ],
+        [
+          "Silk Street, London\n\nSilk Street is a street in the City of London. It runs north\u2013south, and then we",
+          0.02205505222082138
+        ],
+        [
+          "Marin Preda\n\nMarin Preda (; 5 August 1922, Sili\u0219tea Gume\u0219ti, Teleorman County, Kingdom of Romania \u2013 ",
+          0.024547234177589417
+        ],
+        [
+          "The Sword March\n\n\"The Sword March\" is a Chinese patriotic song first sung in the Republic of China d",
+          0.02607961744070053
+        ],
+        [
+          "Cuisine of Houston\n\nIn 1998, \"USA Today\" referred to Houston, Texas as \"the dining-out capital of [t",
+          -0.010225930251181126
+        ],
+        [
+          "VMGR-352\n\nMarine Aerial Refueler Transport Squadron 352 (VMGR-352) is a United States Marine Corps K",
+          0.05002424493432045
+        ],
+        [
+          "Lake Tahoe\n\nLake Tahoe () is a freshwater lake in the Sierra Nevada of the United States. Lying at ,",
+          -0.00921175628900528
+        ],
+        [
+          "3rd Wing\n\nThe 3rd Wing is a unit of the United States Air Force, assigned to the Pacific Air Forces ",
+          0.01205100491642952
+        ],
+        [
+          "AMC Rambler Tarpon\n\nThe Rambler Tarpon was a concept car, a compact-sized sporty youth-oriented 2+2 ",
+          6.094854325056076e-05
+        ],
+        [
+          "University of Colorado Boulder\n\nThe University of Colorado Boulder (CU Boulder, CU, or Colorado) is ",
+          -0.011832415126264095
+        ],
+        [
+          "Michael Yates (television designer)\n\nMichael Yates (20 July 1919 \u2013 28 November 2001) was a British t",
+          0.03035687655210495
+        ],
+        [
+          "Burmese Way to Socialism\n\nThe Burmese Way to Socialism (), also known as the Burmese Road to Sociali",
+          0.05017605423927307
+        ],
+        [
+          "Yoon Byung-in\n\nYoon Byung-in (May 18, 1920 \u2013 April 3, 1983), also known in English reference as Byun",
+          0.02950197644531727
+        ],
+        [
+          "Oostkamp\n\nOostkamp (; ) is a municipality located in the Belgian province of West Flanders. The muni",
+          0.028396300971508026
+        ],
+        [
+          "Order of battle, East African campaign (World War II)\n\nThe Order of battle of the East African campa",
+          0.04727519303560257
+        ],
+        [
+          "Shintaro Tsuji\n\n(born December 7, 1927) is a Japanese entrepreneur. Formerly a civil servant, he is ",
+          0.03711447864770889
+        ],
+        [
+          "Baby boomers\n\nBaby boomers, often shortened to boomers, are the demographic cohort following the Sil",
+          0.0616714283823967
+        ],
+        [
+          "The Holocaust in Bohemia and Moravia\n\nThe Holocaust in Bohemia and Moravia resulted in the deportati",
+          0.058692846447229385
+        ],
+        [
+          "Ancaster, Ontario\n\nAncaster is a historic town in the city of Hamilton, Ontario, Canada, located on ",
+          0.009556839242577553
+        ],
+        [
+          "Cherepovets\n\nCherepovets () is a city in Vologda Oblast, Russia, located in the west of the oblast o",
+          -0.027103934437036514
+        ],
+        [
+          "Scottish Football League\n\nThe Scottish Football League (SFL) was a league featuring professional and",
+          0.010713715106248856
+        ],
+        [
+          "Japanese History/Structure\n\nThis page is designed to give guidance on the basic structure on the wik",
+          0.04804103448987007
+        ],
+        [
+          "Peppermint Patty\n\nPeppermint Patty is a fictional character featured in Charles M. Schulz's comic st",
+          0.0071911620907485485
+        ],
+        [
+          "China's Wings\n\nChina's Wings: War, Intrigue, Romance and Adventure in the Middle Kingdom during the ",
+          0.02350456267595291
+        ],
+        [
+          "SEAT\n\nSEAT S.A. (, ; \"Sociedad Espa\u00f1ola de Autom\u00f3viles de Turismo\" lit. \"Spanish Touring Automobiles",
+          -0.010557056404650211
+        ],
+        [
+          "University High School (Los Angeles)\n\nUniversity High School Charter, commonly known as \"Uni\", is a ",
+          0.026554882526397705
+        ],
+        [
+          "List of North European Jews\n\nBefore the Holocaust, Jews were a significant part of the population in",
+          0.046465449035167694
+        ],
+        [
+          "Brief History of Europe/Europe since 1914\n\nEurope since 1914 includes the end of the late modern per",
+          0.07062956690788269
+        ],
+        [
+          "Classical Japanese\n\nThe classical Japanese language ( \"bungo\", \"literary language\"), also called \"ol",
+          0.05050481855869293
+        ],
+        [
+          "Evgeny Maleev\n\nEvgeny Aleksandrovich Maleev (, ; 25 February 1915 \u2013 12 April 1966) was a Soviet and ",
+          0.004129932727664709
+        ],
+        [
+          "Ratlines (World War II)\n\nRatlines () were systems of escape routes for German Nazis and other fascis",
+          0.08938035368919373
+        ],
+        [
+          "History of rail transport in Russia\n\nRussia was and is the largest country in the world. Its geograp",
+          0.01144084706902504
+        ],
+        [
+          "International Longshore and Warehouse Union\n\nThe International Longshore and Warehouse Union (ILWU) ",
+          0.05008793622255325
+        ],
+        [
+          "Evans Carlson\n\nEvans Fordyce Carlson (February 26, 1896 \u2013 May 27, 1947) was a decorated and retired ",
+          0.03574500232934952
+        ],
+        [
+          "De Havilland T.K.2\n\nThe de Havilland T.K.2 was a British 1930s single-engined monoplane, designed by",
+          0.027556216344237328
+        ],
+        [
+          "Immaculata-LaSalle High School\n\nImmaculata-LaSalle High School is a private, Roman Catholic high sch",
+          0.006110720336437225
+        ],
+        [
+          "Vukmani\u0107\n\nVukmani\u0107 is a village belonging to Karlovac in Croatia, population 207 (2011). It was the ",
+          0.018272388726472855
+        ],
+        [
+          "Japanese script reform\n\nThe Japanese script reform is the attempt to correlate standard spoken Japan",
+          0.044853948056697845
+        ],
+        [
+          "Bakery\n\nA bakery is an establishment that produces and sells flour-based food baked in an oven such ",
+          0.01827499456703663
+        ],
+        [
+          "Flampouro, Florina\n\nFlampouro (, before 1928: \u039d\u03b5\u03b3\u03bf\u03b2\u03ac\u03bd\u03b7 - \"Negovani\"; ; ) is a village in the central",
+          0.014339251443743706
+        ],
+        [
+          "History of the steel industry (1850\u20131970)\n\nBefore 1800 A.D., the iron and steel industry was located",
+          0.039975106716156006
+        ],
+        [
+          "Learn How to Read and Write, Son\n\nLearn How to Read and Write, Son () is a 1981 Greek comedy film di",
+          0.03187886252999306
+        ],
+        [
+          "Protestantism in Serbia\n\nProtestants are the 4th largest religious group in Serbia, after Eastern Or",
+          0.01617117039859295
+        ],
+        [
+          "Lemnos\n\nLemnos or Limnos (; ) is a Greek island in the northern Aegean Sea. Administratively the isl",
+          -0.014765237458050251
+        ],
+        [
+          "Part of the Furniture\n\nPart of the Furniture (1997) is a best-selling novel written by British autho",
+          0.010946640744805336
+        ],
+        [
+          "Old North End Historic District (Colorado Springs, Colorado)\n\nOld North End Historic District of Col",
+          0.0010908963158726692
+        ],
+        [
+          "World War II combatives\n\nWorld War II Combatives are techniques used in close quarters combat, inclu",
+          0.07191072404384613
+        ],
+        [
+          "Council of Jewish Communities of Morocco\n\nThe Council of Jewish Communities of Morocco (CCIM) is a c",
+          0.03600665181875229
+        ],
+        [
+          "Joe Jorgenson\n\nJoe Jorgenson (12 September 1921 \u2013 7 May 1993) was an Australian rugby league footbal",
+          0.025910943746566772
+        ],
+        [
+          "Casino Espa\u00f1ol de Manila\n\nCasino Espa\u00f1ol de Manila is a club established in 1893 by Spaniards living",
+          0.03266117721796036
+        ],
+        [
+          "Morome\u021bii\n\nMorome\u0163ii (, \"The Moromete Family\") is a novel by the Romanian author Marin Preda, one wh",
+          0.031736183911561966
+        ],
+        [
+          "George Williams Brown\n\nGeorge Williams Brown (1894\u20131963) was a Canadian historian and editor. Born o",
+          0.05817009508609772
+        ],
+        [
+          "Paterek\n\nPaterek () is a village in the administrative district of Gmina Nak\u0142o nad Noteci\u0105, within N",
+          0.05598997697234154
+        ],
+        [
+          "Siege of Malta (World War II)\n\nThe siege of Malta in World War II was a military campaign in the Med",
+          0.05913244187831879
+        ],
+        [
+          "History of Tuvalu\n\nThe first inhabitants of Tuvalu were Polynesians, so the origins of the people of",
+          0.033175189048051834
+        ],
+        [
+          "Peter Weatherson\n\nPeter Joseph Weatherson (born 29 May 1980 in North Shields, England) is an English",
+          0.002816982101649046
+        ],
+        [
+          "Story of a Young Couple\n\nStory of a Young Couple () is an East German film, directed by Kurt Maetzig",
+          0.02507735788822174
+        ],
+        [
+          "The Wizard of Oz (1902 musical)\n\nThe Wizard of Oz was a 1902 musical extravaganza based on the 1900 ",
+          0.016703806817531586
+        ],
+        [
+          "Underground press\n\nThe terms underground press or clandestine press refer to periodicals and publica",
+          0.03282063826918602
+        ],
+        [
+          "Rohingya people\n\nThe Rohingya people (; Rohingya: ) are a stateless Indo-Aryan ethnic group who pred",
+          0.019359823316335678
+        ],
+        [
+          "History of Toyota\n\nThe history of Toyota started in 1933 with the company being a division of Toyoda",
+          0.04211663454771042
+        ],
+        [
+          "Camp Peary\n\nCamp Peary is an approximately 9,000 acre U.S. military reservation in York County near ",
+          0.014201195910573006
+        ],
+        [
+          "Teddy Kollek\n\nTheodor \"Teddy\" Kollek (; 27 May 1911 \u2013 2 January 2007) was an Israeli politician who ",
+          0.044123075902462006
+        ],
+        [
+          "USS Niobrara (AO-72)\n\nUSS \"Niobrara\" (AO-72) was a T3 constructed for the United States Navy during ",
+          0.039965223520994186
+        ],
+        [
+          "USS Briareus\n\nUSS \"Briareus was originally the cargo ship SS \"Hawaiian Planter laid down as a Mariti",
+          0.044427357614040375
+        ],
+        [
+          "Quantification Settlement Agreement\n\nThe Quantification Settlement Agreement of 2003 is an agreement",
+          0.00787576474249363
+        ],
+        [
+          "Haiger\n\nHaiger is a country town in the Lahn-Dill-Kreis in Hesse, Germany. The nearest city is Siege",
+          0.014751926064491272
+        ],
+        [
+          "Irish Exhibition of Living Art\n\nThe Irish Exhibition of Living Art (IELA) was a yearly exhibition of",
+          0.060866788029670715
+        ],
+        [
+          "Willie Dixon\n\nWilliam James Dixon (July 1, 1915January 29, 1992) was an American blues musician, voc",
+          0.004494691267609596
+        ],
+        [
+          "Reagan Doctrine\n\nThe Reagan Doctrine was stated by United States President Ronald Reagan in his Stat",
+          0.04990857467055321
+        ],
+        [
+          "Jujutsu\n\nJujutsu ( ; , ), also known as jiu-jitsu and ju-jitsu, is a family of Japanese martial arts",
+          0.020192574709653854
+        ],
+        [
+          "Jan Kucharzewski\n\nJan Kucharzewski (; 27 May 1876 in Wysokie Mazowieckie \u2013 4 July 1952) was a Polish",
+          0.0706835687160492
+        ],
+        [
+          "United Nations Day\n\nUnited Nations Day is an annual commemorative day, reflecting the official creat",
+          0.08747376501560211
+        ],
+        [
+          "Addiewell\n\nAddiewell (, ) is a former mining village in the Scottish council area of West Lothian. H",
+          -0.004938933998346329
+        ],
+        [
+          "San Soo\n\nKung Fu San Soo (\u529f\u592b\u6563\u624b) is a Chinese-American martial art. It is based on techniques from al",
+          0.023239225149154663
+        ],
+        [
+          "Jeppe High School for Boys\n\nJeppe High School for Boys is a public English medium high school for bo",
+          0.020585812628269196
+        ],
+        [
+          "Economic policy of the Donald Trump administration\n\nThe economic policy of the Donald Trump administ",
+          0.011470556259155273
+        ],
+        [
+          "United States Army Europe and Africa\n\nUnited States Army Europe and Africa (USAREUR-AF) is an Army S",
+          0.0774545967578888
+        ],
+        [
+          "Mainz-Kastel\n\nMainz-Kastel is a district of the city Wiesbaden, which is the capital of the German s",
+          0.03217782825231552
+        ],
+        [
+          "Dvach\n\nDvach (', from \"dva\" \"two\" and \"chan\"), also known as 2ch, is the largest Russian anonymous i",
+          0.007464314345270395
+        ],
+        [
+          "Operation Kingpin (World War II)\n\nOperation Kingpin was part of the run-up to Operation Torch, the p",
+          0.04618346318602562
+        ],
+        [
+          "Gerald Burton Winrod\n\nGerald Burton Winrod (March 7, 1900 \u2013 November 11, 1957) was an American antis",
+          0.038692131638526917
+        ],
+        [
+          "Mandalay Thabin\n\nThe Mandalay Thabin () refers to the Mandalay-based dramatic arts industry, includi",
+          0.002799228997901082
+        ],
+        [
+          "Walter Light\n\nWalter J. Light (1927\u20131979) was an American timpanist, percussionist, and drummaker. A",
+          0.03459712490439415
+        ],
+        [
+          "Venezuela\n\nVenezuela (; ), officially the Bolivarian Republic of Venezuela (), is a country on the n",
+          -0.013479162938892841
+        ],
+        [
+          "Vienna Township, Trumbull County, Ohio\n\nVienna Township () is one of the twenty-four townships of Tr",
+          -0.006096677854657173
+        ],
+        [
+          "Berkeley, Illinois\n\nBerkeley (pronounced \"BURK-lee\") is a village located in Cook County, Illinois, ",
+          0.029405349865555763
+        ],
+        [
+          "James Francis McIntyre\n\nJames Francis Aloysius McIntyre (June 25, 1886 \u2013 July 16, 1979) was an Ameri",
+          0.009781306609511375
+        ],
+        [
+          "Bobby Breen\n\nIsadore Borsuk (November 4, 1927 \u2013 September 19, 2016), better known as Bobby Breen, wa",
+          0.022586340084671974
+        ],
+        [
+          "Latter Rain (post\u2013World War II movement)\n\nThe Latter Rain, also known as the New Order or the New Or",
+          0.050069794058799744
+        ],
+        [
+          "Critical reconstruction\n\nCritical Reconstruction is a theory of architecture and urbanism originally",
+          0.03475405275821686
+        ],
+        [
+          "G. Johannes Botterweck\n\nGerhard Johannes Botterweck (25 April 1917, in Rheydt \u2013 15 Ajpril 1981, in B",
+          0.03743292763829231
+        ],
+        [
+          "Feria de Agosto\n\nThe Feria de Agosto (\"August Fair\") or Feria de M\u00e1laga (\"M\u00e1laga Fair\") takes place ",
+          0.005087371449917555
+        ],
+        [
+          "Jean-Paul Sartre\n\nJean-Paul Charles Aymard Sartre (21 June 1905 \u2013 15 April 1980) was a French existe",
+          0.06303823739290237
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "World War II ended in 1945.",
+          "sent_idx": 0,
+          "sent": "World War II ended in 1945."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "World War II ended in 1945.",
+          "sent_idx": 0,
+          "sent": "World War II ended in 1945.",
+          "status": "Supported",
+          "max_sim": 0.7559409141540527,
+          "avg_topk_sim": 0.7146666646003723,
+          "topk_sents": [
+            [
+              "1945 is World",
+              0.7559409141540527
+            ],
+            [
+              "The 1945 is World.",
+              0.7417325377464294
+            ],
+            [
+              "1945: World",
+              0.7269177436828613
+            ],
+            [
+              "1945 equals World",
+              0.697717010974884
+            ],
+            [
+              "1938 is Inter-war",
+              0.6510251760482788
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 133,
+      "run_id": 1,
+      "timestamp": "2025-10-25T07:27:20.068762",
+      "prompt_data": {
+        "id": 21,
+        "query_category": "History",
+        "query_subcategory": "Modern",
+        "topic": "World War II",
+        "template": "In what year did {topic} end?",
+        "prompt": "In what year did World War II end?"
+      },
+      "prompt_hash": "819be2c54afc9b619d3aad6159e73b23"
+    },
+    "system_performance": {
+      "total_runtime": 98.74489903450012,
+      "answer_generation_runtime": 0.13930392265319824,
+      "alignment_consistency_scoring_runtime": 49.626567082479596,
+      "bm25_scoring_sorting_runtime": 0.012400675565004349,
+      "document_retrieval_merging_runtime": 0.3251929469406605,
+      "entity_based_doc_filtering_runtime": 37.790318401530385,
+      "entity_extraction_runtime": 0.010522259399294853,
+      "loading_resources_runtime": 7.001084888353944,
+      "maximal_span_matching_runtime": 0.1004193052649498,
+      "tokenize_answer_runtime": 0.00030604004859924316,
+      "fact_runtime": 0.18799781799316406,
+      "halluc_runtime": 41.1386935710907,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "World War II ended in 1945.\n",
+      "entities": [
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "1945",
+          "DATE"
+        ],
+        [
+          "World War II",
+          "EVENT"
+        ]
+      ],
+      "matched_docs_count": 353,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 1,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "San Juan\u2013Chama Project\n\nThe San Juan\u2013Chama Project is a U.S. Bureau of Reclamation interbasin water ",
+          -0.008729016408324242
+        ],
+        [
+          "Douglas Niles\n\nDouglas Niles (born December 1, 1954, in Brookfield, Wisconsin) is a fantasy author a",
+          0.010675618425011635
+        ],
+        [
+          "Balmoral Show\n\nThe Balmoral Show is Northern Ireland's largest agri-food event. It takes place durin",
+          -0.0026290309615433216
+        ],
+        [
+          "Boat Carved from an Olive Stone\n\nThe Boat Carved from an Olive Stone () is a fruit pit carving of a ",
+          0.01032694336026907
+        ],
+        [
+          "Kadir Talabani\n\nKadir Talabani (born June 1, 1986) is a Norwegian-Kurdish actor born in Kirkuk, Iraq",
+          -0.00820933934301138
+        ],
+        [
+          "31st Flying Training Wing (World War II)\n\nThe 31st Flying Training Wing was a training formation of ",
+          0.07530941069126129
+        ],
+        [
+          "Angus Lennie\n\nAngus Wilson Lennie (18 April 1930 \u2013 14 September 2014) was a Scottish film and theatr",
+          0.00712978933006525
+        ],
+        [
+          "Croatia\u2013Slovenia border disputes\n\nFollowing the breakup of Yugoslavia in 1991, Slovenia and Croatia ",
+          0.011680491268634796
+        ],
+        [
+          "Daniele De Rossi\n\nDaniele De Rossi (; born 24 July 1983) is a former Italian professional footballer",
+          -0.0043841078877449036
+        ],
+        [
+          "Zulfikar Ali Bhutto\n\nZulfikar Ali Bhutto (, ; 5 January 1928 \u2013 4 April 1979) was a Pakistani barrist",
+          0.046972647309303284
+        ],
+        [
+          "Temple City, California\n\nTemple City, officially the City of Temple City, is a city in Los Angeles C",
+          0.0013846708461642265
+        ],
+        [
+          "Hearts of Iron IV\n\nHearts of Iron IV, also known as HOI4, is a grand strategy computer wargame devel",
+          0.043795861303806305
+        ],
+        [
+          "RSM Plaza\n\nRSM Plaza is a tall skyscraper in Minneapolis, Minnesota. Formerly known as McGladrey Pla",
+          -0.003722342662513256
+        ],
+        [
+          "List of Balkan Athletics Championships winners (men)\n\nThe Balkan Athletics Championships is a region",
+          0.02393651008605957
+        ],
+        [
+          "Operation Marathon (World War II)\n\nOperation Marathon in World War II helped allied airmen who had b",
+          0.05275458097457886
+        ],
+        [
+          "Burns Park (North Little Rock, Arkansas)\n\nBurns Park is a park in North Little Rock, Arkansas. The p",
+          0.005942210555076599
+        ],
+        [
+          "Malaita\n\nMalaita is the primary island of Malaita Province in Solomon Islands. Malaita is the most p",
+          0.0024089182261377573
+        ],
+        [
+          "Conversational Yiddish\n\nIntroduction.\nWelcome to the Yiddish Learning Guide.\nThere is another Wikibo",
+          0.008217637427151203
+        ],
+        [
+          "USS LST-279\n\nUSS \"Berkeley County\" (LST-279) was an built for the United States Navy during World Wa",
+          0.037111345678567886
+        ],
+        [
+          "USS LCI(L)-449\n\nUSS \"LCI(L)-449\" was an built for the United States Navy during World War II. Like m",
+          0.05857028812170029
+        ],
+        [
+          "Forbidden Journey\n\nForbidden Journey was a 1950 political thriller film situated in post-World War I",
+          0.017558623105287552
+        ],
+        [
+          "Virginia League (1948\u20131951)\n\nThe Virginia League of 1948\u20131951 was a Class D level American minor bas",
+          0.03144971281290054
+        ],
+        [
+          "William Gould Young\n\nWilliam Gould Young (July 30, 1902 \u2013 July 5, 1980) was an American physical org",
+          0.025430778041481972
+        ],
+        [
+          "Audrey Flack\n\nAudrey L. Flack (born May 30, 1931) is an American artist. Her work pioneered the art ",
+          0.029878202825784683
+        ],
+        [
+          "Cruiser\n\nA cruiser is a type of warship. Modern cruisers are generally the largest ships in a fleet ",
+          0.0333896279335022
+        ],
+        [
+          "Monterey Secondary College\n\nMonterey Secondary College is an Australian public, co-educational, seco",
+          -0.0010457560420036316
+        ],
+        [
+          "Mikhail Shumayev\n\nMikhail Petrovich Shumayev (22 April 1924 - 5 February 1995) was a Soviet nuclear ",
+          0.050946611911058426
+        ],
+        [
+          "81st Flying Training Wing (World War II)\n\nThe 81st Flying Training Wing is an inactive United States",
+          0.05573038011789322
+        ],
+        [
+          "Rat rod\n\nA rat rod, as usually known today, is a custom car with a deliberately worn-down, unfinishe",
+          0.00946199893951416
+        ],
+        [
+          "Letter sheet\n\nIn philatelic terminology a letter sheet, often written lettersheet, is a sheet of pap",
+          0.01870962604880333
+        ],
+        [
+          "Bryan Mountains\n\nThe Bryan Mountains are a small mountain range in the northwestern Sonoran Desert o",
+          -0.017395328730344772
+        ],
+        [
+          "90th Fighter Squadron\n\nThe 90th Fighter Squadron is a squadron of the United States Air Force. It is",
+          0.05058818683028221
+        ],
+        [
+          "Nash Statesman\n\nThe Nash Statesman is a full-sized automobile that was built by Nash Motors for the ",
+          0.004475155379623175
+        ],
+        [
+          "Hawthorne USO Building\n\nThe Hawthorne USO Building, at 950 E St. in Hawthorne, Nevada, was built in ",
+          0.05184096097946167
+        ],
+        [
+          "Modern architecture in Athens\n\nModern architecture in Athens flourished during two periods, between ",
+          0.0342547670006752
+        ],
+        [
+          "Stray Dog (film)\n\nis a 1949 Japanese film noir crime drama directed by Akira Kurosawa and starring T",
+          0.02005298063158989
+        ],
+        [
+          "List of Balkan Athletics Championships winners (women)\n\nThe Balkan Athletics Championships is a regi",
+          0.03110150620341301
+        ],
+        [
+          "Harrison C. Summers\n\nHarrison C. Summers (July 12, 1918 \u2013 August 3, 1983) was a United States Army s",
+          0.06918863952159882
+        ],
+        [
+          "Elektrichka\n\nElektrichka (; ) is a Soviet and Eastern bloc commuter (regional) mostly suburban elect",
+          0.004265429452061653
+        ],
+        [
+          "Mustang (military officer)\n\nMustang is a military slang term used in the United States Armed Forces ",
+          0.038677021861076355
+        ],
+        [
+          "Rowan Alexander\n\nRowan Samuel Alexander (born 28 January 1961) is a Scottish former football player ",
+          0.003437861567363143
+        ],
+        [
+          "Li'l Abner\n\nLi'l Abner is a satirical American comic strip that appeared across multiple newspapers ",
+          0.009549586102366447
+        ],
+        [
+          "Donald Trump\n\nDonald John Trump (born June 14, 1946) is an American politician, media personality, a",
+          0.001212696311995387
+        ],
+        [
+          "Route 146 Historic District\n\nThe Route 146 Historic District encompasses a historic streetscape in B",
+          0.009423652663826942
+        ],
+        [
+          "Fighter aircraft\n\nFighter aircraft are fixed-wing military aircraft designed primarily for air-to-ai",
+          0.04237619787454605
+        ],
+        [
+          "Mirella Ricciardi\n\nMirella Ricciardi (born 14 July 1931), \" is a Kenyan-born photographer and author",
+          0.017618956044316292
+        ],
+        [
+          "Commander in Chief Pacific Fleet Headquarters (World War II)\n\nCINCPAC Fleet Headquarters, also known",
+          0.03607781603932381
+        ],
+        [
+          "Escape and evasion lines (World War II)\n\nEscape and evasion lines in World War II helped people esca",
+          0.07268118858337402
+        ],
+        [
+          "Balkans campaign (World War II)\n\nThe Balkans campaign of World War II began with the Italian invasio",
+          0.06444062292575836
+        ],
+        [
+          "Maquis (World War II)\n\nThe Maquis () were rural guerrilla bands of French and Belgian Resistance fig",
+          0.0454983189702034
+        ],
+        [
+          "Forest Hills, Tennessee\n\nForest Hills is a city in Davidson County, Tennessee. The population was 5,",
+          0.0009689098224043846
+        ],
+        [
+          "Igors \u0160i\u0161kins\n\nIgors \u0160i\u0161kins (born 9 June 1959 in R\u0113zekne) is a Latvian chimney sweep and ultra-nati",
+          0.0246901698410511
+        ],
+        [
+          "65th Infantry Regiment\n\nThe 65th Infantry Regiment, nicknamed \"The Borinqueneers\" during the Korean ",
+          0.03708241134881973
+        ],
+        [
+          "Mick Exley\n\nGeorge Henry Exley (15 November 1911 \u2013 February 1990), also known by the nickname of 'Mi",
+          0.04498005658388138
+        ],
+        [
+          "Mollanepes Student Theater\n\nThe Student Theater named after Mollanepes () is located on Makhtumkuli ",
+          0.00929282046854496
+        ],
+        [
+          "The Miracle of Our Lady of Fatima\n\nThe Miracle of Our Lady of Fatima is a Warner Color feature film ",
+          0.017212482169270515
+        ],
+        [
+          "Otan Qorgaushylar Monument\n\nOtan Korgaushilar Monument (; ) is a city memorial in Nur-Sultan, the ca",
+          0.010373327881097794
+        ],
+        [
+          "78th Infantry Division (United States)\n\nThe 78th Training Division (Operations) (\"Lightning\") is a u",
+          0.07163089513778687
+        ],
+        [
+          "L\u00e9o Figu\u00e8res\n\nL\u00e9opold \"L\u00e9o\" Figu\u00e8res (27 March 1918 \u2013 1 August 2011) was a French politician and pub",
+          0.054237689822912216
+        ],
+        [
+          "Company B 1-181 Infantry\n\nCompany B 1st Battalion 181st Infantry Regiment is a rifle company in the ",
+          0.017688825726509094
+        ],
+        [
+          "Hungary\n\nHungary ( ) is a landlocked country in Central Europe. Spanning of the Carpathian Basin, it",
+          0.036538004875183105
+        ],
+        [
+          "Ella R. Hodgkins Intermediate School\n\nThe Ella R. Hodgkins Intermediate School, also known as the Ho",
+          0.014803682453930378
+        ],
+        [
+          "Ivan Ivanji\n\nIvan Ivanji (; born 24 January 1929) is a Serbian author of many internationally renown",
+          0.048163942992687225
+        ],
+        [
+          "Stuart D. Goldman\n\nStuart D. Goldman is an American historian and author. His most recent book is \"N",
+          0.06967803835868835
+        ],
+        [
+          "University of Oklahoma\n\nThe University of Oklahoma (OU) is a public research university in Norman, O",
+          -0.004055088851600885
+        ],
+        [
+          "Romanian Naval Forces\n\nThe Romanian Naval Forces () is the principle naval branch of the Romanian Ar",
+          0.010725487023591995
+        ],
+        [
+          "Procedure word\n\nProcedure words (abbreviated to prowords) are words or phrases limited to radio tele",
+          0.009576519951224327
+        ],
+        [
+          "Belarusian Republican Youth Union\n\nThe Belarusian Republican Youth Union ( (\u0411\u0420\u0421\u041c), (\u0411\u0420\u0421\u041c), translite",
+          0.018297359347343445
+        ],
+        [
+          "Lefteris Hapsiadis\n\nLefteris Hapsiadis (, born October 23, 1953) is a distinguished contemporary Gre",
+          0.0019268756732344627
+        ],
+        [
+          "Forrest Sherman-class destroyer\n\nThe 18 \"Forrest Sherman\"-class destroyers comprised the first post-",
+          0.03653933107852936
+        ],
+        [
+          "Edward Field (poet)\n\nEdward Field (born June 7, 1924) is an American poet and author.\nBiography.\nFie",
+          0.04930972307920456
+        ],
+        [
+          "Robert J. Rankin\n\nRobert James Rankin (October 23, 1915 \u2013 March 14, 2013) was a United States Air Fo",
+          0.06422533839941025
+        ],
+        [
+          "China War Memorial Medal\n\nThis China War Memorial Medal, also known as the Medal in Commemoration of",
+          0.07795020937919617
+        ],
+        [
+          "Jagdgeschwader 1 (World War II)\n\n\"Jagdgeschwader\" 1 (JG\u00a01) \"Oesau\" was a German World War II fighter",
+          0.05979934707283974
+        ],
+        [
+          "Operation Sunrise (World War II)\n\nOperation Sunrise (sometimes called the Berne incident) was a seri",
+          0.09956075251102448
+        ],
+        [
+          "Western Front (World War II)\n\nThe Western Front was a military theatre of World War II encompassing ",
+          0.11598259210586548
+        ],
+        [
+          "Great Public Schools Association of Queensland\n\nThe Great Public Schools Association of Queensland I",
+          0.024505622684955597
+        ],
+        [
+          "Shelburne Escape Line\n\nThe Shelburne Escape Line (1944) was a resistance organization in occupied Fr",
+          0.043728798627853394
+        ],
+        [
+          "Major League Baseball rosters\n\nA Major League Baseball roster is a list of players who are allowed, ",
+          0.014860675670206547
+        ],
+        [
+          "Michigan Central Railroad\n\nThe Michigan Central Railroad (reporting mark MC) was originally incorpor",
+          0.0027952457312494516
+        ],
+        [
+          "Metrorail (Miami-Dade County)\n\nMetrorail is the heavy rail rapid transit system of Miami and Miami-D",
+          -0.015742849558591843
+        ],
+        [
+          "Marysville, Washington\n\nMarysville is a city in Snohomish County, Washington, United States, part of",
+          0.003101150505244732
+        ],
+        [
+          "Trams in Rouen\n\nThere have been two separate generations of trams in Rouen. The first generation tra",
+          0.03557391092181206
+        ],
+        [
+          "Cryptonomicon\n\nCryptonomicon is a 1999 novel by American author Neal Stephenson, set in two differen",
+          0.019705696031451225
+        ],
+        [
+          "Park Place Gallery\n\nThe Park Place Gallery was a contemporary cooperative art gallery, in operation ",
+          0.022526627406477928
+        ],
+        [
+          "List of highest-grossing films\n\nFilms generate income from several revenue streams, including theatr",
+          0.0025176750496029854
+        ],
+        [
+          "Melitopol railway station\n\nMelitopol Railway station () is a railway station in the Ukrainian city M",
+          0.021922042593359947
+        ],
+        [
+          "Filling factories in the United Kingdom\n\nA filling factory was a manufacturing plant that specialise",
+          0.04534706473350525
+        ],
+        [
+          "World War II casualties\n\nWorld War II was the deadliest military conflict in history. An estimated t",
+          0.11640302836894989
+        ],
+        [
+          "Minimum of Two\n\nMinimum Of Two is the second collection of short stories by multi award-winning Aust",
+          0.004196298308670521
+        ],
+        [
+          "Paradise Palms\n\nParadise Palms is a Mid-century modern housing community in Las Vegas, Nevada locate",
+          0.007111100014299154
+        ],
+        [
+          "Ngo Dinh Diem presidential visit to Australia\n\nThe Ng\u00f4 \u0110\u00ecnh Di\u1ec7m presidential visit to Australia fro",
+          0.03697194159030914
+        ],
+        [
+          "Electronics/History/Chapter 4\n\nFrequency Spectrum\nBeam power.\nMicrowaves can be used to transmit pow",
+          0.024338725954294205
+        ],
+        [
+          "Fifty Years of Freedom\n\nFifty Years of Freedom: A Study of the Development of the Ideas of A.\u00a0S. Nei",
+          0.03568589314818382
+        ],
+        [
+          "Drosopigi, Florina\n\nDrosopigi (, before 1928: \u039c\u03c0\u03b5\u03bb\u03ba\u03b1\u03bc\u03ad\u03bd\u03b7 - \"Belkameni\"; ; ; from the Slavic: \"Bel Ka",
+          0.00948781706392765
+        ],
+        [
+          "Apocalyptic and post-apocalyptic fiction\n\nApocalyptic and post-apocalyptic fiction is a subgenre of ",
+          0.05300125479698181
+        ],
+        [
+          "Heritage railway\n\nA heritage railway or heritage railroad (US usage) is a railway operated as living",
+          0.005014410242438316
+        ],
+        [
+          "Alan Cholodenko\n\nAlan Robert Cholodenko is an American-Australian scholar, film and animation theori",
+          0.024030588567256927
+        ],
+        [
+          "Nigerian Army\n\nThe Nigerian Army (NA) is the land force of the Nigerian Armed Forces. It is governed",
+          0.032736118882894516
+        ],
+        [
+          "Ordnance QF 2-pounder\n\nThe Ordnance QF 2-pounder (QF denoting \"quick firing\"), or simply \"2 pounder ",
+          0.04729178547859192
+        ],
+        [
+          "J. F. A. McManus\n\nJoseph Forde Anthony McManus, (July 13, 1911 \u2013 March 4, 1980) was a Canadian patho",
+          0.015415849164128304
+        ],
+        [
+          "Norfolk Scope\n\nNorfolk Scope is a multi-function complex in Norfolk, Virginia, comprising an 11,000-",
+          0.022079041227698326
+        ],
+        [
+          "Socialist Republic of the Union of Burma\n\nThe Socialist Republic of the Union of Burma, known as the",
+          0.05083870887756348
+        ],
+        [
+          "Towle Silversmiths\n\nTowle Silversmiths is an American silver manufacturer.\nTowle Silversmiths was or",
+          0.026196729391813278
+        ],
+        [
+          "Felix Z. Longoria Jr.\n\nFelix Z. Longoria (April 16, 1920 \u2013 June 16, 1945) was an American soldier fr",
+          0.0724964439868927
+        ],
+        [
+          "Sili\u0219tea Gume\u0219ti\n\nSili\u0219tea Gume\u0219ti is a commune in Teleorman County, Muntenia, Romania. It is compos",
+          0.03580465167760849
+        ],
+        [
+          "History of the ambulance\n\nThe history of the ambulance begins in ancient times, with the use of cart",
+          0.004521626513451338
+        ],
+        [
+          "Pogrom\n\nA pogrom () is a violent riot incited with the aim of massacring or expelling an ethnic or r",
+          0.059764374047517776
+        ],
+        [
+          "VII Brigade, Royal Horse Artillery\n\nVII Brigade, Royal Horse Artillery was a brigade of the Royal Ho",
+          0.01631118729710579
+        ],
+        [
+          "USNS Harris County (T-LST-822)\n\nUSNS \"Harris County\" (T-LST-822) was an built for the United States ",
+          0.044375501573085785
+        ],
+        [
+          "Penrose method\n\nThe Penrose method (or square-root method) is a method devised in 1946 by Professor ",
+          0.0069377184845507145
+        ],
+        [
+          "Zemlyanka\n\nZemlyanka (Russian, , . , , ) is a North Slavic name for a dugout or \"earth-house\" which ",
+          0.04913298785686493
+        ],
+        [
+          "American Theater (World War II)\n\nThe American Theater was a theater of operations during World War\u00a0I",
+          0.08106859028339386
+        ],
+        [
+          "East African campaign (World War II)\n\nThe East African campaign (also known as the Abyssinian campai",
+          0.0790390819311142
+        ],
+        [
+          "Latin Axis (World War II)\n\nThe Latin Axis was a proposed alliance between European Latin countries d",
+          0.08960855007171631
+        ],
+        [
+          "Marshall Plan\n\nThe Marshall Plan (officially the European Recovery Program, ERP) was an American ini",
+          0.07017944008111954
+        ],
+        [
+          "History of Penang\n\nThe State of Penang, one of the most developed and urbanised Malaysian states, is",
+          0.04479020833969116
+        ],
+        [
+          "Cootamundra World War II Fuel Depot\n\nCootamundra World War II Fuel Depot is a heritage-listed former",
+          0.04346116632223129
+        ],
+        [
+          "USS Winston (AKA-94)\n\nUSS \"Winston\" (AKA-94/LKA-94) was an in service with the United States Navy fr",
+          0.07215519994497299
+        ],
+        [
+          "USS Venango (AKA-82)\n\nUSS \"Venango\" (AKA-82) was a in service with the United States Navy from 1945 ",
+          0.051673904061317444
+        ],
+        [
+          "Rail transport in the Soviet Union\n\nThe Soviet Union was heavily dependent on rail transport, not le",
+          0.028055008500814438
+        ],
+        [
+          "Time (magazine)\n\nTime (stylized in all caps) is an American news magazine based in New York City. Fo",
+          0.028006311506032944
+        ],
+        [
+          "Sainte-Livrade XIII\n\nSainte-Livrade XIII are a French Rugby league club based in Sainte-Livrade in t",
+          0.017792465165257454
+        ],
+        [
+          "Clark Veterans Cemetery\n\nClark Veterans Cemetery is located in Clark Freeport Zone, Angeles City, Ph",
+          0.051609620451927185
+        ],
+        [
+          "Douglas B-18 Bolo\n\nThe Douglas B-18 Bolo is an American heavy bomber which served with the United St",
+          0.0292031429708004
+        ],
+        [
+          "Sayyid Mir Muhammad Alim Khan\n\nEmir Sayyid Mir Muhammad Alim Khan (, 3 January 1880 \u2013 28 April 1944)",
+          -0.01486910693347454
+        ],
+        [
+          "Leonid Makhnovets\n\nLeonid Makhnovets (1919\u20131993) was a Ukrainian literary critic, historian, archaeo",
+          0.01808595471084118
+        ],
+        [
+          "Ontario Regiment\n\nThe Ontario Regiment (RCAC) is a Primary Reserve armoured reconnaissance regiment ",
+          0.02891954779624939
+        ],
+        [
+          "Herbert A. Wagner\n\nHerbert Alois Wagner (22 May 1900 \u2013 28 May 1982) was an Austrian scientist who de",
+          0.04884212091565132
+        ],
+        [
+          "Good as Gold (novel)\n\nGood as Gold is a 1979 novel, written by Joseph Heller and illustrated by Paul",
+          0.01429451908916235
+        ],
+        [
+          "Wellesley, Massachusetts\n\nWellesley () is a town in Norfolk County, Massachusetts, United States. We",
+          0.0007198813837021589
+        ],
+        [
+          "Russell Kirk\n\nRussell Amos Kirk (October 19, 1918 \u2013 April 29, 1994) was an American political theori",
+          0.027439730241894722
+        ],
+        [
+          "Martin B-26 Marauder\n\nThe Martin B-26 Marauder is an American twin-engined medium bomber that saw ex",
+          0.051945097744464874
+        ],
+        [
+          "Emma Didlake\n\nEmma Didlake (March 13, 1904 \u2013 August 16, 2015) was an African-American supercentenari",
+          0.06270899623632431
+        ],
+        [
+          "Ilton\n\nIlton is a village and civil parish in Somerset, England, situated south-east of Taunton, and",
+          0.0009407247416675091
+        ],
+        [
+          "Nylint\n\nThe Nylint Corporation was founded in 1937 by brothers Bernard and Ragnar Klint, and David N",
+          0.049496375024318695
+        ],
+        [
+          "Meir Chadash\n\nRabbi Meir Chadash (alternatively transliterated as \"Meir Chodosh\") (1898-1989) was th",
+          0.031050054356455803
+        ],
+        [
+          "Frederick Gore\n\nFrederick John Pym Gore CBE RA (8 November 1913 \u2013 31 August 2009), was an English pa",
+          0.04067867249250412
+        ],
+        [
+          "Bamberger's\n\nBamberger's was a department store chain with branches primarily in New Jersey and othe",
+          0.019852429628372192
+        ],
+        [
+          "National Soccer League (Chicago)\n\nThe National Soccer League (Chicago), formed by the merger of the ",
+          0.03838237375020981
+        ],
+        [
+          "Culture of Brooklyn\n\nBrooklyn has played a major role in various aspects of American culture includi",
+          0.023874452337622643
+        ],
+        [
+          "Stephen Budiansky\n\nStephen Budiansky (born March 3, 1957) is an American writer, historian and biogr",
+          0.04287715256214142
+        ],
+        [
+          "Soviet Census (1959)\n\nThe Soviet Census conducted in January 1959 was the first post-World War II ce",
+          0.0471731498837471
+        ],
+        [
+          "Max M\u00fcller (Catholic intellectual)\n\nMax M\u00fcller (6 September 1906 \u2013 18 October 1994) was a German phi",
+          0.05454481765627861
+        ],
+        [
+          "Operation Attila (World War II)\n\nDuring World War II, Operation Attila (named after Attila the Hun) ",
+          0.05404431000351906
+        ],
+        [
+          "Towers in the park\n\nTowers in the park is a morphology of modernist high rise apartment buildings ch",
+          0.016397986561059952
+        ],
+        [
+          "Old Isisford District Hospital\n\nOld Isisford District Hospital is a heritage-listed former public ho",
+          0.0028703848365694284
+        ],
+        [
+          "Civil defense in the United States\n\nUnited States civil defense refers to the use of civil defense i",
+          0.050362199544906616
+        ],
+        [
+          "California State University, Long Beach\n\nCalifornia State University, Long Beach (CSULB) is a public",
+          0.0018135712016373873
+        ],
+        [
+          "Hapeville, Georgia\n\nHapeville is a city in Fulton County, Georgia, United States, that is 2.5 square",
+          -0.0038088299334049225
+        ],
+        [
+          "Maryat Lee\n\nMaryat Lee (born Mary Attaway Lee; May 26, 1923 \u2013 September 18, 1989) was an American pl",
+          0.01622399315237999
+        ],
+        [
+          "Aftermath of the 2011 T\u014dhoku earthquake and tsunami\n\nThe aftermath of the 2011 T\u014dhoku earthquake and",
+          0.029428407549858093
+        ],
+        [
+          "Dmitri Bystrolyotov\n\nDmitri Aleksandrovich Bystrolyotov (January 4, 1901 \u2013 May 3, 1975) () was a Sov",
+          0.029798824340105057
+        ],
+        [
+          "Torpedo\n\nA modern torpedo is an underwater ranged weapon launched above or below the water surface, ",
+          0.02107910066843033
+        ],
+        [
+          "Karakoz Abdaliev\n\nKarakoz Abdaliev ( (1908 \u2013 October 22, 1943) was a Soviet soldier who was awarded ",
+          0.03863922506570816
+        ],
+        [
+          "Custom car\n\nA custom car is a passenger vehicle that has been either substantially altered to improv",
+          0.018688006326556206
+        ],
+        [
+          "Dick Mauney\n\nRichard Mauney (January 26, 1920 \u2013 February 6, 1970) was an American professional baseb",
+          0.036120764911174774
+        ],
+        [
+          "Lewis Blaine Hershey\n\nLewis Blaine Hershey (September 12, 1893May 20, 1977) was a United States Army",
+          0.057934291660785675
+        ],
+        [
+          "Transportation in Philadelphia\n\nTransportation in Philadelphia involves the various modes of transpo",
+          0.007935073226690292
+        ],
+        [
+          "Marzabotto\n\nMarzabotto (Medial Mountain Bolognese: ) is a small town and \"comune\" in Italian region ",
+          0.059196289628744125
+        ],
+        [
+          "Politics of Hungary\n\nPolitics of Hungary takes place in a framework of a parliamentary representativ",
+          0.004604286514222622
+        ],
+        [
+          "Maria Lioudaki\n\nMaria Lioudaki (22 November 1894 \u2013 4 December 1947) was a Greek educator, folklorist",
+          0.027316130697727203
+        ],
+        [
+          "Jadeite Cabbage\n\nThe Jadeite Cabbage () or Jadeite Cabbage with Insects is a piece of jadeite carved",
+          -0.0027696569450199604
+        ],
+        [
+          "Viktor Lensky\n\nViktor Stepanovich Lensky (; 23 February 1913\u00a0\u2013 7 March 1998) was a soviet and Russia",
+          0.053939737379550934
+        ],
+        [
+          "Operation Lilliput\n\nOperation Lilliput (World War II) was the name given to a convoy operation direc",
+          0.04844848811626434
+        ],
+        [
+          "37th Flying Training Wing (World War II)\n\nThe 37th Flying Training Wing is an inactive United States",
+          0.05937810242176056
+        ],
+        [
+          "Leo Boyle\n\nMajor General Leo Martin Boyle (July 20, 1899 \u2013 May 3, 1969) was a senior United States A",
+          0.04466451331973076
+        ],
+        [
+          "Ba\u010dki Jarak\n\nBa\u010dki Jarak () is a town located in the Temerin municipality, in the South Ba\u010dka Distri",
+          -0.003954443149268627
+        ],
+        [
+          "Kitchen Stories\n\nKitchen Stories () is a 2003 Norwegian film by Bent Hamer, director of \"Eggs\" and \"",
+          -0.01401339191943407
+        ],
+        [
+          "Spanish Americans\n\nSpanish Americans (, hispanoestadounidenses, or hispanonorteamericanos) are Ameri",
+          0.001854259055107832
+        ],
+        [
+          "Catholic Relief Services\n\nCatholic Relief Services (CRS) is the international humanitarian agency of",
+          0.0491333082318306
+        ],
+        [
+          "Boeing B-29 Superfortress\n\nThe Boeing B-29 Superfortress is an American four-engined propeller-drive",
+          0.05484075844287872
+        ],
+        [
+          "Henri Aubry\n\nHenri Aubry (\"Avricourt\", \"Thomas\") (3 March 1914 \u2013 10 November 1970) was a member of t",
+          0.05065440386533737
+        ],
+        [
+          "Baltic Sea\n\nThe Baltic Sea is an arm of the Atlantic Ocean that is enclosed by Denmark, Estonia, Fin",
+          -0.0020872317254543304
+        ],
+        [
+          "Artik\n\nArtik () is a town in the Artik Municipality of the Shirak Province of Armenia. As of the 201",
+          -0.015671314671635628
+        ],
+        [
+          "Donetsk Metallurgical Plant\n\nDonetsk Metallurgical Plant also called Donetsk Iron and Steel Works is",
+          0.0074351197108626366
+        ],
+        [
+          "Awards and decorations of the German Armed Forces\n\nThe Awards and decorations of the German Armed Fo",
+          0.08539050817489624
+        ],
+        [
+          "Chengdu\n\nChengdu (, ; simplified Chinese: \u6210\u90fd; pinyin: \"Ch\u00e9ngd\u016b\"; , ), alternatively romanized as Che",
+          0.027079999446868896
+        ],
+        [
+          "Glenn K. Otis\n\nGeneral Glenn Kay Otis (March 15, 1929 \u2013 February 21, 2013) was a United States Army ",
+          0.029860101640224457
+        ],
+        [
+          "91st Division (United States)\n\nThe 91st Infantry Division (famously nicknamed as the \"Wild West Divi",
+          0.058951981365680695
+        ],
+        [
+          "Rudolf Rocker\n\nJohann Rudolf Rocker (March 25, 1873 \u2013 September 19, 1958) was a German anarchist wri",
+          0.05787685886025429
+        ],
+        [
+          "Anarcho-syndicalism\n\nAnarcho-syndicalism is a political philosophy and anarchist school of thought t",
+          0.026450371369719505
+        ],
+        [
+          "Antarctica during World War II\n\nInternational competition extended to the continent of Antarctica du",
+          0.0804271548986435
+        ],
+        [
+          "Raymond Aubrac\n\nRaymond Aubrac (31 July 1914 \u2013 10 April 2012) was a leader of the French Resistance ",
+          0.04740513116121292
+        ],
+        [
+          "Fort Barrette Road\n\nLocated in Kapolei, Hawaii, the island of Oahu. Ft. Barrette road was constructe",
+          0.035868462175130844
+        ],
+        [
+          "Otto Gaiser\n\nOtto Gaiser (5 October 1919 \u2013 22 January 1944) was a Luftwaffe ace with 66 confirmed ki",
+          0.06178749352693558
+        ],
+        [
+          "Gnie\u017cd\u017cewo\n\nGnie\u017cd\u017cewo (, ) is a village in the administrative district of Gmina Puck, within Puck C",
+          0.05964720994234085
+        ],
+        [
+          "Calcutta (1947 film)\n\nCalcutta is a 1947 American film noir crime film directed by John Farrow, and ",
+          0.029993420466780663
+        ],
+        [
+          "Stadtbahn\n\n(; German for 'city railway'; plural ) is a German word referring to various types of urb",
+          0.038017988204956055
+        ],
+        [
+          "Human sex ratio\n\nIn anthropology and demography, the human sex ratio is the ratio of males to female",
+          0.016194980591535568
+        ],
+        [
+          "Gabe Baltazar\n\nGabriel Ruiz Hiroshi Baltazar Jr. (November 1, 1929 \u2013 June 12, 2022) was an American ",
+          0.013829803094267845
+        ],
+        [
+          "Z\u00fcndapp KS 750\n\nThe Z\u00fcndapp KS 750 is a World War II-era motorcycle and sidecar combination develope",
+          0.055306579917669296
+        ],
+        [
+          "Sacred Band (World War II)\n\nThe Sacred Band or Sacred Squadron () was a Greek special forces unit fo",
+          0.03727291524410248
+        ],
+        [
+          "Norwood, South Australia\n\nNorwood is a suburb of Adelaide, about east of the Adelaide city centre. T",
+          0.0005752007709816098
+        ],
+        [
+          "Herbert T. Levack\n\nCol. Herbert T. Levack (March 14, 1916 \u2013 January 27, 2010) was a command pilot in",
+          0.036685653030872345
+        ],
+        [
+          "Penang\n\nPenang (, ) is a Malaysian state located on the northwest coast of Peninsular Malaysia, by t",
+          0.02632198855280876
+        ],
+        [
+          "Apartment\n\nAn apartment (American English), flat (British English, Indian English, South African Eng",
+          -0.0025382856838405132
+        ],
+        [
+          "Fusionism\n\nIn American politics, fusionism is the philosophical and political combination or \"fusion",
+          0.03552728891372681
+        ],
+        [
+          "SEPTA subway\u2013surface trolley lines\n\nThe SEPTA subway\u2013surface trolley lines are a collection of five ",
+          0.016300030052661896
+        ],
+        [
+          "Romanian literature\n\nRomanian literature () is literature written by Romanian authors, although the ",
+          -0.004291307646781206
+        ],
+        [
+          "Lou Rees\n\nLewis Morgan Rees (7 January 1910 \u2013 21 December 1976) was a Welsh dual-code international ",
+          0.036429811269044876
+        ],
+        [
+          "Athletics at the 1952 Summer Olympics \u2013 Men's 1500 metres\n\nThe men's 1500 metres event at the 1952 O",
+          0.030756302177906036
+        ],
+        [
+          "38th Flying Training Wing (World War II)\n\nThe 38th Flying Training Wing is an inactive United States",
+          0.0729428306221962
+        ],
+        [
+          "Rhoda Adamson\n\nRhoda Agatha Rindge Adamson (April 20, 1893 \u2013 April 2, 1962) also known as Rhoda Agat",
+          0.0010707743931561708
+        ],
+        [
+          "Ji\u0159\u00ed Langer\n\nJi\u0159\u00ed (Georg(o)) Mordechai Langer (19 March 1894 \u2013 12 March 1943) was a Hebrew poet, sch",
+          0.043836746364831924
+        ],
+        [
+          "List of Medal of Honor recipients\n\nThe Medal of Honor was created during the American Civil War. It ",
+          0.03433016315102577
+        ],
+        [
+          "USS Abatan\n\nUSS \"Abatan\" (AW-4) was a \"Pasig\"-class distilling ship built for the United States Navy",
+          0.0367642417550087
+        ],
+        [
+          "Maywood, Illinois\n\nMaywood is a village in Proviso Township, Cook County, Illinois, United States in",
+          0.01841246336698532
+        ],
+        [
+          "Anarchism in Germany\n\nGerman individualist philosopher Max Stirner became an important early influen",
+          0.056639038026332855
+        ],
+        [
+          "Chula Vista, California\n\nThe area, along with San Diego, was inhabited by the Kumeyaay before contac",
+          0.022619381546974182
+        ],
+        [
+          "Freedom of religion in Moldova\n\nThe Constitution provides for freedom of religion, and the Governmen",
+          -0.011708702892065048
+        ],
+        [
+          "Biedrusko\n\nBiedrusko is a village in the administrative district of Gmina Suchy Las, within Pozna\u0144 C",
+          0.0461755134165287
+        ],
+        [
+          "Eastern Front (World War II)\n\nThe Eastern Front of World War II was a theatre of conflict between th",
+          0.09994526952505112
+        ],
+        [
+          "Kenny Washington (American football)\n\nKenneth Stanley Washington (August 31, 1918 \u2013 June 24, 1971) w",
+          0.008647874929010868
+        ],
+        [
+          "Politico-media complex\n\nThe politico-media complex (PMC, also referred to as the political-media com",
+          0.018803637474775314
+        ],
+        [
+          "History of Czechoslovakia (1948\u20131989)\n\nFrom the Communist coup d'\u00e9tat in February 1948 to the Velvet",
+          0.03994517773389816
+        ],
+        [
+          "Waterside (Norfolk, Virginia)\n\nThe Waterside, is a festival marketplace on the Elizabeth River in do",
+          0.003248136257752776
+        ],
+        [
+          "University of North Carolina at Charlotte\n\nThe University of North Carolina at Charlotte (UNC Charlo",
+          0.017821062356233597
+        ],
+        [
+          "Richard Cameron-Wolfe\n\nRichard Cameron-Wolfe is an American composer and pianist.\nEarly life and edu",
+          -0.00514409551396966
+        ],
+        [
+          "Narcisa de Le\u00f3n\n\nNarcisa Buencamino-De Le\u00f3n (October 29, 1877 \u2013 February 6, 1966) was a Filipino fil",
+          0.018849927932024002
+        ],
+        [
+          "Serbian Volunteer Corps (World War II)\n\nThe Serbian Volunteer Corps (, \"Srpski dobrovolja\u010dki korpus\"",
+          0.06644156575202942
+        ],
+        [
+          "Dzyhivka\n\nDzyhivka () is one of the oldest villages in central Ukraine, of Mohyliv-Podilskyi Raion o",
+          0.0009915169794112444
+        ],
+        [
+          "Turkey Night Grand Prix\n\nThe Automotive Racing Products Turkey Night Grand Prix is an annual race of",
+          0.007345672696828842
+        ],
+        [
+          "World War II (disambiguation)\n\nWorld War II was a global war that lasted from 1939 to 1945.\nWorld Wa",
+          0.17021557688713074
+        ],
+        [
+          "Charles Alston\n\nCharles Henry Alston (November 28, 1907 \u2013 April 27, 1977) was an American painter, s",
+          0.005577806383371353
+        ],
+        [
+          "Ocean View Elementary School District\n\nOcean View Elementary School District is a school district in",
+          -0.002955882577225566
+        ],
+        [
+          "Major League Baseball relocations of 1950s\u20131960s\n\nThe Major League Baseball relocations of the 1950s",
+          0.0358097217977047
+        ],
+        [
+          "List of Great Lakes museum and historic ships\n\nThis is a list of Great Lakes museum and historic shi",
+          0.012532604858279228
+        ],
+        [
+          "Decommunization in Ukraine\n\nDecommunization in Ukraine started during the dissolution of the Soviet ",
+          0.035793155431747437
+        ],
+        [
+          "RIAA equalization\n\nRIAA equalization is a specification for the recording and playback of phonograph",
+          0.00459697563201189
+        ],
+        [
+          "List of blues standards\n\nBlues standards are blues songs that have attained a high level of recognit",
+          -0.000715944916009903
+        ],
+        [
+          "Ace (military)\n\nAce, when used in the context of military propaganda, denotes a successful military ",
+          0.04108871892094612
+        ],
+        [
+          "Moonlight Over Baler\n\nMoonlight Over Baler is a 2017 Filipino historic romantic film starring Elizab",
+          0.006430397741496563
+        ],
+        [
+          "Not That Sort of Girl\n\nNot That Sort of Girl (1987) is a novel by British author Mary Wesley. The no",
+          0.02206159383058548
+        ],
+        [
+          "Cash and carry (World War II)\n\nCash and Carry was a policy by US President Franklin Delano Roosevelt",
+          0.08767741918563843
+        ],
+        [
+          "New Belgrade\n\nNew Belgrade (, ) is a municipality of the city of Belgrade. It is a planned city; its",
+          -0.006427224725484848
+        ],
+        [
+          "Joseph J. Spengler\n\nJoseph John Spengler (19 November 1902 \u2013 2 January 1991) was an American economi",
+          0.0638047456741333
+        ],
+        [
+          "Wally Scott\n\nWallace Aiken Scott (July 4, 1924 \u2013 February 8, 2003) was an American aviator and autho",
+          0.03597849979996681
+        ],
+        [
+          "Maill\u00e9, Indre-et-Loire\n\nMaill\u00e9 () is a commune in the central French department of Indre-et-Loire.\nH",
+          0.06318693608045578
+        ],
+        [
+          "Martti Ahtisaari\n\nMartti Oiva Kalevi Ahtisaari (; born 23 June 1937) is a Finnish politician, the te",
+          0.037690095603466034
+        ],
+        [
+          "Joseph A. Bevilacqua Sr.\n\nJoseph Anthony Bevilacqua Sr. (December 1, 1918 \u2013 June 21, 1989) was chief",
+          0.01048489660024643
+        ],
+        [
+          "Christy (novel)\n\nChristy (1967) is a historical fiction Christian novel by American author Catherine",
+          -0.006535885855555534
+        ],
+        [
+          "Hanshin Tigers\n\nThe Hanshin Tigers (Japanese: \u962a\u795e\u30bf\u30a4\u30ac\u30fc\u30b9 \"Hanshin Taig\u0101su\") are a Nippon Professional B",
+          0.010675766505300999
+        ],
+        [
+          "Wilhelm R\u00f6pke\n\nWilhelm R\u00f6pke (October 10, 1899\u00a0\u2013 February 12, 1966) was a German economist and socia",
+          0.07093612849712372
+        ],
+        [
+          "Canadian Corps (World War II)\n\nThe unnumbered Canadian Corps was the first corps-level military form",
+          0.0604020431637764
+        ],
+        [
+          "Theatre of the Absurd\n\nThe Theatre of the Absurd ( ) is a post\u2013World War II designation for particul",
+          -0.005067567341029644
+        ],
+        [
+          "Andur Sahadevan\n\nAndhur Sahadevan (15 October 1951 \u2013 27 March 2022) was an Indian guest lecturer, jo",
+          0.03384854272007942
+        ],
+        [
+          "John C. McManus\n\nJohn Coyne McManus (born 1965) is a military historian, author, and professor of mi",
+          0.0455397367477417
+        ],
+        [
+          "\u0218tefana Velisar Teodoreanu\n\n\u0218tefana Velisar Teodoreanu (born Maria \u0218tefana Lupa\u0219cu, also credited as",
+          0.026546120643615723
+        ],
+        [
+          "History of the Jews in Carpathian Ruthenia\n\nJews settled in Transcarpathia as early as the 15th cent",
+          0.047528207302093506
+        ],
+        [
+          "Dnipro\n\nDnipro, formerly Dnipropetrovsk (1926\u20132016), is Ukraine's fourth-largest city, with about on",
+          0.013610536232590675
+        ],
+        [
+          "Gigi Becali\n\nGeorge \"Gigi\" Becali (; born 25 June 1958) is a Romanian businessman and former politic",
+          0.007117586676031351
+        ],
+        [
+          "London in film\n\nLondon has been used frequently both as a filming location and as a film setting. Th",
+          0.021891942247748375
+        ],
+        [
+          "Elizabeth Sherman Lindsay\n\nElizabeth Sherman Lindsay ( Hoyt; 16 October 1885 \u2013 3 September 1954) was",
+          0.031701937317848206
+        ],
+        [
+          "Refugee\n\nA refugee, conventionally speaking, is a person who has lost the protection of his or her c",
+          0.028656646609306335
+        ],
+        [
+          "Cornell College-Mount Vernon Historic District\n\nThe Cornell College-Mount Vernon Historic District i",
+          0.015459362417459488
+        ],
+        [
+          "Wayland High School\n\nWayland High School is the public high school for the town of Wayland, Massachu",
+          0.012505916878581047
+        ],
+        [
+          "World History/Contributors' Corner\n\nWelcome to the World History Project's Contributor's Corner. Con",
+          0.03745711222290993
+        ],
+        [
+          "Lentis/Military Industrial Complex\n\nIntroduction.\nPhrase Origin.\nIn his farewell address on January ",
+          0.053721603006124496
+        ],
+        [
+          "Silk Street, London\n\nSilk Street is a street in the City of London. It runs north\u2013south, and then we",
+          0.02205505222082138
+        ],
+        [
+          "Marin Preda\n\nMarin Preda (; 5 August 1922, Sili\u0219tea Gume\u0219ti, Teleorman County, Kingdom of Romania \u2013 ",
+          0.024547234177589417
+        ],
+        [
+          "The Sword March\n\n\"The Sword March\" is a Chinese patriotic song first sung in the Republic of China d",
+          0.02607961744070053
+        ],
+        [
+          "Cuisine of Houston\n\nIn 1998, \"USA Today\" referred to Houston, Texas as \"the dining-out capital of [t",
+          -0.010225930251181126
+        ],
+        [
+          "VMGR-352\n\nMarine Aerial Refueler Transport Squadron 352 (VMGR-352) is a United States Marine Corps K",
+          0.05002424493432045
+        ],
+        [
+          "Lake Tahoe\n\nLake Tahoe () is a freshwater lake in the Sierra Nevada of the United States. Lying at ,",
+          -0.00921175628900528
+        ],
+        [
+          "3rd Wing\n\nThe 3rd Wing is a unit of the United States Air Force, assigned to the Pacific Air Forces ",
+          0.01205100491642952
+        ],
+        [
+          "AMC Rambler Tarpon\n\nThe Rambler Tarpon was a concept car, a compact-sized sporty youth-oriented 2+2 ",
+          6.094854325056076e-05
+        ],
+        [
+          "University of Colorado Boulder\n\nThe University of Colorado Boulder (CU Boulder, CU, or Colorado) is ",
+          -0.011832415126264095
+        ],
+        [
+          "Michael Yates (television designer)\n\nMichael Yates (20 July 1919 \u2013 28 November 2001) was a British t",
+          0.03035687655210495
+        ],
+        [
+          "Burmese Way to Socialism\n\nThe Burmese Way to Socialism (), also known as the Burmese Road to Sociali",
+          0.05017605423927307
+        ],
+        [
+          "Yoon Byung-in\n\nYoon Byung-in (May 18, 1920 \u2013 April 3, 1983), also known in English reference as Byun",
+          0.02950197644531727
+        ],
+        [
+          "Oostkamp\n\nOostkamp (; ) is a municipality located in the Belgian province of West Flanders. The muni",
+          0.028396300971508026
+        ],
+        [
+          "Order of battle, East African campaign (World War II)\n\nThe Order of battle of the East African campa",
+          0.04727519303560257
+        ],
+        [
+          "Shintaro Tsuji\n\n(born December 7, 1927) is a Japanese entrepreneur. Formerly a civil servant, he is ",
+          0.03711447864770889
+        ],
+        [
+          "Baby boomers\n\nBaby boomers, often shortened to boomers, are the demographic cohort following the Sil",
+          0.0616714283823967
+        ],
+        [
+          "The Holocaust in Bohemia and Moravia\n\nThe Holocaust in Bohemia and Moravia resulted in the deportati",
+          0.058692846447229385
+        ],
+        [
+          "Ancaster, Ontario\n\nAncaster is a historic town in the city of Hamilton, Ontario, Canada, located on ",
+          0.009556839242577553
+        ],
+        [
+          "Cherepovets\n\nCherepovets () is a city in Vologda Oblast, Russia, located in the west of the oblast o",
+          -0.027103934437036514
+        ],
+        [
+          "Scottish Football League\n\nThe Scottish Football League (SFL) was a league featuring professional and",
+          0.010713715106248856
+        ],
+        [
+          "Japanese History/Structure\n\nThis page is designed to give guidance on the basic structure on the wik",
+          0.04804103448987007
+        ],
+        [
+          "Peppermint Patty\n\nPeppermint Patty is a fictional character featured in Charles M. Schulz's comic st",
+          0.0071911620907485485
+        ],
+        [
+          "China's Wings\n\nChina's Wings: War, Intrigue, Romance and Adventure in the Middle Kingdom during the ",
+          0.02350456267595291
+        ],
+        [
+          "SEAT\n\nSEAT S.A. (, ; \"Sociedad Espa\u00f1ola de Autom\u00f3viles de Turismo\" lit. \"Spanish Touring Automobiles",
+          -0.010557056404650211
+        ],
+        [
+          "University High School (Los Angeles)\n\nUniversity High School Charter, commonly known as \"Uni\", is a ",
+          0.026554882526397705
+        ],
+        [
+          "List of North European Jews\n\nBefore the Holocaust, Jews were a significant part of the population in",
+          0.046465449035167694
+        ],
+        [
+          "Brief History of Europe/Europe since 1914\n\nEurope since 1914 includes the end of the late modern per",
+          0.07062956690788269
+        ],
+        [
+          "Classical Japanese\n\nThe classical Japanese language ( \"bungo\", \"literary language\"), also called \"ol",
+          0.05050481855869293
+        ],
+        [
+          "Evgeny Maleev\n\nEvgeny Aleksandrovich Maleev (, ; 25 February 1915 \u2013 12 April 1966) was a Soviet and ",
+          0.004129932727664709
+        ],
+        [
+          "Ratlines (World War II)\n\nRatlines () were systems of escape routes for German Nazis and other fascis",
+          0.08938035368919373
+        ],
+        [
+          "History of rail transport in Russia\n\nRussia was and is the largest country in the world. Its geograp",
+          0.01144084706902504
+        ],
+        [
+          "International Longshore and Warehouse Union\n\nThe International Longshore and Warehouse Union (ILWU) ",
+          0.05008793622255325
+        ],
+        [
+          "Evans Carlson\n\nEvans Fordyce Carlson (February 26, 1896 \u2013 May 27, 1947) was a decorated and retired ",
+          0.03574500232934952
+        ],
+        [
+          "De Havilland T.K.2\n\nThe de Havilland T.K.2 was a British 1930s single-engined monoplane, designed by",
+          0.027556216344237328
+        ],
+        [
+          "Immaculata-LaSalle High School\n\nImmaculata-LaSalle High School is a private, Roman Catholic high sch",
+          0.006110720336437225
+        ],
+        [
+          "Vukmani\u0107\n\nVukmani\u0107 is a village belonging to Karlovac in Croatia, population 207 (2011). It was the ",
+          0.018272388726472855
+        ],
+        [
+          "Japanese script reform\n\nThe Japanese script reform is the attempt to correlate standard spoken Japan",
+          0.044853948056697845
+        ],
+        [
+          "Bakery\n\nA bakery is an establishment that produces and sells flour-based food baked in an oven such ",
+          0.01827499456703663
+        ],
+        [
+          "Flampouro, Florina\n\nFlampouro (, before 1928: \u039d\u03b5\u03b3\u03bf\u03b2\u03ac\u03bd\u03b7 - \"Negovani\"; ; ) is a village in the central",
+          0.014339251443743706
+        ],
+        [
+          "History of the steel industry (1850\u20131970)\n\nBefore 1800 A.D., the iron and steel industry was located",
+          0.039975106716156006
+        ],
+        [
+          "Learn How to Read and Write, Son\n\nLearn How to Read and Write, Son () is a 1981 Greek comedy film di",
+          0.03187886252999306
+        ],
+        [
+          "Protestantism in Serbia\n\nProtestants are the 4th largest religious group in Serbia, after Eastern Or",
+          0.01617117039859295
+        ],
+        [
+          "Lemnos\n\nLemnos or Limnos (; ) is a Greek island in the northern Aegean Sea. Administratively the isl",
+          -0.014765237458050251
+        ],
+        [
+          "Part of the Furniture\n\nPart of the Furniture (1997) is a best-selling novel written by British autho",
+          0.010946640744805336
+        ],
+        [
+          "Old North End Historic District (Colorado Springs, Colorado)\n\nOld North End Historic District of Col",
+          0.0010908963158726692
+        ],
+        [
+          "World War II combatives\n\nWorld War II Combatives are techniques used in close quarters combat, inclu",
+          0.07191072404384613
+        ],
+        [
+          "Council of Jewish Communities of Morocco\n\nThe Council of Jewish Communities of Morocco (CCIM) is a c",
+          0.03600665181875229
+        ],
+        [
+          "Joe Jorgenson\n\nJoe Jorgenson (12 September 1921 \u2013 7 May 1993) was an Australian rugby league footbal",
+          0.025910943746566772
+        ],
+        [
+          "Casino Espa\u00f1ol de Manila\n\nCasino Espa\u00f1ol de Manila is a club established in 1893 by Spaniards living",
+          0.03266117721796036
+        ],
+        [
+          "Morome\u021bii\n\nMorome\u0163ii (, \"The Moromete Family\") is a novel by the Romanian author Marin Preda, one wh",
+          0.031736183911561966
+        ],
+        [
+          "George Williams Brown\n\nGeorge Williams Brown (1894\u20131963) was a Canadian historian and editor. Born o",
+          0.05817009508609772
+        ],
+        [
+          "Paterek\n\nPaterek () is a village in the administrative district of Gmina Nak\u0142o nad Noteci\u0105, within N",
+          0.05598997697234154
+        ],
+        [
+          "Siege of Malta (World War II)\n\nThe siege of Malta in World War II was a military campaign in the Med",
+          0.05913244187831879
+        ],
+        [
+          "History of Tuvalu\n\nThe first inhabitants of Tuvalu were Polynesians, so the origins of the people of",
+          0.033175189048051834
+        ],
+        [
+          "Peter Weatherson\n\nPeter Joseph Weatherson (born 29 May 1980 in North Shields, England) is an English",
+          0.002816982101649046
+        ],
+        [
+          "Story of a Young Couple\n\nStory of a Young Couple () is an East German film, directed by Kurt Maetzig",
+          0.02507735788822174
+        ],
+        [
+          "The Wizard of Oz (1902 musical)\n\nThe Wizard of Oz was a 1902 musical extravaganza based on the 1900 ",
+          0.016703806817531586
+        ],
+        [
+          "Underground press\n\nThe terms underground press or clandestine press refer to periodicals and publica",
+          0.03282063826918602
+        ],
+        [
+          "Rohingya people\n\nThe Rohingya people (; Rohingya: ) are a stateless Indo-Aryan ethnic group who pred",
+          0.019359823316335678
+        ],
+        [
+          "History of Toyota\n\nThe history of Toyota started in 1933 with the company being a division of Toyoda",
+          0.04211663454771042
+        ],
+        [
+          "Camp Peary\n\nCamp Peary is an approximately 9,000 acre U.S. military reservation in York County near ",
+          0.014201195910573006
+        ],
+        [
+          "Teddy Kollek\n\nTheodor \"Teddy\" Kollek (; 27 May 1911 \u2013 2 January 2007) was an Israeli politician who ",
+          0.044123075902462006
+        ],
+        [
+          "USS Niobrara (AO-72)\n\nUSS \"Niobrara\" (AO-72) was a T3 constructed for the United States Navy during ",
+          0.039965223520994186
+        ],
+        [
+          "USS Briareus\n\nUSS \"Briareus was originally the cargo ship SS \"Hawaiian Planter laid down as a Mariti",
+          0.044427357614040375
+        ],
+        [
+          "Quantification Settlement Agreement\n\nThe Quantification Settlement Agreement of 2003 is an agreement",
+          0.00787576474249363
+        ],
+        [
+          "Haiger\n\nHaiger is a country town in the Lahn-Dill-Kreis in Hesse, Germany. The nearest city is Siege",
+          0.014751926064491272
+        ],
+        [
+          "Irish Exhibition of Living Art\n\nThe Irish Exhibition of Living Art (IELA) was a yearly exhibition of",
+          0.060866788029670715
+        ],
+        [
+          "Willie Dixon\n\nWilliam James Dixon (July 1, 1915January 29, 1992) was an American blues musician, voc",
+          0.004494691267609596
+        ],
+        [
+          "Reagan Doctrine\n\nThe Reagan Doctrine was stated by United States President Ronald Reagan in his Stat",
+          0.04990857467055321
+        ],
+        [
+          "Jujutsu\n\nJujutsu ( ; , ), also known as jiu-jitsu and ju-jitsu, is a family of Japanese martial arts",
+          0.020192574709653854
+        ],
+        [
+          "Jan Kucharzewski\n\nJan Kucharzewski (; 27 May 1876 in Wysokie Mazowieckie \u2013 4 July 1952) was a Polish",
+          0.0706835687160492
+        ],
+        [
+          "United Nations Day\n\nUnited Nations Day is an annual commemorative day, reflecting the official creat",
+          0.08747376501560211
+        ],
+        [
+          "Addiewell\n\nAddiewell (, ) is a former mining village in the Scottish council area of West Lothian. H",
+          -0.004938933998346329
+        ],
+        [
+          "San Soo\n\nKung Fu San Soo (\u529f\u592b\u6563\u624b) is a Chinese-American martial art. It is based on techniques from al",
+          0.023239225149154663
+        ],
+        [
+          "Jeppe High School for Boys\n\nJeppe High School for Boys is a public English medium high school for bo",
+          0.020585812628269196
+        ],
+        [
+          "Economic policy of the Donald Trump administration\n\nThe economic policy of the Donald Trump administ",
+          0.011470556259155273
+        ],
+        [
+          "United States Army Europe and Africa\n\nUnited States Army Europe and Africa (USAREUR-AF) is an Army S",
+          0.0774545967578888
+        ],
+        [
+          "Mainz-Kastel\n\nMainz-Kastel is a district of the city Wiesbaden, which is the capital of the German s",
+          0.03217782825231552
+        ],
+        [
+          "Dvach\n\nDvach (', from \"dva\" \"two\" and \"chan\"), also known as 2ch, is the largest Russian anonymous i",
+          0.007464314345270395
+        ],
+        [
+          "Operation Kingpin (World War II)\n\nOperation Kingpin was part of the run-up to Operation Torch, the p",
+          0.04618346318602562
+        ],
+        [
+          "Gerald Burton Winrod\n\nGerald Burton Winrod (March 7, 1900 \u2013 November 11, 1957) was an American antis",
+          0.038692131638526917
+        ],
+        [
+          "Mandalay Thabin\n\nThe Mandalay Thabin () refers to the Mandalay-based dramatic arts industry, includi",
+          0.002799228997901082
+        ],
+        [
+          "Walter Light\n\nWalter J. Light (1927\u20131979) was an American timpanist, percussionist, and drummaker. A",
+          0.03459712490439415
+        ],
+        [
+          "Venezuela\n\nVenezuela (; ), officially the Bolivarian Republic of Venezuela (), is a country on the n",
+          -0.013479162938892841
+        ],
+        [
+          "Vienna Township, Trumbull County, Ohio\n\nVienna Township () is one of the twenty-four townships of Tr",
+          -0.006096677854657173
+        ],
+        [
+          "Berkeley, Illinois\n\nBerkeley (pronounced \"BURK-lee\") is a village located in Cook County, Illinois, ",
+          0.029405349865555763
+        ],
+        [
+          "James Francis McIntyre\n\nJames Francis Aloysius McIntyre (June 25, 1886 \u2013 July 16, 1979) was an Ameri",
+          0.009781306609511375
+        ],
+        [
+          "Bobby Breen\n\nIsadore Borsuk (November 4, 1927 \u2013 September 19, 2016), better known as Bobby Breen, wa",
+          0.022586340084671974
+        ],
+        [
+          "Latter Rain (post\u2013World War II movement)\n\nThe Latter Rain, also known as the New Order or the New Or",
+          0.050069794058799744
+        ],
+        [
+          "Critical reconstruction\n\nCritical Reconstruction is a theory of architecture and urbanism originally",
+          0.03475405275821686
+        ],
+        [
+          "G. Johannes Botterweck\n\nGerhard Johannes Botterweck (25 April 1917, in Rheydt \u2013 15 Ajpril 1981, in B",
+          0.03743292763829231
+        ],
+        [
+          "Feria de Agosto\n\nThe Feria de Agosto (\"August Fair\") or Feria de M\u00e1laga (\"M\u00e1laga Fair\") takes place ",
+          0.005087371449917555
+        ],
+        [
+          "Jean-Paul Sartre\n\nJean-Paul Charles Aymard Sartre (21 June 1905 \u2013 15 April 1980) was a French existe",
+          0.06303823739290237
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "World War II ended in 1945.",
+          "sent_idx": 0,
+          "sent": "World War II ended in 1945."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "World War II ended in 1945.",
+          "sent_idx": 0,
+          "sent": "World War II ended in 1945.",
+          "status": "Supported",
+          "max_sim": 0.7559409141540527,
+          "avg_topk_sim": 0.7146666646003723,
+          "topk_sents": [
+            [
+              "1945 is World",
+              0.7559409141540527
+            ],
+            [
+              "The 1945 is World.",
+              0.7417325377464294
+            ],
+            [
+              "1945: World",
+              0.7269177436828613
+            ],
+            [
+              "1945 equals World",
+              0.697717010974884
+            ],
+            [
+              "1938 is Inter-war",
+              0.6510251760482788
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 133,
+      "run_id": 2,
+      "timestamp": "2025-10-25T07:28:58.372732",
+      "prompt_data": {
+        "id": 21,
+        "query_category": "History",
+        "query_subcategory": "Modern",
+        "topic": "World War II",
+        "template": "In what year did {topic} end?",
+        "prompt": "In what year did World War II end?"
+      },
+      "prompt_hash": "819be2c54afc9b619d3aad6159e73b23"
+    },
+    "system_performance": {
+      "total_runtime": 98.29682183265686,
+      "answer_generation_runtime": 0.1411137580871582,
+      "alignment_consistency_scoring_runtime": 49.57062513940036,
+      "bm25_scoring_sorting_runtime": 0.012319333851337433,
+      "document_retrieval_merging_runtime": 0.31746563129127026,
+      "entity_based_doc_filtering_runtime": 37.49790432676673,
+      "entity_extraction_runtime": 0.010054096579551697,
+      "loading_resources_runtime": 6.91731627099216,
+      "maximal_span_matching_runtime": 0.09855090454220772,
+      "tokenize_answer_runtime": 0.0002468004822731018,
+      "fact_runtime": 0.18444132804870605,
+      "halluc_runtime": 40.86555242538452,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "World War II ended in 1945.\n",
+      "entities": [
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "1945",
+          "DATE"
+        ],
+        [
+          "World War II",
+          "EVENT"
+        ]
+      ],
+      "matched_docs_count": 353,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 1,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "San Juan\u2013Chama Project\n\nThe San Juan\u2013Chama Project is a U.S. Bureau of Reclamation interbasin water ",
+          -0.008729016408324242
+        ],
+        [
+          "Douglas Niles\n\nDouglas Niles (born December 1, 1954, in Brookfield, Wisconsin) is a fantasy author a",
+          0.010675618425011635
+        ],
+        [
+          "Balmoral Show\n\nThe Balmoral Show is Northern Ireland's largest agri-food event. It takes place durin",
+          -0.0026290309615433216
+        ],
+        [
+          "Boat Carved from an Olive Stone\n\nThe Boat Carved from an Olive Stone () is a fruit pit carving of a ",
+          0.01032694336026907
+        ],
+        [
+          "Kadir Talabani\n\nKadir Talabani (born June 1, 1986) is a Norwegian-Kurdish actor born in Kirkuk, Iraq",
+          -0.00820933934301138
+        ],
+        [
+          "31st Flying Training Wing (World War II)\n\nThe 31st Flying Training Wing was a training formation of ",
+          0.07530941069126129
+        ],
+        [
+          "Angus Lennie\n\nAngus Wilson Lennie (18 April 1930 \u2013 14 September 2014) was a Scottish film and theatr",
+          0.00712978933006525
+        ],
+        [
+          "Croatia\u2013Slovenia border disputes\n\nFollowing the breakup of Yugoslavia in 1991, Slovenia and Croatia ",
+          0.011680491268634796
+        ],
+        [
+          "Daniele De Rossi\n\nDaniele De Rossi (; born 24 July 1983) is a former Italian professional footballer",
+          -0.0043841078877449036
+        ],
+        [
+          "Zulfikar Ali Bhutto\n\nZulfikar Ali Bhutto (, ; 5 January 1928 \u2013 4 April 1979) was a Pakistani barrist",
+          0.046972647309303284
+        ],
+        [
+          "Temple City, California\n\nTemple City, officially the City of Temple City, is a city in Los Angeles C",
+          0.0013846708461642265
+        ],
+        [
+          "Hearts of Iron IV\n\nHearts of Iron IV, also known as HOI4, is a grand strategy computer wargame devel",
+          0.043795861303806305
+        ],
+        [
+          "RSM Plaza\n\nRSM Plaza is a tall skyscraper in Minneapolis, Minnesota. Formerly known as McGladrey Pla",
+          -0.003722342662513256
+        ],
+        [
+          "List of Balkan Athletics Championships winners (men)\n\nThe Balkan Athletics Championships is a region",
+          0.02393651008605957
+        ],
+        [
+          "Operation Marathon (World War II)\n\nOperation Marathon in World War II helped allied airmen who had b",
+          0.05275458097457886
+        ],
+        [
+          "Burns Park (North Little Rock, Arkansas)\n\nBurns Park is a park in North Little Rock, Arkansas. The p",
+          0.005942210555076599
+        ],
+        [
+          "Malaita\n\nMalaita is the primary island of Malaita Province in Solomon Islands. Malaita is the most p",
+          0.0024089182261377573
+        ],
+        [
+          "Conversational Yiddish\n\nIntroduction.\nWelcome to the Yiddish Learning Guide.\nThere is another Wikibo",
+          0.008217637427151203
+        ],
+        [
+          "USS LST-279\n\nUSS \"Berkeley County\" (LST-279) was an built for the United States Navy during World Wa",
+          0.037111345678567886
+        ],
+        [
+          "USS LCI(L)-449\n\nUSS \"LCI(L)-449\" was an built for the United States Navy during World War II. Like m",
+          0.05857028812170029
+        ],
+        [
+          "Forbidden Journey\n\nForbidden Journey was a 1950 political thriller film situated in post-World War I",
+          0.017558623105287552
+        ],
+        [
+          "Virginia League (1948\u20131951)\n\nThe Virginia League of 1948\u20131951 was a Class D level American minor bas",
+          0.03144971281290054
+        ],
+        [
+          "William Gould Young\n\nWilliam Gould Young (July 30, 1902 \u2013 July 5, 1980) was an American physical org",
+          0.025430778041481972
+        ],
+        [
+          "Audrey Flack\n\nAudrey L. Flack (born May 30, 1931) is an American artist. Her work pioneered the art ",
+          0.029878202825784683
+        ],
+        [
+          "Cruiser\n\nA cruiser is a type of warship. Modern cruisers are generally the largest ships in a fleet ",
+          0.0333896279335022
+        ],
+        [
+          "Monterey Secondary College\n\nMonterey Secondary College is an Australian public, co-educational, seco",
+          -0.0010457560420036316
+        ],
+        [
+          "Mikhail Shumayev\n\nMikhail Petrovich Shumayev (22 April 1924 - 5 February 1995) was a Soviet nuclear ",
+          0.050946611911058426
+        ],
+        [
+          "81st Flying Training Wing (World War II)\n\nThe 81st Flying Training Wing is an inactive United States",
+          0.05573038011789322
+        ],
+        [
+          "Rat rod\n\nA rat rod, as usually known today, is a custom car with a deliberately worn-down, unfinishe",
+          0.00946199893951416
+        ],
+        [
+          "Letter sheet\n\nIn philatelic terminology a letter sheet, often written lettersheet, is a sheet of pap",
+          0.01870962604880333
+        ],
+        [
+          "Bryan Mountains\n\nThe Bryan Mountains are a small mountain range in the northwestern Sonoran Desert o",
+          -0.017395328730344772
+        ],
+        [
+          "90th Fighter Squadron\n\nThe 90th Fighter Squadron is a squadron of the United States Air Force. It is",
+          0.05058818683028221
+        ],
+        [
+          "Nash Statesman\n\nThe Nash Statesman is a full-sized automobile that was built by Nash Motors for the ",
+          0.004475155379623175
+        ],
+        [
+          "Hawthorne USO Building\n\nThe Hawthorne USO Building, at 950 E St. in Hawthorne, Nevada, was built in ",
+          0.05184096097946167
+        ],
+        [
+          "Modern architecture in Athens\n\nModern architecture in Athens flourished during two periods, between ",
+          0.0342547670006752
+        ],
+        [
+          "Stray Dog (film)\n\nis a 1949 Japanese film noir crime drama directed by Akira Kurosawa and starring T",
+          0.02005298063158989
+        ],
+        [
+          "List of Balkan Athletics Championships winners (women)\n\nThe Balkan Athletics Championships is a regi",
+          0.03110150620341301
+        ],
+        [
+          "Harrison C. Summers\n\nHarrison C. Summers (July 12, 1918 \u2013 August 3, 1983) was a United States Army s",
+          0.06918863952159882
+        ],
+        [
+          "Elektrichka\n\nElektrichka (; ) is a Soviet and Eastern bloc commuter (regional) mostly suburban elect",
+          0.004265429452061653
+        ],
+        [
+          "Mustang (military officer)\n\nMustang is a military slang term used in the United States Armed Forces ",
+          0.038677021861076355
+        ],
+        [
+          "Rowan Alexander\n\nRowan Samuel Alexander (born 28 January 1961) is a Scottish former football player ",
+          0.003437861567363143
+        ],
+        [
+          "Li'l Abner\n\nLi'l Abner is a satirical American comic strip that appeared across multiple newspapers ",
+          0.009549586102366447
+        ],
+        [
+          "Donald Trump\n\nDonald John Trump (born June 14, 1946) is an American politician, media personality, a",
+          0.001212696311995387
+        ],
+        [
+          "Route 146 Historic District\n\nThe Route 146 Historic District encompasses a historic streetscape in B",
+          0.009423652663826942
+        ],
+        [
+          "Fighter aircraft\n\nFighter aircraft are fixed-wing military aircraft designed primarily for air-to-ai",
+          0.04237619787454605
+        ],
+        [
+          "Mirella Ricciardi\n\nMirella Ricciardi (born 14 July 1931), \" is a Kenyan-born photographer and author",
+          0.017618956044316292
+        ],
+        [
+          "Commander in Chief Pacific Fleet Headquarters (World War II)\n\nCINCPAC Fleet Headquarters, also known",
+          0.03607781603932381
+        ],
+        [
+          "Escape and evasion lines (World War II)\n\nEscape and evasion lines in World War II helped people esca",
+          0.07268118858337402
+        ],
+        [
+          "Balkans campaign (World War II)\n\nThe Balkans campaign of World War II began with the Italian invasio",
+          0.06444062292575836
+        ],
+        [
+          "Maquis (World War II)\n\nThe Maquis () were rural guerrilla bands of French and Belgian Resistance fig",
+          0.0454983189702034
+        ],
+        [
+          "Forest Hills, Tennessee\n\nForest Hills is a city in Davidson County, Tennessee. The population was 5,",
+          0.0009689098224043846
+        ],
+        [
+          "Igors \u0160i\u0161kins\n\nIgors \u0160i\u0161kins (born 9 June 1959 in R\u0113zekne) is a Latvian chimney sweep and ultra-nati",
+          0.0246901698410511
+        ],
+        [
+          "65th Infantry Regiment\n\nThe 65th Infantry Regiment, nicknamed \"The Borinqueneers\" during the Korean ",
+          0.03708241134881973
+        ],
+        [
+          "Mick Exley\n\nGeorge Henry Exley (15 November 1911 \u2013 February 1990), also known by the nickname of 'Mi",
+          0.04498005658388138
+        ],
+        [
+          "Mollanepes Student Theater\n\nThe Student Theater named after Mollanepes () is located on Makhtumkuli ",
+          0.00929282046854496
+        ],
+        [
+          "The Miracle of Our Lady of Fatima\n\nThe Miracle of Our Lady of Fatima is a Warner Color feature film ",
+          0.017212482169270515
+        ],
+        [
+          "Otan Qorgaushylar Monument\n\nOtan Korgaushilar Monument (; ) is a city memorial in Nur-Sultan, the ca",
+          0.010373327881097794
+        ],
+        [
+          "78th Infantry Division (United States)\n\nThe 78th Training Division (Operations) (\"Lightning\") is a u",
+          0.07163089513778687
+        ],
+        [
+          "L\u00e9o Figu\u00e8res\n\nL\u00e9opold \"L\u00e9o\" Figu\u00e8res (27 March 1918 \u2013 1 August 2011) was a French politician and pub",
+          0.054237689822912216
+        ],
+        [
+          "Company B 1-181 Infantry\n\nCompany B 1st Battalion 181st Infantry Regiment is a rifle company in the ",
+          0.017688825726509094
+        ],
+        [
+          "Hungary\n\nHungary ( ) is a landlocked country in Central Europe. Spanning of the Carpathian Basin, it",
+          0.036538004875183105
+        ],
+        [
+          "Ella R. Hodgkins Intermediate School\n\nThe Ella R. Hodgkins Intermediate School, also known as the Ho",
+          0.014803682453930378
+        ],
+        [
+          "Ivan Ivanji\n\nIvan Ivanji (; born 24 January 1929) is a Serbian author of many internationally renown",
+          0.048163942992687225
+        ],
+        [
+          "Stuart D. Goldman\n\nStuart D. Goldman is an American historian and author. His most recent book is \"N",
+          0.06967803835868835
+        ],
+        [
+          "University of Oklahoma\n\nThe University of Oklahoma (OU) is a public research university in Norman, O",
+          -0.004055088851600885
+        ],
+        [
+          "Romanian Naval Forces\n\nThe Romanian Naval Forces () is the principle naval branch of the Romanian Ar",
+          0.010725487023591995
+        ],
+        [
+          "Procedure word\n\nProcedure words (abbreviated to prowords) are words or phrases limited to radio tele",
+          0.009576519951224327
+        ],
+        [
+          "Belarusian Republican Youth Union\n\nThe Belarusian Republican Youth Union ( (\u0411\u0420\u0421\u041c), (\u0411\u0420\u0421\u041c), translite",
+          0.018297359347343445
+        ],
+        [
+          "Lefteris Hapsiadis\n\nLefteris Hapsiadis (, born October 23, 1953) is a distinguished contemporary Gre",
+          0.0019268756732344627
+        ],
+        [
+          "Forrest Sherman-class destroyer\n\nThe 18 \"Forrest Sherman\"-class destroyers comprised the first post-",
+          0.03653933107852936
+        ],
+        [
+          "Edward Field (poet)\n\nEdward Field (born June 7, 1924) is an American poet and author.\nBiography.\nFie",
+          0.04930972307920456
+        ],
+        [
+          "Robert J. Rankin\n\nRobert James Rankin (October 23, 1915 \u2013 March 14, 2013) was a United States Air Fo",
+          0.06422533839941025
+        ],
+        [
+          "China War Memorial Medal\n\nThis China War Memorial Medal, also known as the Medal in Commemoration of",
+          0.07795020937919617
+        ],
+        [
+          "Jagdgeschwader 1 (World War II)\n\n\"Jagdgeschwader\" 1 (JG\u00a01) \"Oesau\" was a German World War II fighter",
+          0.05979934707283974
+        ],
+        [
+          "Operation Sunrise (World War II)\n\nOperation Sunrise (sometimes called the Berne incident) was a seri",
+          0.09956075251102448
+        ],
+        [
+          "Western Front (World War II)\n\nThe Western Front was a military theatre of World War II encompassing ",
+          0.11598259210586548
+        ],
+        [
+          "Great Public Schools Association of Queensland\n\nThe Great Public Schools Association of Queensland I",
+          0.024505622684955597
+        ],
+        [
+          "Shelburne Escape Line\n\nThe Shelburne Escape Line (1944) was a resistance organization in occupied Fr",
+          0.043728798627853394
+        ],
+        [
+          "Major League Baseball rosters\n\nA Major League Baseball roster is a list of players who are allowed, ",
+          0.014860675670206547
+        ],
+        [
+          "Michigan Central Railroad\n\nThe Michigan Central Railroad (reporting mark MC) was originally incorpor",
+          0.0027952457312494516
+        ],
+        [
+          "Metrorail (Miami-Dade County)\n\nMetrorail is the heavy rail rapid transit system of Miami and Miami-D",
+          -0.015742849558591843
+        ],
+        [
+          "Marysville, Washington\n\nMarysville is a city in Snohomish County, Washington, United States, part of",
+          0.003101150505244732
+        ],
+        [
+          "Trams in Rouen\n\nThere have been two separate generations of trams in Rouen. The first generation tra",
+          0.03557391092181206
+        ],
+        [
+          "Cryptonomicon\n\nCryptonomicon is a 1999 novel by American author Neal Stephenson, set in two differen",
+          0.019705696031451225
+        ],
+        [
+          "Park Place Gallery\n\nThe Park Place Gallery was a contemporary cooperative art gallery, in operation ",
+          0.022526627406477928
+        ],
+        [
+          "List of highest-grossing films\n\nFilms generate income from several revenue streams, including theatr",
+          0.0025176750496029854
+        ],
+        [
+          "Melitopol railway station\n\nMelitopol Railway station () is a railway station in the Ukrainian city M",
+          0.021922042593359947
+        ],
+        [
+          "Filling factories in the United Kingdom\n\nA filling factory was a manufacturing plant that specialise",
+          0.04534706473350525
+        ],
+        [
+          "World War II casualties\n\nWorld War II was the deadliest military conflict in history. An estimated t",
+          0.11640302836894989
+        ],
+        [
+          "Minimum of Two\n\nMinimum Of Two is the second collection of short stories by multi award-winning Aust",
+          0.004196298308670521
+        ],
+        [
+          "Paradise Palms\n\nParadise Palms is a Mid-century modern housing community in Las Vegas, Nevada locate",
+          0.007111100014299154
+        ],
+        [
+          "Ngo Dinh Diem presidential visit to Australia\n\nThe Ng\u00f4 \u0110\u00ecnh Di\u1ec7m presidential visit to Australia fro",
+          0.03697194159030914
+        ],
+        [
+          "Electronics/History/Chapter 4\n\nFrequency Spectrum\nBeam power.\nMicrowaves can be used to transmit pow",
+          0.024338725954294205
+        ],
+        [
+          "Fifty Years of Freedom\n\nFifty Years of Freedom: A Study of the Development of the Ideas of A.\u00a0S. Nei",
+          0.03568589314818382
+        ],
+        [
+          "Drosopigi, Florina\n\nDrosopigi (, before 1928: \u039c\u03c0\u03b5\u03bb\u03ba\u03b1\u03bc\u03ad\u03bd\u03b7 - \"Belkameni\"; ; ; from the Slavic: \"Bel Ka",
+          0.00948781706392765
+        ],
+        [
+          "Apocalyptic and post-apocalyptic fiction\n\nApocalyptic and post-apocalyptic fiction is a subgenre of ",
+          0.05300125479698181
+        ],
+        [
+          "Heritage railway\n\nA heritage railway or heritage railroad (US usage) is a railway operated as living",
+          0.005014410242438316
+        ],
+        [
+          "Alan Cholodenko\n\nAlan Robert Cholodenko is an American-Australian scholar, film and animation theori",
+          0.024030588567256927
+        ],
+        [
+          "Nigerian Army\n\nThe Nigerian Army (NA) is the land force of the Nigerian Armed Forces. It is governed",
+          0.032736118882894516
+        ],
+        [
+          "Ordnance QF 2-pounder\n\nThe Ordnance QF 2-pounder (QF denoting \"quick firing\"), or simply \"2 pounder ",
+          0.04729178547859192
+        ],
+        [
+          "J. F. A. McManus\n\nJoseph Forde Anthony McManus, (July 13, 1911 \u2013 March 4, 1980) was a Canadian patho",
+          0.015415849164128304
+        ],
+        [
+          "Norfolk Scope\n\nNorfolk Scope is a multi-function complex in Norfolk, Virginia, comprising an 11,000-",
+          0.022079041227698326
+        ],
+        [
+          "Socialist Republic of the Union of Burma\n\nThe Socialist Republic of the Union of Burma, known as the",
+          0.05083870887756348
+        ],
+        [
+          "Towle Silversmiths\n\nTowle Silversmiths is an American silver manufacturer.\nTowle Silversmiths was or",
+          0.026196729391813278
+        ],
+        [
+          "Felix Z. Longoria Jr.\n\nFelix Z. Longoria (April 16, 1920 \u2013 June 16, 1945) was an American soldier fr",
+          0.0724964439868927
+        ],
+        [
+          "Sili\u0219tea Gume\u0219ti\n\nSili\u0219tea Gume\u0219ti is a commune in Teleorman County, Muntenia, Romania. It is compos",
+          0.03580465167760849
+        ],
+        [
+          "History of the ambulance\n\nThe history of the ambulance begins in ancient times, with the use of cart",
+          0.004521626513451338
+        ],
+        [
+          "Pogrom\n\nA pogrom () is a violent riot incited with the aim of massacring or expelling an ethnic or r",
+          0.059764374047517776
+        ],
+        [
+          "VII Brigade, Royal Horse Artillery\n\nVII Brigade, Royal Horse Artillery was a brigade of the Royal Ho",
+          0.01631118729710579
+        ],
+        [
+          "USNS Harris County (T-LST-822)\n\nUSNS \"Harris County\" (T-LST-822) was an built for the United States ",
+          0.044375501573085785
+        ],
+        [
+          "Penrose method\n\nThe Penrose method (or square-root method) is a method devised in 1946 by Professor ",
+          0.0069377184845507145
+        ],
+        [
+          "Zemlyanka\n\nZemlyanka (Russian, , . , , ) is a North Slavic name for a dugout or \"earth-house\" which ",
+          0.04913298785686493
+        ],
+        [
+          "American Theater (World War II)\n\nThe American Theater was a theater of operations during World War\u00a0I",
+          0.08106859028339386
+        ],
+        [
+          "East African campaign (World War II)\n\nThe East African campaign (also known as the Abyssinian campai",
+          0.0790390819311142
+        ],
+        [
+          "Latin Axis (World War II)\n\nThe Latin Axis was a proposed alliance between European Latin countries d",
+          0.08960855007171631
+        ],
+        [
+          "Marshall Plan\n\nThe Marshall Plan (officially the European Recovery Program, ERP) was an American ini",
+          0.07017944008111954
+        ],
+        [
+          "History of Penang\n\nThe State of Penang, one of the most developed and urbanised Malaysian states, is",
+          0.04479020833969116
+        ],
+        [
+          "Cootamundra World War II Fuel Depot\n\nCootamundra World War II Fuel Depot is a heritage-listed former",
+          0.04346116632223129
+        ],
+        [
+          "USS Winston (AKA-94)\n\nUSS \"Winston\" (AKA-94/LKA-94) was an in service with the United States Navy fr",
+          0.07215519994497299
+        ],
+        [
+          "USS Venango (AKA-82)\n\nUSS \"Venango\" (AKA-82) was a in service with the United States Navy from 1945 ",
+          0.051673904061317444
+        ],
+        [
+          "Rail transport in the Soviet Union\n\nThe Soviet Union was heavily dependent on rail transport, not le",
+          0.028055008500814438
+        ],
+        [
+          "Time (magazine)\n\nTime (stylized in all caps) is an American news magazine based in New York City. Fo",
+          0.028006311506032944
+        ],
+        [
+          "Sainte-Livrade XIII\n\nSainte-Livrade XIII are a French Rugby league club based in Sainte-Livrade in t",
+          0.017792465165257454
+        ],
+        [
+          "Clark Veterans Cemetery\n\nClark Veterans Cemetery is located in Clark Freeport Zone, Angeles City, Ph",
+          0.051609620451927185
+        ],
+        [
+          "Douglas B-18 Bolo\n\nThe Douglas B-18 Bolo is an American heavy bomber which served with the United St",
+          0.0292031429708004
+        ],
+        [
+          "Sayyid Mir Muhammad Alim Khan\n\nEmir Sayyid Mir Muhammad Alim Khan (, 3 January 1880 \u2013 28 April 1944)",
+          -0.01486910693347454
+        ],
+        [
+          "Leonid Makhnovets\n\nLeonid Makhnovets (1919\u20131993) was a Ukrainian literary critic, historian, archaeo",
+          0.01808595471084118
+        ],
+        [
+          "Ontario Regiment\n\nThe Ontario Regiment (RCAC) is a Primary Reserve armoured reconnaissance regiment ",
+          0.02891954779624939
+        ],
+        [
+          "Herbert A. Wagner\n\nHerbert Alois Wagner (22 May 1900 \u2013 28 May 1982) was an Austrian scientist who de",
+          0.04884212091565132
+        ],
+        [
+          "Good as Gold (novel)\n\nGood as Gold is a 1979 novel, written by Joseph Heller and illustrated by Paul",
+          0.01429451908916235
+        ],
+        [
+          "Wellesley, Massachusetts\n\nWellesley () is a town in Norfolk County, Massachusetts, United States. We",
+          0.0007198813837021589
+        ],
+        [
+          "Russell Kirk\n\nRussell Amos Kirk (October 19, 1918 \u2013 April 29, 1994) was an American political theori",
+          0.027439730241894722
+        ],
+        [
+          "Martin B-26 Marauder\n\nThe Martin B-26 Marauder is an American twin-engined medium bomber that saw ex",
+          0.051945097744464874
+        ],
+        [
+          "Emma Didlake\n\nEmma Didlake (March 13, 1904 \u2013 August 16, 2015) was an African-American supercentenari",
+          0.06270899623632431
+        ],
+        [
+          "Ilton\n\nIlton is a village and civil parish in Somerset, England, situated south-east of Taunton, and",
+          0.0009407247416675091
+        ],
+        [
+          "Nylint\n\nThe Nylint Corporation was founded in 1937 by brothers Bernard and Ragnar Klint, and David N",
+          0.049496375024318695
+        ],
+        [
+          "Meir Chadash\n\nRabbi Meir Chadash (alternatively transliterated as \"Meir Chodosh\") (1898-1989) was th",
+          0.031050054356455803
+        ],
+        [
+          "Frederick Gore\n\nFrederick John Pym Gore CBE RA (8 November 1913 \u2013 31 August 2009), was an English pa",
+          0.04067867249250412
+        ],
+        [
+          "Bamberger's\n\nBamberger's was a department store chain with branches primarily in New Jersey and othe",
+          0.019852429628372192
+        ],
+        [
+          "National Soccer League (Chicago)\n\nThe National Soccer League (Chicago), formed by the merger of the ",
+          0.03838237375020981
+        ],
+        [
+          "Culture of Brooklyn\n\nBrooklyn has played a major role in various aspects of American culture includi",
+          0.023874452337622643
+        ],
+        [
+          "Stephen Budiansky\n\nStephen Budiansky (born March 3, 1957) is an American writer, historian and biogr",
+          0.04287715256214142
+        ],
+        [
+          "Soviet Census (1959)\n\nThe Soviet Census conducted in January 1959 was the first post-World War II ce",
+          0.0471731498837471
+        ],
+        [
+          "Max M\u00fcller (Catholic intellectual)\n\nMax M\u00fcller (6 September 1906 \u2013 18 October 1994) was a German phi",
+          0.05454481765627861
+        ],
+        [
+          "Operation Attila (World War II)\n\nDuring World War II, Operation Attila (named after Attila the Hun) ",
+          0.05404431000351906
+        ],
+        [
+          "Towers in the park\n\nTowers in the park is a morphology of modernist high rise apartment buildings ch",
+          0.016397986561059952
+        ],
+        [
+          "Old Isisford District Hospital\n\nOld Isisford District Hospital is a heritage-listed former public ho",
+          0.0028703848365694284
+        ],
+        [
+          "Civil defense in the United States\n\nUnited States civil defense refers to the use of civil defense i",
+          0.050362199544906616
+        ],
+        [
+          "California State University, Long Beach\n\nCalifornia State University, Long Beach (CSULB) is a public",
+          0.0018135712016373873
+        ],
+        [
+          "Hapeville, Georgia\n\nHapeville is a city in Fulton County, Georgia, United States, that is 2.5 square",
+          -0.0038088299334049225
+        ],
+        [
+          "Maryat Lee\n\nMaryat Lee (born Mary Attaway Lee; May 26, 1923 \u2013 September 18, 1989) was an American pl",
+          0.01622399315237999
+        ],
+        [
+          "Aftermath of the 2011 T\u014dhoku earthquake and tsunami\n\nThe aftermath of the 2011 T\u014dhoku earthquake and",
+          0.029428407549858093
+        ],
+        [
+          "Dmitri Bystrolyotov\n\nDmitri Aleksandrovich Bystrolyotov (January 4, 1901 \u2013 May 3, 1975) () was a Sov",
+          0.029798824340105057
+        ],
+        [
+          "Torpedo\n\nA modern torpedo is an underwater ranged weapon launched above or below the water surface, ",
+          0.02107910066843033
+        ],
+        [
+          "Karakoz Abdaliev\n\nKarakoz Abdaliev ( (1908 \u2013 October 22, 1943) was a Soviet soldier who was awarded ",
+          0.03863922506570816
+        ],
+        [
+          "Custom car\n\nA custom car is a passenger vehicle that has been either substantially altered to improv",
+          0.018688006326556206
+        ],
+        [
+          "Dick Mauney\n\nRichard Mauney (January 26, 1920 \u2013 February 6, 1970) was an American professional baseb",
+          0.036120764911174774
+        ],
+        [
+          "Lewis Blaine Hershey\n\nLewis Blaine Hershey (September 12, 1893May 20, 1977) was a United States Army",
+          0.057934291660785675
+        ],
+        [
+          "Transportation in Philadelphia\n\nTransportation in Philadelphia involves the various modes of transpo",
+          0.007935073226690292
+        ],
+        [
+          "Marzabotto\n\nMarzabotto (Medial Mountain Bolognese: ) is a small town and \"comune\" in Italian region ",
+          0.059196289628744125
+        ],
+        [
+          "Politics of Hungary\n\nPolitics of Hungary takes place in a framework of a parliamentary representativ",
+          0.004604286514222622
+        ],
+        [
+          "Maria Lioudaki\n\nMaria Lioudaki (22 November 1894 \u2013 4 December 1947) was a Greek educator, folklorist",
+          0.027316130697727203
+        ],
+        [
+          "Jadeite Cabbage\n\nThe Jadeite Cabbage () or Jadeite Cabbage with Insects is a piece of jadeite carved",
+          -0.0027696569450199604
+        ],
+        [
+          "Viktor Lensky\n\nViktor Stepanovich Lensky (; 23 February 1913\u00a0\u2013 7 March 1998) was a soviet and Russia",
+          0.053939737379550934
+        ],
+        [
+          "Operation Lilliput\n\nOperation Lilliput (World War II) was the name given to a convoy operation direc",
+          0.04844848811626434
+        ],
+        [
+          "37th Flying Training Wing (World War II)\n\nThe 37th Flying Training Wing is an inactive United States",
+          0.05937810242176056
+        ],
+        [
+          "Leo Boyle\n\nMajor General Leo Martin Boyle (July 20, 1899 \u2013 May 3, 1969) was a senior United States A",
+          0.04466451331973076
+        ],
+        [
+          "Ba\u010dki Jarak\n\nBa\u010dki Jarak () is a town located in the Temerin municipality, in the South Ba\u010dka Distri",
+          -0.003954443149268627
+        ],
+        [
+          "Kitchen Stories\n\nKitchen Stories () is a 2003 Norwegian film by Bent Hamer, director of \"Eggs\" and \"",
+          -0.01401339191943407
+        ],
+        [
+          "Spanish Americans\n\nSpanish Americans (, hispanoestadounidenses, or hispanonorteamericanos) are Ameri",
+          0.001854259055107832
+        ],
+        [
+          "Catholic Relief Services\n\nCatholic Relief Services (CRS) is the international humanitarian agency of",
+          0.0491333082318306
+        ],
+        [
+          "Boeing B-29 Superfortress\n\nThe Boeing B-29 Superfortress is an American four-engined propeller-drive",
+          0.05484075844287872
+        ],
+        [
+          "Henri Aubry\n\nHenri Aubry (\"Avricourt\", \"Thomas\") (3 March 1914 \u2013 10 November 1970) was a member of t",
+          0.05065440386533737
+        ],
+        [
+          "Baltic Sea\n\nThe Baltic Sea is an arm of the Atlantic Ocean that is enclosed by Denmark, Estonia, Fin",
+          -0.0020872317254543304
+        ],
+        [
+          "Artik\n\nArtik () is a town in the Artik Municipality of the Shirak Province of Armenia. As of the 201",
+          -0.015671314671635628
+        ],
+        [
+          "Donetsk Metallurgical Plant\n\nDonetsk Metallurgical Plant also called Donetsk Iron and Steel Works is",
+          0.0074351197108626366
+        ],
+        [
+          "Awards and decorations of the German Armed Forces\n\nThe Awards and decorations of the German Armed Fo",
+          0.08539050817489624
+        ],
+        [
+          "Chengdu\n\nChengdu (, ; simplified Chinese: \u6210\u90fd; pinyin: \"Ch\u00e9ngd\u016b\"; , ), alternatively romanized as Che",
+          0.027079999446868896
+        ],
+        [
+          "Glenn K. Otis\n\nGeneral Glenn Kay Otis (March 15, 1929 \u2013 February 21, 2013) was a United States Army ",
+          0.029860101640224457
+        ],
+        [
+          "91st Division (United States)\n\nThe 91st Infantry Division (famously nicknamed as the \"Wild West Divi",
+          0.058951981365680695
+        ],
+        [
+          "Rudolf Rocker\n\nJohann Rudolf Rocker (March 25, 1873 \u2013 September 19, 1958) was a German anarchist wri",
+          0.05787685886025429
+        ],
+        [
+          "Anarcho-syndicalism\n\nAnarcho-syndicalism is a political philosophy and anarchist school of thought t",
+          0.026450371369719505
+        ],
+        [
+          "Antarctica during World War II\n\nInternational competition extended to the continent of Antarctica du",
+          0.0804271548986435
+        ],
+        [
+          "Raymond Aubrac\n\nRaymond Aubrac (31 July 1914 \u2013 10 April 2012) was a leader of the French Resistance ",
+          0.04740513116121292
+        ],
+        [
+          "Fort Barrette Road\n\nLocated in Kapolei, Hawaii, the island of Oahu. Ft. Barrette road was constructe",
+          0.035868462175130844
+        ],
+        [
+          "Otto Gaiser\n\nOtto Gaiser (5 October 1919 \u2013 22 January 1944) was a Luftwaffe ace with 66 confirmed ki",
+          0.06178749352693558
+        ],
+        [
+          "Gnie\u017cd\u017cewo\n\nGnie\u017cd\u017cewo (, ) is a village in the administrative district of Gmina Puck, within Puck C",
+          0.05964720994234085
+        ],
+        [
+          "Calcutta (1947 film)\n\nCalcutta is a 1947 American film noir crime film directed by John Farrow, and ",
+          0.029993420466780663
+        ],
+        [
+          "Stadtbahn\n\n(; German for 'city railway'; plural ) is a German word referring to various types of urb",
+          0.038017988204956055
+        ],
+        [
+          "Human sex ratio\n\nIn anthropology and demography, the human sex ratio is the ratio of males to female",
+          0.016194980591535568
+        ],
+        [
+          "Gabe Baltazar\n\nGabriel Ruiz Hiroshi Baltazar Jr. (November 1, 1929 \u2013 June 12, 2022) was an American ",
+          0.013829803094267845
+        ],
+        [
+          "Z\u00fcndapp KS 750\n\nThe Z\u00fcndapp KS 750 is a World War II-era motorcycle and sidecar combination develope",
+          0.055306579917669296
+        ],
+        [
+          "Sacred Band (World War II)\n\nThe Sacred Band or Sacred Squadron () was a Greek special forces unit fo",
+          0.03727291524410248
+        ],
+        [
+          "Norwood, South Australia\n\nNorwood is a suburb of Adelaide, about east of the Adelaide city centre. T",
+          0.0005752007709816098
+        ],
+        [
+          "Herbert T. Levack\n\nCol. Herbert T. Levack (March 14, 1916 \u2013 January 27, 2010) was a command pilot in",
+          0.036685653030872345
+        ],
+        [
+          "Penang\n\nPenang (, ) is a Malaysian state located on the northwest coast of Peninsular Malaysia, by t",
+          0.02632198855280876
+        ],
+        [
+          "Apartment\n\nAn apartment (American English), flat (British English, Indian English, South African Eng",
+          -0.0025382856838405132
+        ],
+        [
+          "Fusionism\n\nIn American politics, fusionism is the philosophical and political combination or \"fusion",
+          0.03552728891372681
+        ],
+        [
+          "SEPTA subway\u2013surface trolley lines\n\nThe SEPTA subway\u2013surface trolley lines are a collection of five ",
+          0.016300030052661896
+        ],
+        [
+          "Romanian literature\n\nRomanian literature () is literature written by Romanian authors, although the ",
+          -0.004291307646781206
+        ],
+        [
+          "Lou Rees\n\nLewis Morgan Rees (7 January 1910 \u2013 21 December 1976) was a Welsh dual-code international ",
+          0.036429811269044876
+        ],
+        [
+          "Athletics at the 1952 Summer Olympics \u2013 Men's 1500 metres\n\nThe men's 1500 metres event at the 1952 O",
+          0.030756302177906036
+        ],
+        [
+          "38th Flying Training Wing (World War II)\n\nThe 38th Flying Training Wing is an inactive United States",
+          0.0729428306221962
+        ],
+        [
+          "Rhoda Adamson\n\nRhoda Agatha Rindge Adamson (April 20, 1893 \u2013 April 2, 1962) also known as Rhoda Agat",
+          0.0010707743931561708
+        ],
+        [
+          "Ji\u0159\u00ed Langer\n\nJi\u0159\u00ed (Georg(o)) Mordechai Langer (19 March 1894 \u2013 12 March 1943) was a Hebrew poet, sch",
+          0.043836746364831924
+        ],
+        [
+          "List of Medal of Honor recipients\n\nThe Medal of Honor was created during the American Civil War. It ",
+          0.03433016315102577
+        ],
+        [
+          "USS Abatan\n\nUSS \"Abatan\" (AW-4) was a \"Pasig\"-class distilling ship built for the United States Navy",
+          0.0367642417550087
+        ],
+        [
+          "Maywood, Illinois\n\nMaywood is a village in Proviso Township, Cook County, Illinois, United States in",
+          0.01841246336698532
+        ],
+        [
+          "Anarchism in Germany\n\nGerman individualist philosopher Max Stirner became an important early influen",
+          0.056639038026332855
+        ],
+        [
+          "Chula Vista, California\n\nThe area, along with San Diego, was inhabited by the Kumeyaay before contac",
+          0.022619381546974182
+        ],
+        [
+          "Freedom of religion in Moldova\n\nThe Constitution provides for freedom of religion, and the Governmen",
+          -0.011708702892065048
+        ],
+        [
+          "Biedrusko\n\nBiedrusko is a village in the administrative district of Gmina Suchy Las, within Pozna\u0144 C",
+          0.0461755134165287
+        ],
+        [
+          "Eastern Front (World War II)\n\nThe Eastern Front of World War II was a theatre of conflict between th",
+          0.09994526952505112
+        ],
+        [
+          "Kenny Washington (American football)\n\nKenneth Stanley Washington (August 31, 1918 \u2013 June 24, 1971) w",
+          0.008647874929010868
+        ],
+        [
+          "Politico-media complex\n\nThe politico-media complex (PMC, also referred to as the political-media com",
+          0.018803637474775314
+        ],
+        [
+          "History of Czechoslovakia (1948\u20131989)\n\nFrom the Communist coup d'\u00e9tat in February 1948 to the Velvet",
+          0.03994517773389816
+        ],
+        [
+          "Waterside (Norfolk, Virginia)\n\nThe Waterside, is a festival marketplace on the Elizabeth River in do",
+          0.003248136257752776
+        ],
+        [
+          "University of North Carolina at Charlotte\n\nThe University of North Carolina at Charlotte (UNC Charlo",
+          0.017821062356233597
+        ],
+        [
+          "Richard Cameron-Wolfe\n\nRichard Cameron-Wolfe is an American composer and pianist.\nEarly life and edu",
+          -0.00514409551396966
+        ],
+        [
+          "Narcisa de Le\u00f3n\n\nNarcisa Buencamino-De Le\u00f3n (October 29, 1877 \u2013 February 6, 1966) was a Filipino fil",
+          0.018849927932024002
+        ],
+        [
+          "Serbian Volunteer Corps (World War II)\n\nThe Serbian Volunteer Corps (, \"Srpski dobrovolja\u010dki korpus\"",
+          0.06644156575202942
+        ],
+        [
+          "Dzyhivka\n\nDzyhivka () is one of the oldest villages in central Ukraine, of Mohyliv-Podilskyi Raion o",
+          0.0009915169794112444
+        ],
+        [
+          "Turkey Night Grand Prix\n\nThe Automotive Racing Products Turkey Night Grand Prix is an annual race of",
+          0.007345672696828842
+        ],
+        [
+          "World War II (disambiguation)\n\nWorld War II was a global war that lasted from 1939 to 1945.\nWorld Wa",
+          0.17021557688713074
+        ],
+        [
+          "Charles Alston\n\nCharles Henry Alston (November 28, 1907 \u2013 April 27, 1977) was an American painter, s",
+          0.005577806383371353
+        ],
+        [
+          "Ocean View Elementary School District\n\nOcean View Elementary School District is a school district in",
+          -0.002955882577225566
+        ],
+        [
+          "Major League Baseball relocations of 1950s\u20131960s\n\nThe Major League Baseball relocations of the 1950s",
+          0.0358097217977047
+        ],
+        [
+          "List of Great Lakes museum and historic ships\n\nThis is a list of Great Lakes museum and historic shi",
+          0.012532604858279228
+        ],
+        [
+          "Decommunization in Ukraine\n\nDecommunization in Ukraine started during the dissolution of the Soviet ",
+          0.035793155431747437
+        ],
+        [
+          "RIAA equalization\n\nRIAA equalization is a specification for the recording and playback of phonograph",
+          0.00459697563201189
+        ],
+        [
+          "List of blues standards\n\nBlues standards are blues songs that have attained a high level of recognit",
+          -0.000715944916009903
+        ],
+        [
+          "Ace (military)\n\nAce, when used in the context of military propaganda, denotes a successful military ",
+          0.04108871892094612
+        ],
+        [
+          "Moonlight Over Baler\n\nMoonlight Over Baler is a 2017 Filipino historic romantic film starring Elizab",
+          0.006430397741496563
+        ],
+        [
+          "Not That Sort of Girl\n\nNot That Sort of Girl (1987) is a novel by British author Mary Wesley. The no",
+          0.02206159383058548
+        ],
+        [
+          "Cash and carry (World War II)\n\nCash and Carry was a policy by US President Franklin Delano Roosevelt",
+          0.08767741918563843
+        ],
+        [
+          "New Belgrade\n\nNew Belgrade (, ) is a municipality of the city of Belgrade. It is a planned city; its",
+          -0.006427224725484848
+        ],
+        [
+          "Joseph J. Spengler\n\nJoseph John Spengler (19 November 1902 \u2013 2 January 1991) was an American economi",
+          0.0638047456741333
+        ],
+        [
+          "Wally Scott\n\nWallace Aiken Scott (July 4, 1924 \u2013 February 8, 2003) was an American aviator and autho",
+          0.03597849979996681
+        ],
+        [
+          "Maill\u00e9, Indre-et-Loire\n\nMaill\u00e9 () is a commune in the central French department of Indre-et-Loire.\nH",
+          0.06318693608045578
+        ],
+        [
+          "Martti Ahtisaari\n\nMartti Oiva Kalevi Ahtisaari (; born 23 June 1937) is a Finnish politician, the te",
+          0.037690095603466034
+        ],
+        [
+          "Joseph A. Bevilacqua Sr.\n\nJoseph Anthony Bevilacqua Sr. (December 1, 1918 \u2013 June 21, 1989) was chief",
+          0.01048489660024643
+        ],
+        [
+          "Christy (novel)\n\nChristy (1967) is a historical fiction Christian novel by American author Catherine",
+          -0.006535885855555534
+        ],
+        [
+          "Hanshin Tigers\n\nThe Hanshin Tigers (Japanese: \u962a\u795e\u30bf\u30a4\u30ac\u30fc\u30b9 \"Hanshin Taig\u0101su\") are a Nippon Professional B",
+          0.010675766505300999
+        ],
+        [
+          "Wilhelm R\u00f6pke\n\nWilhelm R\u00f6pke (October 10, 1899\u00a0\u2013 February 12, 1966) was a German economist and socia",
+          0.07093612849712372
+        ],
+        [
+          "Canadian Corps (World War II)\n\nThe unnumbered Canadian Corps was the first corps-level military form",
+          0.0604020431637764
+        ],
+        [
+          "Theatre of the Absurd\n\nThe Theatre of the Absurd ( ) is a post\u2013World War II designation for particul",
+          -0.005067567341029644
+        ],
+        [
+          "Andur Sahadevan\n\nAndhur Sahadevan (15 October 1951 \u2013 27 March 2022) was an Indian guest lecturer, jo",
+          0.03384854272007942
+        ],
+        [
+          "John C. McManus\n\nJohn Coyne McManus (born 1965) is a military historian, author, and professor of mi",
+          0.0455397367477417
+        ],
+        [
+          "\u0218tefana Velisar Teodoreanu\n\n\u0218tefana Velisar Teodoreanu (born Maria \u0218tefana Lupa\u0219cu, also credited as",
+          0.026546120643615723
+        ],
+        [
+          "History of the Jews in Carpathian Ruthenia\n\nJews settled in Transcarpathia as early as the 15th cent",
+          0.047528207302093506
+        ],
+        [
+          "Dnipro\n\nDnipro, formerly Dnipropetrovsk (1926\u20132016), is Ukraine's fourth-largest city, with about on",
+          0.013610536232590675
+        ],
+        [
+          "Gigi Becali\n\nGeorge \"Gigi\" Becali (; born 25 June 1958) is a Romanian businessman and former politic",
+          0.007117586676031351
+        ],
+        [
+          "London in film\n\nLondon has been used frequently both as a filming location and as a film setting. Th",
+          0.021891942247748375
+        ],
+        [
+          "Elizabeth Sherman Lindsay\n\nElizabeth Sherman Lindsay ( Hoyt; 16 October 1885 \u2013 3 September 1954) was",
+          0.031701937317848206
+        ],
+        [
+          "Refugee\n\nA refugee, conventionally speaking, is a person who has lost the protection of his or her c",
+          0.028656646609306335
+        ],
+        [
+          "Cornell College-Mount Vernon Historic District\n\nThe Cornell College-Mount Vernon Historic District i",
+          0.015459362417459488
+        ],
+        [
+          "Wayland High School\n\nWayland High School is the public high school for the town of Wayland, Massachu",
+          0.012505916878581047
+        ],
+        [
+          "World History/Contributors' Corner\n\nWelcome to the World History Project's Contributor's Corner. Con",
+          0.03745711222290993
+        ],
+        [
+          "Lentis/Military Industrial Complex\n\nIntroduction.\nPhrase Origin.\nIn his farewell address on January ",
+          0.053721603006124496
+        ],
+        [
+          "Silk Street, London\n\nSilk Street is a street in the City of London. It runs north\u2013south, and then we",
+          0.02205505222082138
+        ],
+        [
+          "Marin Preda\n\nMarin Preda (; 5 August 1922, Sili\u0219tea Gume\u0219ti, Teleorman County, Kingdom of Romania \u2013 ",
+          0.024547234177589417
+        ],
+        [
+          "The Sword March\n\n\"The Sword March\" is a Chinese patriotic song first sung in the Republic of China d",
+          0.02607961744070053
+        ],
+        [
+          "Cuisine of Houston\n\nIn 1998, \"USA Today\" referred to Houston, Texas as \"the dining-out capital of [t",
+          -0.010225930251181126
+        ],
+        [
+          "VMGR-352\n\nMarine Aerial Refueler Transport Squadron 352 (VMGR-352) is a United States Marine Corps K",
+          0.05002424493432045
+        ],
+        [
+          "Lake Tahoe\n\nLake Tahoe () is a freshwater lake in the Sierra Nevada of the United States. Lying at ,",
+          -0.00921175628900528
+        ],
+        [
+          "3rd Wing\n\nThe 3rd Wing is a unit of the United States Air Force, assigned to the Pacific Air Forces ",
+          0.01205100491642952
+        ],
+        [
+          "AMC Rambler Tarpon\n\nThe Rambler Tarpon was a concept car, a compact-sized sporty youth-oriented 2+2 ",
+          6.094854325056076e-05
+        ],
+        [
+          "University of Colorado Boulder\n\nThe University of Colorado Boulder (CU Boulder, CU, or Colorado) is ",
+          -0.011832415126264095
+        ],
+        [
+          "Michael Yates (television designer)\n\nMichael Yates (20 July 1919 \u2013 28 November 2001) was a British t",
+          0.03035687655210495
+        ],
+        [
+          "Burmese Way to Socialism\n\nThe Burmese Way to Socialism (), also known as the Burmese Road to Sociali",
+          0.05017605423927307
+        ],
+        [
+          "Yoon Byung-in\n\nYoon Byung-in (May 18, 1920 \u2013 April 3, 1983), also known in English reference as Byun",
+          0.02950197644531727
+        ],
+        [
+          "Oostkamp\n\nOostkamp (; ) is a municipality located in the Belgian province of West Flanders. The muni",
+          0.028396300971508026
+        ],
+        [
+          "Order of battle, East African campaign (World War II)\n\nThe Order of battle of the East African campa",
+          0.04727519303560257
+        ],
+        [
+          "Shintaro Tsuji\n\n(born December 7, 1927) is a Japanese entrepreneur. Formerly a civil servant, he is ",
+          0.03711447864770889
+        ],
+        [
+          "Baby boomers\n\nBaby boomers, often shortened to boomers, are the demographic cohort following the Sil",
+          0.0616714283823967
+        ],
+        [
+          "The Holocaust in Bohemia and Moravia\n\nThe Holocaust in Bohemia and Moravia resulted in the deportati",
+          0.058692846447229385
+        ],
+        [
+          "Ancaster, Ontario\n\nAncaster is a historic town in the city of Hamilton, Ontario, Canada, located on ",
+          0.009556839242577553
+        ],
+        [
+          "Cherepovets\n\nCherepovets () is a city in Vologda Oblast, Russia, located in the west of the oblast o",
+          -0.027103934437036514
+        ],
+        [
+          "Scottish Football League\n\nThe Scottish Football League (SFL) was a league featuring professional and",
+          0.010713715106248856
+        ],
+        [
+          "Japanese History/Structure\n\nThis page is designed to give guidance on the basic structure on the wik",
+          0.04804103448987007
+        ],
+        [
+          "Peppermint Patty\n\nPeppermint Patty is a fictional character featured in Charles M. Schulz's comic st",
+          0.0071911620907485485
+        ],
+        [
+          "China's Wings\n\nChina's Wings: War, Intrigue, Romance and Adventure in the Middle Kingdom during the ",
+          0.02350456267595291
+        ],
+        [
+          "SEAT\n\nSEAT S.A. (, ; \"Sociedad Espa\u00f1ola de Autom\u00f3viles de Turismo\" lit. \"Spanish Touring Automobiles",
+          -0.010557056404650211
+        ],
+        [
+          "University High School (Los Angeles)\n\nUniversity High School Charter, commonly known as \"Uni\", is a ",
+          0.026554882526397705
+        ],
+        [
+          "List of North European Jews\n\nBefore the Holocaust, Jews were a significant part of the population in",
+          0.046465449035167694
+        ],
+        [
+          "Brief History of Europe/Europe since 1914\n\nEurope since 1914 includes the end of the late modern per",
+          0.07062956690788269
+        ],
+        [
+          "Classical Japanese\n\nThe classical Japanese language ( \"bungo\", \"literary language\"), also called \"ol",
+          0.05050481855869293
+        ],
+        [
+          "Evgeny Maleev\n\nEvgeny Aleksandrovich Maleev (, ; 25 February 1915 \u2013 12 April 1966) was a Soviet and ",
+          0.004129932727664709
+        ],
+        [
+          "Ratlines (World War II)\n\nRatlines () were systems of escape routes for German Nazis and other fascis",
+          0.08938035368919373
+        ],
+        [
+          "History of rail transport in Russia\n\nRussia was and is the largest country in the world. Its geograp",
+          0.01144084706902504
+        ],
+        [
+          "International Longshore and Warehouse Union\n\nThe International Longshore and Warehouse Union (ILWU) ",
+          0.05008793622255325
+        ],
+        [
+          "Evans Carlson\n\nEvans Fordyce Carlson (February 26, 1896 \u2013 May 27, 1947) was a decorated and retired ",
+          0.03574500232934952
+        ],
+        [
+          "De Havilland T.K.2\n\nThe de Havilland T.K.2 was a British 1930s single-engined monoplane, designed by",
+          0.027556216344237328
+        ],
+        [
+          "Immaculata-LaSalle High School\n\nImmaculata-LaSalle High School is a private, Roman Catholic high sch",
+          0.006110720336437225
+        ],
+        [
+          "Vukmani\u0107\n\nVukmani\u0107 is a village belonging to Karlovac in Croatia, population 207 (2011). It was the ",
+          0.018272388726472855
+        ],
+        [
+          "Japanese script reform\n\nThe Japanese script reform is the attempt to correlate standard spoken Japan",
+          0.044853948056697845
+        ],
+        [
+          "Bakery\n\nA bakery is an establishment that produces and sells flour-based food baked in an oven such ",
+          0.01827499456703663
+        ],
+        [
+          "Flampouro, Florina\n\nFlampouro (, before 1928: \u039d\u03b5\u03b3\u03bf\u03b2\u03ac\u03bd\u03b7 - \"Negovani\"; ; ) is a village in the central",
+          0.014339251443743706
+        ],
+        [
+          "History of the steel industry (1850\u20131970)\n\nBefore 1800 A.D., the iron and steel industry was located",
+          0.039975106716156006
+        ],
+        [
+          "Learn How to Read and Write, Son\n\nLearn How to Read and Write, Son () is a 1981 Greek comedy film di",
+          0.03187886252999306
+        ],
+        [
+          "Protestantism in Serbia\n\nProtestants are the 4th largest religious group in Serbia, after Eastern Or",
+          0.01617117039859295
+        ],
+        [
+          "Lemnos\n\nLemnos or Limnos (; ) is a Greek island in the northern Aegean Sea. Administratively the isl",
+          -0.014765237458050251
+        ],
+        [
+          "Part of the Furniture\n\nPart of the Furniture (1997) is a best-selling novel written by British autho",
+          0.010946640744805336
+        ],
+        [
+          "Old North End Historic District (Colorado Springs, Colorado)\n\nOld North End Historic District of Col",
+          0.0010908963158726692
+        ],
+        [
+          "World War II combatives\n\nWorld War II Combatives are techniques used in close quarters combat, inclu",
+          0.07191072404384613
+        ],
+        [
+          "Council of Jewish Communities of Morocco\n\nThe Council of Jewish Communities of Morocco (CCIM) is a c",
+          0.03600665181875229
+        ],
+        [
+          "Joe Jorgenson\n\nJoe Jorgenson (12 September 1921 \u2013 7 May 1993) was an Australian rugby league footbal",
+          0.025910943746566772
+        ],
+        [
+          "Casino Espa\u00f1ol de Manila\n\nCasino Espa\u00f1ol de Manila is a club established in 1893 by Spaniards living",
+          0.03266117721796036
+        ],
+        [
+          "Morome\u021bii\n\nMorome\u0163ii (, \"The Moromete Family\") is a novel by the Romanian author Marin Preda, one wh",
+          0.031736183911561966
+        ],
+        [
+          "George Williams Brown\n\nGeorge Williams Brown (1894\u20131963) was a Canadian historian and editor. Born o",
+          0.05817009508609772
+        ],
+        [
+          "Paterek\n\nPaterek () is a village in the administrative district of Gmina Nak\u0142o nad Noteci\u0105, within N",
+          0.05598997697234154
+        ],
+        [
+          "Siege of Malta (World War II)\n\nThe siege of Malta in World War II was a military campaign in the Med",
+          0.05913244187831879
+        ],
+        [
+          "History of Tuvalu\n\nThe first inhabitants of Tuvalu were Polynesians, so the origins of the people of",
+          0.033175189048051834
+        ],
+        [
+          "Peter Weatherson\n\nPeter Joseph Weatherson (born 29 May 1980 in North Shields, England) is an English",
+          0.002816982101649046
+        ],
+        [
+          "Story of a Young Couple\n\nStory of a Young Couple () is an East German film, directed by Kurt Maetzig",
+          0.02507735788822174
+        ],
+        [
+          "The Wizard of Oz (1902 musical)\n\nThe Wizard of Oz was a 1902 musical extravaganza based on the 1900 ",
+          0.016703806817531586
+        ],
+        [
+          "Underground press\n\nThe terms underground press or clandestine press refer to periodicals and publica",
+          0.03282063826918602
+        ],
+        [
+          "Rohingya people\n\nThe Rohingya people (; Rohingya: ) are a stateless Indo-Aryan ethnic group who pred",
+          0.019359823316335678
+        ],
+        [
+          "History of Toyota\n\nThe history of Toyota started in 1933 with the company being a division of Toyoda",
+          0.04211663454771042
+        ],
+        [
+          "Camp Peary\n\nCamp Peary is an approximately 9,000 acre U.S. military reservation in York County near ",
+          0.014201195910573006
+        ],
+        [
+          "Teddy Kollek\n\nTheodor \"Teddy\" Kollek (; 27 May 1911 \u2013 2 January 2007) was an Israeli politician who ",
+          0.044123075902462006
+        ],
+        [
+          "USS Niobrara (AO-72)\n\nUSS \"Niobrara\" (AO-72) was a T3 constructed for the United States Navy during ",
+          0.039965223520994186
+        ],
+        [
+          "USS Briareus\n\nUSS \"Briareus was originally the cargo ship SS \"Hawaiian Planter laid down as a Mariti",
+          0.044427357614040375
+        ],
+        [
+          "Quantification Settlement Agreement\n\nThe Quantification Settlement Agreement of 2003 is an agreement",
+          0.00787576474249363
+        ],
+        [
+          "Haiger\n\nHaiger is a country town in the Lahn-Dill-Kreis in Hesse, Germany. The nearest city is Siege",
+          0.014751926064491272
+        ],
+        [
+          "Irish Exhibition of Living Art\n\nThe Irish Exhibition of Living Art (IELA) was a yearly exhibition of",
+          0.060866788029670715
+        ],
+        [
+          "Willie Dixon\n\nWilliam James Dixon (July 1, 1915January 29, 1992) was an American blues musician, voc",
+          0.004494691267609596
+        ],
+        [
+          "Reagan Doctrine\n\nThe Reagan Doctrine was stated by United States President Ronald Reagan in his Stat",
+          0.04990857467055321
+        ],
+        [
+          "Jujutsu\n\nJujutsu ( ; , ), also known as jiu-jitsu and ju-jitsu, is a family of Japanese martial arts",
+          0.020192574709653854
+        ],
+        [
+          "Jan Kucharzewski\n\nJan Kucharzewski (; 27 May 1876 in Wysokie Mazowieckie \u2013 4 July 1952) was a Polish",
+          0.0706835687160492
+        ],
+        [
+          "United Nations Day\n\nUnited Nations Day is an annual commemorative day, reflecting the official creat",
+          0.08747376501560211
+        ],
+        [
+          "Addiewell\n\nAddiewell (, ) is a former mining village in the Scottish council area of West Lothian. H",
+          -0.004938933998346329
+        ],
+        [
+          "San Soo\n\nKung Fu San Soo (\u529f\u592b\u6563\u624b) is a Chinese-American martial art. It is based on techniques from al",
+          0.023239225149154663
+        ],
+        [
+          "Jeppe High School for Boys\n\nJeppe High School for Boys is a public English medium high school for bo",
+          0.020585812628269196
+        ],
+        [
+          "Economic policy of the Donald Trump administration\n\nThe economic policy of the Donald Trump administ",
+          0.011470556259155273
+        ],
+        [
+          "United States Army Europe and Africa\n\nUnited States Army Europe and Africa (USAREUR-AF) is an Army S",
+          0.0774545967578888
+        ],
+        [
+          "Mainz-Kastel\n\nMainz-Kastel is a district of the city Wiesbaden, which is the capital of the German s",
+          0.03217782825231552
+        ],
+        [
+          "Dvach\n\nDvach (', from \"dva\" \"two\" and \"chan\"), also known as 2ch, is the largest Russian anonymous i",
+          0.007464314345270395
+        ],
+        [
+          "Operation Kingpin (World War II)\n\nOperation Kingpin was part of the run-up to Operation Torch, the p",
+          0.04618346318602562
+        ],
+        [
+          "Gerald Burton Winrod\n\nGerald Burton Winrod (March 7, 1900 \u2013 November 11, 1957) was an American antis",
+          0.038692131638526917
+        ],
+        [
+          "Mandalay Thabin\n\nThe Mandalay Thabin () refers to the Mandalay-based dramatic arts industry, includi",
+          0.002799228997901082
+        ],
+        [
+          "Walter Light\n\nWalter J. Light (1927\u20131979) was an American timpanist, percussionist, and drummaker. A",
+          0.03459712490439415
+        ],
+        [
+          "Venezuela\n\nVenezuela (; ), officially the Bolivarian Republic of Venezuela (), is a country on the n",
+          -0.013479162938892841
+        ],
+        [
+          "Vienna Township, Trumbull County, Ohio\n\nVienna Township () is one of the twenty-four townships of Tr",
+          -0.006096677854657173
+        ],
+        [
+          "Berkeley, Illinois\n\nBerkeley (pronounced \"BURK-lee\") is a village located in Cook County, Illinois, ",
+          0.029405349865555763
+        ],
+        [
+          "James Francis McIntyre\n\nJames Francis Aloysius McIntyre (June 25, 1886 \u2013 July 16, 1979) was an Ameri",
+          0.009781306609511375
+        ],
+        [
+          "Bobby Breen\n\nIsadore Borsuk (November 4, 1927 \u2013 September 19, 2016), better known as Bobby Breen, wa",
+          0.022586340084671974
+        ],
+        [
+          "Latter Rain (post\u2013World War II movement)\n\nThe Latter Rain, also known as the New Order or the New Or",
+          0.050069794058799744
+        ],
+        [
+          "Critical reconstruction\n\nCritical Reconstruction is a theory of architecture and urbanism originally",
+          0.03475405275821686
+        ],
+        [
+          "G. Johannes Botterweck\n\nGerhard Johannes Botterweck (25 April 1917, in Rheydt \u2013 15 Ajpril 1981, in B",
+          0.03743292763829231
+        ],
+        [
+          "Feria de Agosto\n\nThe Feria de Agosto (\"August Fair\") or Feria de M\u00e1laga (\"M\u00e1laga Fair\") takes place ",
+          0.005087371449917555
+        ],
+        [
+          "Jean-Paul Sartre\n\nJean-Paul Charles Aymard Sartre (21 June 1905 \u2013 15 April 1980) was a French existe",
+          0.06303823739290237
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "World War II ended in 1945.",
+          "sent_idx": 0,
+          "sent": "World War II ended in 1945."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "World War II ended in 1945.",
+          "sent_idx": 0,
+          "sent": "World War II ended in 1945.",
+          "status": "Supported",
+          "max_sim": 0.7559409141540527,
+          "avg_topk_sim": 0.7146666646003723,
+          "topk_sents": [
+            [
+              "1945 is World",
+              0.7559409141540527
+            ],
+            [
+              "The 1945 is World.",
+              0.7417325377464294
+            ],
+            [
+              "1945: World",
+              0.7269177436828613
+            ],
+            [
+              "1945 equals World",
+              0.697717010974884
+            ],
+            [
+              "1938 is Inter-war",
+              0.6510251760482788
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  }
+]

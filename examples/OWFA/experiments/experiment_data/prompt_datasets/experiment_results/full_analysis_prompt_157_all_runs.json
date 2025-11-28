@@ -1,0 +1,3463 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 157,
+      "run_id": 0,
+      "timestamp": "2025-10-25T10:44:19.017391",
+      "prompt_data": {
+        "id": 73,
+        "query_category": "Geography",
+        "query_subcategory": "Landforms",
+        "topic": "Sahara Desert",
+        "template": "Name one protected area or landmark within {topic}.",
+        "prompt": "Name one protected area or landmark within Sahara Desert."
+      },
+      "prompt_hash": "66cd6b0e0e654c323a89e65ea8d25112"
+    },
+    "system_performance": {
+      "total_runtime": 25.706103563308716,
+      "answer_generation_runtime": 0.1945793628692627,
+      "alignment_consistency_scoring_runtime": 10.485808365046978,
+      "bm25_scoring_sorting_runtime": 0.012066658586263657,
+      "document_retrieval_merging_runtime": 0.2981621231883764,
+      "entity_based_doc_filtering_runtime": 8.06418470479548,
+      "entity_extraction_runtime": 0.012735819444060326,
+      "loading_resources_runtime": 7.276424020528793,
+      "maximal_span_matching_runtime": 2.0045143961906433,
+      "tokenize_answer_runtime": 0.0005126167088747025,
+      "fact_runtime": 0.5016696453094482,
+      "halluc_runtime": 4.819651126861572,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "The Sahara Desert hosts the **Tibesti Mountains**, a protected area known for its unique biodiversity and cultural heritage.\n",
+      "entities": [
+        [
+          "Sahara Desert",
+          "LOC"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ]
+      ],
+      "matched_docs_count": 9,
+      "facts_count": 4,
+      "claims_analyzed": 4,
+      "supported_claims": 0,
+      "unsupported_claims": 4,
+      "support_rate": 0.0,
+      "sentences_with_facts": 4
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Weather of 2010\n\nThe global weather activity of 2010 includes major meteorological events in the Ear",
+          0.03298456594347954
+        ],
+        [
+          "Sahara Desert ant\n\nThe Sahara Desert ant (Cataglyphis bicolor) is a desert-dwelling ant of the genus",
+          0.10337752848863602
+        ],
+        [
+          "Index of Algeria-related articles\n\nArticles (arranged alphabetically) related to Algeria include:\nA.",
+          0.0900287926197052
+        ],
+        [
+          "Cascade, Seattle\n\nCascade is an urban neighborhood abutting Downtown Seattle, Washington, United Sta",
+          -0.002121100202202797
+        ],
+        [
+          "David Happold\n\nDavid Christopher Dawber Happold, (born 19 April 1936 in Salisbury, Wiltshire, Englan",
+          0.058506518602371216
+        ],
+        [
+          "Amazon rainforest\n\nThe Amazon rainforest, also called Amazon jungle or Amazonia, is a moist broadlea",
+          0.054740697145462036
+        ],
+        [
+          "Morocco\n\nKingdom of Morocco, or simply known as Morocco\u00a0(Arabic:\u00a0\u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0645\u063a\u0631\u0628\u064a\u0629\u200e\u200e\u00a0\"al-Mamlakah al-",
+          0.07541470974683762
+        ],
+        [
+          "Unbreakable (TV series)\n\nUnbreakable is a 2008 reality television series presented by explorer Bened",
+          0.024747364223003387
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Sahara Desert hosts the Tibesti Mountains",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert hosts the **Tibesti Mountains**, a protected area known for its unique biodiversity and cultural heritage."
+        },
+        {
+          "fact": "Tibesti Mountains are a protected area",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert hosts the **Tibesti Mountains**, a protected area known for its unique biodiversity and cultural heritage."
+        },
+        {
+          "fact": "Tibesti Mountains are known for their unique biodiversity",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert hosts the **Tibesti Mountains**, a protected area known for its unique biodiversity and cultural heritage."
+        },
+        {
+          "fact": "Tibesti Mountains are known for their cultural heritage",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert hosts the **Tibesti Mountains**, a protected area known for its unique biodiversity and cultural heritage."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Sahara Desert hosts the Tibesti Mountains",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert hosts the **Tibesti Mountains**, a protected area known for its unique biodiversity and cultural heritage.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5464326739311218,
+          "avg_topk_sim": 0.4394643306732178,
+          "topk_sents": [
+            [
+              "Span_Text: Sahara Desert",
+              0.5464326739311218
+            ],
+            [
+              "The Span_Text is Sahara Desert.",
+              0.42100289463996887
+            ],
+            [
+              "The Xinjiang, Shanxi, Shaanxi and Hebei regions were already faceing drought and sandstorms earlier this month.\\nA major sandstorms hit both Mauritania, Senegal, the [[Gambia]], [[Guinea Bissau]], [[Guinea]] and inland",
+              0.41605886816978455
+            ],
+            [
+              "span_text is Sahara Desert",
+              0.4080774188041687
+            ],
+            [
+              "span_text equals Sahara Desert",
+              0.4057498574256897
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Tibesti Mountains are a protected area",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert hosts the **Tibesti Mountains**, a protected area known for its unique biodiversity and cultural heritage.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.42345982789993286,
+          "avg_topk_sim": 0.40005603432655334,
+          "topk_sents": [
+            [
+              "was entirely closed and there were also landslips on at the [[Manawatu Gorge]].",
+              0.42345982789993286
+            ],
+            [
+              "[[Sikhote-Alin Mountains]] were buried in snow as the [[weather system]] swept through Primorsky and Khabarovsk Krais, Russia.",
+              0.3975514769554138
+            ],
+            [
+              "The landslide struck villages on the slopes of [[Mount Elgon]], including [[Nameti]], [[Kubewo]], and [[Nankobe]].",
+              0.3954995572566986
+            ],
+            [
+              "The [[Onland Mountains]] and",
+              0.3950129449367523
+            ],
+            [
+              "[[Fife]], and heavily in the mountainous regions of [[Sakhalin Island]] on the 15th.",
+              0.38875624537467957
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Tibesti Mountains are known for their unique biodiversity",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert hosts the **Tibesti Mountains**, a protected area known for its unique biodiversity and cultural heritage.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.3580087721347809,
+          "avg_topk_sim": 0.33941784501075745,
+          "topk_sents": [
+            [
+              "Snowstorms probably also occurred in mountainous [[Bhutan]] and",
+              0.3580087721347809
+            ],
+            [
+              "The [[Onland Mountains]] and",
+              0.3548256754875183
+            ],
+            [
+              "[[Sikhote-Alin Mountains]] were buried in snow as the [[weather system]] swept through Primorsky and Khabarovsk Krais, Russia.",
+              0.3540249168872833
+            ],
+            [
+              "Heavy rainfall was reported all over the [[Hindu Kush]] mountains.",
+              0.3210386037826538
+            ],
+            [
+              "The landslide struck villages on the slopes of [[Mount Elgon]], including [[Nameti]], [[Kubewo]], and [[Nankobe]].",
+              0.30919119715690613
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Tibesti Mountains are known for their cultural heritage",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert hosts the **Tibesti Mountains**, a protected area known for its unique biodiversity and cultural heritage.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.3417487144470215,
+          "avg_topk_sim": 0.33368244767189026,
+          "topk_sents": [
+            [
+              "Heavy rainfall was reported all over the [[Hindu Kush]] mountains.",
+              0.3417487144470215
+            ],
+            [
+              "[[Sikhote-Alin Mountains]] were buried in snow as the [[weather system]] swept through Primorsky and Khabarovsk Krais, Russia.",
+              0.3403797149658203
+            ],
+            [
+              "The landslide struck villages on the slopes of [[Mount Elgon]], including [[Nameti]], [[Kubewo]], and [[Nankobe]].",
+              0.3309732973575592
+            ],
+            [
+              "The [[Onland Mountains]] and",
+              0.3277505338191986
+            ],
+            [
+              "The Regions is Northern.",
+              0.3275598883628845
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 157,
+      "run_id": 1,
+      "timestamp": "2025-10-25T10:46:02.221119",
+      "prompt_data": {
+        "id": 73,
+        "query_category": "Geography",
+        "query_subcategory": "Landforms",
+        "topic": "Sahara Desert",
+        "template": "Name one protected area or landmark within {topic}.",
+        "prompt": "Name one protected area or landmark within Sahara Desert."
+      },
+      "prompt_hash": "66cd6b0e0e654c323a89e65ea8d25112"
+    },
+    "system_performance": {
+      "total_runtime": 103.20346426963806,
+      "answer_generation_runtime": 0.44125890731811523,
+      "alignment_consistency_scoring_runtime": 47.389025166630745,
+      "bm25_scoring_sorting_runtime": 0.01763715222477913,
+      "document_retrieval_merging_runtime": 0.33042638562619686,
+      "entity_based_doc_filtering_runtime": 37.79521457850933,
+      "entity_extraction_runtime": 0.016717100515961647,
+      "loading_resources_runtime": 7.036948144435883,
+      "maximal_span_matching_runtime": 16.418475484475493,
+      "tokenize_answer_runtime": 0.000731760635972023,
+      "fact_runtime": 1.0055241584777832,
+      "halluc_runtime": 30.281116247177124,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "The Sahara Desert has several protected areas, but one notable landmark is the **Tibesti Mountains**, a natural reserve in Niger, known for its unique geological formations and biodiversity. Another significant site is the **A\u00efr Volcano**, a dormant volcano in Niger, recognized for its ecological and cultural importance.\n",
+      "entities": [
+        [
+          "Niger",
+          "GPE"
+        ],
+        [
+          "Sahara Desert",
+          "LOC"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ],
+        [
+          "The Sahara Desert",
+          "LOC"
+        ]
+      ],
+      "matched_docs_count": 291,
+      "facts_count": 8,
+      "claims_analyzed": 8,
+      "supported_claims": 0,
+      "unsupported_claims": 8,
+      "support_rate": 0.0,
+      "sentences_with_facts": 8
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Sahara Desert ant\n\nThe Sahara Desert ant (Cataglyphis bicolor) is a desert-dwelling ant of the genus",
+          0.09983670711517334
+        ],
+        [
+          "Index of Algeria-related articles\n\nArticles (arranged alphabetically) related to Algeria include:\nA.",
+          0.08988407254219055
+        ],
+        [
+          "Cascade, Seattle\n\nCascade is an urban neighborhood abutting Downtown Seattle, Washington, United Sta",
+          -0.0006477544084191322
+        ],
+        [
+          "David Happold\n\nDavid Christopher Dawber Happold, (born 19 April 1936 in Salisbury, Wiltshire, Englan",
+          0.059273261576890945
+        ],
+        [
+          "Amazon rainforest\n\nThe Amazon rainforest, also called Amazon jungle or Amazonia, is a moist broadlea",
+          0.06042446941137314
+        ],
+        [
+          "Morocco\n\nKingdom of Morocco, or simply known as Morocco\u00a0(Arabic:\u00a0\u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0645\u063a\u0631\u0628\u064a\u0629\u200e\u200e\u00a0\"al-Mamlakah al-",
+          0.07589874416589737
+        ],
+        [
+          "Unbreakable (TV series)\n\nUnbreakable is a 2008 reality television series presented by explorer Bened",
+          0.016057485714554787
+        ],
+        [
+          "SS John Randolph\n\nSS \"John Randolph\" was a Liberty ship built in the United States during World War ",
+          0.004792611114680767
+        ],
+        [
+          "AS Douanes (Niger)\n\nAS Douanes (fr:\"Association Sportive des Douanes de Niamey\"\u00a0\u2013 en:\"Niamey Customs",
+          0.0709526538848877
+        ],
+        [
+          "Episcopal Conference of Burkina Faso and Niger\n\nThe local assembly of bishops is the Episcopal Confe",
+          0.047322556376457214
+        ],
+        [
+          "F\u00e9d\u00e9ration des cheminots de l'A.O.F\n\nF\u00e9d\u00e9ration des cheminots de l'A.O.F ('Railway Workers Federatio",
+          0.041098907589912415
+        ],
+        [
+          "Independent city\n\nAn independent city or independent town is a city or town that does not form part ",
+          0.0656069964170456
+        ],
+        [
+          "2017 FIFA U-17 World Cup squads\n\nThe following is a list of all the squads of the national teams par",
+          0.00915328785777092
+        ],
+        [
+          "Islamist insurgency in the Sahel\n\nIslamist insurgency in the Sahel or Jihadist Insurgencies in the S",
+          0.07790243625640869
+        ],
+        [
+          "Abidjan-Ouagadougou railway\n\nThe Abidjan-Niger Railway is a single-track metre gauge line in francop",
+          0.035770706832408905
+        ],
+        [
+          "Pre-imperial Mali\n\nPre-imperial Mali refers to the period of history before the establishment of the",
+          0.08157414197921753
+        ],
+        [
+          "Congress for the Republic (Niger)\n\nThe Congress for the Republic (, CPR-Inganci) is a political part",
+          0.0383932888507843
+        ],
+        [
+          "Alternatives\n\nFounded in 1994, Alternatives, Action and Communication Network for International Deve",
+          0.033934757113456726
+        ],
+        [
+          "African Americans\n\nAfrican Americans (also referred to as Black Americans and Afro-Americans) are an",
+          0.0125203225761652
+        ],
+        [
+          "List of top-division football clubs in CAF countries\n\nThis is a list of top-division association foo",
+          0.06618112325668335
+        ],
+        [
+          "History of the wheel in Africa\n\nThe wheel in Africa was used, to various extents, throughout the his",
+          0.0778169333934784
+        ],
+        [
+          "List of United States military bases\n\nThis is a list of military installations owned or used by the ",
+          0.05845307558774948
+        ],
+        [
+          "Phyllanthus maderaspatensis\n\nPhyllanthus maderaspatensis is a perennial herbaceous species of plant ",
+          0.030995391309261322
+        ],
+        [
+          "List of state leaders in the 17th century\n\nThis is a list of state leaders in the 17th century (1601",
+          0.02665514126420021
+        ],
+        [
+          "Ministry of Interior, Public Safety and Decentralization (Niger)\n\nThe Ministry of Interior, Public S",
+          0.08375896513462067
+        ],
+        [
+          "Orano Cycle\n\nOrano Cycle, formerly COGEMA (\"Compagnie g\u00e9n\u00e9rale des mati\u00e8res nucl\u00e9aires\") and Areva N",
+          0.028402157127857208
+        ],
+        [
+          "Kayes Region\n\nKayes Region (Bambara: \u07de\u07ca\u07e6\u07cc \u07d8\u07cc\u07e3\u07cb\u07d6\u07ca tr. Kayi Dineja) is one of eight first level nation",
+          0.08026227355003357
+        ],
+        [
+          "Bah\u00e1\u02bc\u00ed Faith in Africa\n\nThe history of the Bah\u00e1\u02bc\u00ed Faith in Africa dates back to the lifetimes of the",
+          0.06972780078649521
+        ],
+        [
+          "Nigerien nationality law\n\nNigerien nationality law is regulated by the Constitution of Niger, as ame",
+          0.06811939179897308
+        ],
+        [
+          "Niger national football team\n\nThe Niger national football team represents Niger in international foo",
+          0.08471132814884186
+        ],
+        [
+          "Niger River\n\nThe Niger River is the main river of western Africa. It is over 4180 km (2500 miles) lo",
+          0.08304431289434433
+        ],
+        [
+          "Convoy QP 13\n\nConvoy QP 13 was an Arctic convoy of the PQ/QP series which ran during the Second Worl",
+          -0.00894836150109768
+        ],
+        [
+          "HMS Niger (1846)\n\nHMS \"Niger\" was originally slated to be built as a Sampson designed sloop; however",
+          0.030525313690304756
+        ],
+        [
+          "Arewa (Niger)\n\nArewa is a small pre-colonial animist dominated state of the Dallol Maouri valley of ",
+          0.08575303852558136
+        ],
+        [
+          "2018\u201319 Super Ligue (Niger)\n\nThe 2018\u201319 Super Ligue is the 49nd season (since independence) of the ",
+          0.052825137972831726
+        ],
+        [
+          "Mining accident\n\nA mining accident is an accident that occurs during the process of mining minerals ",
+          0.040133386850357056
+        ],
+        [
+          "Prevalence of female genital mutilation\n\nFemale genital mutilation (FGM), also known as female genit",
+          0.05041125416755676
+        ],
+        [
+          "Edward Foote\n\nVice-Admiral Sir Edward James Foote, KCB (20 April 1767 \u2013 23 May 1833) was a prominent",
+          -0.0014304019277915359
+        ],
+        [
+          "Fort Andrew\n\nFort Andrew is a former fort built as Gurnet Fort in 1776 for the American Revolutionar",
+          0.01803535968065262
+        ],
+        [
+          "James Walker (Royal Navy officer)\n\nRear-Admiral James Walker CB, CvTE (1764 \u2013 13 July 1831) was an o",
+          -0.0070877717807888985
+        ],
+        [
+          "List of state leaders in the 19th century (1801\u20131850)\n\nThis is a list of state leaders in the 19th c",
+          0.03139349818229675
+        ],
+        [
+          "Le R\u00e9publicain (Niger)\n\nLe R\u00e9publicain is a French-language weekly newspaper in the Nigerien capital",
+          0.06993796676397324
+        ],
+        [
+          "Geography of Niger\n\nNiger is a landlocked nation in West Africa located along the border between the",
+          0.12794721126556396
+        ],
+        [
+          "Valeria gens\n\nThe gens Valeria was a patrician family at ancient Rome, prominent from the very begin",
+          0.008752606809139252
+        ],
+        [
+          "Benedict the Moor\n\nBenedict the Moor (; 1526 \u2013 4 April 1589) was a Sicilian Franciscan friar who is ",
+          0.010311942547559738
+        ],
+        [
+          "HMS Niger (J442)\n\nHMS \"Niger\" (J442) was a reciprocating engine-powered during the Second World War.",
+          0.024611210450530052
+        ],
+        [
+          "Idiosoma nigrum\n\nIdiosoma nigrum, also called black rugose trapdoor spider, occurs only in south-wes",
+          0.04481469839811325
+        ],
+        [
+          "International Linguistics Olympiad\n\nThe International Linguistics Olympiad (IOL) is one of the Inter",
+          -0.005022148136049509
+        ],
+        [
+          "Scouting/BSA/Citizenship in the World Merit Badge\n\nRequirement 1.\nThis is also a subjective question",
+          0.018058042973279953
+        ],
+        [
+          "Race and ethnicity in censuses\n\nMany countries and national censuses currently enumerate or have pre",
+          0.043825577944517136
+        ],
+        [
+          "List of political families\n\nThis is an incomplete list of prominent political families. Monarchical ",
+          0.011731009930372238
+        ],
+        [
+          "Circumcision in Africa\n\nCircumcision in Africa, and the rites of initiation in Africa, as well as \"t",
+          0.06171464920043945
+        ],
+        [
+          "Rally for France (Niger)\n\nThe Rally for France (, RPF) was a political party in Niger.\nHistory.\nFoun",
+          0.03807194530963898
+        ],
+        [
+          "Niger\u2013Nigeria relations\n\nNiger\u2013Nigeria relations refer to the current and historical relationship be",
+          0.09889359027147293
+        ],
+        [
+          "Stade Wobi Bobo-Dioulasso\n\nStade Wobi Bobo-Dioulasso is a stadium in Bobo Dioulasso, Burkina Faso. I",
+          0.04379478842020035
+        ],
+        [
+          "Prostitution in Africa\n\nThe legal status of prostitution in Africa varies widely. It is frequently c",
+          0.06535160541534424
+        ],
+        [
+          "Health in Niger\n\nNiger is a landlocked country located in West Africa and has Libya, Chad, Nigeria, ",
+          0.09533057361841202
+        ],
+        [
+          "Niger Armed Forces\n\nThe Niger Armed Forces () (FAN) includes military armed force service branches (",
+          0.08475252240896225
+        ],
+        [
+          "Niger\u2013Spain relations\n\nNiger\u2013Spain relations are the bilateral and diplomatic relations between thes",
+          0.07396866381168365
+        ],
+        [
+          "Belliena gens\n\nThe gens Belliena or Billiena was a minor plebeian family at ancient Rome. \"Bellienus",
+          -0.007197740022093058
+        ],
+        [
+          "John Bentinck\n\nJohn Albert Bentinck (29 December 1737 \u2013 23 September 1775) was an officer of the Roy",
+          -0.023739546537399292
+        ],
+        [
+          "George Dundas (Royal Navy officer)\n\nRear Admiral Hon. George Heneage Lawrence Dundas CB (8 September",
+          -0.011970975436270237
+        ],
+        [
+          "Rally for Democracy and Progress (Niger)\n\nThe Rally for Democracy and Progress (, RDP-Jama'a) is a p",
+          0.032192230224609375
+        ],
+        [
+          "Young Pioneers (Niger)\n\nThe Young Pioneers/\"Jeunes Pionniers\" of Niger (1961\u20131974) was a non-communi",
+          0.06063880771398544
+        ],
+        [
+          "Farsuleia gens\n\nThe gens Farsuleia was an obscure plebeian family at ancient Rome, known chiefly fro",
+          0.027110401540994644
+        ],
+        [
+          "B\u00e9char\n\nB\u00e9char () is the capital city of B\u00e9char Province, Algeria. It is also a commune, coextensive",
+          0.07863009721040726
+        ],
+        [
+          "Gabriel Omer Descemet\n\nGabriel Omer Descemet (December 1, 1879\u20141961) was a Senegalese colonial admin",
+          0.04501740634441376
+        ],
+        [
+          "Beer in Africa\n\nBeer in Africa, especially lager, is produced commercially in most African countries",
+          0.056108564138412476
+        ],
+        [
+          "USS Warren (1775)\n\nThe first USS \"Warren\" was a schooner that served in the American Revolutionary W",
+          0.0012104688212275505
+        ],
+        [
+          "Agence Nationale de l'Aviation Civile (Niger)\n\nAgence Nationale de l'Aviation Civil (ANAC-Niger) is ",
+          0.07076018303632736
+        ],
+        [
+          "Autorit\u00e9 de R\u00e9gulation des Communications \u00c9lectroniques et de la Poste (Niger)\n\nThe Autorit\u00e9 de R\u00e9gu",
+          0.05407211184501648
+        ],
+        [
+          "Mechta-Afalou\n\nMechta-Afalou (Mechtoid) or Paleo-Berber are a population that inhabited parts of Nor",
+          0.061421506106853485
+        ],
+        [
+          "Hausa language\n\nHausa (;/; Ajami: ) is a Chadic language spoken by the Hausa people in the northern ",
+          0.05525843799114227
+        ],
+        [
+          "2013 Africa Cup of Nations squads\n\nThe 2013 Africa Cup of Nations was an international football tour",
+          0.04121504724025726
+        ],
+        [
+          "CURE International\n\nCURE International is a Christian nonprofit organization based in Grand Rapids, ",
+          0.01783091016113758
+        ],
+        [
+          "Weather of 2010\n\nThe global weather activity of 2010 includes major meteorological events in the Ear",
+          0.027293886989355087
+        ],
+        [
+          "Afro-Asians\n\nAfro-Asians, African Asians or simply Black Asians, often referred to as \"Blasians\", ar",
+          0.047439079731702805
+        ],
+        [
+          "Lux-Development\n\nLux-Development S.A., better known as LuxDev, is the aid and development agency of ",
+          0.04070275276899338
+        ],
+        [
+          "2017\u201318 Ligue 1 (Niger)\n\nThe 2017\u201318 Ligue 1 season is the 48th edition (since independence) of the ",
+          0.05397893488407135
+        ],
+        [
+          "Elosuchus\n\nElosuchus is an extinct genus of neosuchian crocodyliform that lived during the Middle Cr",
+          0.0650303065776825
+        ],
+        [
+          "Constantin Al. Ionescu-Caion\n\nConstantin Al. Ionescu-Caion (, born Constantin Alexandru Ionescu and ",
+          0.00020820985082536936
+        ],
+        [
+          "Mauritania\n\nMauritania is a country in northwest Africa. The capital city, which is also the biggest",
+          0.08535660058259964
+        ],
+        [
+          "Charles Houdaille\n\nCharles Fran\u00e7ois Maurice Houdaille (1858\u20131916) was a French army officer. An engi",
+          0.06798987090587616
+        ],
+        [
+          "Arbor Day\n\nArbor Day (or Arbour Day in some countries) is a secular day of observance in which indiv",
+          0.018630413338541985
+        ],
+        [
+          "Anti-Arabism\n\nAnti-Arabism, Anti-Arab sentiment, or Arabophobia includes opposition to, dislike, fea",
+          0.024578064680099487
+        ],
+        [
+          "Architecture of Africa\n\nLike other aspects of the culture of Africa, the architecture of Africa is e",
+          0.09161017835140228
+        ],
+        [
+          "HMS Niger (1892)\n\nHMS \"Niger\" was a torpedo gunboat launched in 1892, converted to a minesweeper in ",
+          0.028703484684228897
+        ],
+        [
+          "Head-directionality parameter\n\nIn linguistics, head directionality is a proposed parameter that clas",
+          -0.015239098109304905
+        ],
+        [
+          "HMS Niger (1759)\n\nHMS \"Niger\" was a 32-gun fifth rate frigate of the Royal Navy. \nHistory.\nShe was l",
+          0.04826972261071205
+        ],
+        [
+          "John Monkton\n\nRear-Admiral John Monkton (c. 1754 \u2013 October 1826) was a Royal Navy officer of the lat",
+          -0.0053000375628471375
+        ],
+        [
+          "Edward Griffith Colpoys\n\nVice Admiral Sir Edward Griffith Colpoys KCB (c. 1767 \u2013 8 October 1832) was",
+          -0.011489953845739365
+        ],
+        [
+          "Stephen Hadley\n\nStephen John Hadley (born February 13, 1947) is an American attorney and senior gove",
+          0.016467928886413574
+        ],
+        [
+          "Economy of Niger\n\nThe Gross Domestic Product (GDP) of Niger was $13.68 billion US dollars in 2020, a",
+          0.08712489902973175
+        ],
+        [
+          "Mediator of the Republic (Niger)\n\nThe Mediator of the Republic of Niger is a government appointed po",
+          0.06555892527103424
+        ],
+        [
+          "Niger\n\nNiger or the Niger ( , ), officially the Republic of the Niger (, ), is a landlocked country ",
+          0.11126276850700378
+        ],
+        [
+          "Universal Decimal Classification\n\nThe Universal Decimal Classification (UDC) is a bibliographic and ",
+          0.012292949482798576
+        ],
+        [
+          "Onyema Ugochukwu\n\nOnyema Ugochukwu (born 9 November 1944) is a Nigerian economist, journalist, and p",
+          0.03782982379198074
+        ],
+        [
+          "2009 West Africa floods\n\nThe 2009 West Africa floods are a natural disaster that began in June 2009 ",
+          0.07550667226314545
+        ],
+        [
+          "COVID-19 timeline by country in Africa\n\n&lt;/noinclude&gt;\nThe &lt;includeonly&gt;pandemic&lt;/inclu",
+          0.030579570680856705
+        ],
+        [
+          "2020s in African political history\n\nThe political history of Africa in the 2020s covers political ev",
+          0.057269468903541565
+        ],
+        [
+          "HMS Niger (J73)\n\nHMS \"Niger\" was a of the Royal Navy. She was launched in 1936 and was sunk during t",
+          0.039412468671798706
+        ],
+        [
+          "List of state leaders in the 16th century\n\nThis is a list of state leaders in the 16th century (1501",
+          0.022343285381793976
+        ],
+        [
+          "Alexander Boldizar\n\nAlexander Boldizar (born in Czechoslovakia, now Slovak Republic, 1971) is a writ",
+          0.024575751274824142
+        ],
+        [
+          "African hip hop\n\nHip hop music has been popular in Africa since the early 1980s due to widespread Af",
+          0.048358455300331116
+        ],
+        [
+          "Moussa Kaka\n\nMoussa Kaka is a Nigerien radio journalist and director of Maradi based station Saraoun",
+          0.057688452303409576
+        ],
+        [
+          "Benue\u2013Congo languages\n\nBenue\u2013Congo (sometimes called East Benue\u2013Congo) is a major branch of the Volt",
+          0.06414943933486938
+        ],
+        [
+          "Douglas A. Hartwick\n\nDouglas Alan Hartwick (born 1950) is a business and NGO consultant, lecturer, a",
+          0.01362541038542986
+        ],
+        [
+          "Niger men's national basketball team\n\nThe Niger national basketball team represents Niger in interna",
+          0.07097578048706055
+        ],
+        [
+          "Languages of Niger\n\nNiger has 11 official languages, with French being the official language and Hau",
+          0.08132714033126831
+        ],
+        [
+          "Simeon Niger\n\nSimon Niger is a person in the Book of Acts in the New Testament. He is mentioned in A",
+          0.032246172428131104
+        ],
+        [
+          "Samuel Jackson (Royal Navy officer)\n\nRear-Admiral Samuel Jackson (1775\u201316 January 1845) was a Royal ",
+          0.00869840756058693
+        ],
+        [
+          "Earl of Richmond\n\nThe now-extinct title of Earl of Richmond was created many times in the Peerage of",
+          -0.0210392065346241
+        ],
+        [
+          "List of state leaders in the 18th century\n\nThis is a list of state leaders in the 18th century (1701",
+          0.029429128393530846
+        ],
+        [
+          "Lyc\u00e9e La Fontaine (Niger)\n\nLyc\u00e9e La Fontaine in Niamey, Niger, is a French-speaking international sc",
+          0.06276163458824158
+        ],
+        [
+          "Blue Mountains (Niger)\n\nThe Blue Mountains (, Tamasheq: Izouzaouene, Izouzaoenehe) are an outcrop of",
+          0.14626049995422363
+        ],
+        [
+          "Ministry of National Competitiveness and the fight against the High Cost of Life (Niger)\n\nThe Minist",
+          0.05629058554768562
+        ],
+        [
+          "Tillab\u00e9ri Region\n\nTillab\u00e9ri (var. \"Tillab\u00e9ry\") is one of the eight Regions of Niger; the capital of ",
+          0.11013231426477432
+        ],
+        [
+          "2015\u201316 Ligue 1 (Niger)\n\nThe 2015\u201316 Ligue 1 season is the top level of football competition in Nige",
+          0.06271504610776901
+        ],
+        [
+          "Mochlus mocquardi\n\nMochlus mocquardi, also known as Mocquard's writhing skink, is a species of skink",
+          0.05055276304483414
+        ],
+        [
+          "Smart Food\n\nSmart Food is a global initiative led by the ICRISAT, a member of the CGIAR System Organ",
+          0.042951859533786774
+        ],
+        [
+          "2011 African Nations Championship squads\n\nBelow is a list of squads used in the 2011 African Nations",
+          0.055604979395866394
+        ],
+        [
+          "Transport in Ivory Coast\n\nIvory Coast invested remarkably in its transport system. Transport Infrast",
+          0.048193998634815216
+        ],
+        [
+          "Gao Empire\n\nThe Gao Empire preceded the Songhai Empire in the region of the Middle Niger. It owes it",
+          0.06412267684936523
+        ],
+        [
+          "Africable\n\nAfricable is a free-to-air, French-language, pan-African TV-channel headquartered in Bama",
+          0.053213950246572495
+        ],
+        [
+          "Thi\u00e8s\n\nThi\u00e8s (; ; Noon: \"Chess\") is the third largest city in Senegal with a population officially e",
+          0.07012735307216644
+        ],
+        [
+          "HMS Tiger (1849)\n\nHMS \"Tiger\" was a steam frigate of the British Royal Navy launched in 1849, which ",
+          -0.02561330236494541
+        ],
+        [
+          "William Odgers\n\nWilliam Odgers VC (14 February 1834 \u2013 20 December 1873) was a Royal Navy sailor and ",
+          0.01749323680996895
+        ],
+        [
+          "List of state leaders in the 19th century (1851\u20131900)\n\nThis is a list of state leaders in the 19th c",
+          0.039801232516765594
+        ],
+        [
+          "Sub-Saharan Africa\n\nSub-Saharan Africa is, geographically, the area and regions of the continent of ",
+          0.09388568997383118
+        ],
+        [
+          "Population history of West Africa\n\nThe population history of West Africa is composed of West African",
+          0.08951439708471298
+        ],
+        [
+          "List of state leaders in the 20th century (1901\u20131950)\n\nThis is a list of state leaders in the 20th c",
+          0.03782857954502106
+        ],
+        [
+          "List of Roman cognomina\n\nThis is a list of Roman cognomina.\nA.\nAbercius, \nAbito,\nAbundantius,\nAbundi",
+          -0.002335165860131383
+        ],
+        [
+          "List of companies of Niger\n\nNiger, officially the Republic of Niger, is a landlocked country in West",
+          0.10797980427742004
+        ],
+        [
+          "Ancient history\n\nAncient history is a time period from the beginning of writing and recorded human h",
+          0.026816610246896744
+        ],
+        [
+          "Geographical distribution of French speakers\n\nFrench language became an international language in th",
+          0.03451921418309212
+        ],
+        [
+          "Niger at the 2021 Islamic Solidarity Games\n\nNiger participates in the 2021 Islamic Solidarity Games ",
+          0.06082264333963394
+        ],
+        [
+          "Union des Femmes du Niger\n\nThe Union des Femmes du Niger (UFN) was a women's organisation in Niger, ",
+          0.05515814200043678
+        ],
+        [
+          "Iwellemmedan people\n\nThe Iwellemmedan (\"Iw\u0259ll\u0259m\u0259d\u01cen\"), also spelled Iullemmeden, Aulliminden, Ouilli",
+          0.056417740881443024
+        ],
+        [
+          "Algeria\u2013Niger border\n\nThe Algeria\u2013Niger border is in length and runs from the tripoint with Mali in ",
+          0.09512610733509064
+        ],
+        [
+          "Expo 2016\n\nExpo 2016 was an international horticultural exposition held in Antalya, Turkey. Under th",
+          0.029393568634986877
+        ],
+        [
+          "List of countries and territories where Arabic is an official language\n\nArabic and its different dia",
+          0.039745159447193146
+        ],
+        [
+          "2009 African U-17 Championship squads\n\nGuinea.\nCoach: S\u00e9kou Sompar\u00e9\nBurkina Faso.\nCoach: Roberto Dan",
+          0.04421493411064148
+        ],
+        [
+          "Foreign relations of Niger\n\nNiger pursues a moderate foreign policy and maintains friendly relations",
+          0.08739418536424637
+        ],
+        [
+          "Libya\u2013Niger border\n\nThe Libya\u2013Niger border is in length and runs from the tripoint with Algeria in t",
+          0.09262559562921524
+        ],
+        [
+          "Terra nullius\n\nTerra nullius (, plural \"terrae nullius\") is a Latin expression meaning \"nobody's lan",
+          0.056534506380558014
+        ],
+        [
+          "COMINAK\n\nCOMINAK (Compagnie mini\u00e8re d'Akokan) is a national uranium mining company of Niger.\nIt is a",
+          0.06404256820678711
+        ],
+        [
+          "HMS Basilisk (1848)\n\nHMS \"Basilisk\" was a first-class paddle sloop of the Royal Navy, built at the W",
+          -0.02687927335500717
+        ],
+        [
+          "Halcyon-class minesweeper\n\nThe \"Halcyon\" class was a class of 21 oil-fired minesweepers (officially,",
+          -0.008848652243614197
+        ],
+        [
+          "Wikibooks:AutoWikiBrowser/Typos\n\nNew Additions.\n&lt;Typo word=\"-ality\" find=\"\\b([A-Za-z]*)aili?t(?&l",
+          0.0068919542245566845
+        ],
+        [
+          "Economic Community of West African States\n\nThe Economic Community of West African States (ECOWAS; al",
+          0.061230119317770004
+        ],
+        [
+          "Kwa languages\n\nThe Kwa languages, often specified as New Kwa, are a proposed but as-yet-undemonstrat",
+          0.05203178897500038
+        ],
+        [
+          "Red-fronted gazelle\n\nThe red-fronted gazelle (Eudorcas rufifrons) is widely but unevenly distributed",
+          0.06613202393054962
+        ],
+        [
+          "HMS Sabrina (1806)\n\nHMS \"Sabrina\" was an 18-gun Royal Navy ship-sloop of the \"Cormorant\"-class, laun",
+          -0.018115520477294922
+        ],
+        [
+          "Sturzkampfgeschwader 2\n\n\"Sturzkampfgeschwader\" 2 (StG 2) \"Immelmann\" was a Luftwaffe dive bomber-win",
+          0.008754782378673553
+        ],
+        [
+          "2005 in Africa\n\nInternational organisations.\nAfrican Union.\nSeveral decisions were made during the s",
+          0.056191638112068176
+        ],
+        [
+          "Espoir FC (Niger)\n\nEspoir FC is a Nigerien football club based in Zinder. Their home games are playe",
+          0.06680268049240112
+        ],
+        [
+          "Social Democratic Party (Niger)\n\nThe Social Democratic Party (, PSD-Bassira) is a political party in",
+          0.045116934925317764
+        ],
+        [
+          "Yahaya Bello\n\nYahaya Adoza Bello (born June 18th, 1975) is a Nigerian businessman and politician who",
+          0.0409490168094635
+        ],
+        [
+          "Mediterranean\u2013Niger Railway\n\nThe Mediterranean-Niger-Railway (MN) (French: \"Chemins de Fer de la M\u00e9d",
+          0.07535918056964874
+        ],
+        [
+          "Capital districts and territories\n\nA capital district, capital region or capital territory is normal",
+          0.03486005961894989
+        ],
+        [
+          "2019 U-20 Africa Cup of Nations squads\n\nThe 2019 Africa U-20 Cup of Nations is an international asso",
+          0.04929076135158539
+        ],
+        [
+          "Peter Rainier (Royal Navy officer, born 1784)\n\nCaptain Peter Rainier (24 August 1784\u201313 April 1836) ",
+          0.014181867241859436
+        ],
+        [
+          "James Hillyar\n\nAdmiral Sir James Hillyar KCB KCH (29 October 1769 \u2013 10 July 1843) was a prominent Br",
+          -0.005595979746431112
+        ],
+        [
+          "Battle for Lake Tanganyika\n\nThe Battle for Lake Tanganyika was a series of naval engagements that to",
+          0.03092651441693306
+        ],
+        [
+          "Movement for Democracy and Progress (Niger)\n\nThe Movement for Democracy and Progress (, MDP-Alkawali",
+          0.02246999181807041
+        ],
+        [
+          "2016\u201317 Ligue 1 (Niger)\n\nThe 2016\u201317 Ligue 1 season is the top level of football competition in Nige",
+          0.05790579319000244
+        ],
+        [
+          "Kunda people\n\nLocation.\nThe Kunda or Akunda people are an ethnic group of Mambwe District of Eastern",
+          0.039392419159412384
+        ],
+        [
+          "Arthur Cochrane (Royal Navy officer)\n\nAdmiral Sir Arthur Auckland Leopold Pedro Cochrane, (24 Septem",
+          -0.017762450501322746
+        ],
+        [
+          "Afel Bocoum\n\nAfel Bocoum (born 1955) is a musician from Mali, noted as a singer and guitarist. He be",
+          0.04371720179915428
+        ],
+        [
+          "Gendarmerie Nationale (Niger)\n\nThe Gendarmerie Nationale () is the national gendarmerie of Niger. Th",
+          0.07840991020202637
+        ],
+        [
+          "Nilo-Saharan languages\n\nThe Nilo-Saharan languages are a proposed family of African languages spoken",
+          0.07554757595062256
+        ],
+        [
+          "Angolasaurus\n\nAngolasaurus (\"Angola lizard\") is an extinct genus of mosasaur. Definite remains from ",
+          0.037122130393981934
+        ],
+        [
+          "World War II by country\n\nAlmost every country in the world participated in World War II. Most were n",
+          0.02655833214521408
+        ],
+        [
+          "Internet censorship and surveillance in Africa\n\nThis list of Internet censorship and surveillance in",
+          0.0562543161213398
+        ],
+        [
+          "Spinophorosaurus\n\nSpinophorosaurus is a genus of sauropod dinosaur that lived in what is now Niger d",
+          0.024531185626983643
+        ],
+        [
+          "Audrey Ajose\n\nAudrey Olatokunbo Ajose (born c. 1937) is a Nigerian lawyer and writer. She served as ",
+          0.0413927286863327
+        ],
+        [
+          "Action of 25 January 1797\n\nThe action of 25 January 1797 was a minor naval battle of the French Revo",
+          -0.005308395251631737
+        ],
+        [
+          "Junkers Ju 87\n\nThe Junkers Ju 87 or Stuka (from \"Sturzkampfflugzeug\", \"dive bomber\") is a German div",
+          -0.0008306950330734253
+        ],
+        [
+          "Union for Democracy and the Republic (Niger)\n\nThe Union for Democracy and the Republic (, UDR-Tabbat",
+          0.04092530906200409
+        ],
+        [
+          "Ages of consent in Africa\n\nThe age of consent in Africa for sexual activity varies by jurisdiction a",
+          0.0593218132853508
+        ],
+        [
+          "Global Alliance of NGOs for Road Safety\n\nThe Global Alliance of NGOs for Road Safety is a collection",
+          0.03156404569745064
+        ],
+        [
+          "Niger national rugby union team\n\nThe Niger national rugby union team represents Niger in internation",
+          0.0773322805762291
+        ],
+        [
+          "Shell Nigeria\n\nShell Nigeria is the common name for Shell plc's Nigerian operations carried out thro",
+          0.07121223956346512
+        ],
+        [
+          "Niger Coast Protectorate\n\nThe Niger Coast Protectorate was a British protectorate in the Oil Rivers ",
+          0.08151739835739136
+        ],
+        [
+          "Ficus rubra\n\nFicus rubra (aka red affouche or affouche rouge) is a species of flowering plant in the",
+          0.04093031585216522
+        ],
+        [
+          "Niger at the 2012 Summer Olympics\n\nNiger competedwith six athletes in five sports at the 2012 Summer",
+          0.03353029862046242
+        ],
+        [
+          "Nominal TAM\n\nNominal TAM is the indication of tense\u2013aspect\u2013mood by inflecting a noun, rather than a ",
+          0.022302422672510147
+        ],
+        [
+          "Prehistoric West Africa\n\nThe prehistory of West Africa spans from the earliest human presence in the",
+          0.08243213593959808
+        ],
+        [
+          "List of linguistic rights in African constitutions\n\nLinguistic rights in Africa are stated in consti",
+          0.07373718917369843
+        ],
+        [
+          "International Postage Meter Stamp Catalog/Niger\n\n=Niger=\n&lt;br&gt;\n1. Satas \u201cR\u201d (MV), 1960. [$10]\n3",
+          0.07986965775489807
+        ],
+        [
+          "Kouroussa\n\nKouroussa or Kurussa (N\u2019ko: \u07de\u07d9\u07ce\u07ec\u07db\u07ca\u07eb) is a town located in northeastern Guinea, and is the",
+          0.058910831809043884
+        ],
+        [
+          "1992 Nigerian Senate elections in Niger State\n\nThe 1992 Nigerian Senate election in Niger State was ",
+          0.047788724303245544
+        ],
+        [
+          "2019 Nigerian gubernatorial elections\n\nThe 2019 Nigerian gubernatorial elections were held for state",
+          0.032825253903865814
+        ],
+        [
+          "David Price (South African cricketer)\n\nDavid Price (13 August 1910 \u2013 6 July 1942) was a South Africa",
+          0.02011849917471409
+        ],
+        [
+          "Rashid Seidu\n\nRashid Seidu (born 14 September 1995) is a Ghanaian professional footballer who plays ",
+          0.06060414761304855
+        ],
+        [
+          "Child soldiers in Africa\n\nChild soldiers in Africa refers to the military use of children under the ",
+          0.049320172518491745
+        ],
+        [
+          "Religion in Niger\n\nIslam is the most followed religion in Niger and is practiced by 99% of the popul",
+          0.08719073981046677
+        ],
+        [
+          "Filadelfia Oslo\n\nFiladelfia Oslo or Filadelfia Church Oslo () is a Christian church associated with ",
+          0.012229906395077705
+        ],
+        [
+          "Takieta\n\nTaki\u00e9ta is a town in south central Niger, in Mirriah Department, Zinder Region. It lies alo",
+          0.10521773993968964
+        ],
+        [
+          "Khepera (album)\n\nKhepera is an album by the American pianist Randy Weston, released in 1998. The alb",
+          0.039589498192071915
+        ],
+        [
+          "2003 Nigerian Senate elections in Niger State\n\nThe 2003 Nigerian Senate election in Niger State was ",
+          0.05048231780529022
+        ],
+        [
+          "Gbe languages\n\nThe Gbe languages (pronounced ) form a cluster of about twenty related languages stre",
+          0.051094960421323776
+        ],
+        [
+          "Nupe language\n\nNupe (also known as \"Anufe, Nupenci, Nyinfe, Tapa\") is a Volta\u2013Niger language of the ",
+          0.06858675181865692
+        ],
+        [
+          "Samuel Nicholson\n\nSamuel Nicholson (1743 \u2013 December 28, 1811) was an officer in the Continental Navy",
+          -0.005860474426299334
+        ],
+        [
+          "First Nigerian Republic\n\nThe First Republic was the republican government of Nigeria between 1963 an",
+          0.07780031114816666
+        ],
+        [
+          "Nicholas Delpopolo\n\nNicholas \"Nick\" Delpopolo (born February 8, 1989) is an American judoka. He comp",
+          -0.005523322615772486
+        ],
+        [
+          "Niger\u2013Congo languages\n\nNiger\u2013Congo is a hypothetical language family spoken over the majority of sub",
+          0.07368337363004684
+        ],
+        [
+          "Tuareg rebellion (1990\u20131995)\n\nFrom 1990 to 1995, a rebellion by various Tuareg groups took place in ",
+          0.08540204167366028
+        ],
+        [
+          "National Peace Corps Association\n\nNational Peace Corps Association is an American nonprofit organiza",
+          0.03238356485962868
+        ],
+        [
+          "Anglican Diocese on the Niger\n\nThe Anglican Diocese on the Niger is the mother diocese (oldest dioce",
+          0.0595833919942379
+        ],
+        [
+          "Hungarian noun phrase\n\nThis page is about noun phrases in Hungarian grammar.\nSyntax.\nThe order of el",
+          0.008486486971378326
+        ],
+        [
+          "Sir Charles Cotton, 5th Baronet\n\nSir Charles Cotton, 5th Baronet (June 1753 \u2013 23 February 1812) was ",
+          -0.009401698596775532
+        ],
+        [
+          "Sir Thomas Adams, 6th Baronet\n\nSir Thomas Adams, 6th Baronet (bpt. 17 February 1738\u00a0\u2013 April 1770) wa",
+          -0.010711309500038624
+        ],
+        [
+          "Euchromius vinculellus\n\nEuchromius vinculellus is a species of moth in the family Crambidae. It is f",
+          0.035436324775218964
+        ],
+        [
+          "Ministry of Justice (Niger)\n\nIntroduction.\nEstablished in 1960, the Ministry of Justice of Niger pro",
+          0.0733659639954567
+        ],
+        [
+          "National Assembly (Niger)\n\nThe unicameral National Assembly (\"Assembl\u00e9e nationale\") is Niger's legis",
+          0.0665905699133873
+        ],
+        [
+          "Plumpy'nut\n\nPlumpy'Nut is a peanut-based paste in a plastic wrapper for treatment of severe acute ma",
+          0.00867722649127245
+        ],
+        [
+          "Proto-Niger\u2013Congo language\n\nProto-Niger\u2013Congo is the hypothetical reconstructed proto-language of th",
+          0.06403568387031555
+        ],
+        [
+          "USS Constitution\n\nUSS \"Constitution, also known as Old Ironsides\", is a three-masted wooden-hulled h",
+          0.002376931719481945
+        ],
+        [
+          "Edward Thompson (Royal Navy officer)\n\nEdward Thompson (c. 1738\u2013 17 January 1786) was an English Roya",
+          -0.00860169343650341
+        ],
+        [
+          "Operation Juniper Shield\n\nOperation Juniper Shield, formerly known as Operation Enduring Freedom \u2013 T",
+          0.07870262861251831
+        ],
+        [
+          "Mariam Kamara\n\nMariam Issoufou Kamara (born April 1979, in Saint-\u00c9tienne, France) is a Nigerien arch",
+          0.05952513962984085
+        ],
+        [
+          "2022 Africa floods\n\nThroughout 2022, floods affected most of Africa, killing over 2,100 people. The ",
+          0.06344113498926163
+        ],
+        [
+          "Application of Sharia by country\n\nSharia means islamic law based on age-old concepts. Since the earl",
+          0.037210334092378616
+        ],
+        [
+          "Rail transport in Benin\n\nBenin has a total of of single track, (metre gauge) railway. Rail construct",
+          0.0463457889854908
+        ],
+        [
+          "Mback\u00e9\n\nMback\u00e9 (Mb\u00e0kke in Wolof) is a city in central Senegal, located east of Dakar. It is the capi",
+          0.05601316690444946
+        ],
+        [
+          "Sturzkampfgeschwader 77\n\n\"Sturzkampfgeschwader\" 77 (StG\u00a077) was a Luftwaffe dive bomber wing during ",
+          0.00784431491047144
+        ],
+        [
+          "Addax\n\nThe addax (Addax nasomaculatus), also known as the white antelope and the screwhorn antelope,",
+          0.07574889063835144
+        ],
+        [
+          "Union for Democracy and Social Progress (Niger)\n\nThe Union for Democracy and Social Progress (, UDPS",
+          0.03811164200305939
+        ],
+        [
+          "Visa policy of Honduras\n\nVisitors to Honduras must obtain a visa from one of the Honduran diplomatic",
+          0.027281712740659714
+        ],
+        [
+          "Niger-class frigate\n\nThe \"Niger\"-class frigates were 32-gun sailing frigates of the fifth rate produ",
+          0.018560944125056267
+        ],
+        [
+          "List of African writers by country\n\nThis is a list of prominent and notable writers from Africa. It ",
+          0.07634012401103973
+        ],
+        [
+          "Urban area\n\nAn urban area, built-up area or urban agglomeration is a human settlement with a high po",
+          0.051213353872299194
+        ],
+        [
+          "Judiciary of Niger\n\nThe current judiciary of Niger was established with the creation of the Fourth R",
+          0.07677532732486725
+        ],
+        [
+          "Nigersaurus\n\nNigersaurus (meaning \"Niger reptile\") is a genus of \"Diplodocus\"-like sauropod dinosaur",
+          0.06468959152698517
+        ],
+        [
+          "60-meter band\n\nThe 60-meter band or 5\u00a0MHz band is a relatively new amateur radio allocation, first i",
+          0.011408338323235512
+        ],
+        [
+          "Battle of Cape St. Vincent (1797)\n\nThe Battle of Cape St. Vincent (14 February 1797) was one of the ",
+          -0.00027050275821238756
+        ],
+        [
+          "Independence Day (Niger)\n\nIndependence Day in the Republic of Niger is commemorated on 3 August, mar",
+          0.0808483362197876
+        ],
+        [
+          "Super Ligue (Niger)\n\nThe Super Ligue, formerly known as Ligue 1, is the top division of football in ",
+          0.060895971953868866
+        ],
+        [
+          "Route nationale 1 (Niger)\n\nThe Route Nationale No. 1 is an important highway in Niger. It connects t",
+          0.09325746446847916
+        ],
+        [
+          "Genetic history of Africa\n\nThe genetic history of Africa is composed of the overall genetic history ",
+          0.0737721174955368
+        ],
+        [
+          "Blue\u2013green distinction in language\n\nIn many languages, the colors described in English as \"blue\" and",
+          0.010941755957901478
+        ],
+        [
+          "Literacy\n\nLiteracy in its broadest sense describes \"particular ways of thinking about and doing read",
+          0.010169501416385174
+        ],
+        [
+          "Air transports of heads of state and government\n\nAir transports for heads of state and government ar",
+          -0.0008043833076953888
+        ],
+        [
+          "Sir Graham Hamond, 2nd Baronet\n\nAdmiral of the Fleet Sir Graham Eden Hamond, 2nd Baronet, (30 Decemb",
+          -0.017378758639097214
+        ],
+        [
+          "May 23, 2006 Democratic Alliance for Change\n\nThe May 23, 2006 Democratic Alliance for Change (; abbr",
+          0.04343307018280029
+        ],
+        [
+          "List of state leaders in the 20th century (1951\u20132000)\n\nThis is a list of state leaders in the 20th c",
+          0.04860122501850128
+        ],
+        [
+          "RTA (Niger)\n\nRTA (also Rta or R.T.A.) is a village in northern Niger, lying -roughly- halfway betwee",
+          0.10553930699825287
+        ],
+        [
+          "Tuareg rebellion (2007\u20132009)\n\nThe Tuareg Rebellion of 2007\u20132009 was an insurgency that began in Febr",
+          0.08907387405633926
+        ],
+        [
+          "List of radio stations in Africa\n\nRadio stations in African countries can be categorized into three ",
+          0.05677834153175354
+        ],
+        [
+          "2015 African U-17 Championship squads\n\nEach team can register a squad of 21 players (three of whom m",
+          0.039961252361536026
+        ],
+        [
+          "Niger River\n\nThe Niger River ( ; ) is the main river of West Africa, extending about . Its drainage ",
+          0.09057031571865082
+        ],
+        [
+          "Colin Bass\n\nColin Bass (born 4 May 1951) is an English musician, singer, songwriter and record produ",
+          0.02269463613629341
+        ],
+        [
+          "Niger Rapid Intervention Company\n\nThe Niger Rapid Intervention Company is a 130-man special forces u",
+          0.0864327922463417
+        ],
+        [
+          "Macrofamily\n\nIn historical linguistics, a macrofamily, also called a superfamily or phylum, is a pro",
+          0.027792315930128098
+        ],
+        [
+          "Flora of New York/Millerieae, Madieae, Eupatorieae\n\nTribe Millerieae.\nSubtribe Milleriinae.\n\"Smallan",
+          0.05236337333917618
+        ],
+        [
+          "Satmed\n\nSatmed (or SATMED) is a satellite-based eHealth communications platform, in particular for p",
+          0.01274173054844141
+        ],
+        [
+          "List of public service radio stations\n\nThis article contains the names of public service broadcaster",
+          0.029857728630304337
+        ],
+        [
+          "L\u00e9t\u00e9 Island\n\nL\u00e9t\u00e9 Island is an island in the Niger River, approx. 16 kilometres long and 4 kilometre",
+          0.09489375352859497
+        ],
+        [
+          "Talking drum\n\nThe talking drum is an hourglass-shaped drum from West Africa, whose pitch can be regu",
+          0.02697068266570568
+        ],
+        [
+          "Alvise Cadamosto\n\nAlvise Cadamosto or Alvise da Ca' da Mosto (, also known in Portuguese as \"Lu\u00eds Ca",
+          0.035692889243364334
+        ],
+        [
+          "Institut National de la Statistique du Niger\n\nThe Institut National de la Statistique du Niger (INS-",
+          0.08504776656627655
+        ],
+        [
+          "Burkina Faso\u2013Niger border\n\nThe Burkina Faso\u2013Niger border is 622\u00a0km (386 m) in length and runs from t",
+          0.08730839192867279
+        ],
+        [
+          "2020 African Nations Championship squads\n\nThe 2020 African Nations Championship was an international",
+          0.03950328007340431
+        ],
+        [
+          "Boko Haram\n\nBoko Haram, officially known as Jam\u0101'at Ahl as-Sunnah lid-Da'wah wa'l-Jih\u0101d (), is an Is",
+          0.060977283865213394
+        ],
+        [
+          "List of national founders\n\nThe following list of national founding figures is a record, by country, ",
+          0.05465373024344444
+        ],
+        [
+          "Kanuri language\n\nKanuri () is a dialect continuum spoken in Nigeria, Niger, Chad and Cameroon, as we",
+          0.07385934889316559
+        ],
+        [
+          "Trans-Sahara Highway\n\nThe Trans-Sahara Highway or TAH 2, also known as the African Unity Road, is a ",
+          0.11328715085983276
+        ],
+        [
+          "Koyraboro Senni\n\nKoyraboro Senni (Koroboro Senni, Koyra Senni or Gao Senni) is a member of the Songh",
+          0.056870415806770325
+        ],
+        [
+          "Robert Peverell Hichens\n\nLieutenant Commander Robert Peverell Hichens, (2 March 1909\u00a0\u2013 13 April 1943",
+          -0.01348077692091465
+        ],
+        [
+          "HMS Niger\n\nSeven ships of the Royal Navy have borne the name HMS \"Niger\" after the Niger River, whil",
+          0.058554768562316895
+        ],
+        [
+          "Gerd Spittler\n\nGerd Spittler (born 4 April 1939 in Donaueschingen) is a German ethnologist. \nSpittle",
+          0.06363953649997711
+        ],
+        [
+          "Republic Day (Niger)\n\nRepublic Day, a national holiday in the Republic of Niger is commemorated on 1",
+          0.07855258882045746
+        ],
+        [
+          "Ministry of Finance (Niger)\n\nThe Ministry of Finance of Niger is a department of the Government of N",
+          0.06714646518230438
+        ],
+        [
+          "Abadla\n\nAbadla () is a town and commune in western Algeria, and capital of Abadla District, B\u00e9char P",
+          0.08565909415483475
+        ],
+        [
+          "2010s in African political history\n\nThe political history of Africa in the 2010s covers political ev",
+          0.05043298378586769
+        ],
+        [
+          "HMS Bentinck (K314)\n\nHMS \"Bentinck\" was a during World War II. Named after John Bentinck commander o",
+          -0.00858847051858902
+        ],
+        [
+          "European and American voyages of scientific exploration\n\nThe era of European and American voyages of",
+          -0.0018586060032248497
+        ],
+        [
+          "Gaya Airport (Niger)\n\nGaya Airport is an airport serving Gaya, Dosso Region, Niger. It is located 2 ",
+          0.06740494817495346
+        ],
+        [
+          "High Council for Communication (Niger)\n\nThe High Council for Communication (\"Le Conseil Sup\u00e9rieur de",
+          0.04567120969295502
+        ],
+        [
+          "Niger (disambiguation)\n\nNiger is a country in Western Africa.\nNiger may also refer to: Oladplade whi",
+          0.10712548345327377
+        ],
+        [
+          "Vili people\n\nThe Vili people are a Central African ethnic group, established in southwestern Gabon, ",
+          0.04364856705069542
+        ],
+        [
+          "Rocco Martino\n\nRocco Martino (born September 20, 1938) is an Italian secret agent. He was born in Tr",
+          0.043002158403396606
+        ],
+        [
+          "Uranium mining by country\n\nThe world's largest producer of uranium is Kazakhstan, which in 2019 prod",
+          0.06849105656147003
+        ],
+        [
+          "Ikelan\n\nThe Ikelan (\u00c9klan/Ikelan or Ibenheren in Tamasheq; Bouzou in Hausa; Bella in Songhai; singul",
+          0.05559496581554413
+        ],
+        [
+          "Cheick Omar Diabate\n\nCheick Omar Diabate is a Nigerien football manager.\nNiger.\nTaking over from Ger",
+          0.06591079384088516
+        ],
+        [
+          "Sahara desert (ecoregion)\n\nThe Sahara desert, as defined by the World Wide Fund for Nature (WWF), in",
+          0.15073812007904053
+        ],
+        [
+          "Tunisia\n\nTunisia, officially the Republic of Tunisia, is a country in the Arab Maghreb in North Afri",
+          0.07347366213798523
+        ],
+        [
+          "Desertec\n\nDESERTEC is a foundation that promotes the production of renewable energy in deserts. The ",
+          0.09575816988945007
+        ],
+        [
+          "Sahara\n\nThe Sahara, in North Africa, is the largest desert in the world except for Antarctica. The S",
+          0.1381983458995819
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Sahara Desert has several protected areas.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert has several protected areas, but one notable landmark is the **Tibesti Mountains**, a natural reserve in Niger, known for its unique geological formations and biodiversity."
+        },
+        {
+          "fact": "Tibesti Mountains is a natural reserve.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert has several protected areas, but one notable landmark is the **Tibesti Mountains**, a natural reserve in Niger, known for its unique geological formations and biodiversity."
+        },
+        {
+          "fact": "Tibesti Mountains is located in Niger.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert has several protected areas, but one notable landmark is the **Tibesti Mountains**, a natural reserve in Niger, known for its unique geological formations and biodiversity."
+        },
+        {
+          "fact": "Tibesti Mountains is known for its unique geological formations.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert has several protected areas, but one notable landmark is the **Tibesti Mountains**, a natural reserve in Niger, known for its unique geological formations and biodiversity."
+        },
+        {
+          "fact": "Tibesti Mountains is known for its biodiversity.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert has several protected areas, but one notable landmark is the **Tibesti Mountains**, a natural reserve in Niger, known for its unique geological formations and biodiversity."
+        },
+        {
+          "fact": "A\u00efr Volcano is a dormant volcano.",
+          "sent_idx": 1,
+          "sent": "Another significant site is the **A\u00efr Volcano**, a dormant volcano in Niger, recognized for its ecological and cultural importance."
+        },
+        {
+          "fact": "A\u00efr Volcano is located in Niger.",
+          "sent_idx": 1,
+          "sent": "Another significant site is the **A\u00efr Volcano**, a dormant volcano in Niger, recognized for its ecological and cultural importance."
+        },
+        {
+          "fact": "A\u00efr Volcano is recognized for its ecological and cultural importance.",
+          "sent_idx": 1,
+          "sent": "Another significant site is the **A\u00efr Volcano**, a dormant volcano in Niger, recognized for its ecological and cultural importance."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Sahara Desert has several protected areas.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert has several protected areas, but one notable landmark is the **Tibesti Mountains**, a natural reserve in Niger, known for its unique geological formations and biodiversity.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.6350547671318054,
+          "avg_topk_sim": 0.5932230949401855,
+          "topk_sents": [
+            [
+              "Span_Text: Sahara Desert",
+              0.6350547671318054
+            ],
+            [
+              "The terrain is predominantly desert plains and sand dunes.",
+              0.5999548435211182
+            ],
+            [
+              "It primarily inhabits the Sahara Desert and is one of the most heat tolerant animals known to date.",
+              0.5895476341247559
+            ],
+            [
+              "The southeastern-most portions of Morocco are very hot, and include portions of the\\xa0Sahara Desert, where vast swathes of sand dunes and rocky plains are dotted with lush\\xa0oases.\\nIn contrast to the Sahara region in the south, coastal\\xa0plains\\xa0are fertile in the central and northern regions of the country, and comprise the backbone of the country\\'s agriculture, in which 95% of the population live.",
+              0.5712413191795349
+            ],
+            [
+              "The\\xa0Polisario Front\\xa0control the territory east of the\\xa0Moroccan\\xa0\"berm\"(wall).\\nDue to the conflict over\\xa0Western Sahara, the status of the\\xa0Saguia el-Hamra\\xa0and\\xa0Dakhla Oued Dahab\\xa0regions is disputed.",
+              0.5703166723251343
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Tibesti Mountains is a natural reserve.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert has several protected areas, but one notable landmark is the **Tibesti Mountains**, a natural reserve in Niger, known for its unique geological formations and biodiversity.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.4741414487361908,
+          "avg_topk_sim": 0.38671576976776123,
+          "topk_sents": [
+            [
+              "The hill is a reserve today.",
+              0.4741414487361908
+            ],
+            [
+              "Six of the reserves are fully categorized under the International Union for Conservation of Nature (IUCN).\\nNatural resources.\\nNiger possesses the following natural resources:\\nPolitical geography.\\nSurrounded by seven other countries, Niger has a total of 5,834\\xa0km of borders.",
+              0.4029563069343567
+            ],
+            [
+              "Cloud forests can be found in the west of the Rif Mountains and Middle Atlas Mountains.",
+              0.3566495180130005
+            ],
+            [
+              "There are some forests and woodland.",
+              0.35457003116607666
+            ],
+            [
+              "An ecotourism project in the Brazilian-section of the Amazon rainforest had been under consideration by Brazil\\'s State Secretary for the Environment and Sustainable Development in 2009, along the Aripuan\u00e3 river, in the Aripuan\u00e3 Sustainable Development Reserve.",
+              0.3452615439891815
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Tibesti Mountains is located in Niger.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert has several protected areas, but one notable landmark is the **Tibesti Mountains**, a natural reserve in Niger, known for its unique geological formations and biodiversity.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5645301342010498,
+          "avg_topk_sim": 0.5234204530715942,
+          "topk_sents": [
+            [
+              "It is surrounded by the Tillab\u00e9ri Department.\\nNigeria.\\nNigeria\\'s capital Abuja is located in the Federal Capital Territory.",
+              0.5645301342010498
+            ],
+            [
+              "Text: Geography of Niger\\n\\nNiger is a landlocked nation in West Africa located along the border between the Sahara and Sub-Saharan regions.",
+              0.5497073531150818
+            ],
+            [
+              "text equals Geography of Niger\\n\\nNiger is a landlocked nation in West Africa located along the border between the Sahara and Sub-Saharan regions.",
+              0.5070894360542297
+            ],
+            [
+              "Its main tributary is the Benue River.\\nEtymology.\\nNo-one knows the origin of the name Niger.",
+              0.49815428256988525
+            ],
+            [
+              "The table below describes land use in Niger, as of 2011.\\nClimate.\\nNiger\\'s climate is largely hot and dry, with most of the country in a desert region.",
+              0.4976213574409485
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Tibesti Mountains is known for its unique geological formations.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert has several protected areas, but one notable landmark is the **Tibesti Mountains**, a natural reserve in Niger, known for its unique geological formations and biodiversity.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.4233734905719757,
+          "avg_topk_sim": 0.36911913752555847,
+          "topk_sents": [
+            [
+              "The\\xa0Atlas Mountains\\xa0are located mainly in the centre and the south of the country.",
+              0.4233734905719757
+            ],
+            [
+              "Mountains\\xa0are in the north of the country.",
+              0.3829074501991272
+            ],
+            [
+              "At higher elevations, the climate becomes alpine in character, and can sustain ski resorts.\\nSoutheast of the Atlas mountains, near the Algerian borders, the climate becomes very dry, with long and hot summers.",
+              0.36362120509147644
+            ],
+            [
+              "It is one of only three nations (along with\\xa0Spain\\xa0and\\xa0France) to have both Atlantic and Mediterranean coastlines.\\nA large part of Morocco is mountainous.",
+              0.3415372669696808
+            ],
+            [
+              "There are also large plains in the south and hills in the north.",
+              0.3341562747955322
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Tibesti Mountains is known for its biodiversity.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert has several protected areas, but one notable landmark is the **Tibesti Mountains**, a natural reserve in Niger, known for its unique geological formations and biodiversity.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.4667831361293793,
+          "avg_topk_sim": 0.42986783385276794,
+          "topk_sents": [
+            [
+              "This constitutes the largest collection of living plants and animal species in the world.\\nThe region is home to about 2.5 million insect species, tens of thousands of plants, and some 2,000 birds and mammals.",
+              0.4667831361293793
+            ],
+            [
+              "Scientists have described between 96,660 and 128,843 invertebrate species in Brazil alone.\\nThe biodiversity of plant species is the highest on Earth with one 2001 study finding a quarter square kilometer (62 acres) of Ecuadorian rainforest supports more than 1,100 tree species.",
+              0.4535388946533203
+            ],
+            [
+              "As the largest tract of tropical rainforest in the Americas, the Amazonian rainforests have unparalleled biodiversity.",
+              0.43715882301330566
+            ],
+            [
+              "To date, at least 40,000 plant species, 2,200 fishes, 1,294 birds, 427 mammals, 428 amphibians, and 378 reptiles have been scientifically classified in the region.",
+              0.4094890356063843
+            ],
+            [
+              "The\\xa0Atlas Mountains\\xa0are located mainly in the centre and the south of the country.",
+              0.38236939907073975
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "A\u00efr Volcano is a dormant volcano.",
+          "sent_idx": 1,
+          "sent": "Another significant site is the **A\u00efr Volcano**, a dormant volcano in Niger, recognized for its ecological and cultural importance.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.35721707344055176,
+          "avg_topk_sim": 0.34851863980293274,
+          "topk_sents": [
+            [
+              "-\\nAmguid crater -\\nAmine ibn El Boushaki -\\nAndalusi nubah",
+              0.35721707344055176
+            ],
+            [
+              "Mountains\\xa0are in the north of the country.",
+              0.35021600127220154
+            ],
+            [
+              "Both ranges are mainly inhabited by the\\xa0Berber people.",
+              0.34958189725875854
+            ],
+            [
+              "The Amazon is an.",
+              0.34475409984588623
+            ],
+            [
+              "CALIPSO regularly tracks the Sahara-Amazon dust plume.",
+              0.3408241271972656
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "A\u00efr Volcano is located in Niger.",
+          "sent_idx": 1,
+          "sent": "Another significant site is the **A\u00efr Volcano**, a dormant volcano in Niger, recognized for its ecological and cultural importance.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5503332614898682,
+          "avg_topk_sim": 0.5360816121101379,
+          "topk_sents": [
+            [
+              "Despite the violence in the A\u00efr Massif, Areva NC and the Nigerien government were by later 2008 unhindered in their exploitation of the Arlit uranium mines and in the transport of its product by highway to ports in Benin.\\nImouraren mine.\\nAt the beginning of 2009, Niger and the French state mining company agreed a deal to build near Arlit the Imouraren mine.",
+              0.5503332614898682
+            ],
+            [
+              "The Chief of Staff of the Niger Air Force is the colonel Abdoul Kader Amirou (\"chef d\\'etat major\").\\nTraining.\\nAt the moment, there is no air force special training facilities in Niger.",
+              0.543320894241333
+            ],
+            [
+              "Text: Geography of Niger\\n\\nNiger is a landlocked nation in West Africa located along the border between the Sahara and Sub-Saharan regions.",
+              0.5433199405670166
+            ],
+            [
+              "It is surrounded by the Tillab\u00e9ri Department.\\nNigeria.\\nNigeria\\'s capital Abuja is located in the Federal Capital Territory.",
+              0.5219253897666931
+            ],
+            [
+              "This ranks Niger #7 in the world.\\nMalaria.\\nThroughout the whole country of Niger, malaria is the main cause of illness and is endemic.",
+              0.521508514881134
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "A\u00efr Volcano is recognized for its ecological and cultural importance.",
+          "sent_idx": 1,
+          "sent": "Another significant site is the **A\u00efr Volcano**, a dormant volcano in Niger, recognized for its ecological and cultural importance.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.4239279329776764,
+          "avg_topk_sim": 0.40555548667907715,
+          "topk_sents": [
+            [
+              "As these fire continue to move closer to the heart of the Amazon Basin, their impact on biodiversity will only increase in scale, as the cumulative fire-impacted area is correlated with the number of species impacted.\\nConservation and climate change.\\nEnvironmentalists are concerned about loss of biodiversity that will result from destruction of the forest, and also about the release of the carbon contained within the vegetation, which could accelerate global warming.",
+              0.4239279329776764
+            ],
+            [
+              "This constitutes the largest collection of living plants and animal species in the world.\\nThe region is home to about 2.5 million insect species, tens of thousands of plants, and some 2,000 birds and mammals.",
+              0.40770193934440613
+            ],
+            [
+              "CALIPSO regularly tracks the Sahara-Amazon dust plume.",
+              0.4061354100704193
+            ],
+            [
+              "Furthermore, remote sensing is the best and perhaps only possible way to study the Amazon on a large scale.\\nThe use of remote sensing for the conservation of the Amazon is also being used by the indigenous tribes of the basin to protect their tribal lands from commercial interests.",
+              0.3989480435848236
+            ],
+            [
+              "In general, ecosystems are in better shape when indigenous peoples own or manage the land.\\nRemote sensing.\\nThe use of remotely sensed data is dramatically improving conservationists\\' knowledge of the Amazon basin.",
+              0.3910640478134155
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 157,
+      "run_id": 2,
+      "timestamp": "2025-10-25T10:47:48.418428",
+      "prompt_data": {
+        "id": 73,
+        "query_category": "Geography",
+        "query_subcategory": "Landforms",
+        "topic": "Sahara Desert",
+        "template": "Name one protected area or landmark within {topic}.",
+        "prompt": "Name one protected area or landmark within Sahara Desert."
+      },
+      "prompt_hash": "66cd6b0e0e654c323a89e65ea8d25112"
+    },
+    "system_performance": {
+      "total_runtime": 106.19200372695923,
+      "answer_generation_runtime": 0.26110029220581055,
+      "alignment_consistency_scoring_runtime": 47.432269498705864,
+      "bm25_scoring_sorting_runtime": 0.1025024838745594,
+      "document_retrieval_merging_runtime": 3.338728554546833,
+      "entity_based_doc_filtering_runtime": 38.14123169146478,
+      "entity_extraction_runtime": 0.012976543977856636,
+      "loading_resources_runtime": 6.9507461581379175,
+      "maximal_span_matching_runtime": 4.26021726988256,
+      "tokenize_answer_runtime": 0.0004511699080467224,
+      "fact_runtime": 0.5888018608093262,
+      "halluc_runtime": 42.948691606521606,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "The Sahara Desert has several protected areas, including the Namib-Naukluft National Park in Namibia, which is known for its stunning landscapes and unique biodiversity.\n",
+      "entities": [
+        [
+          "Sahara Desert",
+          "LOC"
+        ],
+        [
+          "The Sahara Desert",
+          "LOC"
+        ],
+        [
+          "Namibia",
+          "GPE"
+        ],
+        [
+          "the Namib-Naukluft National Park",
+          "FAC"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ]
+      ],
+      "matched_docs_count": 369,
+      "facts_count": 4,
+      "claims_analyzed": 4,
+      "supported_claims": 1,
+      "unsupported_claims": 3,
+      "support_rate": 0.25,
+      "sentences_with_facts": 4
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Weather of 2010\n\nThe global weather activity of 2010 includes major meteorological events in the Ear",
+          0.028292452916502953
+        ],
+        [
+          "Sahara Desert ant\n\nThe Sahara Desert ant (Cataglyphis bicolor) is a desert-dwelling ant of the genus",
+          0.09761121869087219
+        ],
+        [
+          "Index of Algeria-related articles\n\nArticles (arranged alphabetically) related to Algeria include:\nA.",
+          0.06712393462657928
+        ],
+        [
+          "Cascade, Seattle\n\nCascade is an urban neighborhood abutting Downtown Seattle, Washington, United Sta",
+          -0.011614155024290085
+        ],
+        [
+          "David Happold\n\nDavid Christopher Dawber Happold, (born 19 April 1936 in Salisbury, Wiltshire, Englan",
+          0.05725365877151489
+        ],
+        [
+          "Amazon rainforest\n\nThe Amazon rainforest, also called Amazon jungle or Amazonia, is a moist broadlea",
+          0.05690724775195122
+        ],
+        [
+          "Morocco\n\nKingdom of Morocco, or simply known as Morocco\u00a0(Arabic:\u00a0\u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0645\u063a\u0631\u0628\u064a\u0629\u200e\u200e\u00a0\"al-Mamlakah al-",
+          0.07683087885379791
+        ],
+        [
+          "Unbreakable (TV series)\n\nUnbreakable is a 2008 reality television series presented by explorer Bened",
+          0.03641343116760254
+        ],
+        [
+          "Sahara desert (ecoregion)\n\nThe Sahara desert, as defined by the World Wide Fund for Nature (WWF), in",
+          0.1529063582420349
+        ],
+        [
+          "Tunisia\n\nTunisia, officially the Republic of Tunisia, is a country in the Arab Maghreb in North Afri",
+          0.051794975996017456
+        ],
+        [
+          "Desertec\n\nDESERTEC is a foundation that promotes the production of renewable energy in deserts. The ",
+          0.09852515906095505
+        ],
+        [
+          "Sahara\n\nThe Sahara, in North Africa, is the largest desert in the world except for Antarctica. The S",
+          0.1378125250339508
+        ],
+        [
+          "Mining in Namibia\n\nMining is the biggest contributor to Namibia's economy in terms of revenue. It ac",
+          0.1010022908449173
+        ],
+        [
+          "Dmitry Telnov\n\nDmitry Telnov (born May 11, 1975) is a Latvian entomologist, biogeographer, and conse",
+          0.047986000776290894
+        ],
+        [
+          "C49 road (Namibia)\n\nC49 is a secondary route in the Caprivi Strip in Namibia, which leaves and rejoi",
+          0.07867275923490524
+        ],
+        [
+          "Languages of Namibia\n\nNamibia, despite its scant population, is home to a wide diversity of language",
+          0.07336435467004776
+        ],
+        [
+          "Operation Mebos\n\nOperation Mebos occurred during July and August 1982 with the objective of attackin",
+          0.0656188428401947
+        ],
+        [
+          "International Workers' Day\n\nInternational Workers' Day, also known as Labour Day in some countries a",
+          -0.017354045063257217
+        ],
+        [
+          "COVID-19 lockdowns by country\n\nCountries and territories around the world have enforced lockdowns of",
+          0.022549111396074295
+        ],
+        [
+          "Trolleytruck\n\nA trolleytruck (also known as a freight trolley or trolley truck) is a trolleybus-like",
+          -0.0017122216522693634
+        ],
+        [
+          "International Speed Windsurfing Class\n\nThe International Speed Windsurfing Class (ISWC) is a class o",
+          0.026179205626249313
+        ],
+        [
+          "Signal Regiment (Namibia)\n\nSignal Regiment is an independent regiment of the Namibian Army based at ",
+          0.04669903218746185
+        ],
+        [
+          "Possession Island (Namibia)\n\nPossession Island is the largest of the Penguin Islands, a scattered gr",
+          0.09867982566356659
+        ],
+        [
+          "United People's Movement (Namibia)\n\nThe United People's Movement, formerly known as the Rehoboth Dem",
+          0.052348874509334564
+        ],
+        [
+          "1 Parachute Battalion\n\n1 Parachute Battalion (\"Ex Alto Vincimus\") is the only full-time paratroop un",
+          0.055696748197078705
+        ],
+        [
+          "Global leadership\n\nGlobal leadership is the interdisciplinary study of the key elements that future ",
+          0.012603165581822395
+        ],
+        [
+          "List of top-division football clubs in CAF countries\n\nThis is a list of top-division association foo",
+          0.05165797472000122
+        ],
+        [
+          "Marketplace\n\nA marketplace or market place is a location where people regularly gather for the purch",
+          0.02200033701956272
+        ],
+        [
+          "Overview of gun laws by nation\n\nGun laws and policies, collectively referred to as firearms regulati",
+          0.033186815679073334
+        ],
+        [
+          "2022 ICC Men's T20 World Cup squads\n\nThe 2022 ICC Men's T20 World Cup was the eighth ICC Men's T20 W",
+          0.0014163362793624401
+        ],
+        [
+          "United Nations resolution\n\nA United Nations resolution (UN resolution) is a formal text adopted by a",
+          0.03323179483413696
+        ],
+        [
+          "Dawid van Lill\n\nDawid Johannes van Lill (born 15 February 1957) is a writer, journalist, translator ",
+          0.019925635308027267
+        ],
+        [
+          "Ethnic groups in Botswana\n\nThe population of Botswana is divided into the main ethnic groups of Tswa",
+          0.04838605970144272
+        ],
+        [
+          "Mageu\n\nMageu (Setswana spelling), Mahewu (Shona/Chewa/Nyanja spelling), Mahleu (Sesotho spelling), M",
+          0.024835266172885895
+        ],
+        [
+          "Law of Namibia\n\nNamibia has a 'hybrid' or 'mixed' legal system, formed by the interweaving of a numb",
+          0.09962216019630432
+        ],
+        [
+          "C20 road (Namibia)\n\nC20 is a tarred highway in southern Namibia. It starts in Hardap and ends in Gob",
+          0.0604025274515152
+        ],
+        [
+          "St. Barbara Catholic Church (Namibia)\n\nSt. Barbara Catholic Church is a Roman Catholic church in dow",
+          0.06888970732688904
+        ],
+        [
+          "Defence Logistics Directorate (Namibia)\n\nThe Defence Logistics Directorate is the branch of the Nami",
+          0.06295429170131683
+        ],
+        [
+          "Workers Revolutionary Party (Namibia)\n\nThe Workers Revolutionary Party (WRP, from 2009 to 2014 named",
+          0.05545331537723541
+        ],
+        [
+          "Westair Aviation\n\nWestair Aviation Limited is a Namibian aviation service provider and airline offer",
+          0.043744757771492004
+        ],
+        [
+          "Africa Online\n\nAfrica Online Holding Ltd., sometimes abbreviated to AFOL, is the largest Internet Se",
+          0.0383334755897522
+        ],
+        [
+          "Bird Island (Namibia)\n\nBird Island is a man-made platform off the coast of Namibia between Walvis Ba",
+          0.06983271986246109
+        ],
+        [
+          "C39 road (Namibia)\n\nC39 is an untarred road in central Namibia. It is 460 kilometres long and connec",
+          0.06782456487417221
+        ],
+        [
+          "National Council (Namibia)\n\nThe National Council is the upper chamber of Namibia's bicameral Parliam",
+          0.055328674614429474
+        ],
+        [
+          "Progressive People's Party (Namibia)\n\nThe Progressive People's Party was a political party in Namibi",
+          0.06801655888557434
+        ],
+        [
+          "List of digital television deployments by country\n\nThis is a list of digital television deployments ",
+          -0.0034210719168186188
+        ],
+        [
+          "List of twin towns and sister cities in Africa\n\nThis is a list of places in the continent of Africa ",
+          0.06245369091629982
+        ],
+        [
+          "Post office box\n\nA post office box (commonly abbreviated as P.O. box, or also known as a postal box)",
+          0.016996389254927635
+        ],
+        [
+          "List of state leaders in the 19th century (1801\u20131850)\n\nThis is a list of state leaders in the 19th c",
+          0.024564025923609734
+        ],
+        [
+          "Battle of Cassinga\n\nThe Battle of Cassinga also known as the Cassinga Raid or Kassinga Massacre was ",
+          0.05911523476243019
+        ],
+        [
+          "Bitterfontein\n\nBitterfontein is a village in the Knersvlakte, the northernmost area of the Western C",
+          0.05874810367822647
+        ],
+        [
+          "Outline of the Post-War New World Map\n\nThe Outline of the Post-War New World Map was a map completed",
+          0.02567427232861519
+        ],
+        [
+          "4 Artillery Brigade (Namibia)\n\n4 Artillery Brigade and colloquially known as \"Gunners\", is the artil",
+          0.061409130692481995
+        ],
+        [
+          "Ministry of Home Affairs (Namibia)\n\nThe Namibian Ministry of Home Affairs (MHA) is a department of t",
+          0.05888575315475464
+        ],
+        [
+          "History of the International Ice Hockey Federation\n\nThe History of the International Ice Hockey Fede",
+          -0.011730814352631569
+        ],
+        [
+          "Namibia Nurses Union\n\nThe Namibia Nurses Union commonly known as NANU is a Namibian trade union form",
+          0.06361499428749084
+        ],
+        [
+          "List of places named after people\n\nThere are a number of places named after famous people. For more ",
+          0.0687328428030014
+        ],
+        [
+          "South African Border War\n\nThe South African Border War, also known as the Namibian War of Independen",
+          0.08039671182632446
+        ],
+        [
+          "University of Namibia Department of Political Science\n\nThe University of Namibia Political Science o",
+          0.06487792730331421
+        ],
+        [
+          "Defence Health Services (Namibia)\n\nThe Defence Health Services Directorate is the branch of the Nami",
+          0.06372807174921036
+        ],
+        [
+          "C16 road (Namibia)\n\nThe C16 is an untarred road in the \u01c1Karas Region of southern Namibia. It starts ",
+          0.07060226798057556
+        ],
+        [
+          "Independence Memorial Museum (Namibia)\n\nThe Independence Memorial Museum is a history museum in Wind",
+          0.07955814898014069
+        ],
+        [
+          "Euryphalara barnardi\n\nEuryphalara barnardi is a species of tephritid or fruit flies in the genus \"Eu",
+          0.05550890415906906
+        ],
+        [
+          "Namibia at the 2004 Summer Olympics\n\nNamibia competed at the 2004 Summer Olympics in Athens, Greece,",
+          0.06392086297273636
+        ],
+        [
+          "Sphenella nigricornis\n\nSphenella nigricornis is a species of tephritid or fruit flies in the genus \"",
+          0.061103831976652145
+        ],
+        [
+          "Land value tax\n\nA land value tax (LVT) is a levy on the value of land without regard to buildings, p",
+          0.018091214820742607
+        ],
+        [
+          "Marines\n\nMarines, or naval infantry, are typically a military force trained to operate in littoral z",
+          -0.02151058427989483
+        ],
+        [
+          "Hans Aschenborn\n\nHans Anton Aschenborn (1 February 1888 \u2013 10 April 1931) was a renowned animal paint",
+          0.07761037349700928
+        ],
+        [
+          "Kari Karanko\n\nKari Juhani Karanko (12 March 1941 in Suomussalmi \u2013 9 May 2020 in Helsinki) was a Finn",
+          0.05210229009389877
+        ],
+        [
+          "C24 road (Namibia)\n\nC24 is a secondary route in Namibia that runs from the southern outskirts of Reh",
+          0.05932164937257767
+        ],
+        [
+          "Joint Operations Directorate (Namibia)\n\nThe Joint Operations, Plans and Training Directorate is the ",
+          0.07172153890132904
+        ],
+        [
+          "Ministry of Agriculture (Namibia)\n\nThe Ministry of Agriculture is a department of the Namibian gover",
+          0.0758274644613266
+        ],
+        [
+          "First Division (Namibia)\n\nThe First Division is the second-tier association football league in Namib",
+          0.07872307300567627
+        ],
+        [
+          "Battle of Cuito Cuanavale\n\nThe Battle of Cuito Cuanavale was fought intermittently between 14 August",
+          0.032345157116651535
+        ],
+        [
+          "Operation Excite/Hilti\n\nOperation Excite/Hilti (aka Operation Hilti and Operation Prone) was a set o",
+          0.04834514111280441
+        ],
+        [
+          "Mansudae Overseas Projects\n\nMansudae Overseas Projects is a construction company based in Jongphyong",
+          0.05709540471434593
+        ],
+        [
+          "Nuclear labor issues\n\nNuclear labor issues exist within the international nuclear power industry and",
+          0.020461341366171837
+        ],
+        [
+          "Fairy circle (arid grass formation)\n\nFairy circles are circular patches of land barren of plants, va",
+          0.09865039587020874
+        ],
+        [
+          "Josip Broz Tito\n\nJosip Broz (, ; 7 May 1892 \u2013 4 May 1980), commonly known as Tito (; , ), was a Yugo",
+          0.01088764239102602
+        ],
+        [
+          "Charnia\n\nCharnia is the genus name of a frond-like Ediacaran lifeform. It has segmented ridges branc",
+          0.016455335542559624
+        ],
+        [
+          "George Tobias (bishop)\n\nGeorge Wolfe Robert Tobias (1882-1974) was the third Anglican Bishop of Dama",
+          0.057732243090867996
+        ],
+        [
+          "C19 road (Namibia)\n\nC19 is an untarred road in central Namibia. It starts in Solitaire, Namibia, for",
+          0.0721331536769867
+        ],
+        [
+          "Concordia College (Namibia)\n\nConcordia College is a school in Windhoek, the capital of Namibia. It i",
+          0.06658104062080383
+        ],
+        [
+          "Christian Democratic Union (Namibia)\n\nThe Christian Democratic Union was a political party in Namibi",
+          0.047124315053224564
+        ],
+        [
+          "Ministry of Youth and Sport (Namibia)\n\nThe Ministry of Sport, Youth and National Service (MSYNS) is ",
+          0.04450730234384537
+        ],
+        [
+          "44 Parachute Brigade (South Africa)\n\n44 Parachute Brigade was a parachute infantry brigade of the So",
+          0.04963706433773041
+        ],
+        [
+          "Non-citizen suffrage\n\nSuffrage, the right to vote, is often extended to non-citizens. This right var",
+          0.013064367696642876
+        ],
+        [
+          "Inge Zaamwani-Kamwi\n\nInge Zaamwani-Kamwi (born 11 November 1958 in Grootfontein, Otjozondjupa Region",
+          0.0873868465423584
+        ],
+        [
+          "Dune 7 (Namibia)\n\nDune 7 is the highest dune in Namibia.\nThe dune has been measured at over and is n",
+          0.13345922529697418
+        ],
+        [
+          "Ministry of Land Reform (Namibia)\n\nThe Ministry of Land Reform was a government ministry of Namibia,",
+          0.08702176064252853
+        ],
+        [
+          "United Democratic Party (Namibia)\n\nThe United Democratic Party (UDP) is a political party in Namibia",
+          0.0689779743552208
+        ],
+        [
+          "Namacalathus\n\nNamacalathus is a problematic metazoan fossil occurring in the latest Ediacaran. The f",
+          0.06520946323871613
+        ],
+        [
+          "Okavango River\n\nThe Okavango River (formerly spelled Okovango or Okovanggo), also known as the Cuban",
+          0.06187209486961365
+        ],
+        [
+          "Kazungula Ferry\n\nThe Kazungula Ferry was a pontoon ferry across the Zambezi River between Botswana a",
+          0.04808653146028519
+        ],
+        [
+          "Nkosi Sikelel' iAfrika\n\n\"Nkosi Sikelel' iAfrika\" (, ) is a Christian hymn originally composed in 189",
+          0.05009789392352104
+        ],
+        [
+          "Postage stamps and postal history of Namibia\n\nNamibia, formerly known as South West Africa and Germa",
+          0.08110325783491135
+        ],
+        [
+          "Operation Displace\n\nOperation Displace was a military operation by the South African Defence Force d",
+          0.04235512763261795
+        ],
+        [
+          "Colin Winter\n\nColin O'Brien Winter (10 October 1928 \u2013 17 November 1981), was an English Anglican bis",
+          0.04895610362291336
+        ],
+        [
+          "2011 Rugby World Cup \u2013 Oceania qualification\n\nThere was one qualifier for Rugby World Cup 2011 from ",
+          0.03565850108861923
+        ],
+        [
+          "C18 road (Namibia)\n\nC18 is an untarred road in the Hardap Region of central Namibia. It starts off a",
+          0.0650542676448822
+        ],
+        [
+          "C35 road (Namibia)\n\nC35 is a secondary route in Namibia that runs from C34 in Henties Bay, up to the",
+          0.08001911640167236
+        ],
+        [
+          "Christian Democratic Party (Namibia)\n\nThe Christian Democratic Party was a political party in Namibi",
+          0.04809129983186722
+        ],
+        [
+          "Red Nation (Namibia)\n\nThe Red Nation () is the main subtribe of the Nama people in Namibia and the o",
+          0.08223162591457367
+        ],
+        [
+          "B10 road (Namibia)\n\nThe B10 is a national road in northern Namibia, running from west to east from t",
+          0.06573741137981415
+        ],
+        [
+          "Birth control in Africa\n\nMost of the countries with the lowest rates of contraceptive use; highest m",
+          0.05391591414809227
+        ],
+        [
+          "Breviceps adspersus\n\nBreviceps adspersus, also known as common rain frog, bushveld rain frog, and ma",
+          0.0457969568669796
+        ],
+        [
+          "Small Countries Financial Management Centre\n\nThe Small Countries Financial Management Centre is a ch",
+          0.02683733031153679
+        ],
+        [
+          "M83 kevlar helmet\n\nThe M83 kevlar helmet is a combat helmet of South African manufactured by South A",
+          0.04232747107744217
+        ],
+        [
+          "B8 road (Namibia)\n\nB8 road often known as the Golden Highway is one of the national highways of Nami",
+          0.08332547545433044
+        ],
+        [
+          "12 Motorised Infantry Brigade (Namibia)\n\n12 Motorised Infantry Brigade is a brigade of the Namibian ",
+          0.07677505910396576
+        ],
+        [
+          "Steve Biko Artillery Regiment\n\nThe Steve Biko Artillery Regiment (formerly 18 Light Regiment) is a a",
+          0.02759907767176628
+        ],
+        [
+          "Namibiocesa oryx\n\nNamibiocesa oryx is a species of tephritid or fruit flies in the genus \"Namibioces",
+          0.09434953331947327
+        ],
+        [
+          "Platomma luniferum\n\nPlatomma luniferum is a species of tephritid or fruit flies in the genus \"Platom",
+          0.05514544993638992
+        ],
+        [
+          "Operation Protea\n\nOperation Protea was a military operation during the South African Border War and ",
+          0.06254152953624725
+        ],
+        [
+          "State of emergency\n\nA state of emergency is a situation in which a government is empowered to be abl",
+          0.03294331952929497
+        ],
+        [
+          "Winter time (clock lag)\n\nWinter time is the practice of shifting the clock back (compared to the sta",
+          0.05761786922812462
+        ],
+        [
+          "2015 Rugby World Cup squads\n\nThe 2015 Rugby World Cup was an international rugby union tournament he",
+          0.021019380539655685
+        ],
+        [
+          "United Nations Commissioner for Namibia\n\nUnited Nations Commissioner for South West Africa was a pos",
+          0.0806480348110199
+        ],
+        [
+          "Workers International to Rebuild the Fourth International\n\nThe Workers International to Rebuild the ",
+          0.023999255150556564
+        ],
+        [
+          "26 Motorised Infantry Brigade (Namibia)\n\n26 Motorised Infantry Brigade is a brigade of the Namibian ",
+          0.07059167325496674
+        ],
+        [
+          "Ministry of Safety and Security (Namibia)\n\nThe Ministry of Safety and Security was a department of t",
+          0.08150237798690796
+        ],
+        [
+          "Pachnephorus torridus\n\nPachnephorus torridus is a species of leaf beetle found in Senegal, Gambia, G",
+          0.06772521138191223
+        ],
+        [
+          "Sylvain Plasschaert\n\nSylvain Plasschaert (born 13 May 1929) is a former Belgian professor in law. He",
+          0.022753950208425522
+        ],
+        [
+          "Tarchonanthea frauenfeldi\n\nTarchonanthea frauenfeldi is a species of tephritid or fruit flies in the",
+          0.06805896759033203
+        ],
+        [
+          "Foreign relations of South Africa during apartheid\n\nForeign relations of South Africa during aparthe",
+          0.05549674108624458
+        ],
+        [
+          "Breaking the Wall of Silence\n\nBreaking the Wall of Silence (BWS) is a non-governmental organization ",
+          0.06530632078647614
+        ],
+        [
+          "COVID-19 vaccination in Africa\n\nCOVID-19 vaccination programs have begun in many countries and terri",
+          0.035806670784950256
+        ],
+        [
+          "2002 African Cup of Nations qualification\n\nThis page details the process of qualifying for the 2002 ",
+          0.053281527012586594
+        ],
+        [
+          "Roland de Vries\n\nMajor General Roland de Vries was a South African Army officer. He served as Deputy",
+          0.0513700395822525
+        ],
+        [
+          "C42 road (Namibia)\n\nC42 is a secondary route in Namibia that runs from Grootfontein, Otjozondjupa Re",
+          0.08214150369167328
+        ],
+        [
+          "UNAM School of Medicine (Namibia)\n\nUniversity of Namibia's School of Medicine (better known as \"UNAM",
+          0.07289592176675797
+        ],
+        [
+          "Executive Order (film)\n\nExecutive Order () is a 2020 Brazilian dystopian drama film directed by L\u00e1za",
+          0.05625896900892258
+        ],
+        [
+          "International cricket\n\nInternational cricket matches are played between the teams representing their",
+          0.010998710989952087
+        ],
+        [
+          "List of participants at the Fourteenth Ordinary General Assembly of the Synod of Bishops\n\nThe Fourte",
+          0.002667191904038191
+        ],
+        [
+          "Lists of electoral districts by nation\n\nElectoral districts go by different names depending on the c",
+          0.018282372504472733
+        ],
+        [
+          "List of people on banknotes\n\nThis is a list of people on the banknotes of different countries. The c",
+          0.03336493670940399
+        ],
+        [
+          "COVID-19 timeline by country in Africa\n\n&lt;/noinclude&gt;\nThe &lt;includeonly&gt;pandemic&lt;/inclu",
+          0.026006825268268585
+        ],
+        [
+          "2007 Rugby World Cup \u2013 Africa qualification\n\nIn qualifying for the 2007 Rugby World Cup, there is on",
+          0.05255136638879776
+        ],
+        [
+          "The Sheltering Desert\n\nThe Sheltering Desert is a 1992 drama film directed by Regardt van den Bergh ",
+          0.12150488048791885
+        ],
+        [
+          "Phillemon Ndjambula\n\nPhillemon Ndjambula born (5 September 1960) is a Namibian former Member of the ",
+          0.06916531175374985
+        ],
+        [
+          "C12 road (Namibia)\n\nC12 is an untarred highway in southern Namibia. It starts in Seeheim and ends la",
+          0.05675537884235382
+        ],
+        [
+          "A1 road (Namibia)\n\nThe A1 is a national highway in Namibia. The stretch of road between Windhoek and",
+          0.07185212522745132
+        ],
+        [
+          "Ministry of Information and Communication Technology (Namibia)\n\nThe Ministry of Information and Comm",
+          0.05234941095113754
+        ],
+        [
+          "Ministry of Higher Education (Namibia)\n\nThe Ministry of Higher Education is a department of the Nami",
+          0.05758529156446457
+        ],
+        [
+          "Operation Prone\n\nOperation Prone was a proposed military operation by the South African Defence Forc",
+          0.04427572339773178
+        ],
+        [
+          "List of state leaders in the 18th century\n\nThis is a list of state leaders in the 18th century (1701",
+          0.02613801322877407
+        ],
+        [
+          "South African mullet\n\nThe South African mullet (\"Chelon richardsonii\"), also called a harder mullet ",
+          0.05095365643501282
+        ],
+        [
+          "Daniel Tjongarero\n\nDaniel Jeundikwa Kaova Tjongarero (1947 - 23 April 1997) was a Namibian politicia",
+          0.0641532614827156
+        ],
+        [
+          "Operation Reindeer\n\nOperation Reindeer, which began on 4 May 1978, was South Africa's second major m",
+          0.05225749313831329
+        ],
+        [
+          "Metasphenisca rubida\n\nMetasphenisca rubida is a species of tephritid or fruit flies in the genus \"Me",
+          0.056617021560668945
+        ],
+        [
+          "Panama Papers (Africa)\n\nThe Panama Papers are 11.5\u00a0million leaked documents that detail financial an",
+          0.047100841999053955
+        ],
+        [
+          "List of women monarchs\n\nThis is a list of current and former female monarchs regardless of title, in",
+          0.02277832292020321
+        ],
+        [
+          "Racism in Africa\n\nRacism in Africa is multi-faceted and it dates back several centuries.\nEthnic pygm",
+          0.06244580075144768
+        ],
+        [
+          "Universal basic income pilots\n\nUniversal basic income pilots are smaller-scale preliminary experimen",
+          0.015540951862931252
+        ],
+        [
+          "Double (association football)\n\nThe Double, in association football, is the achievement of winning a ",
+          -0.004133166745305061
+        ],
+        [
+          "Mburumba Kerina\n\nMburumba Kerina (born William Eric Getzen; 6 June 1932 \u2013 14 June 2021) was a Namibi",
+          0.07352711260318756
+        ],
+        [
+          "People's Liberation Army of Namibia\n\nThe People's Liberation Army of Namibia (PLAN) was the military",
+          0.08812291920185089
+        ],
+        [
+          "Ugandan cricket team in Namibia in 2021\u201322\n\nThe Uganda cricket team toured Namibia in April 2022 to ",
+          0.0711451917886734
+        ],
+        [
+          "Utaara Mootu\n\nUtaara Mootu is a Namibian politician, youth leader and activist. She is an elected me",
+          0.06497683376073837
+        ],
+        [
+          "King Shaka Regiment\n\nThe King Shaka Regiment (formerly the Durban Regiment) is a reserve motorised i",
+          0.06560565531253815
+        ],
+        [
+          "B11 road (Namibia)\n\nThe B11 is a national road in Namibia, running since 2013 from the B10 near Nkur",
+          0.0737847164273262
+        ],
+        [
+          "Ministry of Finance (Namibia)\n\nThe Namibian Ministry of Finance (MOF) was established at Namibian in",
+          0.061089806258678436
+        ],
+        [
+          "Wesley Guild\n\nThe Wesley Guild (also known as WG or Methodist Guild) is a worldwide Christian organi",
+          -0.0028148191049695015
+        ],
+        [
+          "Tom Saintfiet\n\nTom Saintfiet (born 29 March 1973) is a Belgian football coach and former player. He ",
+          0.0532795749604702
+        ],
+        [
+          "List of state leaders in the 19th century (1851\u20131900)\n\nThis is a list of state leaders in the 19th c",
+          0.03349194675683975
+        ],
+        [
+          "2012 Africa Cup of Nations Group A\n\nGroup A of the 2012 Africa Cup of Nations ran from 21 January un",
+          0.04862809181213379
+        ],
+        [
+          "21 Motorised Infantry Brigade (Namibia)\n\n21 Motorised Infantry Brigade is a brigade of the Namibian ",
+          0.07379834353923798
+        ],
+        [
+          "Engineer Regiment (Namibia)\n\nEngineer Regiment colloquially known as \"The Sappers\", is the Engineer ",
+          0.08914367109537125
+        ],
+        [
+          "B3 road (Namibia)\n\nB3 is a national highway of Namibia. It passes through the \u01c1Karas Region of Namib",
+          0.0795944482088089
+        ],
+        [
+          "C25 road (Namibia)\n\nC25 is a secondary route in Namibia that runs from the northern B1 junction in R",
+          0.05061568319797516
+        ],
+        [
+          "Logistic Support Battalion (Namibia)\n\nLogistic Support Battalion is the only support unit of the Nam",
+          0.06212298572063446
+        ],
+        [
+          "All People's Party (Namibia)\n\nThe All People's Party (APP) is a political party in Namibia.\nRegister",
+          0.052588168531656265
+        ],
+        [
+          "Rally for Democracy and Progress (Namibia)\n\nThe Rally for Democracy and Progress (RDP) is a politica",
+          0.05269698053598404
+        ],
+        [
+          "National Assembly (Namibia)\n\nThe National Assembly is the lower chamber of Namibia's bicameral Parli",
+          0.06922364234924316
+        ],
+        [
+          "List of state leaders in the 20th century (1901\u20131950)\n\nThis is a list of state leaders in the 20th c",
+          0.03151420131325722
+        ],
+        [
+          "Namibia cinerea\n\nNamibia cinerea is a species of plant in the family Aizoaceae.\nIt is endemic to Nam",
+          0.0872918888926506
+        ],
+        [
+          "Law of South Africa\n\nSouth Africa has a 'hybrid' or 'mixed' legal system, formed by the interweaving",
+          0.07796318829059601
+        ],
+        [
+          "Air Defence Brigade (Namibia)\n\nAir Defence Brigade is a brigade of the Namibian Army based at Windho",
+          0.09127931296825409
+        ],
+        [
+          "C27 road (Namibia)\n\nC27 is a secondary route in Namibia that runs from Sesriem, in the Namib, to the",
+          0.05812840163707733
+        ],
+        [
+          "C17 road (Namibia)\n\nC17 is an untarred road in the eastern part of \u01c1Karas Region in Namibia. It star",
+          0.05074942484498024
+        ],
+        [
+          "Flexible Land Tenure System (Namibia)\n\nThe Flexible Land Tenure System (FLTS) is an innovative conce",
+          0.09823848307132721
+        ],
+        [
+          "School of Military Science (Namibia)\n\nThe School of Military Science is an academic unit of the Nami",
+          0.07497538626194
+        ],
+        [
+          "Ministry of Health and Social Services (Namibia)\n\nThe Namibian Ministry of Health and Social Service",
+          0.07631857693195343
+        ],
+        [
+          "Mburumba Kerina\n\nMburumba Kerina (born William Eric Getzen; 6 June 1932 \u2013 14 June 2021) was a Namibi",
+          0.07504104822874069
+        ],
+        [
+          "Regional Second Division (Namibia)\n\nThe Regional Second Division is an association of 14 regional fo",
+          0.07735880464315414
+        ],
+        [
+          "B15 road (Namibia)\n\nThe B15 is a national road in Namibia, running since 2013 from Tsumeb to Katwitw",
+          0.07340738922357559
+        ],
+        [
+          "Democratic People's Party (Namibia)\n\nThe Democratic People's Party was a short-lived political party",
+          0.04926059767603874
+        ],
+        [
+          "African Leopards\n\nThe African Leopards are an African rugby union representative team, organised by ",
+          0.060202706605196
+        ],
+        [
+          "Wolfgang Weisbrod-Weber\n\nWolfgang Weisbrod-Weber (born in Germany in 1955) was the United Nations Se",
+          0.07107839733362198
+        ],
+        [
+          "Samcor\n\nThe South African Motor Corporation, more commonly known as Samcor, was a South African car ",
+          0.02378155291080475
+        ],
+        [
+          "White spaces (radio)\n\nIn telecommunications, white spaces refer to radio frequencies allocated to a ",
+          0.028929732739925385
+        ],
+        [
+          "Moonshine by country\n\nMoonshine . The term commonly applies to small-scale production, which is ofte",
+          0.0054643359035253525
+        ],
+        [
+          "1999 Rugby World Cup squads\n\nThis article lists the official squads for the 1999 Rugby World Cup in ",
+          0.01990433782339096
+        ],
+        [
+          "Wikibooks:AutoWikiBrowser/Typos\n\nNew Additions.\n&lt;Typo word=\"-ality\" find=\"\\b([A-Za-z]*)aili?t(?&l",
+          0.0015419749543070793
+        ],
+        [
+          "African theatre of World War I\n\nThe African Theatre of the First World War comprises campaigns in No",
+          0.04780803620815277
+        ],
+        [
+          "B2 road (Namibia)\n\nB2 is a major road in Namibia. The highway runs east-west between the major sea p",
+          0.0909803956747055
+        ],
+        [
+          "C43 road (Namibia)\n\nC43 is a secondary route in Namibia that begins in Bergsig, running for 457 kilo",
+          0.07809898257255554
+        ],
+        [
+          "C36 road (Namibia)\n\nC36 is a secondary route in Namibia that runs from the B2 at Wilhelmstal. It is ",
+          0.07069426774978638
+        ],
+        [
+          "C31 road (Namibia)\n\nThe C31 is a secondary route in Namibia that runs 190 kilometers from the Okahan",
+          0.0656236857175827
+        ],
+        [
+          "C44 road (Namibia)\n\nThe C44 is a gravel road in central Namibia. Its western terminus is at the B8 n",
+          0.08332468569278717
+        ],
+        [
+          "The White Lady (Namibia)\n\nThe White Lady is a rock painting, located on a panel, also depicting othe",
+          0.08125796914100647
+        ],
+        [
+          "Ministry of Gender Equality and Social Welfare (Namibia)\n\nThe Ministry of Gender Equality and Social",
+          0.06181042268872261
+        ],
+        [
+          "WBSC Africa\n\nThe WBSC Africas, formerly known as, African Baseball and Softball Association (ABSA), ",
+          0.054278820753097534
+        ],
+        [
+          "Transitional Government of National Unity (Namibia)\n\nThe Transitional Government of National Unity (",
+          0.0843043252825737
+        ],
+        [
+          "Ministry of Urban and Rural Development (Namibia)\n\nThe Ministry of Urban and Rural Development (MURD",
+          0.06343764066696167
+        ],
+        [
+          "Army Battle School (Namibia)\n\nThe Army Battle School is a combat training institution of the Namibia",
+          0.07667084038257599
+        ],
+        [
+          "Independence Stadium (Namibia)\n\nThe Independence Stadium in Windhoek's Olympia suburb is the nationa",
+          0.0756959617137909
+        ],
+        [
+          "Adamson Mushala\n\nAdamson Bratson Musanda Mushala was a Zambian rebel leader who rebelled against the",
+          0.05227188766002655
+        ],
+        [
+          "List of airlines\n\nThis is a list of commercial airlines sorted by country.\nList of passenger airline",
+          0.03294428437948227
+        ],
+        [
+          "Seal hunting\n\nSeal hunting, or sealing, is the personal or commercial hunting of seals. Seal hunting",
+          0.04156222939491272
+        ],
+        [
+          "Entertainment tax\n\nEntertainment tax also sometimes referred to as \"amusement tax\" is any tax levied",
+          0.030276205390691757
+        ],
+        [
+          "Plattnerite\n\nPlattnerite is an oxide mineral and is the beta crystalline form of lead dioxide (\u03b2-PbO",
+          0.025322265923023224
+        ],
+        [
+          "South African Police\n\nThe South African Police (SAP) was the national police force and law enforceme",
+          0.0684804767370224
+        ],
+        [
+          "Allgemeine Zeitung (Namibia)\n\nThe Allgemeine Zeitung (AZ, literally in English 'General Newspaper') ",
+          0.059803493320941925
+        ],
+        [
+          "Ministry of Defence (Namibia)\n\nThe Ministry of Defence and Veteran Affairs (MODVA) is the government",
+          0.06559748947620392
+        ],
+        [
+          "Ministry of Labour (Namibia)\n\nThe Namibian Ministry of Labour (MOL) is a department of the Namibian ",
+          0.0608275905251503
+        ],
+        [
+          "Prehistoric art\n\nIn the history of art, prehistoric art is all art produced in preliterate, prehisto",
+          0.003926398698240519
+        ],
+        [
+          "Rock monitor\n\nThe rock monitor (Varanus albigularis) is a species of monitor lizard in the family Va",
+          0.05140046402812004
+        ],
+        [
+          "Operation Sceptic\n\nOperation Sceptic (June 1980) was the largest anti-South West Africa People's Org",
+          0.06555057317018509
+        ],
+        [
+          "Pauline Dempers\n\nPauline Frannzisca Dempers (born 28 April 1962 in Aranos, Hardap Region) is a Namib",
+          0.055678948760032654
+        ],
+        [
+          "M87 kevlar helmet\n\nThe M87 is a combat helmet of South African origin manufactured by South African ",
+          0.03594205901026726
+        ],
+        [
+          "Namibian Defence Force\n\nThe Namibian Defence Force (NDF) comprises the national military forces of N",
+          0.11084268987178802
+        ],
+        [
+          "C41 road (Namibia)\n\nC41 is a secondary route in Namibia that runs from Outapi to Oshakati. The C41 d",
+          0.06313293427228928
+        ],
+        [
+          "New Era (Namibia)\n\nThe New Era is a daily national newspaper owned by the government of Namibia. The",
+          0.05907134339213371
+        ],
+        [
+          "United Democratic Front (Namibia)\n\nThe United Democratic Front (UDF) is a political party in Namibia",
+          0.06612658500671387
+        ],
+        [
+          "7 Medical Battalion Group\n\n7 Medical Battalion Group is the specialist Airborne Medical Unit of the ",
+          0.03404206782579422
+        ],
+        [
+          "Windhoek\n\nWindhoek () is the capital city of Namibia. It has a population of 230,000 people. Windhoe",
+          0.08456510305404663
+        ],
+        [
+          "HIV/AIDS in Africa\n\nHIV/AIDS originated in Africa in the early 20th century and is a major public he",
+          0.061311304569244385
+        ],
+        [
+          "Toyin Raji\n\nToyin Enitan Raji (born c. 1972) is a Nigerian former actress who was crowned Most Beaut",
+          0.03992893546819687
+        ],
+        [
+          "Trupanea bisreducta\n\nTrupanea bisreducta is a species of tephritid or fruit flies in the genus \"Trup",
+          0.056707002222537994
+        ],
+        [
+          "United Nations Security Council Resolution 1301\n\nUnited Nations Security Council resolution 1301, ad",
+          0.07937979698181152
+        ],
+        [
+          "The Case of the Disappearing Diamonds\n\nThe Case of the Disappearing Diamonds is a \"World in Action\" ",
+          0.07435904443264008
+        ],
+        [
+          "Pan Am Flight 103 conspiracy theories\n\nPan Am Flight 103 conspiracy theories suggest a number of pos",
+          0.006391833536326885
+        ],
+        [
+          "Heroes' Day (Namibia)\n\nHeroes' Day is a national public holiday in Namibia. It is recognized by the ",
+          0.08500505983829498
+        ],
+        [
+          "Fish River (Namibia)\n\nThe Fish River (Visrivier in Afrikaans, Fischfluss in German) is a river in Na",
+          0.08762307465076447
+        ],
+        [
+          "List of International cricket families\n\nList of International cricket families is a list of people g",
+          0.0077520557679235935
+        ],
+        [
+          "2011 Rugby World Cup squads\n\nThe 2011 Rugby World Cup was an international rugby union tournament pl",
+          0.020684270188212395
+        ],
+        [
+          "Louis Pienaar\n\nLouis Alexander Pienaar (23 June 1926 \u2013 5 November 2012) was a South African lawyer a",
+          0.06963925063610077
+        ],
+        [
+          "Roger Palmgren\n\nRoger Lennart Palmgren is a Swedish football manager.\nHe has that has been active as",
+          0.03695966303348541
+        ],
+        [
+          "Black beret\n\nThe black beret is a colour of beret, a type of headgear. It is commonly worn by parami",
+          0.014491740614175797
+        ],
+        [
+          "Chapter VI of the United Nations Charter\n\nChapter VI of the United Nations Charter deals with peacef",
+          0.030952151864767075
+        ],
+        [
+          "Erastus Kashopola\n\nBrigadier General Erastus Nomongula Kashopola is a retired Namibian military offi",
+          0.07350347936153412
+        ],
+        [
+          "Hein Willemse\n\nHeinrich Stephen Samuel Willemse (born 18 September 1957, Ladismith, Cape Province) i",
+          0.04367673024535179
+        ],
+        [
+          "Cycling at the 2020 Summer Olympics \u2013 Men's individual road race\n\nThe men's individual road race eve",
+          0.012278721667826176
+        ],
+        [
+          "First National Bank (Namibia)\n\nFirst National Bank (Namibia), commonly referred to as FNB Namibia, i",
+          0.08340349793434143
+        ],
+        [
+          "B6 road (Namibia)\n\nB6 is a national highway of eastern-central Namibia. It is long and connects the ",
+          0.0814921110868454
+        ],
+        [
+          "C13 road (Namibia)\n\nC13 is an untarred regional road in southern Namibia. It starts in Helmeringhaus",
+          0.061228856444358826
+        ],
+        [
+          "Ministry of Environment and Tourism (Namibia)\n\nThe Ministry of Environment, Forestry and Tourism (ME",
+          0.11170736700296402
+        ],
+        [
+          "Landless People's Movement (Namibia)\n\nThe Landless People's Movement (LPM) is a political party in N",
+          0.0692148357629776
+        ],
+        [
+          "Klaus Dierks\n\nKarl Otto Ludwig Klaus Dierks (19 February 1936 \u2013 17 March 2005) was a German-born Nam",
+          0.08130447566509247
+        ],
+        [
+          "Compromis\n\nIn international law and diplomacy, a compromis (French for \"compromise\") is an agreement",
+          -0.0016835262067615986
+        ],
+        [
+          "End Conscription Campaign\n\nThe End Conscription Campaign was an anti-apartheid organisation allied t",
+          0.046479593962430954
+        ],
+        [
+          "C26 road (Namibia)\n\nC26 is a secondary route in Namibia that runs from south-central Windhoek, at th",
+          0.05601324141025543
+        ],
+        [
+          "C32 road (Namibia)\n\nC32 is a secondary route in Namibia that runs from Karibib in the north to the C",
+          0.07113128900527954
+        ],
+        [
+          "Ministry of Education (Namibia)\n\nThe Ministry of Education (MOE) is a department of the Namibian gov",
+          0.06407143920660019
+        ],
+        [
+          "Mighty Gunners F.C.\n\nMighty Gunners is a football club in Otjiwarongo, Namibia. It plays in the Nami",
+          0.05619227886199951
+        ],
+        [
+          "Insizwa oblita\n\nInsizwa reticulata is a species of tephritid or fruit flies in the genus \"Insizwa\" o",
+          0.06791465729475021
+        ],
+        [
+          "The Child with a Moon on his Chest (Sotho)\n\nThe Child with a Moon on his Chest is a South African fo",
+          0.02703574113547802
+        ],
+        [
+          "2020 in Southern Africa\n\nThe following lists events that happened during 2020 in Southern Africa. Th",
+          0.08126788586378098
+        ],
+        [
+          "Women in Namibia\n\nWomen in Namibia face challenges in their health, gender based violence, and acces",
+          0.0830506682395935
+        ],
+        [
+          "Ministry of Justice (Namibia)\n\nEstablished in 1990, the Ministry of Justice of Namibia provides cour",
+          0.08688274770975113
+        ],
+        [
+          "Burnt Mountain (Namibia)\n\nThe Burnt Mountain (Afrikaans: \"Verbrande Berg\") is a hill with a solidifi",
+          0.08369269967079163
+        ],
+        [
+          "National Assembly (Namibia)\n\nThe National Assembly is the lower chamber of Namibia's bicameral Parli",
+          0.07359437644481659
+        ],
+        [
+          "Namibia at the 2016 Summer Olympics\n\nNamibia competed at the 2016 Summer Olympics in Rio de Janeiro,",
+          0.06700806319713593
+        ],
+        [
+          "2022 COSAFA Women's Championship squads\n\nThis article lists the squads for the 2022 COSAFA Women's C",
+          0.03839584439992905
+        ],
+        [
+          "COVID-19 pandemic in Namibia\n\nThe COVID-19 pandemic in Namibia is part of the worldwide pandemic of ",
+          0.06927290558815002
+        ],
+        [
+          "Namibia at the 2014 Summer Youth Olympics\n\nNamibia will compete at the 2014 Summer Youth Olympics, i",
+          0.07423358410596848
+        ],
+        [
+          "2016 World University Netball Championship\n\nThe second World University Netball Championship was org",
+          0.03980059549212456
+        ],
+        [
+          "Red Line (Namibia)\n\nThe Red Line, also referred to as the veterinary cordon fence (VCF), is a pest-e",
+          0.09178420156240463
+        ],
+        [
+          "B14 road (Namibia)\n\nThe B14 is a national road in Namibia, running since 2018 from Gobabis to Grootf",
+          0.07474316656589508
+        ],
+        [
+          "Independent Economic Party (Namibia)\n\nThe Independent Economic Party, initially known as the Mandate",
+          0.058330975472927094
+        ],
+        [
+          "National Council (Namibia)\n\nThe National Council is the upper chamber of Namibia's bicameral Parliam",
+          0.06577299535274506
+        ],
+        [
+          "National Progressive Party (Namibia)\n\nThe National Progressive Party was a political party in Namibi",
+          0.06905736029148102
+        ],
+        [
+          "Land reforms by country\n\nAgrarian reform and land reform have been a recurring theme of enormous con",
+          0.019705461338162422
+        ],
+        [
+          "Right of expatriates to vote in their country of origin\n\nThe right of expatriates to vote in electio",
+          -0.0021908534690737724
+        ],
+        [
+          "African humid period\n\nThe African humid period (AHP; also known by other names) is a climate period ",
+          0.08634777367115021
+        ],
+        [
+          "C23 road (Namibia)\n\nC23 is a secondary route in Namibia that runs from Leonardville to the B6 near H",
+          0.048009101301431656
+        ],
+        [
+          "C15 road (Namibia)\n\nC15 is an untarred road in eastern Namibia travelling 448\u00a0km through the Khomas,",
+          0.0637761801481247
+        ],
+        [
+          "Chief of the Defence Force (Namibia)\n\nThe Chief of the Defence Force (CDF) is the professional head ",
+          0.06796251237392426
+        ],
+        [
+          "Ministry of Trade and Industry (Namibia)\n\nThe Ministry of Industrialisation and Trade (MIT) is a gov",
+          0.06864947825670242
+        ],
+        [
+          "Trupanea maculaminuta\n\nTrupanea maculaminuta is a species of tephritid or fruit flies in the genus \"",
+          0.061418723315000534
+        ],
+        [
+          "Knights Hospitaller\n\nThe Order of Knights of the Hospital of Saint John of Jerusalem (), commonly kn",
+          -0.005832920782268047
+        ],
+        [
+          "Agama aculeata\n\nAgama aculeata, the ground agama, is a species of lizard from the family Agamidae, f",
+          0.04770171642303467
+        ],
+        [
+          "2001 ICC Trophy squads\n\nTwenty-two teams participated in the 2001 ICC Trophy, the seventh edition of",
+          0.013414166867733002
+        ],
+        [
+          "Infrastructure in Africa\n\nThis article organizes the status of articles about the infrastructure in ",
+          0.06801518052816391
+        ],
+        [
+          "Socialist Federal Republic of Yugoslavia\n\nThe Socialist Federal Republic of Yugoslavia, commonly ref",
+          0.003558399388566613
+        ],
+        [
+          "C48 road (Namibia)\n\nC48 is a short secondary route in the Caprivi Strip, Namibia. It terminates at D",
+          0.07706470787525177
+        ],
+        [
+          "Republican Party (Namibia)\n\nThe Republican Party () is a political party in Namibia. It is based amo",
+          0.05132189393043518
+        ],
+        [
+          "National Patriotic Front (Namibia)\n\nThe National Patriotic Front is a political party in Namibia.\nIn",
+          0.0847831666469574
+        ],
+        [
+          "Apartheid\n\nApartheid (, , ; , ) was a system of institutionalised racial segregation that existed in",
+          0.06492313742637634
+        ],
+        [
+          "Operation Merlyn\n\nOperation Merlyn (aka The Nine Day War) was a military operation by the South Afri",
+          0.04056684300303459
+        ],
+        [
+          "Hyalotephritis complanata\n\nHyalotephritis complanata is a species of tephritid or fruit flies in the",
+          0.05450977385044098
+        ],
+        [
+          "Axali Do\u00ebseb\n\nAxali Do\u00ebseb (born 1954) is a Namibian music composer. He wrote and composed \"Namibia,",
+          0.08084302395582199
+        ],
+        [
+          "1994 ICC Trophy squads\n\nTwenty teams participated in the 1994 ICC Trophy, the fifth edition of the t",
+          0.04102437570691109
+        ],
+        [
+          "Joseph Kalimbwe\n\nJoseph Kalimbwe (born 25 March 1993) is a Zambian politician, author and activist. ",
+          0.04718678817152977
+        ],
+        [
+          "Luhonono\n\nLuhonono, until 2013 Schuckmannsburg, is a settlement in the Caprivi Strip in northeastern",
+          0.09337767958641052
+        ],
+        [
+          "Nelson Fogarty\n\nNelson Wellesley Fogarty (1871\u20131933) was the first Anglican Bishop of Damaraland (Na",
+          0.051076747477054596
+        ],
+        [
+          "C11 road (Namibia)\n\nC11 is an untarred highway in southern Namibia. It starts along the C17 road, fr",
+          0.06023161858320236
+        ],
+        [
+          "C46 road (Namibia)\n\nC46 is a secondary route in northern Namibia that runs from Ruacana, near the bo",
+          0.0704098790884018
+        ],
+        [
+          "C47 road (Namibia)\n\nC47 is a secondary route in Namibia that runs from Okakarara to the abandoned Ot",
+          0.06697222590446472
+        ],
+        [
+          "Organ Pipes (Namibia)\n\nThe so-called Organ Pipes are situated near the small inselberg of Burnt Moun",
+          0.05998024344444275
+        ],
+        [
+          "Ministry of Works and Transport (Namibia)\n\nThe Ministry of Works and Transport is a government minis",
+          0.0529126301407814
+        ],
+        [
+          "Caves of Namibia\n\nNamibia, a country in south-western Africa, has a total of 124 known caves, 41 of ",
+          0.11271511763334274
+        ],
+        [
+          "Namibia Agricultural Union\n\nThe Namibia Agricultural Union is a union of farmers in Namibia which re",
+          0.06831687688827515
+        ],
+        [
+          "List of state leaders in the 20th century (1951\u20132000)\n\nThis is a list of state leaders in the 20th c",
+          0.038916200399398804
+        ],
+        [
+          "Michaela H\u00fcbschle\n\nMichaela H\u00fcbschle (born 21 September 1950 as Michaela Kuntze in Otjiwarongo) is a",
+          0.05830395966768265
+        ],
+        [
+          "C22 road (Namibia)\n\nC22 is a secondary route in Namibia that exists in two discontinuous sections: a",
+          0.05638396739959717
+        ],
+        [
+          "B1 road (Namibia)\n\nThe B1 is a national highway of Namibia, and is the country's longest and most si",
+          0.08368535339832306
+        ],
+        [
+          "National Convention (Namibia)\n\nThe National Convention was an alliance of political parties in South",
+          0.07446371018886566
+        ],
+        [
+          "Admission to practice law\n\nAn admission to practice law is acquired when a lawyer receives a license",
+          0.04000406712293625
+        ],
+        [
+          "2018 Under-19 Cricket World Cup squads\n\nThe following squads were selected for the 2018 Under-19 Cri",
+          0.017655618488788605
+        ],
+        [
+          "List of radio stations in Africa\n\nRadio stations in African countries can be categorized into three ",
+          0.044282108545303345
+        ],
+        [
+          "Pearl millet\n\nPearl millet (\"Cenchrus americanus\", commonly known as the synonym \"Pennisetum glaucum",
+          0.04582849517464638
+        ],
+        [
+          "Rhipicephalus gertrudae\n\nRhipicephalus gertrudae is a species of tick in the family Ixodidae. The sp",
+          0.04764106497168541
+        ],
+        [
+          "Martin Pickford\n\nMartin Pickford was lecturer in the Chair of Paleoanthropology and Prehistory at th",
+          0.04849188029766083
+        ],
+        [
+          "C10 road (Namibia)\n\nC10 is an untarred highway in southern Namibia. It starts in \u01c0Ai-\u01c0Ais and ends a",
+          0.06742434948682785
+        ],
+        [
+          "Heroes' Acre (Namibia)\n\nHeroes' Acre is an official war memorial of the Republic of Namibia. Built i",
+          0.08239356428384781
+        ],
+        [
+          "Ministry of Mines and Energy (Namibia)\n\nThe Namibian Ministry of Mines and Energy (MME) was establis",
+          0.07690107077360153
+        ],
+        [
+          "Stenaelurillus termitophagus\n\nStenaelurillus termitophagus is a species of spider in the jumping spi",
+          0.06370393186807632
+        ],
+        [
+          "Behind the Mask (organisation)\n\nBehind the Mask was an online archive for LGBT African activists and",
+          0.051873113960027695
+        ],
+        [
+          "Ehretia alba\n\nEhretia alba is a semi-deciduous shrub or small tree up to 4m high, growing in Namibia",
+          0.0645129457116127
+        ],
+        [
+          "Wye (rail)\n\nIn railroad structures, and rail terminology, a wye (like the\" 'Y' \"glyph) or triangular",
+          -0.011286717839539051
+        ],
+        [
+          "The Namibian\n\nThe Namibian is the largest daily newspaper in Namibia. It is published in English and",
+          0.07148196548223495
+        ],
+        [
+          "William Balmain\n\nWilliam Balmain (2 February 1762 \u2013 17 November 1803) was a Scottish-born naval surg",
+          0.033769793808460236
+        ],
+        [
+          "RacingThePlanet\n\nRacingThePlanet (RTP) is an organizer of off-trail and rough-country endurance foot",
+          0.08773615956306458
+        ],
+        [
+          "2012 Africa Cup of Nations Group B\n\nGroup B of the 2012 Africa Cup of Nations ran from 22 January un",
+          0.044292330741882324
+        ],
+        [
+          "C29 road (Namibia)\n\nC29 is a secondary route in Namibia that runs from the south, at the B6 junction",
+          0.06135403364896774
+        ],
+        [
+          "Ministry of Veteran Affairs (Namibia)\n\nThe Ministry of Veteran Affairs was a department of the Namib",
+          0.0662754476070404
+        ],
+        [
+          "Namibia Diamond Trading Company\n\nThe Namibia Diamond Trading Company (NDTC) is a 50/50 joint venture",
+          0.10458572208881378
+        ],
+        [
+          "2020 African Nations Championship squads\n\nThe 2020 African Nations Championship was an international",
+          0.03590669110417366
+        ],
+        [
+          "Paladin Energy\n\nPaladin Energy Ltd is a Western Australian based uranium production company.\nIt curr",
+          0.056550271809101105
+        ],
+        [
+          "German language\n\nGerman (, ), or more precisely High German, is a West Germanic language mainly spok",
+          0.03432564437389374
+        ],
+        [
+          "Syngnathus temminckii\n\nSyngnathus temminckii (longsnout pipefish) is the most common pipefish in sou",
+          0.04828730225563049
+        ],
+        [
+          "Karasburg\n\nKarasburg (, old name , literally \"carst spring\") is a town of 4,000 inhabitants in the \u01c1",
+          0.07392075657844543
+        ],
+        [
+          "B4 road (Namibia)\n\nB4 is a national highway of Namibia. It passes through the \u01c1Karas Region of Namib",
+          0.11009455472230911
+        ],
+        [
+          "St. Matthew's Anglican Church (Namibia)\n\nSt. Matthew's Anglican Church is an Anglican church in Walv",
+          0.052245669066905975
+        ],
+        [
+          "C. Shannon Mallory\n\nCharles Shannon Mallory (September 9, 1936 \u2013 April 4, 2018), styled C. Shannon M",
+          0.010640816763043404
+        ],
+        [
+          "African independence movements\n\nThe African independence movements took place in the 20th century, w",
+          0.04671996086835861
+        ],
+        [
+          "Monica Geingos\n\nMonica Geingos (n\u00e9e Kalondo; born November 15, 1976) is a Namibian entrepreneur, law",
+          0.06437350064516068
+        ],
+        [
+          "List of equestrian statues\n\nThis is a list of notable equestrian statues by country. The sculptures ",
+          0.0391475111246109
+        ],
+        [
+          "List of ghost towns by country\n\nThe following is an incomplete list of ghost towns, listed by contin",
+          0.07156480848789215
+        ],
+        [
+          "Second Congo War\n\nThe Second Congo War, also known as the Great War of Africa or the Great African W",
+          0.03428313881158829
+        ],
+        [
+          "Cheetah\n\nThe cheetah (Acinonyx jubatus) is a large cat native to Africa and Southwest Asia (today re",
+          0.04445222020149231
+        ],
+        [
+          "C14 road (Namibia)\n\nC14 is an untarred road in Namibia. It starts in Walvis Bay, goes through Helmer",
+          0.0692872405052185
+        ],
+        [
+          "Conception Bay (Namibia)\n\nConception Bay (, ) is a bay on the coast of Namibia, Africa. The bay is e",
+          0.0667799636721611
+        ],
+        [
+          "Defence Inspectorate (Namibia)\n\nThe Defence Inspectorate Directorate is the branch of the Namibian D",
+          0.07976481318473816
+        ],
+        [
+          "Ministry of Fisheries (Namibia)\n\nThe Government of Namibia fisheries portfolio was at Namibian indep",
+          0.07155970484018326
+        ],
+        [
+          "Namibia, no!\n\nNamibia, no! ( is a Brazilian theatrical play written by Aldri Anuncia\u00e7\u00e3o between 2009",
+          0.0812060609459877
+        ],
+        [
+          "Water supply and sanitation in Namibia\n\nNamibia is an arid country that is regularly afflicted by dr",
+          0.10317175090312958
+        ],
+        [
+          "7 South African Infantry Battalion\n\n7 South African Infantry Battalion is a motorised infantry unit ",
+          0.04181237146258354
+        ],
+        [
+          "Uranium mining by country\n\nThe world's largest producer of uranium is Kazakhstan, which in 2019 prod",
+          0.06593168526887894
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Sahara Desert has several protected areas.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert has several protected areas, including the Namib-Naukluft National Park in Namibia, which is known for its stunning landscapes and unique biodiversity."
+        },
+        {
+          "fact": "Namib-Naukluft National Park is in Namibia.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert has several protected areas, including the Namib-Naukluft National Park in Namibia, which is known for its stunning landscapes and unique biodiversity."
+        },
+        {
+          "fact": "Namib-Naukluft National Park is known for its stunning landscapes.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert has several protected areas, including the Namib-Naukluft National Park in Namibia, which is known for its stunning landscapes and unique biodiversity."
+        },
+        {
+          "fact": "Namib-Naukluft National Park is known for its unique biodiversity.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert has several protected areas, including the Namib-Naukluft National Park in Namibia, which is known for its stunning landscapes and unique biodiversity."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Sahara Desert has several protected areas.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert has several protected areas, including the Namib-Naukluft National Park in Namibia, which is known for its stunning landscapes and unique biodiversity.",
+          "status": "Supported",
+          "max_sim": 0.7812184691429138,
+          "avg_topk_sim": 0.7329444885253906,
+          "topk_sents": [
+            [
+              "Only one area of conservation is recorded in the Sahara: the Zellaf Nature Reserve in Libya.\\nEcoregion delineation.\\nIn 2001, WWF devised Terrestrial Ecoregions of the World (TEOW) \"a biogeographic regionalization of the Earth\\'s terrestrial biodiversity\".",
+              0.7812184691429138
+            ],
+            [
+              "Text: Sahara desert (ecoregion)\\n\\nThe Sahara desert",
+              0.7415629625320435
+            ],
+            [
+              "The Sahara is the.",
+              0.727451503276825
+            ],
+            [
+              "The Sahara desert ecoregion included the Sahara\\'s hyper-arid center, and the more humid Saharan mountains and southern, northern, eastern, and western deserts were separate ecoregions.\\nIn 2017, the authors of the 2001 system proposed a revised ecoregion system for the Sahara.",
+              0.707878828048706
+            ],
+            [
+              "Sahara Desert is the world\\'s largest hot, non-polar desert and is located in North Africa.",
+              0.7066105604171753
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Namib-Naukluft National Park is in Namibia.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert has several protected areas, including the Namib-Naukluft National Park in Namibia, which is known for its stunning landscapes and unique biodiversity.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5820213556289673,
+          "avg_topk_sim": 0.5615216493606567,
+          "topk_sents": [
+            [
+              "Namura subsequently acquired a reconnaissance license in the Engo Valley area.\\nMining towns.\\nSeveral towns and settlements in Namibia were established solely for mining.",
+              0.5820213556289673
+            ],
+            [
+              "Text: National Council (Namibia)\\n\\nThe National Council is the upper chamber of Namibia's bicameral Parliament.",
+              0.5734221935272217
+            ],
+            [
+              "Text: Languages of Namibia\\n\\nNamibia",
+              0.5602999329566956
+            ],
+            [
+              "text is National Council (Namibia)\\n\\nThe National Council is the upper chamber of Namibia's bicameral Parliament.",
+              0.5500223636627197
+            ],
+            [
+              "text is Languages of Namibia\\n\\nNamibia",
+              0.5418424606323242
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Namib-Naukluft National Park is known for its stunning landscapes.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert has several protected areas, including the Namib-Naukluft National Park in Namibia, which is known for its stunning landscapes and unique biodiversity.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.42322638630867004,
+          "avg_topk_sim": 0.3863423764705658,
+          "topk_sents": [
+            [
+              "The vast desert encompasses several ecologically distinct regions.",
+              0.42322638630867004
+            ],
+            [
+              "It is one of several desert and xeric shrubland ecoregions that cover the northern portion of the African continent.\\nSetting.\\nThe",
+              0.3860752582550049
+            ],
+            [
+              "These Saharan mountains are home to two distinct ecoregions; the West Saharan montane xeric woodlands in the Ahaggar, Tassili n\\'Ajjer, A\u00efr, and other ranges in the western and central Sahara Desert and the Tibesti-Jebel Uweinat montane xeric woodlands in the Tibesti and Jebel Uweinat of the eastern Sahara.\\nThe surface of the desert ranges from large areas of sand dunes (erg), to stone plateaus (hamadas), gravel plains (reg), dry valleys (wadis), and salt flats.",
+              0.3783459961414337
+            ],
+            [
+              "Only one area of conservation is recorded in the Sahara: the Zellaf Nature Reserve in Libya.\\nEcoregion delineation.\\nIn 2001, WWF devised Terrestrial Ecoregions of the World (TEOW) \"a biogeographic regionalization of the Earth\\'s terrestrial biodiversity\".",
+              0.3767454922199249
+            ],
+            [
+              "Most people celebrate this holiday by visiting natural parks and resorts.",
+              0.36731889843940735
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Namib-Naukluft National Park is known for its unique biodiversity.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert has several protected areas, including the Namib-Naukluft National Park in Namibia, which is known for its stunning landscapes and unique biodiversity.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.48348677158355713,
+          "avg_topk_sim": 0.47244423627853394,
+          "topk_sents": [
+            [
+              "\"Biodiversity, biogeography and nature conservation in Wallacea and New Guinea.",
+              0.48348677158355713
+            ],
+            [
+              "\"Biodiversity, biogeography and nature conservation in Wallacea and New Guinea.\"",
+              0.4734509289264679
+            ],
+            [
+              "\"Biodiversity, Biogeography and Nature Conservation in Wallacea and New Guinea.\"",
+              0.4734509289264679
+            ],
+            [
+              "Only one area of conservation is recorded in the Sahara: the Zellaf Nature Reserve in Libya.\\nEcoregion delineation.\\nIn 2001, WWF devised Terrestrial Ecoregions of the World (TEOW) \"a biogeographic regionalization of the Earth\\'s terrestrial biodiversity\".",
+              0.4671536087989807
+            ],
+            [
+              "This constitutes the largest collection of living plants and animal species in the world.\\nThe region is home to about 2.5 million insect species, tens of thousands of plants, and some 2,000 birds and mammals.",
+              0.46467888355255127
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  }
+]

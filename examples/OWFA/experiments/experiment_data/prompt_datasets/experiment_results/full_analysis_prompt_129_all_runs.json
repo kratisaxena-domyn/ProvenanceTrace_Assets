@@ -1,0 +1,3579 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 129,
+      "run_id": 0,
+      "timestamp": "2025-10-25T06:57:04.516157",
+      "prompt_data": {
+        "id": 122,
+        "query_category": "Arts",
+        "query_subcategory": "Painting",
+        "topic": "Picasso",
+        "template": "In what year was {topic} born?",
+        "prompt": "In what year was Picasso born?"
+      },
+      "prompt_hash": "bd499c86501846ebf51dbfde6efa759a"
+    },
+    "system_performance": {
+      "total_runtime": 92.80883765220642,
+      "answer_generation_runtime": 0.15125346183776855,
+      "alignment_consistency_scoring_runtime": 46.515355130657554,
+      "bm25_scoring_sorting_runtime": 0.011636020615696907,
+      "document_retrieval_merging_runtime": 0.33593484945595264,
+      "entity_based_doc_filtering_runtime": 37.67442115209997,
+      "entity_extraction_runtime": 0.01010548323392868,
+      "loading_resources_runtime": 7.002241760492325,
+      "maximal_span_matching_runtime": 0.3186745308339596,
+      "tokenize_answer_runtime": 0.0003077946603298187,
+      "fact_runtime": 0.21260380744934082,
+      "halluc_runtime": 38.00406265258789,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Pablo Picasso was born in the year 1881.\n",
+      "entities": [
+        [
+          "the year 1881",
+          "DATE"
+        ],
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "Picasso",
+          "WORK_OF_ART"
+        ]
+      ],
+      "matched_docs_count": 269,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 1,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Don Nigro\n\nDon Nigro is an American playwright; his plays \"Anima Mundi\" and \"The Dark Sonnets of the",
+          0.012635535560548306
+        ],
+        [
+          "La Lecture\n\nLa Lecture (or Reading) is a painting by Spanish artist Pablo Picasso completed in Janua",
+          0.09366533160209656
+        ],
+        [
+          "Steve Martin\n\nStephen Glenn Martin (born August 14, 1945) is an American actor, comedian, writer, pr",
+          -0.0027261716313660145
+        ],
+        [
+          "Suzanne Blier\n\nSuzanne Preston Blier is an American art historian who currently serves as Allen Whit",
+          0.0882919579744339
+        ],
+        [
+          "Derain quadrangle\n\nThe Derain quadrangle (H-10) is one of fifteen quadrangles on Mercury. It runs fr",
+          0.016050446778535843
+        ],
+        [
+          "Maurice Boucher\n\nMaurice Boucher (21 June 1953 \u2013 10 July 2022) was a Canadian gangster, convicted mu",
+          0.005233600735664368
+        ],
+        [
+          "La Gommeuse\n\nLa Gommeuse is a 1901 oil-on-canvas painting by the Spanish artist Pablo Picasso. It da",
+          0.10574309527873993
+        ],
+        [
+          "Irma H\u00fcnerfauth\n\nIrma H\u00fcnerfauth, also known as IRMAnipulations (31 December 1907 \u2013 11 December 1998",
+          0.09036979079246521
+        ],
+        [
+          "Radiocentro CMQ Building\n\nThe Radiocentro CMQ Building complex is a former radio and television prod",
+          0.015431642532348633
+        ],
+        [
+          "Fernande Olivier\n\nFernande Olivier (born Am\u00e9lie Lang; 6 June 1881 \u2013 29 January 1966) was a French ar",
+          0.11402323842048645
+        ],
+        [
+          "History of the nude in art\n\nThe historical evolution of the nude in art runs parallel to the history",
+          0.04205039143562317
+        ],
+        [
+          "Perry Miller Adato\n\nPerry Miller Adato (1921 \u2013 September 16, 2018) was an American documentary movie",
+          0.07852525264024734
+        ],
+        [
+          "History Is All You Left Me\n\nHistory Is All You Left Me is a young adult novel by Adam Silvera, publi",
+          0.047532375901937485
+        ],
+        [
+          "William Rubin\n\nWilliam Stanley Rubin (August 11, 1927January 22, 2006) was an American art scholar, ",
+          0.0786895677447319
+        ],
+        [
+          "Big Brother (Swedish TV series)\n\nBig Brother or Big Brother Sverige was the Swedish version of the r",
+          -0.008901438675820827
+        ],
+        [
+          "Guernica (Picasso)\n\nGuernica (; ) is a large 1937 oil painting by Spanish artist Pablo Picasso. It i",
+          0.09763123840093613
+        ],
+        [
+          "Peppa Pig\n\nPeppa Pig is a British preschool animated television series by Astley Baker Davies. The s",
+          -0.019263552501797676
+        ],
+        [
+          "Street art\n\nStreet art is visual art created in public locations for public visibility. It has been ",
+          0.046568334102630615
+        ],
+        [
+          "Matt Lamb\n\nMatt Lamb (7 April 1932 \u2013 February 18, 2012) was an American painter.\nLife.\nMatt Lamb was",
+          0.03687040135264397
+        ],
+        [
+          "Daniel Catton Rich\n\nDaniel Catton Rich (April 16 1904\u201315 October 1976) was an American art curator, ",
+          0.06488962471485138
+        ],
+        [
+          "Los Angeles County Museum of Art\n\nThe Los Angeles County Museum of Art (LACMA) is an art museum loca",
+          0.05751290172338486
+        ],
+        [
+          "Fundaci\u00f3n Picasso\n\nThe Fundaci\u00f3n Picasso, also known as the Pablo Ruiz Picasso Foundation, is a foun",
+          0.09903596341609955
+        ],
+        [
+          "Le R\u00eave (Picasso)\n\nLe R\u00eave (English: The Dream) is a 1932 oil on canvas painting (130 \u00d7 97\u00a0cm) by Pa",
+          0.08367618173360825
+        ],
+        [
+          "Cinq grimaces pour Le songe d'une nuit d'\u00e9t\u00e9\n\nThe Cinq grimaces pour Le songe d'une nuit d'\u00e9t\u00e9 (\"Fiv",
+          0.014159172773361206
+        ],
+        [
+          "Paul Zehrer\n\nPaul Conrad Zehrer (born October 10, 1963, in Sauk Centre, Minnesota) is an American fi",
+          0.05447445064783096
+        ],
+        [
+          "Lyc\u00e9e Fran\u00e7ais Charles de Gaulle\n\nThe Lyc\u00e9e Fran\u00e7ais Charles de Gaulle, usually referred to as the L",
+          -0.00032584567088633776
+        ],
+        [
+          "Blind Willie McTell (song)\n\n\"Blind Willie McTell\" is a song written and performed by American singer",
+          0.01173741091042757
+        ],
+        [
+          "Greg Constantine\n\nGreg Constantine is a contemporary Canadian-American artist who currently lives an",
+          0.08883398771286011
+        ],
+        [
+          "Mathematics and art\n\nMathematics and art are related in a variety of ways. Mathematics has itself be",
+          0.0751725286245346
+        ],
+        [
+          "Daniel-Henry Kahnweiler (Picasso)\n\nPortrait of Daniel-Henry Kahnweiler (Spanish: Retrato de Daniel-H",
+          0.10668769478797913
+        ],
+        [
+          "Le Repos (Picasso)\n\nLe Repos (French, 'Rest') is an oil-on-canvas painting created by Pablo Picasso ",
+          0.09915633499622345
+        ],
+        [
+          "Joseph Beuys\n\nJoseph Heinrich Beuys ( , ; 12 May 1921 \u2013 23 January 1986) was a German artist, teache",
+          0.06801780313253403
+        ],
+        [
+          "Marie-Th\u00e9r\u00e8se Walter\n\nMarie-Th\u00e9r\u00e8se Walter (13 July 1909 \u2013 20 October 1977) was a French model and l",
+          0.11984811723232269
+        ],
+        [
+          "Picasso at the Lapin Agile\n\nPicasso at the Lapin Agile is a full-length play written by American act",
+          0.0935029536485672
+        ],
+        [
+          "Toros y toreros\n\nToros Y Toreros is a 1961 book of bullfighting drawings by Pablo Picasso with text ",
+          0.0779714360833168
+        ],
+        [
+          "Woman Ironing\n\nWoman Ironing (French: \"La repasseuse\") is a 1904 oil painting by Pablo Picasso that ",
+          0.11922501027584076
+        ],
+        [
+          "Testament of Orpheus\n\nTestament of Orpheus () is a 1960 black-and-white film with a few seconds of c",
+          0.05807330086827278
+        ],
+        [
+          "ITV Emergency National Service\n\nThe ITV Emergency National Service was the management response to th",
+          0.002822998445481062
+        ],
+        [
+          "Spanish naming customs\n\nSpanish names are the traditional way of identifying, and the official way o",
+          0.0686742514371872
+        ],
+        [
+          "Minotaure\n\nMinotaure was a Surrealist-oriented magazine founded by Albert Skira and E. T\u00e9riade in Pa",
+          0.059721022844314575
+        ],
+        [
+          "Almine Rech\n\nAlmine Rech Ruiz-Picasso ( Rech) is a French art dealer and owner of the eponymous cont",
+          0.08818025141954422
+        ],
+        [
+          "Las Meninas (Picasso)\n\nLas Meninas (English: The Maids of Honour) is a series of 58 paintings that P",
+          0.09589691460132599
+        ],
+        [
+          "Shi Hu (artist)\n\nShi Hu (; born 1942), early name Shi Chenghu, is an established modern Chinese arti",
+          0.09605464339256287
+        ],
+        [
+          "I Want You (Marvin Gaye album)\n\nI Want You is the fourteenth studio album by American soul singer an",
+          0.01715211570262909
+        ],
+        [
+          "Berggruen Museum\n\nThe Berggruen Museum (also known as the Berggruen Collection) is a collection of m",
+          0.0725526511669159
+        ],
+        [
+          "Picasso Nelson\n\nPicasso Nelson (born May 1, 1973) is a former American football linebacker who playe",
+          0.0906163901090622
+        ],
+        [
+          "Massacre in Korea\n\nMassacre in Korea (French: Massacre en Cor\u00e9e) is an expressionistic painting comp",
+          0.08858698606491089
+        ],
+        [
+          "Paula Cale\n\nPaula Cale (born June 2, 1970) is an American actress best known for her role as Joanie ",
+          0.03041081503033638
+        ],
+        [
+          "JD Roberto\n\nJohn David \"JD\" Roberto (born October 23, 1969) is an American television personality, w",
+          0.0013315167743712664
+        ],
+        [
+          "Diana Widmaier Picasso\n\nDiana Widmaier Picasso (born March 12, 1974) is a French art historian speci",
+          0.0931132510304451
+        ],
+        [
+          "Ma Jolie (Picasso, Indianapolis)\n\nMa Jolie is an oil on canvas painting by Spanish artist Pablo Pica",
+          0.11072015017271042
+        ],
+        [
+          "Honor\u00e9 de Balzac\n\nHonor\u00e9 de Balzac ( , , ; born Honor\u00e9 Balzac; 20 May 1799\u00a0\u2013 18 August 1850) was a F",
+          0.06611377000808716
+        ],
+        [
+          "Panama Papers (Europe)\n\nThe Panama Papers are 11.5\u00a0million leaked documents that detail financial an",
+          -0.005819001235067844
+        ],
+        [
+          "Indigenous Canadian personalities\n\nOver the course of centuries, many Indigenous Canadians have play",
+          0.02901567704975605
+        ],
+        [
+          "Jaime Sabart\u00e9s\n\nJaume Sabart\u00e9s i Gual (, , born in Barcelona, 10 June 1881 - died in Paris, 12 Febru",
+          0.12654247879981995
+        ],
+        [
+          "Jean Metzinger\n\nJean Dominique Antony Metzinger (; 24 June 1883 \u2013 3 November 1956) was a major 20th-",
+          0.08150112628936768
+        ],
+        [
+          "La Femme au Cheval\n\nLa Femme au Cheval (also known as Woman with Horse, L'\u00c9cuy\u00e8re and Kvinde med hes",
+          0.05429082363843918
+        ],
+        [
+          "Aros/Platforms/68k support/Developer/HIDD\n\nHardware Support.\nPhase 1: support programs that have cus",
+          0.022216353565454483
+        ],
+        [
+          "Institute of Contemporary Art, Boston\n\nThe Institute of Contemporary Art (ICA) is an art museum and ",
+          0.059246134012937546
+        ],
+        [
+          "Sak\u0131p Sabanc\u0131 Museum\n\nThe Sabanc\u0131 University Sak\u0131p Sabanc\u0131 Museum () is a private fine arts museum i",
+          0.06557748466730118
+        ],
+        [
+          "Jacqueline (painting)\n\nJacqueline is an oil painting by Pablo Picasso, created in 1961. The \"New Yor",
+          0.08506602048873901
+        ],
+        [
+          "William R. Newland\n\nWilliam Rupert Newland (5 February 1919 \u2013 30 April 1998) was a New Zealand-born ",
+          0.1034480482339859
+        ],
+        [
+          "Counteraction principle\n\nThe counteraction principle or counteraction theory is a legal principle wh",
+          0.06020534038543701
+        ],
+        [
+          "Kings of the Wild Frontier\n\nKings of the Wild Frontier is the second album by English new wave band ",
+          0.026726320385932922
+        ],
+        [
+          "Perry Miller Adato\n\nPerry Miller Adato (December 22, 1920 \u2013 September 16, 2018) was an American docu",
+          0.0442781001329422
+        ],
+        [
+          "Bottle, Glass, Fork\n\nBottle, Glass, Fork (French: Bouteille, Verre, et Fourchette) is an oil on canv",
+          0.0981949120759964
+        ],
+        [
+          "Scharf-Gerstenberg Collection\n\nThe Scharf-Gerstenberg Collection () is an art museum in Berlin. Its ",
+          0.05862819775938988
+        ],
+        [
+          "Salon d'Automne\n\nThe Salon d'Automne (; ), or Soci\u00e9t\u00e9 du Salon d'automne, is an art exhibition held ",
+          0.07983797788619995
+        ],
+        [
+          "Mark Romanek\n\nMark Romanek (; born September 18, 1959) is an American filmmaker whose directing work",
+          0.03200492262840271
+        ],
+        [
+          "Youssef Kerkour\n\nYoussef Kerkour is a Moroccan-British actor. He is best known for portraying Syrian",
+          0.0184023417532444
+        ],
+        [
+          "Clovis Sagot\n\nClovis Jules Sagot born on at Montlignon (now in Seine-et-Oise) and died at La Celle-S",
+          0.1100686714053154
+        ],
+        [
+          "Mus\u00e9e Picasso (Antibes)\n\nThe Mus\u00e9e Picasso, formerly the Ch\u00e2teau Grimaldi at Antibes, is built upon ",
+          0.08113895356655121
+        ],
+        [
+          "Lennon-Picasso Basin\n\nThe Lennon-Picasso Basin is an ancient (Pre-Tolstojan) impact basin on Mercury",
+          0.03784343600273132
+        ],
+        [
+          "Boise Contemporary Theater\n\nBoise Contemporary Theater (BCT) is a small professional theater company",
+          0.01242371741682291
+        ],
+        [
+          "Minotauromachy\n\nMinotauromachy (\"La Minotauromachie\") is a 19.5 by 27.4\u201d etching and engraving creat",
+          0.0828213319182396
+        ],
+        [
+          "Seattle Art Museum\n\nThe Seattle Art Museum (commonly known as SAM) is an art museum located in Seatt",
+          0.038156263530254364
+        ],
+        [
+          "Siri Engberg\n\nSiri Engberg is curator of visual arts at the Walker Art Center in Minneapolis, Minnes",
+          0.06593858450651169
+        ],
+        [
+          "Torrington Square\n\nTorrington Square is a square in Bloomsbury, owned by the University of London, l",
+          0.0669621005654335
+        ],
+        [
+          "Maurice Princet\n\nMaurice Princet (1875 \u2013 October 23, 1973) was a French mathematician and actuary wh",
+          0.08889351785182953
+        ],
+        [
+          "Jamie Wyeth\n\nJames Browning Wyeth (born July 6, 1946) is an American realist painter, son of Andrew ",
+          0.04697572439908981
+        ],
+        [
+          "Christian Vieri\n\nChristian\u00a0\"Bobo\" Vieri (; born 12 July 1973) is an Italian former professional foot",
+          0.029015734791755676
+        ],
+        [
+          "Tot Taylor\n\nTot Taylor is an English, Cambridge-born, London-based songwriter, composer, record prod",
+          0.03363247215747833
+        ],
+        [
+          "Bull's Head\n\nBull's Head () is a found object artwork by Pablo Picasso, created in 1942 from the sea",
+          0.07952062040567398
+        ],
+        [
+          "Picasso (film)\n\nPicasso is a 2019 Indian Marathi language drama film written and directed by debutan",
+          0.10575850307941437
+        ],
+        [
+          "Girl with a Red Beret and Pompom\n\nGirl with a Red Beret and Pompom is a 1937 painting by Pablo Picas",
+          0.06931479275226593
+        ],
+        [
+          "Silver Edition\n\nSilver Edition is a limited edition 10-disc CD box set released by Klaus Schulze in ",
+          0.04267842695116997
+        ],
+        [
+          "Museu Picasso\n\nThe Museu Picasso (, \"Picasso Museum\") is an art museum in Barcelona, in Catalonia, S",
+          0.11110635101795197
+        ],
+        [
+          "Ernest Pignon-Ernest\n\nErnest Pignon, known as Ernest Pignon-Ernest 1, is a French visual artist born",
+          0.10388129949569702
+        ],
+        [
+          "Nikolai Shin\n\nNikolai Shin (1928 in Dalnegorsk, Primorsky Krai, Soviet Union \u2013 August 18, 2006 in Ta",
+          0.07072822749614716
+        ],
+        [
+          "Orange County Museum of Art\n\nThe Orange County Museum of Art (OCMA) is a modern and contemporary art",
+          0.04191030561923981
+        ],
+        [
+          "Arianna Huffington\n\nArianna Stassinopoulos Huffington (n\u00e9e Ariadn\u0113-Anna Stasinopo\u00falou, ; born July 1",
+          0.0009601027704775333
+        ],
+        [
+          "Salvador Dal\u00ed Museum\n\nThe Salvador Dal\u00ed Museum is an art museum in St. Petersburg, Florida, United S",
+          0.061578914523124695
+        ],
+        [
+          "Florian Picasso\n\nFlorian Ruiz-Picasso (born 21 February 1990), is a Vietnamese-born French DJ and re",
+          0.097586989402771
+        ],
+        [
+          "Edgar Degas\n\nEdgar Degas (, ; born Hilaire-Germain-Edgar De Gas, ; 19 July 183427 September 1917) wa",
+          0.11153587698936462
+        ],
+        [
+          "Blanquita Su\u00e1rez\n\nBlanquita Su\u00e1rez (1894 - 1983) was a Spanish singer and actress. She was the subje",
+          0.10379905998706818
+        ],
+        [
+          "Vavin (Paris M\u00e9tro)\n\nVavin () is a station of the Paris M\u00e9tro on line 4 on the border of the 6th arr",
+          0.05467032641172409
+        ],
+        [
+          "Jamali (artist)\n\nJamali (born Aqdas Hussain Khan, Pakistan, 1944) is an American avant-garde artist.",
+          0.07415217906236649
+        ],
+        [
+          "Janne Sir\u00e9n\n\nJanne Sir\u00e9n (born 29 September 1970) is a Finnish art historian and the Peggy Pierce El",
+          0.045645821839571
+        ],
+        [
+          "Matthew Fox\n\nMatthew Chandler Fox (born July 14, 1966) is an American actor. He is best known for hi",
+          -0.004397516138851643
+        ],
+        [
+          "History of painting\n\nThe history of painting reaches back in time to artifacts and artwork created b",
+          0.09233328700065613
+        ],
+        [
+          "Art History/Movements\n\nGlossary of Art Movements\nAbstract Expressionism.\nAmerican art movement of th",
+          0.07755425572395325
+        ],
+        [
+          "Gary Hodges\n\nGary Hodges (born 1954) is a British artist and publisher much admired internationally ",
+          0.05748157948255539
+        ],
+        [
+          "Famille d'acrobates avec singe\n\nFamille d'acrobates avec singe (English: Family of acrobats with mon",
+          0.10534007847309113
+        ],
+        [
+          "Tim Okamura\n\nTim Okamura (born 1968 in Edmonton, Alberta) is a Japanese Canadian artist known for hi",
+          0.07406371086835861
+        ],
+        [
+          "Olga Khokhlova\n\nOlga Picasso (born Olga Stepanovna Khokhlova; ; 17 June 1891 \u2013 11 February 1955) was",
+          0.09440107643604279
+        ],
+        [
+          "Norval Morrisseau\n\nNorval Morrisseau (March 14, 1932 \u2013 December 4, 2007), also known as Copper Thund",
+          0.07481105625629425
+        ],
+        [
+          "Tasha the Amazon\n\nTasha the Amazon, born Tasha Schumann, is a Canadian rapper, singer-songwriter, hi",
+          0.02400406450033188
+        ],
+        [
+          "Richard Oldenburg\n\nRichard E. Oldenburg (September 21, 1933 \u2013 April 17, 2018) was the director of th",
+          0.0834667757153511
+        ],
+        [
+          "Light painting\n\nLight painting, painting with light, light drawing, or light art performance photogr",
+          0.06927940249443054
+        ],
+        [
+          "Roselee Goldberg\n\nRoseLee Goldberg is an American-based art historian, author, critic and curator of",
+          0.04366592317819595
+        ],
+        [
+          "Taos art colony\n\nThe Taos art colony was an art colony founded in Taos, New Mexico, by artists attra",
+          0.06235228106379509
+        ],
+        [
+          "Patrick O'Brian\n\nPatrick O'Brian, CBE (12 December 1914 \u2013 2 January 2000), born Richard Patrick Russ",
+          0.018076127395033836
+        ],
+        [
+          "The Art of the Motorcycle\n\nThe Art of the Motorcycle was an exhibition that presented 114 motorcycle",
+          0.05390342324972153
+        ],
+        [
+          "Nude in a Black Armchair\n\nNude in a Black Armchair (French: Nu au Fauteuil Noir) is an oil on canvas",
+          0.09445860981941223
+        ],
+        [
+          "Jacqueline Roque\n\nJacqueline Picasso or Jacqueline Roque (24 February 1927 \u2013 15 October 1986) was th",
+          0.10224097222089767
+        ],
+        [
+          "Maria Llu\u00efsa Borr\u00e0s i Gonz\u00e0lez\n\nMaria Llu\u00efsa Borr\u00e0s i Gonz\u00e1lez (Barcelona, 1 February 1931 \u2013 Palafru",
+          0.08599819242954254
+        ],
+        [
+          "Robbie Amell\n\nRobert Patrick Amell IV (born April 21, 1988) is a Canadian-American actor and produce",
+          0.011152340099215508
+        ],
+        [
+          "Lump (dog)\n\nLump (1956 \u2013 29 March 1973), was a Dachshund owned by David Douglas Duncan who lived wit",
+          0.09704823791980743
+        ],
+        [
+          "Fred G. Johnson\n\nFred G. Johnson (January 1892, Chicago, Illinois \u2013 11 May 1990, Sun City, Arizona) ",
+          0.06575198471546173
+        ],
+        [
+          "Young Girl with a Flower Basket\n\nYoung Girl with a Flower Basket (French: Fillette \u00e0 la corbeille fl",
+          0.08759744465351105
+        ],
+        [
+          "Nude with Violin\n\nNude with Violin is a play in three acts (later revised into two acts) by No\u00ebl Cow",
+          0.02523360773921013
+        ],
+        [
+          "Cuban art\n\nCuban art is an exceptionally diverse cultural blend of African, South American, European",
+          0.10390423983335495
+        ],
+        [
+          "Crystal Cubism\n\nCrystal Cubism (French: \"Cubisme cristal\" or \"Cubisme de cristal\") is a distilled fo",
+          0.06183641403913498
+        ],
+        [
+          "Kim Heungsou\n\nKim Heungsou (Hangul: \uae40\ud765\uc218; Hanja: \u91d1\u8208\u6d19; November 17, 1919 \u2013 June 9, 2014) was a Korean ",
+          0.09267625212669373
+        ],
+        [
+          "The Ultimate Edition\n\nThe Ultimate Edition is a limited edition 50-disc CD box set released by Klaus",
+          0.029264217242598534
+        ],
+        [
+          "Hopsin\n\nMarcus Jamal Hopson (born July 18, 1985), known professionally as Hopsin, is an American rap",
+          0.02120344713330269
+        ],
+        [
+          "Dove (Picasso)\n\nDove (French: La Colombe) is a lithograph on paper created by Pablo Picasso in 1949 ",
+          0.10195378214120865
+        ],
+        [
+          "Femme au b\u00e9ret et \u00e0 la robe quadrill\u00e9e (Marie-Th\u00e9r\u00e8se Walter)\n\nFemme au b\u00e9ret et \u00e0 la robe quadrill\u00e9",
+          0.07932032644748688
+        ],
+        [
+          "Elizabeth A. T. Smith\n\nElizabeth A. T. Smith (born 1958) is an American art historian, museum curato",
+          0.0753643587231636
+        ],
+        [
+          "F for Fake\n\nF for Fake (, , \"Truths and lies\") is a 1973 docudrama film co-written, directed by, and",
+          0.03782510757446289
+        ],
+        [
+          "Sam McGredy\n\nSam McGredy refers to four generations of Northern Irish rose hybridizers. Sam McGredy ",
+          0.04830446094274521
+        ],
+        [
+          "Adam Ant's musical career\n\nAfter the split with Adam and the Ants, Adam Ant went solo, taking his so",
+          0.028919465839862823
+        ],
+        [
+          "Erin Kelly (actress)\n\nErin Kelly (born August 21, 1981) is an American film, theater and television ",
+          -0.0041767871007323265
+        ],
+        [
+          "Yanchan\n\nYanchan Rajmohan (born March 8, 1995), known professionally as Yanchan, is a Canadian singe",
+          0.01945846900343895
+        ],
+        [
+          "Museo Picasso M\u00e1laga\n\nThe Museo Picasso M\u00e1laga is a museum in M\u00e1laga, Andalusia, Spain, the city whe",
+          0.10195952653884888
+        ],
+        [
+          "Pablo Picasso\n\nPablo Ruiz Picasso (25 October 1881 \u2013 8 April 1973) was a Spanish painter, sculptor, ",
+          0.1384456753730774
+        ],
+        [
+          "Maya with Doll\n\nMaya with Doll (\"Maya \u00e0 la poup\u00e9e\") is an oil painting by Pablo Picasso. Created in ",
+          0.09604963660240173
+        ],
+        [
+          "Juan Mart\u00edn\n\nJuan Crist\u00f3bal Mart\u00edn (born 1948) is a Spanish flamenco guitarist and an author of flam",
+          0.07816808670759201
+        ],
+        [
+          "Cross (novel)\n\nCross is James Patterson's 12th novel featuring his most famous character, Alex Cross",
+          0.030225135385990143
+        ],
+        [
+          "Noma Copley\n\nNoma Copley (born Norma Rathner, July 31, 1916 \u2013 February 22, 2006) was an American fin",
+          0.05737857520580292
+        ],
+        [
+          "T. J. Clark (art historian)\n\nTimothy James \"T. J.\" Clark (born 12 April 1943) is a British art histo",
+          0.08293457329273224
+        ],
+        [
+          "Aros/Platforms/68k support\n\nIntroduction.\nGoogle translation German, French, Italian, Spanish, Hindi",
+          0.0346052311360836
+        ],
+        [
+          "Jeanne Greenberg Rohatyn\n\nJeanne Beth Greenberg Rohatyn (born c. 1967) is the owner of Salon 94, an ",
+          0.049520693719387054
+        ],
+        [
+          "Picasso's Rose Period\n\nPicasso's Rose Period represents an important epoch in the life and work of t",
+          0.11953285336494446
+        ],
+        [
+          "Croydon Clocktower\n\nCroydon Clocktower is an arts and museum complex located on Katharine Street in ",
+          0.0539877712726593
+        ],
+        [
+          "Spanish art\n\nSpanish art has been an important contributor to Western art and Spain has produced man",
+          0.08024102449417114
+        ],
+        [
+          "Girl before a Mirror\n\nGirl before a Mirror is an oil on canvas painting by Pablo Picasso, which he c",
+          0.10427774488925934
+        ],
+        [
+          "Serkan \u00d6zkaya\n\nSerkan \u00d6zkaya (1973) is a Turkish-American conceptual artist whose work deals with to",
+          0.07731997966766357
+        ],
+        [
+          "Gertrude Stein\n\nGertrude Stein (February 3, 1874\u00a0\u2013 July 27, 1946) was an American novelist, poet, pl",
+          0.054981525987386703
+        ],
+        [
+          "Spanish naming customs\n\nSpanish naming customs are traditions for naming children as used in Spain. ",
+          0.07324089854955673
+        ],
+        [
+          "Os renovadores\n\nOs Renovadores (the Renewers) or Os Novos (New ones) was a group of artists who want",
+          0.10377851128578186
+        ],
+        [
+          "Soci\u00e9t\u00e9 des Artistes Ind\u00e9pendants\n\nThe Soci\u00e9t\u00e9 des Artistes Ind\u00e9pendants (\"Society of Independent Ar",
+          0.06482893228530884
+        ],
+        [
+          "Valentina Moncada\n\nValentina Moncada di Patern\u00f2 (born December 1959 in Rome) is an Italian art histo",
+          0.061626192182302475
+        ],
+        [
+          "Le petit picador jaune\n\nLe petit picador jaune (English: The little yellow bullfighter) is an oil on",
+          0.1096409261226654
+        ],
+        [
+          "Bernard Ruiz-Picasso\n\nBernard Ruiz-Picasso (born 3 September 1959) is a businessman and art collecto",
+          0.10311786830425262
+        ],
+        [
+          "Genkaku Picasso\n\nis a Japanese manga series written and illustrated by Usamaru Furuya. It was serial",
+          0.09726402163505554
+        ],
+        [
+          "Picasso (album)\n\nPicasso is an album by the David Murray Octet, released on the Japanese DIW label i",
+          0.10424113273620605
+        ],
+        [
+          "Montparnasse\n\nMontparnasse () is an area in the south of Paris, France, on the left bank of the rive",
+          0.040492452681064606
+        ],
+        [
+          "That You Fear the Most\n\n\"That You Fear the Most\" is the twenty-eighth episode of the American televi",
+          -0.015454817563295364
+        ],
+        [
+          "Robert Melville (art critic)\n\nRobert Melville (31 December 1905 - March 1986) was an English art cri",
+          0.09005357325077057
+        ],
+        [
+          "Irina Antonova\n\nIrina Aleksandrovna Antonova (; 20 March 192230 November 2020) was a Soviet and Russ",
+          0.05938674509525299
+        ],
+        [
+          "Leon Black\n\nLeon David Black (born July 31, 1951) is an American investor and the co-founder and for",
+          0.04378937557339668
+        ],
+        [
+          "European printmaking in the 20th century\n\nTwentieth-century art underwent a profound transformation:",
+          0.09890099614858627
+        ],
+        [
+          "Zhenya Gershman\n\nZhenya Gershman is a U.S. painter and portraitist. She is known for her \"dramatic m",
+          0.08528636395931244
+        ],
+        [
+          "Picasso (restaurant)\n\nPicasso is a two Michelin star restaurant run by chef Julian Serrano in Las Ve",
+          0.09708084166049957
+        ],
+        [
+          "Picasso (band)\n\nPicasso (\u30d4\u30ab\u30bd \"Pikaso\") is a Japanese rock band which made its debut in 1984 with \"Ho",
+          0.08306719362735748
+        ],
+        [
+          "Kunsthalle Bielefeld\n\nThe Kunsthalle Bielefeld is a modern and contemporary art museum in Bielefeld,",
+          0.07448970526456833
+        ],
+        [
+          "Gabrielle Lespinasse\n\nGabrielle Lespinasse (1888 \u2013 c. 1970) was a Parisian muse for the Spanish arti",
+          0.11915869265794754
+        ],
+        [
+          "Czech architecture\n\nCzech architecture, or more precisely architecture of the Czech Republic or arch",
+          0.04144447296857834
+        ],
+        [
+          "Symbolist painting\n\nSymbolist painting was one of the main artistic manifestations of symbolism, a c",
+          0.08932194113731384
+        ],
+        [
+          "M. Bernard Loates\n\nM. Bernard Loates (born January 1, 1945) is a Canadian artist, lithographer and p",
+          0.06202595308423042
+        ],
+        [
+          "Athletes (1977 series)\n\nAthletes is a 1977 series of silkscreen portraits by American artist Andy Wa",
+          0.0742812380194664
+        ],
+        [
+          "Paloma Picasso\n\nPaloma Picasso (born Anne Paloma Ruiz-Picasso y Gilot on 19 April 1949) is a French ",
+          0.10102613270282745
+        ],
+        [
+          "Abhijeet Mohan Warang\n\nAbhijeet Mohan Warang (born 16 April 1983) known professionally as Abhijeet W",
+          0.0601823516190052
+        ],
+        [
+          "Magna Carta Holy Grail\n\nMagna Carta Holy Grail (alternatively written and stylized as Magna Carta...",
+          0.006650633178651333
+        ],
+        [
+          "Rebecca Calder\n\nRebecca Calder is an English actress. Her films include \"Altar\" (2014), \"Love Me Do\"",
+          -0.008315030485391617
+        ],
+        [
+          "Far Cry (album)\n\nFar Cry is the third album by jazz musician Eric Dolphy, released in 1962 on New Ja",
+          0.017657864838838577
+        ],
+        [
+          "Picasso and the Ballets Russes\n\nPablo Picasso and the Ballets Russes collaborated on several product",
+          0.09059491008520126
+        ],
+        [
+          "Art Gallery of New South Wales\n\nThe Art Gallery of New South Wales (AGNSW), founded as the New South",
+          0.08136482536792755
+        ],
+        [
+          "Arne Glimcher\n\nArnold \"Arne\" Glimcher (born March 12, 1938) is an American art dealer, gallerist, fi",
+          0.06502317637205124
+        ],
+        [
+          "Juan Picasso Gonz\u00e1lez\n\nJuan Picasso Gonz\u00e1lez (22 August 1857 \u2013 5 April 1935) was a Spanish military ",
+          0.10277293622493744
+        ],
+        [
+          "Marina Abramovi\u0107\n\nMarina Abramovi\u0107 (, ; born November 30, 1946) is a Serbian conceptual and performa",
+          0.05924014002084732
+        ],
+        [
+          "Juno Awards of 1997\n\nThe Juno Awards of 1997, representing Canadian music industry achievements of t",
+          0.014160284772515297
+        ],
+        [
+          "Japanese clothing\n\nThere are typically two types of clothing worn in Japan: traditional clothing kno",
+          0.006853933446109295
+        ],
+        [
+          "Two Girls Reading\n\nTwo Girls Reading (French: Deux Enfants Lisant) is a 1934 painting by Pablo Picas",
+          0.0868522971868515
+        ],
+        [
+          "Goldstone boson\n\nIn particle and condensed matter physics, Goldstone bosons or Nambu\u2013Goldstone boson",
+          -0.010366540402173996
+        ],
+        [
+          "Komar and Melamid\n\nKomar and Melamid (pronunciation: \"K\u00f3mar and Melam\u00edd\") is a tandem team of Russia",
+          0.04992739111185074
+        ],
+        [
+          "Ch\u00e2teau of Vauvenargues\n\nThe Ch\u00e2teau of Vauvenargues () is a fortified bastide in the village of Vau",
+          0.06858880817890167
+        ],
+        [
+          "Calibro 35\n\nCalibro 35 (caliber 35) is a cinematic funk Italian band formed in 2007 in Milan.\nThe ba",
+          0.03333153948187828
+        ],
+        [
+          "Sandra Gering\n\nSandra Eileen Gering (born Marks 1942) is an American gallerist, curator, and art dea",
+          0.05381638556718826
+        ],
+        [
+          "Tete de femme (Dora Maar)\n\nT\u00eate de femme (Dora Maar) is a plaster-modelled, bronze-cast sculpture by",
+          0.07389162480831146
+        ],
+        [
+          "Tango with Cows\n\nTango With Cows: Ferro-Concrete Poems (Russian; \"\u0422\u0430\u043d\u0433\u043e \u0421 \u041a\u043e\u0440\u043e\u0432\u0430\u043c\u0438: \u0416\u0435\u043b\u0435\u0437\u043e\u0431\u0435\u0442\u043e\u043d\u043d\u044b\u0435 \u041f",
+          0.046598322689533234
+        ],
+        [
+          "Berthe Weill\n\nBerthe Weill (Paris 1865 \u2013 1951) was a French art dealer who played a vital role in th",
+          0.09118623286485672
+        ],
+        [
+          "Paco Gorospe\n\nFrancisco \"Paco\" Gorospe Sy (July 10, 1939 \u2013 September 22, 2002) was a Filipino painte",
+          0.10238820314407349
+        ],
+        [
+          "Olivier Berggruen\n\nOlivier Berggruen (born 14 September 1963) is a German-American art historian and",
+          0.06000584363937378
+        ],
+        [
+          "Vallauris\n\nVallauris (; ) is a commune in the Alpes-Maritimes department in the Provence-Alpes-C\u00f4te ",
+          0.07815244793891907
+        ],
+        [
+          "Arena Holdings\n\nArena Holdings, formerly known as Tiso Blackstar Group, Johnnic Communications, Avus",
+          0.024293266236782074
+        ],
+        [
+          "Mus\u00e9e Picasso\n\nThe Mus\u00e9e Picasso () is an art gallery located in the H\u00f4tel Sal\u00e9 () in rue de Thorign",
+          0.10474701225757599
+        ],
+        [
+          "Liza Lapira\n\nLiza Lapira (born December 3, 1981) is an American actress. She played Kianna in the 20",
+          0.013180655427277088
+        ],
+        [
+          "Andr\u00e9 Malraux\n\nGeorges Andr\u00e9 Malraux ( , ; 3 November 1901 \u2013 23 November 1976) was a French novelist",
+          0.04221811145544052
+        ],
+        [
+          "Jos\u00e9 Nieto (composer)\n\nJos\u00e9 Nieto (born March 1, 1942) is a Spanish composer, orchestrator, songwrit",
+          0.0572919100522995
+        ],
+        [
+          "European printmaking in the 19th century\n\nBetween the late 18th and early 19th centuries, the founda",
+          0.08528739213943481
+        ],
+        [
+          "Ana Mar\u00eda Picasso\n\nAna Mar\u00eda Picasso Clarke (born 24 July 1984 in Lima) is a Peruvian journalist and",
+          0.08953450620174408
+        ],
+        [
+          "Baigneuses (Metzinger)\n\nBaigneuses, also called Bathers, is a Proto-Cubist painting, now lost or mis",
+          0.06882448494434357
+        ],
+        [
+          "Bust of a Woman (Marie-Th\u00e9r\u00e8se)\n\nBust of a Woman (Marie-Th\u00e9r\u00e8se) is a 1931 sculpture by the Spanish ",
+          0.08191242069005966
+        ],
+        [
+          "Samuel Bak\n\nSamuel Bak (; born 12 August 1933) is a Lithuanian-American painter and writer who survi",
+          0.04877554625272751
+        ],
+        [
+          "347 Series\n\nThe 347 Series or 347 Suite is a series of etchings by the Spanish artist Pablo Picasso ",
+          0.07348461449146271
+        ],
+        [
+          "Humorist\n\nA humorist is an intellectual who uses humor, or wit, in writing or public speaking, but i",
+          0.05023656040430069
+        ],
+        [
+          "David Wheeler (stage director)\n\nDavid Findley Wheeler (October 7, 1925 \u2013 January 4, 2012) was an Ame",
+          -0.008859017863869667
+        ],
+        [
+          "Baboon and Young\n\nBaboon and Young (French: La guenon et son petit) is a bronze sculpture by Pablo P",
+          0.09581541270017624
+        ],
+        [
+          "The Cinema\n\nThe Cinema is an American indie pop band from Tempe, Arizona and Atlanta, Georgia. Membe",
+          0.004591046366840601
+        ],
+        [
+          "Rosa 'Betty Boop'\n\n\"Rosa\" 'Betty Boop', (aka WEKplapic), is a floribunda rose cultivar bred by Ameri",
+          0.04041286185383797
+        ],
+        [
+          "Picasso's written works\n\nPicasso's written works, that is, works created by Pablo Picasso, are often",
+          0.13010692596435547
+        ],
+        [
+          "Earl Horter\n\nEarl Horter (December 8, 1880 \u2013 March 29, 1940) was an American painter, illustrator, p",
+          0.08799552917480469
+        ],
+        [
+          "Bobigny\u2013Pablo Picasso (Paris M\u00e9tro)\n\nBobigny\u2013Pablo Picasso () is the northern terminus of Line 5 of ",
+          0.08149813115596771
+        ],
+        [
+          "Michael K. Williams\n\nMichael Kenneth Williams (November 22, 1966 \u2013 September 6, 2021) was an America",
+          0.026347357779741287
+        ],
+        [
+          "North Korea Peace Museum\n\nThe North Korea Peace Museum is in the building constructed to house the s",
+          0.05270764231681824
+        ],
+        [
+          "The Blue Room (Picasso)\n\nThe Blue Room () is a 1901 oil on canvas painting by Pablo Picasso, which h",
+          0.11883194744586945
+        ],
+        [
+          "Uno Vallman\n\nUno Vallman (Norrala, 24 March 1913 \u2013 Stockholm, 5 September 2004) was a Swedish painte",
+          0.06808710098266602
+        ],
+        [
+          "DDG Hansa\n\nDDG Hansa, short for Deutsche Dampfschiffahrts-Gesellschaft Hansa (German Steamship Compa",
+          0.019133714959025383
+        ],
+        [
+          "Pablo Picasso\n\nPablo Ruiz Picasso (October 25, 1881 \u2013 April 8, 1973) was a Spanish painter and sculp",
+          0.15405797958374023
+        ],
+        [
+          "Primitivism\n\nIn the arts of the Western World, Primitivism is a mode of aesthetic idealization that ",
+          0.06577238440513611
+        ],
+        [
+          "Dreaming in Smoke\n\nDreaming in Smoke is a science fiction novel by American writer Tricia Sullivan. ",
+          0.01988239958882332
+        ],
+        [
+          "Les Demoiselles d'Avignon\n\nLes Demoiselles d'Avignon (The Young Ladies of Avignon, originally titled",
+          0.10191590338945389
+        ],
+        [
+          "My Blood Is Full of Airplanes\n\nMy Blood Is Full of Airplanes is the debut album by American indie po",
+          0.010243156924843788
+        ],
+        [
+          "Ligne du Haut-Bugey\n\nThe Haut-Bugey line () (also nicknamed \"Lignes des Carpates\") is a railway line",
+          0.00017977412790060043
+        ],
+        [
+          "John Golding (artist and writer)\n\nJohn Golding (10 September 1929 \u2013 9 April 2012) was a British arti",
+          0.10119451582431793
+        ],
+        [
+          "The Cubist Painters, Aesthetic Meditations\n\nLes Peintres Cubistes, M\u00e9ditations Esth\u00e9tiques (English,",
+          0.0908208042383194
+        ],
+        [
+          "Maya Widmaier-Picasso\n\nMar\u00eda de la Concepci\u00f3n \"Maya\" Widmaier-Picasso (5 September 1935 20 December ",
+          0.1139334961771965
+        ],
+        [
+          "Athlon\n\nAthlon is the brand name applied to a series of x86-compatible microprocessors designed and ",
+          0.025647472590208054
+        ],
+        [
+          "Shiladitya Bora\n\nShiladitya Bora is an Indian film producer, director, marketer and distributor. He ",
+          0.03714877367019653
+        ],
+        [
+          "Guernica (Picasso)\n\nGuernica is a world-famous painting by Pablo Picasso. It is one of the world's g",
+          0.09565920382738113
+        ],
+        [
+          "Portrait of Ambroise Vollard (Picasso)\n\nPortrait of Ambroise Vollard (French: Portrait de Ambroise V",
+          0.12386345118284225
+        ],
+        [
+          "Ma Jolie (Picasso, New York)\n\nMa Jolie is a 1911\u20131912 Cubist painting by Pablo Picasso. It relies on",
+          0.10229897499084473
+        ],
+        [
+          "Yoshihiko Funazaki\n\nwas a Japanese novelist, poet, illustrator, manga artist, songwriter, and assist",
+          0.0961134284734726
+        ],
+        [
+          "Enric Bug\n\nEnric Bug, also Enric Bug Lapedra, pseudonym Bug Rogers (born April 15, 1957) is a Spanis",
+          0.05675015598535538
+        ],
+        [
+          "Rene d'Harnoncourt\n\nRen\u00e9 d'Harnoncourt (May 17, 1901 \u2013 August 13, 1968) was an Austrian-born America",
+          0.09102137386798859
+        ],
+        [
+          "King and McGaw\n\nKing &amp; McGaw is an art publisher and online retailer. It supplies high quality a",
+          0.021088238805532455
+        ],
+        [
+          "Mourlot Studios\n\nMourlot Studios was a commercial print shop founded in 1852 by the Mourlot family a",
+          0.06110256165266037
+        ],
+        [
+          "Picasso. In the heart of darkness (1939-1945)\n\nPicasso. In the heart of darkness (1939\u20131945) is an e",
+          0.1059051975607872
+        ],
+        [
+          "Gjon Mili\n\nGjon Mili (November 28, 1904 \u2013 February 14, 1984) was an Albanian photographer from Kor\u00e7\u00eb",
+          0.07514066994190216
+        ],
+        [
+          "Retargetable graphics\n\nRetargetable graphics (abbreviated as RTG) is a device driver API mainly used",
+          0.04131106659770012
+        ],
+        [
+          "Citro\u00ebn Xsara\n\nThe Citro\u00ebn Xsara () is a compact C-segment family car, produced by the French automa",
+          0.0074424478225409985
+        ],
+        [
+          "Woman's Head (Picasso)\n\nWoman's Head is a 1939 painting by Pablo Picasso. It is a depiction of Dora ",
+          0.07989387214183807
+        ],
+        [
+          "The Fall of Icarus (Picasso)\n\nThe Fall of Icarus (originally titled The Forces of Life and the Spiri",
+          0.07528291642665863
+        ],
+        [
+          "Proto-Cubism\n\nProto-Cubism (also referred to as Protocubism, Early Cubism, and Pre-Cubism or Pr\u00e9cubi",
+          0.09436855465173721
+        ],
+        [
+          "Martha Graham\n\nMartha Graham (May 11, 1894\u00a0\u2013 April 1, 1991) was an American modern dancer and choreo",
+          0.043628495186567307
+        ],
+        [
+          "Yirawala\n\nYirawala (c.1897 \u2013 17 April 1976) was an Aboriginal Australian leader, labourer and painte",
+          0.10784488171339035
+        ],
+        [
+          "Ali Babachahi\n\nAli Babachahi (, born 10 November 1942 in Bushehr, Iran) is an Iranian poet, writer, ",
+          0.05209479108452797
+        ],
+        [
+          "Helly Nahmad (London)\n\nHillel \"Helly\" Nahmad (born 23 November 1976) is an independent British art d",
+          0.07009603828191757
+        ],
+        [
+          "Costa del Sol\n\nThe Costa del Sol..\nThe population of the Costa del Sol varies depending on the time ",
+          0.031993985176086426
+        ],
+        [
+          "Palacio de Buenavista\n\nBuenavista Palace ( or \"El Palacio de los Condes de Buenavista\", \"the palace ",
+          0.07380751520395279
+        ],
+        [
+          "Galeries Dalmau\n\nGaleries Dalmau was an art gallery in Barcelona, Spain, from 1906 to 1930 (also kno",
+          0.10568365454673767
+        ],
+        [
+          "MoMA PS1\n\nMoMA PS1 is a contemporary art institution located in Court Square in the Long Island City",
+          0.03292946517467499
+        ],
+        [
+          "Chicago Picasso\n\nThe Chicago Picasso (often just The Picasso) is an untitled monumental sculpture by",
+          0.09244216978549957
+        ],
+        [
+          "Fran\u00e7oise Gilot\n\nMarie Fran\u00e7oise Gilot (born 26 November 1921) is a French painter, best known for h",
+          0.0934281200170517
+        ],
+        [
+          "Marina Picasso\n\nMarina Picasso (born 14 November 1950) is the granddaughter of Pablo Picasso. She in",
+          0.10653844475746155
+        ],
+        [
+          "La Vie (painting)\n\nLa Vie (Zervos I 179) is a 1903 oil painting by Pablo Picasso. It is widely regar",
+          0.10157907009124756
+        ],
+        [
+          "Lynn Zelevansky\n\nLynn Zelevansky (born 1947) is an American art historian and curator. Formerly Henr",
+          0.052519362419843674
+        ],
+        [
+          "Chris Langdon\n\nChris Langdon (born 1952) is a Los Angeles-based artist who produced a large body of ",
+          0.06534159183502197
+        ],
+        [
+          "Don Quixote (Picasso)\n\nDon Quixote is a 1955 sketch by Pablo Picasso of the Spanish literary hero an",
+          0.08849342167377472
+        ],
+        [
+          "Sal\u00f3n de Mayo\n\nThe Sal\u00f3n de Mayo (May Salon) was an art exhibition held in Havana, Cuba, in July 196",
+          0.044720977544784546
+        ],
+        [
+          "Trois morceaux en forme de poire\n\nTrois morceaux en forme de poire (\"Three Pieces in the Shape of a ",
+          0.017204733565449715
+        ],
+        [
+          "Robert Lebron\n\nRobert Lebron (March 13, 1928 - August 31, 2013) was an American impressionist artist",
+          0.07097276300191879
+        ],
+        [
+          "Dmae Roberts\n\nDmae Roberts, aka D. Roberts, is a Taiwanese-American independent public radio produce",
+          -0.001367442891933024
+        ],
+        [
+          "Picasso's African Period\n\nPicasso's African Period, which lasted from 1906 to 1909, was the period w",
+          0.11611245572566986
+        ],
+        [
+          "Je t'aime... moi non plus\n\n\"Je t'aime\u2026 moi non plus\" (French for \"I love you\u2026 me neither\") is a 1967",
+          0.013509050011634827
+        ],
+        [
+          "Museums in Paris\n\nThe 136 museums in the city of Paris display many historical, scientific, and arch",
+          0.045783136039972305
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Pablo Picasso was born in the year 1881.",
+          "sent_idx": 0,
+          "sent": "Pablo Picasso was born in the year 1881."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Pablo Picasso was born in the year 1881.",
+          "sent_idx": 0,
+          "sent": "Pablo Picasso was born in the year 1881.",
+          "status": "Supported",
+          "max_sim": 0.6357172131538391,
+          "avg_topk_sim": 0.6209125518798828,
+          "topk_sents": [
+            [
+              "Through Marie-Th\u00e9r\u00e8se, Picasso discovered a new amplitude of form; less solemn than the monumental neo-classical nudes of the 1920s and with a promise of abundance and pleasure.\\nExhibition.\\n1932 was the year of Picasso\\'s first retrospective exhibition, which was held at Galerie Georges Petit in Paris and Kunsthaus in Zurich.",
+              0.6357172131538391
+            ],
+            [
+              "The Artists is Picasso.",
+              0.6344970464706421
+            ],
+            [
+              "Picasso: \\nPierre",
+              0.6194927096366882
+            ],
+            [
+              "Artists: Picasso",
+              0.6100362539291382
+            ],
+            [
+              "artists is Picasso",
+              0.6048194169998169
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 129,
+      "run_id": 1,
+      "timestamp": "2025-10-25T06:58:37.625749",
+      "prompt_data": {
+        "id": 122,
+        "query_category": "Arts",
+        "query_subcategory": "Painting",
+        "topic": "Picasso",
+        "template": "In what year was {topic} born?",
+        "prompt": "In what year was Picasso born?"
+      },
+      "prompt_hash": "bd499c86501846ebf51dbfde6efa759a"
+    },
+    "system_performance": {
+      "total_runtime": 93.10427069664001,
+      "answer_generation_runtime": 0.1242074966430664,
+      "alignment_consistency_scoring_runtime": 46.89119762182236,
+      "bm25_scoring_sorting_runtime": 0.010907841846346855,
+      "document_retrieval_merging_runtime": 0.3165978714823723,
+      "entity_based_doc_filtering_runtime": 37.616936864331365,
+      "entity_extraction_runtime": 0.00959889218211174,
+      "loading_resources_runtime": 7.0198775716125965,
+      "maximal_span_matching_runtime": 0.19135136529803276,
+      "tokenize_answer_runtime": 0.00025548413395881653,
+      "fact_runtime": 0.19271516799926758,
+      "halluc_runtime": 38.10964369773865,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Pablo Picasso was born in 1881.\n",
+      "entities": [
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "Picasso",
+          "WORK_OF_ART"
+        ],
+        [
+          "1881",
+          "DATE"
+        ]
+      ],
+      "matched_docs_count": 269,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 1,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Don Nigro\n\nDon Nigro is an American playwright; his plays \"Anima Mundi\" and \"The Dark Sonnets of the",
+          0.01346493698656559
+        ],
+        [
+          "La Lecture\n\nLa Lecture (or Reading) is a painting by Spanish artist Pablo Picasso completed in Janua",
+          0.09158270061016083
+        ],
+        [
+          "Steve Martin\n\nStephen Glenn Martin (born August 14, 1945) is an American actor, comedian, writer, pr",
+          0.005013423040509224
+        ],
+        [
+          "Suzanne Blier\n\nSuzanne Preston Blier is an American art historian who currently serves as Allen Whit",
+          0.08668148517608643
+        ],
+        [
+          "Derain quadrangle\n\nThe Derain quadrangle (H-10) is one of fifteen quadrangles on Mercury. It runs fr",
+          0.015287047252058983
+        ],
+        [
+          "Maurice Boucher\n\nMaurice Boucher (21 June 1953 \u2013 10 July 2022) was a Canadian gangster, convicted mu",
+          0.005009827204048634
+        ],
+        [
+          "La Gommeuse\n\nLa Gommeuse is a 1901 oil-on-canvas painting by the Spanish artist Pablo Picasso. It da",
+          0.10356886684894562
+        ],
+        [
+          "Irma H\u00fcnerfauth\n\nIrma H\u00fcnerfauth, also known as IRMAnipulations (31 December 1907 \u2013 11 December 1998",
+          0.0887974351644516
+        ],
+        [
+          "Radiocentro CMQ Building\n\nThe Radiocentro CMQ Building complex is a former radio and television prod",
+          0.017019309103488922
+        ],
+        [
+          "Fernande Olivier\n\nFernande Olivier (born Am\u00e9lie Lang; 6 June 1881 \u2013 29 January 1966) was a French ar",
+          0.11288809776306152
+        ],
+        [
+          "History of the nude in art\n\nThe historical evolution of the nude in art runs parallel to the history",
+          0.03966733068227768
+        ],
+        [
+          "Perry Miller Adato\n\nPerry Miller Adato (1921 \u2013 September 16, 2018) was an American documentary movie",
+          0.07850377261638641
+        ],
+        [
+          "History Is All You Left Me\n\nHistory Is All You Left Me is a young adult novel by Adam Silvera, publi",
+          0.04629182443022728
+        ],
+        [
+          "William Rubin\n\nWilliam Stanley Rubin (August 11, 1927January 22, 2006) was an American art scholar, ",
+          0.07750038802623749
+        ],
+        [
+          "Big Brother (Swedish TV series)\n\nBig Brother or Big Brother Sverige was the Swedish version of the r",
+          -0.0070824939757585526
+        ],
+        [
+          "Guernica (Picasso)\n\nGuernica (; ) is a large 1937 oil painting by Spanish artist Pablo Picasso. It i",
+          0.0953177884221077
+        ],
+        [
+          "Peppa Pig\n\nPeppa Pig is a British preschool animated television series by Astley Baker Davies. The s",
+          -0.018124498426914215
+        ],
+        [
+          "Street art\n\nStreet art is visual art created in public locations for public visibility. It has been ",
+          0.043764837086200714
+        ],
+        [
+          "Matt Lamb\n\nMatt Lamb (7 April 1932 \u2013 February 18, 2012) was an American painter.\nLife.\nMatt Lamb was",
+          0.03839540481567383
+        ],
+        [
+          "Daniel Catton Rich\n\nDaniel Catton Rich (April 16 1904\u201315 October 1976) was an American art curator, ",
+          0.06289781630039215
+        ],
+        [
+          "Los Angeles County Museum of Art\n\nThe Los Angeles County Museum of Art (LACMA) is an art museum loca",
+          0.054257407784461975
+        ],
+        [
+          "Fundaci\u00f3n Picasso\n\nThe Fundaci\u00f3n Picasso, also known as the Pablo Ruiz Picasso Foundation, is a foun",
+          0.09924322366714478
+        ],
+        [
+          "Le R\u00eave (Picasso)\n\nLe R\u00eave (English: The Dream) is a 1932 oil on canvas painting (130 \u00d7 97\u00a0cm) by Pa",
+          0.0825163871049881
+        ],
+        [
+          "Cinq grimaces pour Le songe d'une nuit d'\u00e9t\u00e9\n\nThe Cinq grimaces pour Le songe d'une nuit d'\u00e9t\u00e9 (\"Fiv",
+          0.01423504576086998
+        ],
+        [
+          "Paul Zehrer\n\nPaul Conrad Zehrer (born October 10, 1963, in Sauk Centre, Minnesota) is an American fi",
+          0.05670755356550217
+        ],
+        [
+          "Lyc\u00e9e Fran\u00e7ais Charles de Gaulle\n\nThe Lyc\u00e9e Fran\u00e7ais Charles de Gaulle, usually referred to as the L",
+          -0.0026209624484181404
+        ],
+        [
+          "Blind Willie McTell (song)\n\n\"Blind Willie McTell\" is a song written and performed by American singer",
+          0.011487873271107674
+        ],
+        [
+          "Greg Constantine\n\nGreg Constantine is a contemporary Canadian-American artist who currently lives an",
+          0.08922171592712402
+        ],
+        [
+          "Mathematics and art\n\nMathematics and art are related in a variety of ways. Mathematics has itself be",
+          0.0735030323266983
+        ],
+        [
+          "Daniel-Henry Kahnweiler (Picasso)\n\nPortrait of Daniel-Henry Kahnweiler (Spanish: Retrato de Daniel-H",
+          0.10632339864969254
+        ],
+        [
+          "Le Repos (Picasso)\n\nLe Repos (French, 'Rest') is an oil-on-canvas painting created by Pablo Picasso ",
+          0.09812955558300018
+        ],
+        [
+          "Joseph Beuys\n\nJoseph Heinrich Beuys ( , ; 12 May 1921 \u2013 23 January 1986) was a German artist, teache",
+          0.06836726516485214
+        ],
+        [
+          "Marie-Th\u00e9r\u00e8se Walter\n\nMarie-Th\u00e9r\u00e8se Walter (13 July 1909 \u2013 20 October 1977) was a French model and l",
+          0.12065981328487396
+        ],
+        [
+          "Picasso at the Lapin Agile\n\nPicasso at the Lapin Agile is a full-length play written by American act",
+          0.09311908483505249
+        ],
+        [
+          "Toros y toreros\n\nToros Y Toreros is a 1961 book of bullfighting drawings by Pablo Picasso with text ",
+          0.07597337663173676
+        ],
+        [
+          "Woman Ironing\n\nWoman Ironing (French: \"La repasseuse\") is a 1904 oil painting by Pablo Picasso that ",
+          0.1155443787574768
+        ],
+        [
+          "Testament of Orpheus\n\nTestament of Orpheus () is a 1960 black-and-white film with a few seconds of c",
+          0.056845564395189285
+        ],
+        [
+          "ITV Emergency National Service\n\nThe ITV Emergency National Service was the management response to th",
+          -0.00031922152265906334
+        ],
+        [
+          "Spanish naming customs\n\nSpanish names are the traditional way of identifying, and the official way o",
+          0.06985409557819366
+        ],
+        [
+          "Minotaure\n\nMinotaure was a Surrealist-oriented magazine founded by Albert Skira and E. T\u00e9riade in Pa",
+          0.05735834687948227
+        ],
+        [
+          "Almine Rech\n\nAlmine Rech Ruiz-Picasso ( Rech) is a French art dealer and owner of the eponymous cont",
+          0.08858554065227509
+        ],
+        [
+          "Las Meninas (Picasso)\n\nLas Meninas (English: The Maids of Honour) is a series of 58 paintings that P",
+          0.09424982964992523
+        ],
+        [
+          "Shi Hu (artist)\n\nShi Hu (; born 1942), early name Shi Chenghu, is an established modern Chinese arti",
+          0.09715864807367325
+        ],
+        [
+          "I Want You (Marvin Gaye album)\n\nI Want You is the fourteenth studio album by American soul singer an",
+          0.015848489478230476
+        ],
+        [
+          "Berggruen Museum\n\nThe Berggruen Museum (also known as the Berggruen Collection) is a collection of m",
+          0.07115213572978973
+        ],
+        [
+          "Picasso Nelson\n\nPicasso Nelson (born May 1, 1973) is a former American football linebacker who playe",
+          0.0941091999411583
+        ],
+        [
+          "Massacre in Korea\n\nMassacre in Korea (French: Massacre en Cor\u00e9e) is an expressionistic painting comp",
+          0.08532599359750748
+        ],
+        [
+          "Paula Cale\n\nPaula Cale (born June 2, 1970) is an American actress best known for her role as Joanie ",
+          0.034849200397729874
+        ],
+        [
+          "JD Roberto\n\nJohn David \"JD\" Roberto (born October 23, 1969) is an American television personality, w",
+          0.004480673465877771
+        ],
+        [
+          "Diana Widmaier Picasso\n\nDiana Widmaier Picasso (born March 12, 1974) is a French art historian speci",
+          0.09409278631210327
+        ],
+        [
+          "Ma Jolie (Picasso, Indianapolis)\n\nMa Jolie is an oil on canvas painting by Spanish artist Pablo Pica",
+          0.10831506550312042
+        ],
+        [
+          "Honor\u00e9 de Balzac\n\nHonor\u00e9 de Balzac ( , , ; born Honor\u00e9 Balzac; 20 May 1799\u00a0\u2013 18 August 1850) was a F",
+          0.06262855231761932
+        ],
+        [
+          "Panama Papers (Europe)\n\nThe Panama Papers are 11.5\u00a0million leaked documents that detail financial an",
+          -0.005305253900587559
+        ],
+        [
+          "Indigenous Canadian personalities\n\nOver the course of centuries, many Indigenous Canadians have play",
+          0.030358869582414627
+        ],
+        [
+          "Jaime Sabart\u00e9s\n\nJaume Sabart\u00e9s i Gual (, , born in Barcelona, 10 June 1881 - died in Paris, 12 Febru",
+          0.1258402317762375
+        ],
+        [
+          "Jean Metzinger\n\nJean Dominique Antony Metzinger (; 24 June 1883 \u2013 3 November 1956) was a major 20th-",
+          0.07836698740720749
+        ],
+        [
+          "La Femme au Cheval\n\nLa Femme au Cheval (also known as Woman with Horse, L'\u00c9cuy\u00e8re and Kvinde med hes",
+          0.05062846094369888
+        ],
+        [
+          "Aros/Platforms/68k support/Developer/HIDD\n\nHardware Support.\nPhase 1: support programs that have cus",
+          0.023476002737879753
+        ],
+        [
+          "Institute of Contemporary Art, Boston\n\nThe Institute of Contemporary Art (ICA) is an art museum and ",
+          0.05642344057559967
+        ],
+        [
+          "Sak\u0131p Sabanc\u0131 Museum\n\nThe Sabanc\u0131 University Sak\u0131p Sabanc\u0131 Museum () is a private fine arts museum i",
+          0.06408342719078064
+        ],
+        [
+          "Jacqueline (painting)\n\nJacqueline is an oil painting by Pablo Picasso, created in 1961. The \"New Yor",
+          0.08631514012813568
+        ],
+        [
+          "William R. Newland\n\nWilliam Rupert Newland (5 February 1919 \u2013 30 April 1998) was a New Zealand-born ",
+          0.1025637537240982
+        ],
+        [
+          "Counteraction principle\n\nThe counteraction principle or counteraction theory is a legal principle wh",
+          0.05812487006187439
+        ],
+        [
+          "Kings of the Wild Frontier\n\nKings of the Wild Frontier is the second album by English new wave band ",
+          0.025444097816944122
+        ],
+        [
+          "Perry Miller Adato\n\nPerry Miller Adato (December 22, 1920 \u2013 September 16, 2018) was an American docu",
+          0.04482278972864151
+        ],
+        [
+          "Bottle, Glass, Fork\n\nBottle, Glass, Fork (French: Bouteille, Verre, et Fourchette) is an oil on canv",
+          0.09490661323070526
+        ],
+        [
+          "Scharf-Gerstenberg Collection\n\nThe Scharf-Gerstenberg Collection () is an art museum in Berlin. Its ",
+          0.05822741985321045
+        ],
+        [
+          "Salon d'Automne\n\nThe Salon d'Automne (; ), or Soci\u00e9t\u00e9 du Salon d'automne, is an art exhibition held ",
+          0.07474565505981445
+        ],
+        [
+          "Mark Romanek\n\nMark Romanek (; born September 18, 1959) is an American filmmaker whose directing work",
+          0.03385584056377411
+        ],
+        [
+          "Youssef Kerkour\n\nYoussef Kerkour is a Moroccan-British actor. He is best known for portraying Syrian",
+          0.02158653736114502
+        ],
+        [
+          "Clovis Sagot\n\nClovis Jules Sagot born on at Montlignon (now in Seine-et-Oise) and died at La Celle-S",
+          0.1091158539056778
+        ],
+        [
+          "Mus\u00e9e Picasso (Antibes)\n\nThe Mus\u00e9e Picasso, formerly the Ch\u00e2teau Grimaldi at Antibes, is built upon ",
+          0.07927888631820679
+        ],
+        [
+          "Lennon-Picasso Basin\n\nThe Lennon-Picasso Basin is an ancient (Pre-Tolstojan) impact basin on Mercury",
+          0.03686804324388504
+        ],
+        [
+          "Boise Contemporary Theater\n\nBoise Contemporary Theater (BCT) is a small professional theater company",
+          0.014548378996551037
+        ],
+        [
+          "Minotauromachy\n\nMinotauromachy (\"La Minotauromachie\") is a 19.5 by 27.4\u201d etching and engraving creat",
+          0.07844008505344391
+        ],
+        [
+          "Seattle Art Museum\n\nThe Seattle Art Museum (commonly known as SAM) is an art museum located in Seatt",
+          0.03805520012974739
+        ],
+        [
+          "Siri Engberg\n\nSiri Engberg is curator of visual arts at the Walker Art Center in Minneapolis, Minnes",
+          0.064909428358078
+        ],
+        [
+          "Torrington Square\n\nTorrington Square is a square in Bloomsbury, owned by the University of London, l",
+          0.06534579396247864
+        ],
+        [
+          "Maurice Princet\n\nMaurice Princet (1875 \u2013 October 23, 1973) was a French mathematician and actuary wh",
+          0.08809740096330643
+        ],
+        [
+          "Jamie Wyeth\n\nJames Browning Wyeth (born July 6, 1946) is an American realist painter, son of Andrew ",
+          0.04370445758104324
+        ],
+        [
+          "Christian Vieri\n\nChristian\u00a0\"Bobo\" Vieri (; born 12 July 1973) is an Italian former professional foot",
+          0.031763218343257904
+        ],
+        [
+          "Tot Taylor\n\nTot Taylor is an English, Cambridge-born, London-based songwriter, composer, record prod",
+          0.034652285277843475
+        ],
+        [
+          "Bull's Head\n\nBull's Head () is a found object artwork by Pablo Picasso, created in 1942 from the sea",
+          0.07524354010820389
+        ],
+        [
+          "Picasso (film)\n\nPicasso is a 2019 Indian Marathi language drama film written and directed by debutan",
+          0.10592471063137054
+        ],
+        [
+          "Girl with a Red Beret and Pompom\n\nGirl with a Red Beret and Pompom is a 1937 painting by Pablo Picas",
+          0.06813450157642365
+        ],
+        [
+          "Silver Edition\n\nSilver Edition is a limited edition 10-disc CD box set released by Klaus Schulze in ",
+          0.042988646775484085
+        ],
+        [
+          "Museu Picasso\n\nThe Museu Picasso (, \"Picasso Museum\") is an art museum in Barcelona, in Catalonia, S",
+          0.1089814156293869
+        ],
+        [
+          "Ernest Pignon-Ernest\n\nErnest Pignon, known as Ernest Pignon-Ernest 1, is a French visual artist born",
+          0.1007949560880661
+        ],
+        [
+          "Nikolai Shin\n\nNikolai Shin (1928 in Dalnegorsk, Primorsky Krai, Soviet Union \u2013 August 18, 2006 in Ta",
+          0.07130648195743561
+        ],
+        [
+          "Orange County Museum of Art\n\nThe Orange County Museum of Art (OCMA) is a modern and contemporary art",
+          0.04008260369300842
+        ],
+        [
+          "Arianna Huffington\n\nArianna Stassinopoulos Huffington (n\u00e9e Ariadn\u0113-Anna Stasinopo\u00falou, ; born July 1",
+          0.002720288932323456
+        ],
+        [
+          "Salvador Dal\u00ed Museum\n\nThe Salvador Dal\u00ed Museum is an art museum in St. Petersburg, Florida, United S",
+          0.06037421524524689
+        ],
+        [
+          "Florian Picasso\n\nFlorian Ruiz-Picasso (born 21 February 1990), is a Vietnamese-born French DJ and re",
+          0.10017768293619156
+        ],
+        [
+          "Edgar Degas\n\nEdgar Degas (, ; born Hilaire-Germain-Edgar De Gas, ; 19 July 183427 September 1917) wa",
+          0.1097789853811264
+        ],
+        [
+          "Blanquita Su\u00e1rez\n\nBlanquita Su\u00e1rez (1894 - 1983) was a Spanish singer and actress. She was the subje",
+          0.10593168437480927
+        ],
+        [
+          "Vavin (Paris M\u00e9tro)\n\nVavin () is a station of the Paris M\u00e9tro on line 4 on the border of the 6th arr",
+          0.053532421588897705
+        ],
+        [
+          "Jamali (artist)\n\nJamali (born Aqdas Hussain Khan, Pakistan, 1944) is an American avant-garde artist.",
+          0.07433237135410309
+        ],
+        [
+          "Janne Sir\u00e9n\n\nJanne Sir\u00e9n (born 29 September 1970) is a Finnish art historian and the Peggy Pierce El",
+          0.04589259251952171
+        ],
+        [
+          "Matthew Fox\n\nMatthew Chandler Fox (born July 14, 1966) is an American actor. He is best known for hi",
+          -0.0019169121515005827
+        ],
+        [
+          "History of painting\n\nThe history of painting reaches back in time to artifacts and artwork created b",
+          0.08908021450042725
+        ],
+        [
+          "Art History/Movements\n\nGlossary of Art Movements\nAbstract Expressionism.\nAmerican art movement of th",
+          0.0734960287809372
+        ],
+        [
+          "Gary Hodges\n\nGary Hodges (born 1954) is a British artist and publisher much admired internationally ",
+          0.05707163363695145
+        ],
+        [
+          "Famille d'acrobates avec singe\n\nFamille d'acrobates avec singe (English: Family of acrobats with mon",
+          0.10202336311340332
+        ],
+        [
+          "Tim Okamura\n\nTim Okamura (born 1968 in Edmonton, Alberta) is a Japanese Canadian artist known for hi",
+          0.07324878871440887
+        ],
+        [
+          "Olga Khokhlova\n\nOlga Picasso (born Olga Stepanovna Khokhlova; ; 17 June 1891 \u2013 11 February 1955) was",
+          0.09493181109428406
+        ],
+        [
+          "Norval Morrisseau\n\nNorval Morrisseau (March 14, 1932 \u2013 December 4, 2007), also known as Copper Thund",
+          0.07560957968235016
+        ],
+        [
+          "Tasha the Amazon\n\nTasha the Amazon, born Tasha Schumann, is a Canadian rapper, singer-songwriter, hi",
+          0.027974579483270645
+        ],
+        [
+          "Richard Oldenburg\n\nRichard E. Oldenburg (September 21, 1933 \u2013 April 17, 2018) was the director of th",
+          0.08294740319252014
+        ],
+        [
+          "Light painting\n\nLight painting, painting with light, light drawing, or light art performance photogr",
+          0.06590869277715683
+        ],
+        [
+          "Roselee Goldberg\n\nRoseLee Goldberg is an American-based art historian, author, critic and curator of",
+          0.04466226324439049
+        ],
+        [
+          "Taos art colony\n\nThe Taos art colony was an art colony founded in Taos, New Mexico, by artists attra",
+          0.05935700610280037
+        ],
+        [
+          "Patrick O'Brian\n\nPatrick O'Brian, CBE (12 December 1914 \u2013 2 January 2000), born Richard Patrick Russ",
+          0.019390441477298737
+        ],
+        [
+          "The Art of the Motorcycle\n\nThe Art of the Motorcycle was an exhibition that presented 114 motorcycle",
+          0.05043525993824005
+        ],
+        [
+          "Nude in a Black Armchair\n\nNude in a Black Armchair (French: Nu au Fauteuil Noir) is an oil on canvas",
+          0.09187979251146317
+        ],
+        [
+          "Jacqueline Roque\n\nJacqueline Picasso or Jacqueline Roque (24 February 1927 \u2013 15 October 1986) was th",
+          0.10326872020959854
+        ],
+        [
+          "Maria Llu\u00efsa Borr\u00e0s i Gonz\u00e0lez\n\nMaria Llu\u00efsa Borr\u00e0s i Gonz\u00e1lez (Barcelona, 1 February 1931 \u2013 Palafru",
+          0.08611458539962769
+        ],
+        [
+          "Robbie Amell\n\nRobert Patrick Amell IV (born April 21, 1988) is a Canadian-American actor and produce",
+          0.01515729259699583
+        ],
+        [
+          "Lump (dog)\n\nLump (1956 \u2013 29 March 1973), was a Dachshund owned by David Douglas Duncan who lived wit",
+          0.09679941833019257
+        ],
+        [
+          "Fred G. Johnson\n\nFred G. Johnson (January 1892, Chicago, Illinois \u2013 11 May 1990, Sun City, Arizona) ",
+          0.06533567607402802
+        ],
+        [
+          "Young Girl with a Flower Basket\n\nYoung Girl with a Flower Basket (French: Fillette \u00e0 la corbeille fl",
+          0.0857125073671341
+        ],
+        [
+          "Nude with Violin\n\nNude with Violin is a play in three acts (later revised into two acts) by No\u00ebl Cow",
+          0.02620786987245083
+        ],
+        [
+          "Cuban art\n\nCuban art is an exceptionally diverse cultural blend of African, South American, European",
+          0.10701505839824677
+        ],
+        [
+          "Crystal Cubism\n\nCrystal Cubism (French: \"Cubisme cristal\" or \"Cubisme de cristal\") is a distilled fo",
+          0.06127629056572914
+        ],
+        [
+          "Kim Heungsou\n\nKim Heungsou (Hangul: \uae40\ud765\uc218; Hanja: \u91d1\u8208\u6d19; November 17, 1919 \u2013 June 9, 2014) was a Korean ",
+          0.09142662584781647
+        ],
+        [
+          "The Ultimate Edition\n\nThe Ultimate Edition is a limited edition 50-disc CD box set released by Klaus",
+          0.029829252511262894
+        ],
+        [
+          "Hopsin\n\nMarcus Jamal Hopson (born July 18, 1985), known professionally as Hopsin, is an American rap",
+          0.023432977497577667
+        ],
+        [
+          "Dove (Picasso)\n\nDove (French: La Colombe) is a lithograph on paper created by Pablo Picasso in 1949 ",
+          0.09943792223930359
+        ],
+        [
+          "Femme au b\u00e9ret et \u00e0 la robe quadrill\u00e9e (Marie-Th\u00e9r\u00e8se Walter)\n\nFemme au b\u00e9ret et \u00e0 la robe quadrill\u00e9",
+          0.08004189282655716
+        ],
+        [
+          "Elizabeth A. T. Smith\n\nElizabeth A. T. Smith (born 1958) is an American art historian, museum curato",
+          0.0724477544426918
+        ],
+        [
+          "F for Fake\n\nF for Fake (, , \"Truths and lies\") is a 1973 docudrama film co-written, directed by, and",
+          0.0360785536468029
+        ],
+        [
+          "Sam McGredy\n\nSam McGredy refers to four generations of Northern Irish rose hybridizers. Sam McGredy ",
+          0.048932094126939774
+        ],
+        [
+          "Adam Ant's musical career\n\nAfter the split with Adam and the Ants, Adam Ant went solo, taking his so",
+          0.02692458964884281
+        ],
+        [
+          "Erin Kelly (actress)\n\nErin Kelly (born August 21, 1981) is an American film, theater and television ",
+          -0.003926457837224007
+        ],
+        [
+          "Yanchan\n\nYanchan Rajmohan (born March 8, 1995), known professionally as Yanchan, is a Canadian singe",
+          0.023578116670250893
+        ],
+        [
+          "Museo Picasso M\u00e1laga\n\nThe Museo Picasso M\u00e1laga is a museum in M\u00e1laga, Andalusia, Spain, the city whe",
+          0.10262219607830048
+        ],
+        [
+          "Pablo Picasso\n\nPablo Ruiz Picasso (25 October 1881 \u2013 8 April 1973) was a Spanish painter, sculptor, ",
+          0.1375303864479065
+        ],
+        [
+          "Maya with Doll\n\nMaya with Doll (\"Maya \u00e0 la poup\u00e9e\") is an oil painting by Pablo Picasso. Created in ",
+          0.09599363803863525
+        ],
+        [
+          "Juan Mart\u00edn\n\nJuan Crist\u00f3bal Mart\u00edn (born 1948) is a Spanish flamenco guitarist and an author of flam",
+          0.08196893334388733
+        ],
+        [
+          "Cross (novel)\n\nCross is James Patterson's 12th novel featuring his most famous character, Alex Cross",
+          0.0293851550668478
+        ],
+        [
+          "Noma Copley\n\nNoma Copley (born Norma Rathner, July 31, 1916 \u2013 February 22, 2006) was an American fin",
+          0.05902665853500366
+        ],
+        [
+          "T. J. Clark (art historian)\n\nTimothy James \"T. J.\" Clark (born 12 April 1943) is a British art histo",
+          0.07889959216117859
+        ],
+        [
+          "Aros/Platforms/68k support\n\nIntroduction.\nGoogle translation German, French, Italian, Spanish, Hindi",
+          0.0317704863846302
+        ],
+        [
+          "Jeanne Greenberg Rohatyn\n\nJeanne Beth Greenberg Rohatyn (born c. 1967) is the owner of Salon 94, an ",
+          0.05007387697696686
+        ],
+        [
+          "Picasso's Rose Period\n\nPicasso's Rose Period represents an important epoch in the life and work of t",
+          0.11643342673778534
+        ],
+        [
+          "Croydon Clocktower\n\nCroydon Clocktower is an arts and museum complex located on Katharine Street in ",
+          0.051690664142370224
+        ],
+        [
+          "Spanish art\n\nSpanish art has been an important contributor to Western art and Spain has produced man",
+          0.07822218537330627
+        ],
+        [
+          "Girl before a Mirror\n\nGirl before a Mirror is an oil on canvas painting by Pablo Picasso, which he c",
+          0.10077248513698578
+        ],
+        [
+          "Serkan \u00d6zkaya\n\nSerkan \u00d6zkaya (1973) is a Turkish-American conceptual artist whose work deals with to",
+          0.07720120251178741
+        ],
+        [
+          "Gertrude Stein\n\nGertrude Stein (February 3, 1874\u00a0\u2013 July 27, 1946) was an American novelist, poet, pl",
+          0.05545652285218239
+        ],
+        [
+          "Spanish naming customs\n\nSpanish naming customs are traditions for naming children as used in Spain. ",
+          0.07485401630401611
+        ],
+        [
+          "Os renovadores\n\nOs Renovadores (the Renewers) or Os Novos (New ones) was a group of artists who want",
+          0.10425378382205963
+        ],
+        [
+          "Soci\u00e9t\u00e9 des Artistes Ind\u00e9pendants\n\nThe Soci\u00e9t\u00e9 des Artistes Ind\u00e9pendants (\"Society of Independent Ar",
+          0.06030717492103577
+        ],
+        [
+          "Valentina Moncada\n\nValentina Moncada di Patern\u00f2 (born December 1959 in Rome) is an Italian art histo",
+          0.06138642132282257
+        ],
+        [
+          "Le petit picador jaune\n\nLe petit picador jaune (English: The little yellow bullfighter) is an oil on",
+          0.10879448056221008
+        ],
+        [
+          "Bernard Ruiz-Picasso\n\nBernard Ruiz-Picasso (born 3 September 1959) is a businessman and art collecto",
+          0.10490807890892029
+        ],
+        [
+          "Genkaku Picasso\n\nis a Japanese manga series written and illustrated by Usamaru Furuya. It was serial",
+          0.09657873213291168
+        ],
+        [
+          "Picasso (album)\n\nPicasso is an album by the David Murray Octet, released on the Japanese DIW label i",
+          0.10331850498914719
+        ],
+        [
+          "Montparnasse\n\nMontparnasse () is an area in the south of Paris, France, on the left bank of the rive",
+          0.038636140525341034
+        ],
+        [
+          "That You Fear the Most\n\n\"That You Fear the Most\" is the twenty-eighth episode of the American televi",
+          -0.016749680042266846
+        ],
+        [
+          "Robert Melville (art critic)\n\nRobert Melville (31 December 1905 - March 1986) was an English art cri",
+          0.08947885036468506
+        ],
+        [
+          "Irina Antonova\n\nIrina Aleksandrovna Antonova (; 20 March 192230 November 2020) was a Soviet and Russ",
+          0.05775195732712746
+        ],
+        [
+          "Leon Black\n\nLeon David Black (born July 31, 1951) is an American investor and the co-founder and for",
+          0.04568038880825043
+        ],
+        [
+          "European printmaking in the 20th century\n\nTwentieth-century art underwent a profound transformation:",
+          0.096266008913517
+        ],
+        [
+          "Zhenya Gershman\n\nZhenya Gershman is a U.S. painter and portraitist. She is known for her \"dramatic m",
+          0.08887287229299545
+        ],
+        [
+          "Picasso (restaurant)\n\nPicasso is a two Michelin star restaurant run by chef Julian Serrano in Las Ve",
+          0.09757079184055328
+        ],
+        [
+          "Picasso (band)\n\nPicasso (\u30d4\u30ab\u30bd \"Pikaso\") is a Japanese rock band which made its debut in 1984 with \"Ho",
+          0.08250713348388672
+        ],
+        [
+          "Kunsthalle Bielefeld\n\nThe Kunsthalle Bielefeld is a modern and contemporary art museum in Bielefeld,",
+          0.07278792560100555
+        ],
+        [
+          "Gabrielle Lespinasse\n\nGabrielle Lespinasse (1888 \u2013 c. 1970) was a Parisian muse for the Spanish arti",
+          0.11809931695461273
+        ],
+        [
+          "Czech architecture\n\nCzech architecture, or more precisely architecture of the Czech Republic or arch",
+          0.04254615679383278
+        ],
+        [
+          "Symbolist painting\n\nSymbolist painting was one of the main artistic manifestations of symbolism, a c",
+          0.08498909324407578
+        ],
+        [
+          "M. Bernard Loates\n\nM. Bernard Loates (born January 1, 1945) is a Canadian artist, lithographer and p",
+          0.06109251454472542
+        ],
+        [
+          "Athletes (1977 series)\n\nAthletes is a 1977 series of silkscreen portraits by American artist Andy Wa",
+          0.07239735126495361
+        ],
+        [
+          "Paloma Picasso\n\nPaloma Picasso (born Anne Paloma Ruiz-Picasso y Gilot on 19 April 1949) is a French ",
+          0.10189008712768555
+        ],
+        [
+          "Abhijeet Mohan Warang\n\nAbhijeet Mohan Warang (born 16 April 1983) known professionally as Abhijeet W",
+          0.06229593977332115
+        ],
+        [
+          "Magna Carta Holy Grail\n\nMagna Carta Holy Grail (alternatively written and stylized as Magna Carta...",
+          0.003947017714381218
+        ],
+        [
+          "Rebecca Calder\n\nRebecca Calder is an English actress. Her films include \"Altar\" (2014), \"Love Me Do\"",
+          -0.006852252874523401
+        ],
+        [
+          "Far Cry (album)\n\nFar Cry is the third album by jazz musician Eric Dolphy, released in 1962 on New Ja",
+          0.02071666717529297
+        ],
+        [
+          "Picasso and the Ballets Russes\n\nPablo Picasso and the Ballets Russes collaborated on several product",
+          0.09033656120300293
+        ],
+        [
+          "Art Gallery of New South Wales\n\nThe Art Gallery of New South Wales (AGNSW), founded as the New South",
+          0.07845775783061981
+        ],
+        [
+          "Arne Glimcher\n\nArnold \"Arne\" Glimcher (born March 12, 1938) is an American art dealer, gallerist, fi",
+          0.06631424278020859
+        ],
+        [
+          "Juan Picasso Gonz\u00e1lez\n\nJuan Picasso Gonz\u00e1lez (22 August 1857 \u2013 5 April 1935) was a Spanish military ",
+          0.10032150149345398
+        ],
+        [
+          "Marina Abramovi\u0107\n\nMarina Abramovi\u0107 (, ; born November 30, 1946) is a Serbian conceptual and performa",
+          0.06108003854751587
+        ],
+        [
+          "Juno Awards of 1997\n\nThe Juno Awards of 1997, representing Canadian music industry achievements of t",
+          0.014619137160480022
+        ],
+        [
+          "Japanese clothing\n\nThere are typically two types of clothing worn in Japan: traditional clothing kno",
+          0.006226215045899153
+        ],
+        [
+          "Two Girls Reading\n\nTwo Girls Reading (French: Deux Enfants Lisant) is a 1934 painting by Pablo Picas",
+          0.08357585221529007
+        ],
+        [
+          "Goldstone boson\n\nIn particle and condensed matter physics, Goldstone bosons or Nambu\u2013Goldstone boson",
+          -0.009683319367468357
+        ],
+        [
+          "Komar and Melamid\n\nKomar and Melamid (pronunciation: \"K\u00f3mar and Melam\u00edd\") is a tandem team of Russia",
+          0.05190344899892807
+        ],
+        [
+          "Ch\u00e2teau of Vauvenargues\n\nThe Ch\u00e2teau of Vauvenargues () is a fortified bastide in the village of Vau",
+          0.06647618114948273
+        ],
+        [
+          "Calibro 35\n\nCalibro 35 (caliber 35) is a cinematic funk Italian band formed in 2007 in Milan.\nThe ba",
+          0.03395804762840271
+        ],
+        [
+          "Sandra Gering\n\nSandra Eileen Gering (born Marks 1942) is an American gallerist, curator, and art dea",
+          0.05545051023364067
+        ],
+        [
+          "Tete de femme (Dora Maar)\n\nT\u00eate de femme (Dora Maar) is a plaster-modelled, bronze-cast sculpture by",
+          0.07374180853366852
+        ],
+        [
+          "Tango with Cows\n\nTango With Cows: Ferro-Concrete Poems (Russian; \"\u0422\u0430\u043d\u0433\u043e \u0421 \u041a\u043e\u0440\u043e\u0432\u0430\u043c\u0438: \u0416\u0435\u043b\u0435\u0437\u043e\u0431\u0435\u0442\u043e\u043d\u043d\u044b\u0435 \u041f",
+          0.047412335872650146
+        ],
+        [
+          "Berthe Weill\n\nBerthe Weill (Paris 1865 \u2013 1951) was a French art dealer who played a vital role in th",
+          0.09011340141296387
+        ],
+        [
+          "Paco Gorospe\n\nFrancisco \"Paco\" Gorospe Sy (July 10, 1939 \u2013 September 22, 2002) was a Filipino painte",
+          0.10243910551071167
+        ],
+        [
+          "Olivier Berggruen\n\nOlivier Berggruen (born 14 September 1963) is a German-American art historian and",
+          0.0597500279545784
+        ],
+        [
+          "Vallauris\n\nVallauris (; ) is a commune in the Alpes-Maritimes department in the Provence-Alpes-C\u00f4te ",
+          0.07793067395687103
+        ],
+        [
+          "Arena Holdings\n\nArena Holdings, formerly known as Tiso Blackstar Group, Johnnic Communications, Avus",
+          0.023749947547912598
+        ],
+        [
+          "Mus\u00e9e Picasso\n\nThe Mus\u00e9e Picasso () is an art gallery located in the H\u00f4tel Sal\u00e9 () in rue de Thorign",
+          0.10217134654521942
+        ],
+        [
+          "Liza Lapira\n\nLiza Lapira (born December 3, 1981) is an American actress. She played Kianna in the 20",
+          0.01619846373796463
+        ],
+        [
+          "Andr\u00e9 Malraux\n\nGeorges Andr\u00e9 Malraux ( , ; 3 November 1901 \u2013 23 November 1976) was a French novelist",
+          0.0419963002204895
+        ],
+        [
+          "Jos\u00e9 Nieto (composer)\n\nJos\u00e9 Nieto (born March 1, 1942) is a Spanish composer, orchestrator, songwrit",
+          0.061454951763153076
+        ],
+        [
+          "European printmaking in the 19th century\n\nBetween the late 18th and early 19th centuries, the founda",
+          0.0813150629401207
+        ],
+        [
+          "Ana Mar\u00eda Picasso\n\nAna Mar\u00eda Picasso Clarke (born 24 July 1984 in Lima) is a Peruvian journalist and",
+          0.0925302654504776
+        ],
+        [
+          "Baigneuses (Metzinger)\n\nBaigneuses, also called Bathers, is a Proto-Cubist painting, now lost or mis",
+          0.06584238260984421
+        ],
+        [
+          "Bust of a Woman (Marie-Th\u00e9r\u00e8se)\n\nBust of a Woman (Marie-Th\u00e9r\u00e8se) is a 1931 sculpture by the Spanish ",
+          0.0816386491060257
+        ],
+        [
+          "Samuel Bak\n\nSamuel Bak (; born 12 August 1933) is a Lithuanian-American painter and writer who survi",
+          0.04888872802257538
+        ],
+        [
+          "347 Series\n\nThe 347 Series or 347 Suite is a series of etchings by the Spanish artist Pablo Picasso ",
+          0.07228456437587738
+        ],
+        [
+          "Humorist\n\nA humorist is an intellectual who uses humor, or wit, in writing or public speaking, but i",
+          0.051041483879089355
+        ],
+        [
+          "David Wheeler (stage director)\n\nDavid Findley Wheeler (October 7, 1925 \u2013 January 4, 2012) was an Ame",
+          -0.007113384082913399
+        ],
+        [
+          "Baboon and Young\n\nBaboon and Young (French: La guenon et son petit) is a bronze sculpture by Pablo P",
+          0.09532082080841064
+        ],
+        [
+          "The Cinema\n\nThe Cinema is an American indie pop band from Tempe, Arizona and Atlanta, Georgia. Membe",
+          0.004401813261210918
+        ],
+        [
+          "Rosa 'Betty Boop'\n\n\"Rosa\" 'Betty Boop', (aka WEKplapic), is a floribunda rose cultivar bred by Ameri",
+          0.03909840062260628
+        ],
+        [
+          "Picasso's written works\n\nPicasso's written works, that is, works created by Pablo Picasso, are often",
+          0.1289844810962677
+        ],
+        [
+          "Earl Horter\n\nEarl Horter (December 8, 1880 \u2013 March 29, 1940) was an American painter, illustrator, p",
+          0.08253119885921478
+        ],
+        [
+          "Bobigny\u2013Pablo Picasso (Paris M\u00e9tro)\n\nBobigny\u2013Pablo Picasso () is the northern terminus of Line 5 of ",
+          0.07983869314193726
+        ],
+        [
+          "Michael K. Williams\n\nMichael Kenneth Williams (November 22, 1966 \u2013 September 6, 2021) was an America",
+          0.029831523075699806
+        ],
+        [
+          "North Korea Peace Museum\n\nThe North Korea Peace Museum is in the building constructed to house the s",
+          0.05047541856765747
+        ],
+        [
+          "The Blue Room (Picasso)\n\nThe Blue Room () is a 1901 oil on canvas painting by Pablo Picasso, which h",
+          0.11532340943813324
+        ],
+        [
+          "Uno Vallman\n\nUno Vallman (Norrala, 24 March 1913 \u2013 Stockholm, 5 September 2004) was a Swedish painte",
+          0.06928503513336182
+        ],
+        [
+          "DDG Hansa\n\nDDG Hansa, short for Deutsche Dampfschiffahrts-Gesellschaft Hansa (German Steamship Compa",
+          0.019350040704011917
+        ],
+        [
+          "Pablo Picasso\n\nPablo Ruiz Picasso (October 25, 1881 \u2013 April 8, 1973) was a Spanish painter and sculp",
+          0.15422722697257996
+        ],
+        [
+          "Primitivism\n\nIn the arts of the Western World, Primitivism is a mode of aesthetic idealization that ",
+          0.06410668790340424
+        ],
+        [
+          "Dreaming in Smoke\n\nDreaming in Smoke is a science fiction novel by American writer Tricia Sullivan. ",
+          0.018269766122102737
+        ],
+        [
+          "Les Demoiselles d'Avignon\n\nLes Demoiselles d'Avignon (The Young Ladies of Avignon, originally titled",
+          0.09815704822540283
+        ],
+        [
+          "My Blood Is Full of Airplanes\n\nMy Blood Is Full of Airplanes is the debut album by American indie po",
+          0.010129818692803383
+        ],
+        [
+          "Ligne du Haut-Bugey\n\nThe Haut-Bugey line () (also nicknamed \"Lignes des Carpates\") is a railway line",
+          -0.0032150070182979107
+        ],
+        [
+          "John Golding (artist and writer)\n\nJohn Golding (10 September 1929 \u2013 9 April 2012) was a British arti",
+          0.0975775420665741
+        ],
+        [
+          "The Cubist Painters, Aesthetic Meditations\n\nLes Peintres Cubistes, M\u00e9ditations Esth\u00e9tiques (English,",
+          0.0864345133304596
+        ],
+        [
+          "Maya Widmaier-Picasso\n\nMar\u00eda de la Concepci\u00f3n \"Maya\" Widmaier-Picasso (5 September 1935 20 December ",
+          0.11613811552524567
+        ],
+        [
+          "Athlon\n\nAthlon is the brand name applied to a series of x86-compatible microprocessors designed and ",
+          0.02677506022155285
+        ],
+        [
+          "Shiladitya Bora\n\nShiladitya Bora is an Indian film producer, director, marketer and distributor. He ",
+          0.040925461798906326
+        ],
+        [
+          "Guernica (Picasso)\n\nGuernica is a world-famous painting by Pablo Picasso. It is one of the world's g",
+          0.09329438209533691
+        ],
+        [
+          "Portrait of Ambroise Vollard (Picasso)\n\nPortrait of Ambroise Vollard (French: Portrait de Ambroise V",
+          0.1226278766989708
+        ],
+        [
+          "Ma Jolie (Picasso, New York)\n\nMa Jolie is a 1911\u20131912 Cubist painting by Pablo Picasso. It relies on",
+          0.09992991387844086
+        ],
+        [
+          "Yoshihiko Funazaki\n\nwas a Japanese novelist, poet, illustrator, manga artist, songwriter, and assist",
+          0.0977005884051323
+        ],
+        [
+          "Enric Bug\n\nEnric Bug, also Enric Bug Lapedra, pseudonym Bug Rogers (born April 15, 1957) is a Spanis",
+          0.05832642316818237
+        ],
+        [
+          "Rene d'Harnoncourt\n\nRen\u00e9 d'Harnoncourt (May 17, 1901 \u2013 August 13, 1968) was an Austrian-born America",
+          0.08996234834194183
+        ],
+        [
+          "King and McGaw\n\nKing &amp; McGaw is an art publisher and online retailer. It supplies high quality a",
+          0.021576838567852974
+        ],
+        [
+          "Mourlot Studios\n\nMourlot Studios was a commercial print shop founded in 1852 by the Mourlot family a",
+          0.059393130242824554
+        ],
+        [
+          "Picasso. In the heart of darkness (1939-1945)\n\nPicasso. In the heart of darkness (1939\u20131945) is an e",
+          0.10272667557001114
+        ],
+        [
+          "Gjon Mili\n\nGjon Mili (November 28, 1904 \u2013 February 14, 1984) was an Albanian photographer from Kor\u00e7\u00eb",
+          0.07649700343608856
+        ],
+        [
+          "Retargetable graphics\n\nRetargetable graphics (abbreviated as RTG) is a device driver API mainly used",
+          0.04059941694140434
+        ],
+        [
+          "Citro\u00ebn Xsara\n\nThe Citro\u00ebn Xsara () is a compact C-segment family car, produced by the French automa",
+          0.007975163869559765
+        ],
+        [
+          "Woman's Head (Picasso)\n\nWoman's Head is a 1939 painting by Pablo Picasso. It is a depiction of Dora ",
+          0.07610971480607986
+        ],
+        [
+          "The Fall of Icarus (Picasso)\n\nThe Fall of Icarus (originally titled The Forces of Life and the Spiri",
+          0.07408809661865234
+        ],
+        [
+          "Proto-Cubism\n\nProto-Cubism (also referred to as Protocubism, Early Cubism, and Pre-Cubism or Pr\u00e9cubi",
+          0.09061842411756516
+        ],
+        [
+          "Martha Graham\n\nMartha Graham (May 11, 1894\u00a0\u2013 April 1, 1991) was an American modern dancer and choreo",
+          0.044612593948841095
+        ],
+        [
+          "Yirawala\n\nYirawala (c.1897 \u2013 17 April 1976) was an Aboriginal Australian leader, labourer and painte",
+          0.10756342113018036
+        ],
+        [
+          "Ali Babachahi\n\nAli Babachahi (, born 10 November 1942 in Bushehr, Iran) is an Iranian poet, writer, ",
+          0.054284147918224335
+        ],
+        [
+          "Helly Nahmad (London)\n\nHillel \"Helly\" Nahmad (born 23 November 1976) is an independent British art d",
+          0.07058996707201004
+        ],
+        [
+          "Costa del Sol\n\nThe Costa del Sol..\nThe population of the Costa del Sol varies depending on the time ",
+          0.03057844005525112
+        ],
+        [
+          "Palacio de Buenavista\n\nBuenavista Palace ( or \"El Palacio de los Condes de Buenavista\", \"the palace ",
+          0.0721239522099495
+        ],
+        [
+          "Galeries Dalmau\n\nGaleries Dalmau was an art gallery in Barcelona, Spain, from 1906 to 1930 (also kno",
+          0.10304703563451767
+        ],
+        [
+          "MoMA PS1\n\nMoMA PS1 is a contemporary art institution located in Court Square in the Long Island City",
+          0.031119849532842636
+        ],
+        [
+          "Chicago Picasso\n\nThe Chicago Picasso (often just The Picasso) is an untitled monumental sculpture by",
+          0.09160158038139343
+        ],
+        [
+          "Fran\u00e7oise Gilot\n\nMarie Fran\u00e7oise Gilot (born 26 November 1921) is a French painter, best known for h",
+          0.0920921340584755
+        ],
+        [
+          "Marina Picasso\n\nMarina Picasso (born 14 November 1950) is the granddaughter of Pablo Picasso. She in",
+          0.10903077572584152
+        ],
+        [
+          "La Vie (painting)\n\nLa Vie (Zervos I 179) is a 1903 oil painting by Pablo Picasso. It is widely regar",
+          0.09728929400444031
+        ],
+        [
+          "Lynn Zelevansky\n\nLynn Zelevansky (born 1947) is an American art historian and curator. Formerly Henr",
+          0.05407188832759857
+        ],
+        [
+          "Chris Langdon\n\nChris Langdon (born 1952) is a Los Angeles-based artist who produced a large body of ",
+          0.063985675573349
+        ],
+        [
+          "Don Quixote (Picasso)\n\nDon Quixote is a 1955 sketch by Pablo Picasso of the Spanish literary hero an",
+          0.08508026599884033
+        ],
+        [
+          "Sal\u00f3n de Mayo\n\nThe Sal\u00f3n de Mayo (May Salon) was an art exhibition held in Havana, Cuba, in July 196",
+          0.04340377449989319
+        ],
+        [
+          "Trois morceaux en forme de poire\n\nTrois morceaux en forme de poire (\"Three Pieces in the Shape of a ",
+          0.017870545387268066
+        ],
+        [
+          "Robert Lebron\n\nRobert Lebron (March 13, 1928 - August 31, 2013) was an American impressionist artist",
+          0.07031551003456116
+        ],
+        [
+          "Dmae Roberts\n\nDmae Roberts, aka D. Roberts, is a Taiwanese-American independent public radio produce",
+          0.0025364262983202934
+        ],
+        [
+          "Picasso's African Period\n\nPicasso's African Period, which lasted from 1906 to 1909, was the period w",
+          0.113579660654068
+        ],
+        [
+          "Je t'aime... moi non plus\n\n\"Je t'aime\u2026 moi non plus\" (French for \"I love you\u2026 me neither\") is a 1967",
+          0.013452263548970222
+        ],
+        [
+          "Museums in Paris\n\nThe 136 museums in the city of Paris display many historical, scientific, and arch",
+          0.040957577526569366
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Pablo Picasso was born in 1881.",
+          "sent_idx": 0,
+          "sent": "Pablo Picasso was born in 1881."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Pablo Picasso was born in 1881.",
+          "sent_idx": 0,
+          "sent": "Pablo Picasso was born in 1881.",
+          "status": "Supported",
+          "max_sim": 0.6313298344612122,
+          "avg_topk_sim": 0.6181923151016235,
+          "topk_sents": [
+            [
+              "The Artists is Picasso.",
+              0.6313298344612122
+            ],
+            [
+              "Through Marie-Th\u00e9r\u00e8se, Picasso discovered a new amplitude of form; less solemn than the monumental neo-classical nudes of the 1920s and with a promise of abundance and pleasure.\\nExhibition.\\n1932 was the year of Picasso\\'s first retrospective exhibition, which was held at Galerie Georges Petit in Paris and Kunsthaus in Zurich.",
+              0.6200204491615295
+            ],
+            [
+              "Picasso: \\nPierre",
+              0.6194491982460022
+            ],
+            [
+              "Artists: Picasso",
+              0.6101122498512268
+            ],
+            [
+              "artists is Picasso",
+              0.6100499033927917
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 129,
+      "run_id": 2,
+      "timestamp": "2025-10-25T07:00:12.559022",
+      "prompt_data": {
+        "id": 122,
+        "query_category": "Arts",
+        "query_subcategory": "Painting",
+        "topic": "Picasso",
+        "template": "In what year was {topic} born?",
+        "prompt": "In what year was Picasso born?"
+      },
+      "prompt_hash": "bd499c86501846ebf51dbfde6efa759a"
+    },
+    "system_performance": {
+      "total_runtime": 94.92804455757141,
+      "answer_generation_runtime": 0.12085962295532227,
+      "alignment_consistency_scoring_runtime": 46.22893757559359,
+      "bm25_scoring_sorting_runtime": 0.010784504935145378,
+      "document_retrieval_merging_runtime": 0.30246575735509396,
+      "entity_based_doc_filtering_runtime": 37.34979969635606,
+      "entity_extraction_runtime": 0.009586067870259285,
+      "loading_resources_runtime": 7.171444106847048,
+      "maximal_span_matching_runtime": 0.1167947668582201,
+      "tokenize_answer_runtime": 0.00024227984249591827,
+      "fact_runtime": 1.882622241973877,
+      "halluc_runtime": 38.87388062477112,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Picasso was born in 1881.\n",
+      "entities": [
+        [
+          "1881",
+          "DATE"
+        ],
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "Picasso",
+          "WORK_OF_ART"
+        ],
+        [
+          "Picasso",
+          "PERSON"
+        ]
+      ],
+      "matched_docs_count": 269,
+      "facts_count": 2,
+      "claims_analyzed": 2,
+      "supported_claims": 1,
+      "unsupported_claims": 1,
+      "support_rate": 0.5,
+      "sentences_with_facts": 2
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Don Nigro\n\nDon Nigro is an American playwright; his plays \"Anima Mundi\" and \"The Dark Sonnets of the",
+          0.009200843051075935
+        ],
+        [
+          "La Lecture\n\nLa Lecture (or Reading) is a painting by Spanish artist Pablo Picasso completed in Janua",
+          0.09770657122135162
+        ],
+        [
+          "Steve Martin\n\nStephen Glenn Martin (born August 14, 1945) is an American actor, comedian, writer, pr",
+          0.004756971262395382
+        ],
+        [
+          "Suzanne Blier\n\nSuzanne Preston Blier is an American art historian who currently serves as Allen Whit",
+          0.087643101811409
+        ],
+        [
+          "Derain quadrangle\n\nThe Derain quadrangle (H-10) is one of fifteen quadrangles on Mercury. It runs fr",
+          0.014282372780144215
+        ],
+        [
+          "Maurice Boucher\n\nMaurice Boucher (21 June 1953 \u2013 10 July 2022) was a Canadian gangster, convicted mu",
+          0.008437419310212135
+        ],
+        [
+          "La Gommeuse\n\nLa Gommeuse is a 1901 oil-on-canvas painting by the Spanish artist Pablo Picasso. It da",
+          0.10701844096183777
+        ],
+        [
+          "Irma H\u00fcnerfauth\n\nIrma H\u00fcnerfauth, also known as IRMAnipulations (31 December 1907 \u2013 11 December 1998",
+          0.08808735758066177
+        ],
+        [
+          "Radiocentro CMQ Building\n\nThe Radiocentro CMQ Building complex is a former radio and television prod",
+          0.02243966981768608
+        ],
+        [
+          "Fernande Olivier\n\nFernande Olivier (born Am\u00e9lie Lang; 6 June 1881 \u2013 29 January 1966) was a French ar",
+          0.11498723924160004
+        ],
+        [
+          "History of the nude in art\n\nThe historical evolution of the nude in art runs parallel to the history",
+          0.03953322023153305
+        ],
+        [
+          "Perry Miller Adato\n\nPerry Miller Adato (1921 \u2013 September 16, 2018) was an American documentary movie",
+          0.08304157108068466
+        ],
+        [
+          "History Is All You Left Me\n\nHistory Is All You Left Me is a young adult novel by Adam Silvera, publi",
+          0.04839848726987839
+        ],
+        [
+          "William Rubin\n\nWilliam Stanley Rubin (August 11, 1927January 22, 2006) was an American art scholar, ",
+          0.07748505473136902
+        ],
+        [
+          "Big Brother (Swedish TV series)\n\nBig Brother or Big Brother Sverige was the Swedish version of the r",
+          -0.009778454899787903
+        ],
+        [
+          "Guernica (Picasso)\n\nGuernica (; ) is a large 1937 oil painting by Spanish artist Pablo Picasso. It i",
+          0.09963876008987427
+        ],
+        [
+          "Peppa Pig\n\nPeppa Pig is a British preschool animated television series by Astley Baker Davies. The s",
+          -0.013735347427427769
+        ],
+        [
+          "Street art\n\nStreet art is visual art created in public locations for public visibility. It has been ",
+          0.03577401116490364
+        ],
+        [
+          "Matt Lamb\n\nMatt Lamb (7 April 1932 \u2013 February 18, 2012) was an American painter.\nLife.\nMatt Lamb was",
+          0.038465678691864014
+        ],
+        [
+          "Daniel Catton Rich\n\nDaniel Catton Rich (April 16 1904\u201315 October 1976) was an American art curator, ",
+          0.06655602157115936
+        ],
+        [
+          "Los Angeles County Museum of Art\n\nThe Los Angeles County Museum of Art (LACMA) is an art museum loca",
+          0.056359171867370605
+        ],
+        [
+          "Fundaci\u00f3n Picasso\n\nThe Fundaci\u00f3n Picasso, also known as the Pablo Ruiz Picasso Foundation, is a foun",
+          0.10772856324911118
+        ],
+        [
+          "Le R\u00eave (Picasso)\n\nLe R\u00eave (English: The Dream) is a 1932 oil on canvas painting (130 \u00d7 97\u00a0cm) by Pa",
+          0.0830102264881134
+        ],
+        [
+          "Cinq grimaces pour Le songe d'une nuit d'\u00e9t\u00e9\n\nThe Cinq grimaces pour Le songe d'une nuit d'\u00e9t\u00e9 (\"Fiv",
+          0.01339926477521658
+        ],
+        [
+          "Paul Zehrer\n\nPaul Conrad Zehrer (born October 10, 1963, in Sauk Centre, Minnesota) is an American fi",
+          0.06341853737831116
+        ],
+        [
+          "Lyc\u00e9e Fran\u00e7ais Charles de Gaulle\n\nThe Lyc\u00e9e Fran\u00e7ais Charles de Gaulle, usually referred to as the L",
+          0.003790081012994051
+        ],
+        [
+          "Blind Willie McTell (song)\n\n\"Blind Willie McTell\" is a song written and performed by American singer",
+          0.0071387095376849174
+        ],
+        [
+          "Greg Constantine\n\nGreg Constantine is a contemporary Canadian-American artist who currently lives an",
+          0.08401608467102051
+        ],
+        [
+          "Mathematics and art\n\nMathematics and art are related in a variety of ways. Mathematics has itself be",
+          0.06992565840482712
+        ],
+        [
+          "Daniel-Henry Kahnweiler (Picasso)\n\nPortrait of Daniel-Henry Kahnweiler (Spanish: Retrato de Daniel-H",
+          0.10892976820468903
+        ],
+        [
+          "Le Repos (Picasso)\n\nLe Repos (French, 'Rest') is an oil-on-canvas painting created by Pablo Picasso ",
+          0.10394163429737091
+        ],
+        [
+          "Joseph Beuys\n\nJoseph Heinrich Beuys ( , ; 12 May 1921 \u2013 23 January 1986) was a German artist, teache",
+          0.06834998726844788
+        ],
+        [
+          "Marie-Th\u00e9r\u00e8se Walter\n\nMarie-Th\u00e9r\u00e8se Walter (13 July 1909 \u2013 20 October 1977) was a French model and l",
+          0.12762606143951416
+        ],
+        [
+          "Picasso at the Lapin Agile\n\nPicasso at the Lapin Agile is a full-length play written by American act",
+          0.09579664468765259
+        ],
+        [
+          "Toros y toreros\n\nToros Y Toreros is a 1961 book of bullfighting drawings by Pablo Picasso with text ",
+          0.08149178326129913
+        ],
+        [
+          "Woman Ironing\n\nWoman Ironing (French: \"La repasseuse\") is a 1904 oil painting by Pablo Picasso that ",
+          0.11864660680294037
+        ],
+        [
+          "Testament of Orpheus\n\nTestament of Orpheus () is a 1960 black-and-white film with a few seconds of c",
+          0.0571676641702652
+        ],
+        [
+          "ITV Emergency National Service\n\nThe ITV Emergency National Service was the management response to th",
+          0.0052374363876879215
+        ],
+        [
+          "Spanish naming customs\n\nSpanish names are the traditional way of identifying, and the official way o",
+          0.07659158855676651
+        ],
+        [
+          "Minotaure\n\nMinotaure was a Surrealist-oriented magazine founded by Albert Skira and E. T\u00e9riade in Pa",
+          0.051064733415842056
+        ],
+        [
+          "Almine Rech\n\nAlmine Rech Ruiz-Picasso ( Rech) is a French art dealer and owner of the eponymous cont",
+          0.0919058546423912
+        ],
+        [
+          "Las Meninas (Picasso)\n\nLas Meninas (English: The Maids of Honour) is a series of 58 paintings that P",
+          0.09891580045223236
+        ],
+        [
+          "Shi Hu (artist)\n\nShi Hu (; born 1942), early name Shi Chenghu, is an established modern Chinese arti",
+          0.0949082225561142
+        ],
+        [
+          "I Want You (Marvin Gaye album)\n\nI Want You is the fourteenth studio album by American soul singer an",
+          0.014041094109416008
+        ],
+        [
+          "Berggruen Museum\n\nThe Berggruen Museum (also known as the Berggruen Collection) is a collection of m",
+          0.07131122052669525
+        ],
+        [
+          "Picasso Nelson\n\nPicasso Nelson (born May 1, 1973) is a former American football linebacker who playe",
+          0.10001586377620697
+        ],
+        [
+          "Massacre in Korea\n\nMassacre in Korea (French: Massacre en Cor\u00e9e) is an expressionistic painting comp",
+          0.09219375252723694
+        ],
+        [
+          "Paula Cale\n\nPaula Cale (born June 2, 1970) is an American actress best known for her role as Joanie ",
+          0.04226282984018326
+        ],
+        [
+          "JD Roberto\n\nJohn David \"JD\" Roberto (born October 23, 1969) is an American television personality, w",
+          0.007793055381625891
+        ],
+        [
+          "Diana Widmaier Picasso\n\nDiana Widmaier Picasso (born March 12, 1974) is a French art historian speci",
+          0.09811767935752869
+        ],
+        [
+          "Ma Jolie (Picasso, Indianapolis)\n\nMa Jolie is an oil on canvas painting by Spanish artist Pablo Pica",
+          0.11440281569957733
+        ],
+        [
+          "Honor\u00e9 de Balzac\n\nHonor\u00e9 de Balzac ( , , ; born Honor\u00e9 Balzac; 20 May 1799\u00a0\u2013 18 August 1850) was a F",
+          0.06690433621406555
+        ],
+        [
+          "Panama Papers (Europe)\n\nThe Panama Papers are 11.5\u00a0million leaked documents that detail financial an",
+          -0.006723774131387472
+        ],
+        [
+          "Indigenous Canadian personalities\n\nOver the course of centuries, many Indigenous Canadians have play",
+          0.029212307184934616
+        ],
+        [
+          "Jaime Sabart\u00e9s\n\nJaume Sabart\u00e9s i Gual (, , born in Barcelona, 10 June 1881 - died in Paris, 12 Febru",
+          0.12715965509414673
+        ],
+        [
+          "Jean Metzinger\n\nJean Dominique Antony Metzinger (; 24 June 1883 \u2013 3 November 1956) was a major 20th-",
+          0.07676620781421661
+        ],
+        [
+          "La Femme au Cheval\n\nLa Femme au Cheval (also known as Woman with Horse, L'\u00c9cuy\u00e8re and Kvinde med hes",
+          0.056066807359457016
+        ],
+        [
+          "Aros/Platforms/68k support/Developer/HIDD\n\nHardware Support.\nPhase 1: support programs that have cus",
+          0.029186194762587547
+        ],
+        [
+          "Institute of Contemporary Art, Boston\n\nThe Institute of Contemporary Art (ICA) is an art museum and ",
+          0.05459971725940704
+        ],
+        [
+          "Sak\u0131p Sabanc\u0131 Museum\n\nThe Sabanc\u0131 University Sak\u0131p Sabanc\u0131 Museum () is a private fine arts museum i",
+          0.06155671179294586
+        ],
+        [
+          "Jacqueline (painting)\n\nJacqueline is an oil painting by Pablo Picasso, created in 1961. The \"New Yor",
+          0.08956675231456757
+        ],
+        [
+          "William R. Newland\n\nWilliam Rupert Newland (5 February 1919 \u2013 30 April 1998) was a New Zealand-born ",
+          0.09829632937908173
+        ],
+        [
+          "Counteraction principle\n\nThe counteraction principle or counteraction theory is a legal principle wh",
+          0.06397190690040588
+        ],
+        [
+          "Kings of the Wild Frontier\n\nKings of the Wild Frontier is the second album by English new wave band ",
+          0.0183090940117836
+        ],
+        [
+          "Perry Miller Adato\n\nPerry Miller Adato (December 22, 1920 \u2013 September 16, 2018) was an American docu",
+          0.04608628898859024
+        ],
+        [
+          "Bottle, Glass, Fork\n\nBottle, Glass, Fork (French: Bouteille, Verre, et Fourchette) is an oil on canv",
+          0.0931214988231659
+        ],
+        [
+          "Scharf-Gerstenberg Collection\n\nThe Scharf-Gerstenberg Collection () is an art museum in Berlin. Its ",
+          0.054395779967308044
+        ],
+        [
+          "Salon d'Automne\n\nThe Salon d'Automne (; ), or Soci\u00e9t\u00e9 du Salon d'automne, is an art exhibition held ",
+          0.07189124077558517
+        ],
+        [
+          "Mark Romanek\n\nMark Romanek (; born September 18, 1959) is an American filmmaker whose directing work",
+          0.029478605836629868
+        ],
+        [
+          "Youssef Kerkour\n\nYoussef Kerkour is a Moroccan-British actor. He is best known for portraying Syrian",
+          0.029840612784028053
+        ],
+        [
+          "Clovis Sagot\n\nClovis Jules Sagot born on at Montlignon (now in Seine-et-Oise) and died at La Celle-S",
+          0.11234816908836365
+        ],
+        [
+          "Mus\u00e9e Picasso (Antibes)\n\nThe Mus\u00e9e Picasso, formerly the Ch\u00e2teau Grimaldi at Antibes, is built upon ",
+          0.08377066999673843
+        ],
+        [
+          "Lennon-Picasso Basin\n\nThe Lennon-Picasso Basin is an ancient (Pre-Tolstojan) impact basin on Mercury",
+          0.03847059980034828
+        ],
+        [
+          "Boise Contemporary Theater\n\nBoise Contemporary Theater (BCT) is a small professional theater company",
+          0.017376288771629333
+        ],
+        [
+          "Minotauromachy\n\nMinotauromachy (\"La Minotauromachie\") is a 19.5 by 27.4\u201d etching and engraving creat",
+          0.0839555636048317
+        ],
+        [
+          "Seattle Art Museum\n\nThe Seattle Art Museum (commonly known as SAM) is an art museum located in Seatt",
+          0.030919963493943214
+        ],
+        [
+          "Siri Engberg\n\nSiri Engberg is curator of visual arts at the Walker Art Center in Minneapolis, Minnes",
+          0.06635081022977829
+        ],
+        [
+          "Torrington Square\n\nTorrington Square is a square in Bloomsbury, owned by the University of London, l",
+          0.06315749883651733
+        ],
+        [
+          "Maurice Princet\n\nMaurice Princet (1875 \u2013 October 23, 1973) was a French mathematician and actuary wh",
+          0.08638755977153778
+        ],
+        [
+          "Jamie Wyeth\n\nJames Browning Wyeth (born July 6, 1946) is an American realist painter, son of Andrew ",
+          0.04218897968530655
+        ],
+        [
+          "Christian Vieri\n\nChristian\u00a0\"Bobo\" Vieri (; born 12 July 1973) is an Italian former professional foot",
+          0.038310348987579346
+        ],
+        [
+          "Tot Taylor\n\nTot Taylor is an English, Cambridge-born, London-based songwriter, composer, record prod",
+          0.02842368744313717
+        ],
+        [
+          "Bull's Head\n\nBull's Head () is a found object artwork by Pablo Picasso, created in 1942 from the sea",
+          0.07931914180517197
+        ],
+        [
+          "Picasso (film)\n\nPicasso is a 2019 Indian Marathi language drama film written and directed by debutan",
+          0.11399335414171219
+        ],
+        [
+          "Girl with a Red Beret and Pompom\n\nGirl with a Red Beret and Pompom is a 1937 painting by Pablo Picas",
+          0.07467903196811676
+        ],
+        [
+          "Silver Edition\n\nSilver Edition is a limited edition 10-disc CD box set released by Klaus Schulze in ",
+          0.04030245169997215
+        ],
+        [
+          "Museu Picasso\n\nThe Museu Picasso (, \"Picasso Museum\") is an art museum in Barcelona, in Catalonia, S",
+          0.11582361161708832
+        ],
+        [
+          "Ernest Pignon-Ernest\n\nErnest Pignon, known as Ernest Pignon-Ernest 1, is a French visual artist born",
+          0.10653084516525269
+        ],
+        [
+          "Nikolai Shin\n\nNikolai Shin (1928 in Dalnegorsk, Primorsky Krai, Soviet Union \u2013 August 18, 2006 in Ta",
+          0.07630051672458649
+        ],
+        [
+          "Orange County Museum of Art\n\nThe Orange County Museum of Art (OCMA) is a modern and contemporary art",
+          0.039680153131484985
+        ],
+        [
+          "Arianna Huffington\n\nArianna Stassinopoulos Huffington (n\u00e9e Ariadn\u0113-Anna Stasinopo\u00falou, ; born July 1",
+          0.003858126699924469
+        ],
+        [
+          "Salvador Dal\u00ed Museum\n\nThe Salvador Dal\u00ed Museum is an art museum in St. Petersburg, Florida, United S",
+          0.05929896980524063
+        ],
+        [
+          "Florian Picasso\n\nFlorian Ruiz-Picasso (born 21 February 1990), is a Vietnamese-born French DJ and re",
+          0.10410232096910477
+        ],
+        [
+          "Edgar Degas\n\nEdgar Degas (, ; born Hilaire-Germain-Edgar De Gas, ; 19 July 183427 September 1917) wa",
+          0.11086009442806244
+        ],
+        [
+          "Blanquita Su\u00e1rez\n\nBlanquita Su\u00e1rez (1894 - 1983) was a Spanish singer and actress. She was the subje",
+          0.11638228595256805
+        ],
+        [
+          "Vavin (Paris M\u00e9tro)\n\nVavin () is a station of the Paris M\u00e9tro on line 4 on the border of the 6th arr",
+          0.04908369854092598
+        ],
+        [
+          "Jamali (artist)\n\nJamali (born Aqdas Hussain Khan, Pakistan, 1944) is an American avant-garde artist.",
+          0.07139518857002258
+        ],
+        [
+          "Janne Sir\u00e9n\n\nJanne Sir\u00e9n (born 29 September 1970) is a Finnish art historian and the Peggy Pierce El",
+          0.04813394322991371
+        ],
+        [
+          "Matthew Fox\n\nMatthew Chandler Fox (born July 14, 1966) is an American actor. He is best known for hi",
+          -0.0009836314711719751
+        ],
+        [
+          "History of painting\n\nThe history of painting reaches back in time to artifacts and artwork created b",
+          0.0866084173321724
+        ],
+        [
+          "Art History/Movements\n\nGlossary of Art Movements\nAbstract Expressionism.\nAmerican art movement of th",
+          0.06584599614143372
+        ],
+        [
+          "Gary Hodges\n\nGary Hodges (born 1954) is a British artist and publisher much admired internationally ",
+          0.0543350875377655
+        ],
+        [
+          "Famille d'acrobates avec singe\n\nFamille d'acrobates avec singe (English: Family of acrobats with mon",
+          0.10762767493724823
+        ],
+        [
+          "Tim Okamura\n\nTim Okamura (born 1968 in Edmonton, Alberta) is a Japanese Canadian artist known for hi",
+          0.07067550718784332
+        ],
+        [
+          "Olga Khokhlova\n\nOlga Picasso (born Olga Stepanovna Khokhlova; ; 17 June 1891 \u2013 11 February 1955) was",
+          0.10155781358480453
+        ],
+        [
+          "Norval Morrisseau\n\nNorval Morrisseau (March 14, 1932 \u2013 December 4, 2007), also known as Copper Thund",
+          0.07506629824638367
+        ],
+        [
+          "Tasha the Amazon\n\nTasha the Amazon, born Tasha Schumann, is a Canadian rapper, singer-songwriter, hi",
+          0.02755221538245678
+        ],
+        [
+          "Richard Oldenburg\n\nRichard E. Oldenburg (September 21, 1933 \u2013 April 17, 2018) was the director of th",
+          0.08301649987697601
+        ],
+        [
+          "Light painting\n\nLight painting, painting with light, light drawing, or light art performance photogr",
+          0.06483147293329239
+        ],
+        [
+          "Roselee Goldberg\n\nRoseLee Goldberg is an American-based art historian, author, critic and curator of",
+          0.04167613759636879
+        ],
+        [
+          "Taos art colony\n\nThe Taos art colony was an art colony founded in Taos, New Mexico, by artists attra",
+          0.05914319306612015
+        ],
+        [
+          "Patrick O'Brian\n\nPatrick O'Brian, CBE (12 December 1914 \u2013 2 January 2000), born Richard Patrick Russ",
+          0.015260487794876099
+        ],
+        [
+          "The Art of the Motorcycle\n\nThe Art of the Motorcycle was an exhibition that presented 114 motorcycle",
+          0.051330581307411194
+        ],
+        [
+          "Nude in a Black Armchair\n\nNude in a Black Armchair (French: Nu au Fauteuil Noir) is an oil on canvas",
+          0.09567199647426605
+        ],
+        [
+          "Jacqueline Roque\n\nJacqueline Picasso or Jacqueline Roque (24 February 1927 \u2013 15 October 1986) was th",
+          0.11098594963550568
+        ],
+        [
+          "Maria Llu\u00efsa Borr\u00e0s i Gonz\u00e0lez\n\nMaria Llu\u00efsa Borr\u00e0s i Gonz\u00e1lez (Barcelona, 1 February 1931 \u2013 Palafru",
+          0.09046410024166107
+        ],
+        [
+          "Robbie Amell\n\nRobert Patrick Amell IV (born April 21, 1988) is a Canadian-American actor and produce",
+          0.01843913458287716
+        ],
+        [
+          "Lump (dog)\n\nLump (1956 \u2013 29 March 1973), was a Dachshund owned by David Douglas Duncan who lived wit",
+          0.10412010550498962
+        ],
+        [
+          "Fred G. Johnson\n\nFred G. Johnson (January 1892, Chicago, Illinois \u2013 11 May 1990, Sun City, Arizona) ",
+          0.06551553308963776
+        ],
+        [
+          "Young Girl with a Flower Basket\n\nYoung Girl with a Flower Basket (French: Fillette \u00e0 la corbeille fl",
+          0.08651402592658997
+        ],
+        [
+          "Nude with Violin\n\nNude with Violin is a play in three acts (later revised into two acts) by No\u00ebl Cow",
+          0.02672640234231949
+        ],
+        [
+          "Cuban art\n\nCuban art is an exceptionally diverse cultural blend of African, South American, European",
+          0.10932835936546326
+        ],
+        [
+          "Crystal Cubism\n\nCrystal Cubism (French: \"Cubisme cristal\" or \"Cubisme de cristal\") is a distilled fo",
+          0.05787736549973488
+        ],
+        [
+          "Kim Heungsou\n\nKim Heungsou (Hangul: \uae40\ud765\uc218; Hanja: \u91d1\u8208\u6d19; November 17, 1919 \u2013 June 9, 2014) was a Korean ",
+          0.0955694392323494
+        ],
+        [
+          "The Ultimate Edition\n\nThe Ultimate Edition is a limited edition 50-disc CD box set released by Klaus",
+          0.029798585921525955
+        ],
+        [
+          "Hopsin\n\nMarcus Jamal Hopson (born July 18, 1985), known professionally as Hopsin, is an American rap",
+          0.022140558809041977
+        ],
+        [
+          "Dove (Picasso)\n\nDove (French: La Colombe) is a lithograph on paper created by Pablo Picasso in 1949 ",
+          0.11019713431596756
+        ],
+        [
+          "Femme au b\u00e9ret et \u00e0 la robe quadrill\u00e9e (Marie-Th\u00e9r\u00e8se Walter)\n\nFemme au b\u00e9ret et \u00e0 la robe quadrill\u00e9",
+          0.08471314609050751
+        ],
+        [
+          "Elizabeth A. T. Smith\n\nElizabeth A. T. Smith (born 1958) is an American art historian, museum curato",
+          0.0679263323545456
+        ],
+        [
+          "F for Fake\n\nF for Fake (, , \"Truths and lies\") is a 1973 docudrama film co-written, directed by, and",
+          0.03746151179075241
+        ],
+        [
+          "Sam McGredy\n\nSam McGredy refers to four generations of Northern Irish rose hybridizers. Sam McGredy ",
+          0.04190951958298683
+        ],
+        [
+          "Adam Ant's musical career\n\nAfter the split with Adam and the Ants, Adam Ant went solo, taking his so",
+          0.02172141894698143
+        ],
+        [
+          "Erin Kelly (actress)\n\nErin Kelly (born August 21, 1981) is an American film, theater and television ",
+          -0.006049369927495718
+        ],
+        [
+          "Yanchan\n\nYanchan Rajmohan (born March 8, 1995), known professionally as Yanchan, is a Canadian singe",
+          0.02120533399283886
+        ],
+        [
+          "Museo Picasso M\u00e1laga\n\nThe Museo Picasso M\u00e1laga is a museum in M\u00e1laga, Andalusia, Spain, the city whe",
+          0.10862784832715988
+        ],
+        [
+          "Pablo Picasso\n\nPablo Ruiz Picasso (25 October 1881 \u2013 8 April 1973) was a Spanish painter, sculptor, ",
+          0.13517487049102783
+        ],
+        [
+          "Maya with Doll\n\nMaya with Doll (\"Maya \u00e0 la poup\u00e9e\") is an oil painting by Pablo Picasso. Created in ",
+          0.10040697455406189
+        ],
+        [
+          "Juan Mart\u00edn\n\nJuan Crist\u00f3bal Mart\u00edn (born 1948) is a Spanish flamenco guitarist and an author of flam",
+          0.08493189513683319
+        ],
+        [
+          "Cross (novel)\n\nCross is James Patterson's 12th novel featuring his most famous character, Alex Cross",
+          0.032669588923454285
+        ],
+        [
+          "Noma Copley\n\nNoma Copley (born Norma Rathner, July 31, 1916 \u2013 February 22, 2006) was an American fin",
+          0.06017014756798744
+        ],
+        [
+          "T. J. Clark (art historian)\n\nTimothy James \"T. J.\" Clark (born 12 April 1943) is a British art histo",
+          0.07302630692720413
+        ],
+        [
+          "Aros/Platforms/68k support\n\nIntroduction.\nGoogle translation German, French, Italian, Spanish, Hindi",
+          0.03485295921564102
+        ],
+        [
+          "Jeanne Greenberg Rohatyn\n\nJeanne Beth Greenberg Rohatyn (born c. 1967) is the owner of Salon 94, an ",
+          0.051721587777137756
+        ],
+        [
+          "Picasso's Rose Period\n\nPicasso's Rose Period represents an important epoch in the life and work of t",
+          0.11960425972938538
+        ],
+        [
+          "Croydon Clocktower\n\nCroydon Clocktower is an arts and museum complex located on Katharine Street in ",
+          0.050660207867622375
+        ],
+        [
+          "Spanish art\n\nSpanish art has been an important contributor to Western art and Spain has produced man",
+          0.07682915776968002
+        ],
+        [
+          "Girl before a Mirror\n\nGirl before a Mirror is an oil on canvas painting by Pablo Picasso, which he c",
+          0.1045452207326889
+        ],
+        [
+          "Serkan \u00d6zkaya\n\nSerkan \u00d6zkaya (1973) is a Turkish-American conceptual artist whose work deals with to",
+          0.07612517476081848
+        ],
+        [
+          "Gertrude Stein\n\nGertrude Stein (February 3, 1874\u00a0\u2013 July 27, 1946) was an American novelist, poet, pl",
+          0.05238492414355278
+        ],
+        [
+          "Spanish naming customs\n\nSpanish naming customs are traditions for naming children as used in Spain. ",
+          0.08140574395656586
+        ],
+        [
+          "Os renovadores\n\nOs Renovadores (the Renewers) or Os Novos (New ones) was a group of artists who want",
+          0.1071031466126442
+        ],
+        [
+          "Soci\u00e9t\u00e9 des Artistes Ind\u00e9pendants\n\nThe Soci\u00e9t\u00e9 des Artistes Ind\u00e9pendants (\"Society of Independent Ar",
+          0.05764763802289963
+        ],
+        [
+          "Valentina Moncada\n\nValentina Moncada di Patern\u00f2 (born December 1959 in Rome) is an Italian art histo",
+          0.06374458968639374
+        ],
+        [
+          "Le petit picador jaune\n\nLe petit picador jaune (English: The little yellow bullfighter) is an oil on",
+          0.11764036118984222
+        ],
+        [
+          "Bernard Ruiz-Picasso\n\nBernard Ruiz-Picasso (born 3 September 1959) is a businessman and art collecto",
+          0.10959586501121521
+        ],
+        [
+          "Genkaku Picasso\n\nis a Japanese manga series written and illustrated by Usamaru Furuya. It was serial",
+          0.10609761625528336
+        ],
+        [
+          "Picasso (album)\n\nPicasso is an album by the David Murray Octet, released on the Japanese DIW label i",
+          0.10781469941139221
+        ],
+        [
+          "Montparnasse\n\nMontparnasse () is an area in the south of Paris, France, on the left bank of the rive",
+          0.038386836647987366
+        ],
+        [
+          "That You Fear the Most\n\n\"That You Fear the Most\" is the twenty-eighth episode of the American televi",
+          -0.01585461013019085
+        ],
+        [
+          "Robert Melville (art critic)\n\nRobert Melville (31 December 1905 - March 1986) was an English art cri",
+          0.09076878428459167
+        ],
+        [
+          "Irina Antonova\n\nIrina Aleksandrovna Antonova (; 20 March 192230 November 2020) was a Soviet and Russ",
+          0.0598595030605793
+        ],
+        [
+          "Leon Black\n\nLeon David Black (born July 31, 1951) is an American investor and the co-founder and for",
+          0.05134947597980499
+        ],
+        [
+          "European printmaking in the 20th century\n\nTwentieth-century art underwent a profound transformation:",
+          0.09172038733959198
+        ],
+        [
+          "Zhenya Gershman\n\nZhenya Gershman is a U.S. painter and portraitist. She is known for her \"dramatic m",
+          0.09306962788105011
+        ],
+        [
+          "Picasso (restaurant)\n\nPicasso is a two Michelin star restaurant run by chef Julian Serrano in Las Ve",
+          0.10165917873382568
+        ],
+        [
+          "Picasso (band)\n\nPicasso (\u30d4\u30ab\u30bd \"Pikaso\") is a Japanese rock band which made its debut in 1984 with \"Ho",
+          0.09101958572864532
+        ],
+        [
+          "Kunsthalle Bielefeld\n\nThe Kunsthalle Bielefeld is a modern and contemporary art museum in Bielefeld,",
+          0.07195683568716049
+        ],
+        [
+          "Gabrielle Lespinasse\n\nGabrielle Lespinasse (1888 \u2013 c. 1970) was a Parisian muse for the Spanish arti",
+          0.12086008489131927
+        ],
+        [
+          "Czech architecture\n\nCzech architecture, or more precisely architecture of the Czech Republic or arch",
+          0.03984425589442253
+        ],
+        [
+          "Symbolist painting\n\nSymbolist painting was one of the main artistic manifestations of symbolism, a c",
+          0.08027448505163193
+        ],
+        [
+          "M. Bernard Loates\n\nM. Bernard Loates (born January 1, 1945) is a Canadian artist, lithographer and p",
+          0.05820457637310028
+        ],
+        [
+          "Athletes (1977 series)\n\nAthletes is a 1977 series of silkscreen portraits by American artist Andy Wa",
+          0.08082917332649231
+        ],
+        [
+          "Paloma Picasso\n\nPaloma Picasso (born Anne Paloma Ruiz-Picasso y Gilot on 19 April 1949) is a French ",
+          0.10621926188468933
+        ],
+        [
+          "Abhijeet Mohan Warang\n\nAbhijeet Mohan Warang (born 16 April 1983) known professionally as Abhijeet W",
+          0.06905759871006012
+        ],
+        [
+          "Magna Carta Holy Grail\n\nMagna Carta Holy Grail (alternatively written and stylized as Magna Carta...",
+          -0.00048211507964879274
+        ],
+        [
+          "Rebecca Calder\n\nRebecca Calder is an English actress. Her films include \"Altar\" (2014), \"Love Me Do\"",
+          -0.004575847648084164
+        ],
+        [
+          "Far Cry (album)\n\nFar Cry is the third album by jazz musician Eric Dolphy, released in 1962 on New Ja",
+          0.016410496085882187
+        ],
+        [
+          "Picasso and the Ballets Russes\n\nPablo Picasso and the Ballets Russes collaborated on several product",
+          0.09259133040904999
+        ],
+        [
+          "Art Gallery of New South Wales\n\nThe Art Gallery of New South Wales (AGNSW), founded as the New South",
+          0.07304883003234863
+        ],
+        [
+          "Arne Glimcher\n\nArnold \"Arne\" Glimcher (born March 12, 1938) is an American art dealer, gallerist, fi",
+          0.064876988530159
+        ],
+        [
+          "Juan Picasso Gonz\u00e1lez\n\nJuan Picasso Gonz\u00e1lez (22 August 1857 \u2013 5 April 1935) was a Spanish military ",
+          0.10950042307376862
+        ],
+        [
+          "Marina Abramovi\u0107\n\nMarina Abramovi\u0107 (, ; born November 30, 1946) is a Serbian conceptual and performa",
+          0.06623426079750061
+        ],
+        [
+          "Juno Awards of 1997\n\nThe Juno Awards of 1997, representing Canadian music industry achievements of t",
+          0.015871703624725342
+        ],
+        [
+          "Japanese clothing\n\nThere are typically two types of clothing worn in Japan: traditional clothing kno",
+          0.00424477132037282
+        ],
+        [
+          "Two Girls Reading\n\nTwo Girls Reading (French: Deux Enfants Lisant) is a 1934 painting by Pablo Picas",
+          0.08719316124916077
+        ],
+        [
+          "Goldstone boson\n\nIn particle and condensed matter physics, Goldstone bosons or Nambu\u2013Goldstone boson",
+          -0.005562469828873873
+        ],
+        [
+          "Komar and Melamid\n\nKomar and Melamid (pronunciation: \"K\u00f3mar and Melam\u00edd\") is a tandem team of Russia",
+          0.0539645217359066
+        ],
+        [
+          "Ch\u00e2teau of Vauvenargues\n\nThe Ch\u00e2teau of Vauvenargues () is a fortified bastide in the village of Vau",
+          0.06557735800743103
+        ],
+        [
+          "Calibro 35\n\nCalibro 35 (caliber 35) is a cinematic funk Italian band formed in 2007 in Milan.\nThe ba",
+          0.041541993618011475
+        ],
+        [
+          "Sandra Gering\n\nSandra Eileen Gering (born Marks 1942) is an American gallerist, curator, and art dea",
+          0.04928586632013321
+        ],
+        [
+          "Tete de femme (Dora Maar)\n\nT\u00eate de femme (Dora Maar) is a plaster-modelled, bronze-cast sculpture by",
+          0.07957331836223602
+        ],
+        [
+          "Tango with Cows\n\nTango With Cows: Ferro-Concrete Poems (Russian; \"\u0422\u0430\u043d\u0433\u043e \u0421 \u041a\u043e\u0440\u043e\u0432\u0430\u043c\u0438: \u0416\u0435\u043b\u0435\u0437\u043e\u0431\u0435\u0442\u043e\u043d\u043d\u044b\u0435 \u041f",
+          0.05117848142981529
+        ],
+        [
+          "Berthe Weill\n\nBerthe Weill (Paris 1865 \u2013 1951) was a French art dealer who played a vital role in th",
+          0.09184937179088593
+        ],
+        [
+          "Paco Gorospe\n\nFrancisco \"Paco\" Gorospe Sy (July 10, 1939 \u2013 September 22, 2002) was a Filipino painte",
+          0.10669054090976715
+        ],
+        [
+          "Olivier Berggruen\n\nOlivier Berggruen (born 14 September 1963) is a German-American art historian and",
+          0.05848677456378937
+        ],
+        [
+          "Vallauris\n\nVallauris (; ) is a commune in the Alpes-Maritimes department in the Provence-Alpes-C\u00f4te ",
+          0.08187459409236908
+        ],
+        [
+          "Arena Holdings\n\nArena Holdings, formerly known as Tiso Blackstar Group, Johnnic Communications, Avus",
+          0.029022719711065292
+        ],
+        [
+          "Mus\u00e9e Picasso\n\nThe Mus\u00e9e Picasso () is an art gallery located in the H\u00f4tel Sal\u00e9 () in rue de Thorign",
+          0.10569888353347778
+        ],
+        [
+          "Liza Lapira\n\nLiza Lapira (born December 3, 1981) is an American actress. She played Kianna in the 20",
+          0.020438527688384056
+        ],
+        [
+          "Andr\u00e9 Malraux\n\nGeorges Andr\u00e9 Malraux ( , ; 3 November 1901 \u2013 23 November 1976) was a French novelist",
+          0.04444330185651779
+        ],
+        [
+          "Jos\u00e9 Nieto (composer)\n\nJos\u00e9 Nieto (born March 1, 1942) is a Spanish composer, orchestrator, songwrit",
+          0.06628242880105972
+        ],
+        [
+          "European printmaking in the 19th century\n\nBetween the late 18th and early 19th centuries, the founda",
+          0.07827557623386383
+        ],
+        [
+          "Ana Mar\u00eda Picasso\n\nAna Mar\u00eda Picasso Clarke (born 24 July 1984 in Lima) is a Peruvian journalist and",
+          0.10837210714817047
+        ],
+        [
+          "Baigneuses (Metzinger)\n\nBaigneuses, also called Bathers, is a Proto-Cubist painting, now lost or mis",
+          0.06558166444301605
+        ],
+        [
+          "Bust of a Woman (Marie-Th\u00e9r\u00e8se)\n\nBust of a Woman (Marie-Th\u00e9r\u00e8se) is a 1931 sculpture by the Spanish ",
+          0.08422255516052246
+        ],
+        [
+          "Samuel Bak\n\nSamuel Bak (; born 12 August 1933) is a Lithuanian-American painter and writer who survi",
+          0.052691683173179626
+        ],
+        [
+          "347 Series\n\nThe 347 Series or 347 Suite is a series of etchings by the Spanish artist Pablo Picasso ",
+          0.0753956139087677
+        ],
+        [
+          "Humorist\n\nA humorist is an intellectual who uses humor, or wit, in writing or public speaking, but i",
+          0.0517851822078228
+        ],
+        [
+          "David Wheeler (stage director)\n\nDavid Findley Wheeler (October 7, 1925 \u2013 January 4, 2012) was an Ame",
+          -0.0028728600591421127
+        ],
+        [
+          "Baboon and Young\n\nBaboon and Young (French: La guenon et son petit) is a bronze sculpture by Pablo P",
+          0.09844072163105011
+        ],
+        [
+          "The Cinema\n\nThe Cinema is an American indie pop band from Tempe, Arizona and Atlanta, Georgia. Membe",
+          0.006146937608718872
+        ],
+        [
+          "Rosa 'Betty Boop'\n\n\"Rosa\" 'Betty Boop', (aka WEKplapic), is a floribunda rose cultivar bred by Ameri",
+          0.03807899355888367
+        ],
+        [
+          "Picasso's written works\n\nPicasso's written works, that is, works created by Pablo Picasso, are often",
+          0.13022606074810028
+        ],
+        [
+          "Earl Horter\n\nEarl Horter (December 8, 1880 \u2013 March 29, 1940) was an American painter, illustrator, p",
+          0.08097021281719208
+        ],
+        [
+          "Bobigny\u2013Pablo Picasso (Paris M\u00e9tro)\n\nBobigny\u2013Pablo Picasso () is the northern terminus of Line 5 of ",
+          0.08076988905668259
+        ],
+        [
+          "Michael K. Williams\n\nMichael Kenneth Williams (November 22, 1966 \u2013 September 6, 2021) was an America",
+          0.029947664588689804
+        ],
+        [
+          "North Korea Peace Museum\n\nThe North Korea Peace Museum is in the building constructed to house the s",
+          0.054166898131370544
+        ],
+        [
+          "The Blue Room (Picasso)\n\nThe Blue Room () is a 1901 oil on canvas painting by Pablo Picasso, which h",
+          0.12022845447063446
+        ],
+        [
+          "Uno Vallman\n\nUno Vallman (Norrala, 24 March 1913 \u2013 Stockholm, 5 September 2004) was a Swedish painte",
+          0.06788747757673264
+        ],
+        [
+          "DDG Hansa\n\nDDG Hansa, short for Deutsche Dampfschiffahrts-Gesellschaft Hansa (German Steamship Compa",
+          0.021419905126094818
+        ],
+        [
+          "Pablo Picasso\n\nPablo Ruiz Picasso (October 25, 1881 \u2013 April 8, 1973) was a Spanish painter and sculp",
+          0.15638501942157745
+        ],
+        [
+          "Primitivism\n\nIn the arts of the Western World, Primitivism is a mode of aesthetic idealization that ",
+          0.060788899660110474
+        ],
+        [
+          "Dreaming in Smoke\n\nDreaming in Smoke is a science fiction novel by American writer Tricia Sullivan. ",
+          0.013087651692330837
+        ],
+        [
+          "Les Demoiselles d'Avignon\n\nLes Demoiselles d'Avignon (The Young Ladies of Avignon, originally titled",
+          0.09488803893327713
+        ],
+        [
+          "My Blood Is Full of Airplanes\n\nMy Blood Is Full of Airplanes is the debut album by American indie po",
+          0.013219814747571945
+        ],
+        [
+          "Ligne du Haut-Bugey\n\nThe Haut-Bugey line () (also nicknamed \"Lignes des Carpates\") is a railway line",
+          0.002671905793249607
+        ],
+        [
+          "John Golding (artist and writer)\n\nJohn Golding (10 September 1929 \u2013 9 April 2012) was a British arti",
+          0.09582461416721344
+        ],
+        [
+          "The Cubist Painters, Aesthetic Meditations\n\nLes Peintres Cubistes, M\u00e9ditations Esth\u00e9tiques (English,",
+          0.08172762393951416
+        ],
+        [
+          "Maya Widmaier-Picasso\n\nMar\u00eda de la Concepci\u00f3n \"Maya\" Widmaier-Picasso (5 September 1935 20 December ",
+          0.1247025802731514
+        ],
+        [
+          "Athlon\n\nAthlon is the brand name applied to a series of x86-compatible microprocessors designed and ",
+          0.028090376406908035
+        ],
+        [
+          "Shiladitya Bora\n\nShiladitya Bora is an Indian film producer, director, marketer and distributor. He ",
+          0.047389283776283264
+        ],
+        [
+          "Guernica (Picasso)\n\nGuernica is a world-famous painting by Pablo Picasso. It is one of the world's g",
+          0.09733448177576065
+        ],
+        [
+          "Portrait of Ambroise Vollard (Picasso)\n\nPortrait of Ambroise Vollard (French: Portrait de Ambroise V",
+          0.12566305696964264
+        ],
+        [
+          "Ma Jolie (Picasso, New York)\n\nMa Jolie is a 1911\u20131912 Cubist painting by Pablo Picasso. It relies on",
+          0.10502510517835617
+        ],
+        [
+          "Yoshihiko Funazaki\n\nwas a Japanese novelist, poet, illustrator, manga artist, songwriter, and assist",
+          0.097017303109169
+        ],
+        [
+          "Enric Bug\n\nEnric Bug, also Enric Bug Lapedra, pseudonym Bug Rogers (born April 15, 1957) is a Spanis",
+          0.06254735589027405
+        ],
+        [
+          "Rene d'Harnoncourt\n\nRen\u00e9 d'Harnoncourt (May 17, 1901 \u2013 August 13, 1968) was an Austrian-born America",
+          0.09333814680576324
+        ],
+        [
+          "King and McGaw\n\nKing &amp; McGaw is an art publisher and online retailer. It supplies high quality a",
+          0.013048248365521431
+        ],
+        [
+          "Mourlot Studios\n\nMourlot Studios was a commercial print shop founded in 1852 by the Mourlot family a",
+          0.0565839484333992
+        ],
+        [
+          "Picasso. In the heart of darkness (1939-1945)\n\nPicasso. In the heart of darkness (1939\u20131945) is an e",
+          0.11296398937702179
+        ],
+        [
+          "Gjon Mili\n\nGjon Mili (November 28, 1904 \u2013 February 14, 1984) was an Albanian photographer from Kor\u00e7\u00eb",
+          0.0857810527086258
+        ],
+        [
+          "Retargetable graphics\n\nRetargetable graphics (abbreviated as RTG) is a device driver API mainly used",
+          0.04477410390973091
+        ],
+        [
+          "Citro\u00ebn Xsara\n\nThe Citro\u00ebn Xsara () is a compact C-segment family car, produced by the French automa",
+          0.012763408944010735
+        ],
+        [
+          "Woman's Head (Picasso)\n\nWoman's Head is a 1939 painting by Pablo Picasso. It is a depiction of Dora ",
+          0.08355097472667694
+        ],
+        [
+          "The Fall of Icarus (Picasso)\n\nThe Fall of Icarus (originally titled The Forces of Life and the Spiri",
+          0.0783885270357132
+        ],
+        [
+          "Proto-Cubism\n\nProto-Cubism (also referred to as Protocubism, Early Cubism, and Pre-Cubism or Pr\u00e9cubi",
+          0.08734603971242905
+        ],
+        [
+          "Martha Graham\n\nMartha Graham (May 11, 1894\u00a0\u2013 April 1, 1991) was an American modern dancer and choreo",
+          0.042083531618118286
+        ],
+        [
+          "Yirawala\n\nYirawala (c.1897 \u2013 17 April 1976) was an Aboriginal Australian leader, labourer and painte",
+          0.1067381501197815
+        ],
+        [
+          "Ali Babachahi\n\nAli Babachahi (, born 10 November 1942 in Bushehr, Iran) is an Iranian poet, writer, ",
+          0.052347902208566666
+        ],
+        [
+          "Helly Nahmad (London)\n\nHillel \"Helly\" Nahmad (born 23 November 1976) is an independent British art d",
+          0.07347826659679413
+        ],
+        [
+          "Costa del Sol\n\nThe Costa del Sol..\nThe population of the Costa del Sol varies depending on the time ",
+          0.033214643597602844
+        ],
+        [
+          "Palacio de Buenavista\n\nBuenavista Palace ( or \"El Palacio de los Condes de Buenavista\", \"the palace ",
+          0.07528311014175415
+        ],
+        [
+          "Galeries Dalmau\n\nGaleries Dalmau was an art gallery in Barcelona, Spain, from 1906 to 1930 (also kno",
+          0.10387295484542847
+        ],
+        [
+          "MoMA PS1\n\nMoMA PS1 is a contemporary art institution located in Court Square in the Long Island City",
+          0.029333027079701424
+        ],
+        [
+          "Chicago Picasso\n\nThe Chicago Picasso (often just The Picasso) is an untitled monumental sculpture by",
+          0.09920656681060791
+        ],
+        [
+          "Fran\u00e7oise Gilot\n\nMarie Fran\u00e7oise Gilot (born 26 November 1921) is a French painter, best known for h",
+          0.09350751340389252
+        ],
+        [
+          "Marina Picasso\n\nMarina Picasso (born 14 November 1950) is the granddaughter of Pablo Picasso. She in",
+          0.11393094062805176
+        ],
+        [
+          "La Vie (painting)\n\nLa Vie (Zervos I 179) is a 1903 oil painting by Pablo Picasso. It is widely regar",
+          0.10323213040828705
+        ],
+        [
+          "Lynn Zelevansky\n\nLynn Zelevansky (born 1947) is an American art historian and curator. Formerly Henr",
+          0.056840360164642334
+        ],
+        [
+          "Chris Langdon\n\nChris Langdon (born 1952) is a Los Angeles-based artist who produced a large body of ",
+          0.06945735216140747
+        ],
+        [
+          "Don Quixote (Picasso)\n\nDon Quixote is a 1955 sketch by Pablo Picasso of the Spanish literary hero an",
+          0.09102727472782135
+        ],
+        [
+          "Sal\u00f3n de Mayo\n\nThe Sal\u00f3n de Mayo (May Salon) was an art exhibition held in Havana, Cuba, in July 196",
+          0.04720471426844597
+        ],
+        [
+          "Trois morceaux en forme de poire\n\nTrois morceaux en forme de poire (\"Three Pieces in the Shape of a ",
+          0.020733710378408432
+        ],
+        [
+          "Robert Lebron\n\nRobert Lebron (March 13, 1928 - August 31, 2013) was an American impressionist artist",
+          0.07367055863142014
+        ],
+        [
+          "Dmae Roberts\n\nDmae Roberts, aka D. Roberts, is a Taiwanese-American independent public radio produce",
+          0.007350394502282143
+        ],
+        [
+          "Picasso's African Period\n\nPicasso's African Period, which lasted from 1906 to 1909, was the period w",
+          0.11451467126607895
+        ],
+        [
+          "Je t'aime... moi non plus\n\n\"Je t'aime\u2026 moi non plus\" (French for \"I love you\u2026 me neither\") is a 1967",
+          0.01920703798532486
+        ],
+        [
+          "Museums in Paris\n\nThe 136 museums in the city of Paris display many historical, scientific, and arch",
+          0.039636462926864624
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Picasso was born in 1881.",
+          "sent_idx": 0,
+          "sent": "Picasso was born in 1881."
+        },
+        {
+          "fact": "The sentence provided mentions Picasso's birth year. The fact here is that Picasso was born in 1881. The name \"Picasso\" is a named entity, and the year 1881 is a date. The statement is complete because it includes the person's name, the event (being born), and the specific year. There's no additional information like place, so the fact is concise yet complete.",
+          "sent_idx": 0,
+          "sent": "Picasso was born in 1881."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Picasso was born in 1881.",
+          "sent_idx": 0,
+          "sent": "Picasso was born in 1881.",
+          "status": "Supported",
+          "max_sim": 0.6519942283630371,
+          "avg_topk_sim": 0.6408309936523438,
+          "topk_sents": [
+            [
+              "The Artists is Picasso.",
+              0.6519942283630371
+            ],
+            [
+              "Through Marie-Th\u00e9r\u00e8se, Picasso discovered a new amplitude of form; less solemn than the monumental neo-classical nudes of the 1920s and with a promise of abundance and pleasure.\\nExhibition.\\n1932 was the year of Picasso\\'s first retrospective exhibition, which was held at Galerie Georges Petit in Paris and Kunsthaus in Zurich.",
+              0.6401000022888184
+            ],
+            [
+              "Picasso: \\nPierre",
+              0.639382004737854
+            ],
+            [
+              "Picasso is A",
+              0.6387268304824829
+            ],
+            [
+              "The Picasso is A.",
+              0.6339517831802368
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "The sentence provided mentions Picasso's birth year. The fact here is that Picasso was born in 1881. The name \"Picasso\" is a named entity, and the year 1881 is a date. The statement is complete because it includes the person's name, the event (being born), and the specific year. There's no additional information like place, so the fact is concise yet complete.",
+          "sent_idx": 0,
+          "sent": "Picasso was born in 1881.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.513637900352478,
+          "avg_topk_sim": 0.490826278924942,
+          "topk_sents": [
+            [
+              "Through Marie-Th\u00e9r\u00e8se, Picasso discovered a new amplitude of form; less solemn than the monumental neo-classical nudes of the 1920s and with a promise of abundance and pleasure.\\nExhibition.\\n1932 was the year of Picasso\\'s first retrospective exhibition, which was held at Galerie Georges Petit in Paris and Kunsthaus in Zurich.",
+              0.513637900352478
+            ],
+            [
+              "Picasso, who had last visited Spain in 1934 and would never return, was the Honorary Director-in-Exile of the Prado Museum.\\nPicasso worked somewhat dispassionately from January until late April on the project\\'s initial sketches, which depicted his perennial theme of an artist\\'s studio.",
+              0.5007822513580322
+            ],
+            [
+              "But Picasso\\'s relationship with his characters is a fictitious one, with little if any, Social Realism informing his vision of underclass life.\\n1904 was a transitional year between Blue and Rose periods.",
+              0.48752808570861816
+            ],
+            [
+              "Walter\\'s relationship with Picasso ended in 1940.\\nLater years and death.\\nIn September 1939, when World War II was declared, Walter and Maya were in Royen and stayed there until spring 1941.",
+              0.48116692900657654
+            ],
+            [
+              "The Picasso is of.",
+              0.4710162580013275
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  }
+]

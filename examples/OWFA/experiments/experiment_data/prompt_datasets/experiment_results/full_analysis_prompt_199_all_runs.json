@@ -1,0 +1,3745 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 199,
+      "run_id": 0,
+      "timestamp": "2025-10-25T16:08:01.811229",
+      "prompt_data": {
+        "id": 97,
+        "query_category": "Arts",
+        "query_subcategory": "Literature",
+        "topic": "Moby-Dick",
+        "template": "Name one genre classification of {topic}.",
+        "prompt": "Name one genre classification of Moby-Dick."
+      },
+      "prompt_hash": "7287c2a59a3c577a7adb09bd43f73ee1"
+    },
+    "system_performance": {
+      "total_runtime": 82.05074858665466,
+      "answer_generation_runtime": 1.0343024730682373,
+      "alignment_consistency_scoring_runtime": 47.76095728389919,
+      "bm25_scoring_sorting_runtime": 0.024420879781246185,
+      "document_retrieval_merging_runtime": 1.2247054781764746,
+      "entity_based_doc_filtering_runtime": 37.58318189159036,
+      "entity_extraction_runtime": 0.009712211787700653,
+      "loading_resources_runtime": 6.944446261972189,
+      "maximal_span_matching_runtime": 0.08134310692548752,
+      "tokenize_answer_runtime": 0.00027638673782348633,
+      "fact_runtime": 0.008986234664916992,
+      "halluc_runtime": 24.74054741859436,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Moby-Dick is primarily",
+      "entities": [
+        [
+          "Moby-Dick",
+          "ORG"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ]
+      ],
+      "matched_docs_count": 287,
+      "facts_count": 0,
+      "claims_analyzed": 0,
+      "supported_claims": 0,
+      "unsupported_claims": 0,
+      "support_rate": 0.0,
+      "sentences_with_facts": 0
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Spanish Ladies\n\n\"Spanish Ladies\" (Roud 687) is a traditional British naval song, describing a voyage",
+          0.05481606349349022
+        ],
+        [
+          "The Sea Beast\n\nThe Sea Beast is a 1926 American silent drama film directed by Millard Webb, starring",
+          0.10085539519786835
+        ],
+        [
+          "Doughboy\n\nDoughboy was a popular nickname for the American infantryman during World War I. Though th",
+          0.03027309477329254
+        ],
+        [
+          "Major Dundee\n\nMajor Dundee is a 1965 American Western film directed by Sam Peckinpah and starring Ch",
+          -0.014668622985482216
+        ],
+        [
+          "Flesch\u2013Kincaid readability tests\n\nThe Flesch\u2013Kincaid readability tests are readability tests designe",
+          0.026996035128831863
+        ],
+        [
+          "Ahab (band)\n\nAhab is a German funeral doom metal band founded in 2004 by Midnattsol guitarists Chris",
+          0.10515592992305756
+        ],
+        [
+          "Peter Gansevoort\n\nPeter Gansevoort (July 17, 1749 \u2013 July 2, 1812) was a Colonel in the Continental A",
+          0.05663551762700081
+        ],
+        [
+          "Philippe Ramos\n\nPhilippe Ramos (born 1966) is a French film director, screenwriter and film editor. ",
+          0.08573748171329498
+        ],
+        [
+          "Legacy of Cato the Younger\n\nCato the Younger (95\u00a0BC \u2013 46\u00a0BC) was an Ancient Roman politician during ",
+          0.025732720270752907
+        ],
+        [
+          "Moby-Dick\n\nMoby-Dick is a novel written by Herman Melville. It was first published in 1851. The stor",
+          0.15297499299049377
+        ],
+        [
+          "Arctic Dreams\n\nArctic Dreams: Imagination and Desire in a Northern Landscape is a 1986 nonfiction bo",
+          0.0733964592218399
+        ],
+        [
+          "Great American Novel\n\nThe Great American Novel (sometimes abbreviated as GAN) is a canonical novel t",
+          0.1058797761797905
+        ],
+        [
+          "Rockwell Kent\n\nRockwell Kent (June 21, 1882 \u2013 March 13, 1971) was an American painter, printmaker, i",
+          0.016630016267299652
+        ],
+        [
+          "Western Massachusetts\n\nWestern Massachusetts, known colloquially as \u201cWestern Mass,\u201d is a region in M",
+          0.013588442467153072
+        ],
+        [
+          "Evan Dahm\n\nEvan Dahm (born 1987) is an American webcartoonist from Asheville, North Carolina known f",
+          0.04500223323702812
+        ],
+        [
+          "Joseph C. Hart\n\nJoseph Coleman Hart (1798\u20131855) was an American writer. He is now best known as the ",
+          0.11046245694160461
+        ],
+        [
+          "Moby-Dick\n\nMoby-Dick; or, The Whale is an 1851 novel by American writer Herman Melville. The book is",
+          0.14754144847393036
+        ],
+        [
+          "Fluke Ridge\n\nFluke Ridge () is a narrow rock ridge rising to about in southern Aristotle Mountains, ",
+          0.06790413707494736
+        ],
+        [
+          "The Narrative of Arthur Gordon Pym of Nantucket\n\nThe Narrative of Arthur Gordon Pym of Nantucket (18",
+          0.08883744478225708
+        ],
+        [
+          "Penny Cyclopaedia\n\nThe Penny Cyclop\u00e6dia published by the Society for the Diffusion of Useful Knowled",
+          0.045030202716588974
+        ],
+        [
+          "Mungo Park (explorer)\n\nMungo Park (11 September 1771 \u2013 1806) was a Scottish explorer of West Africa.",
+          0.02534918300807476
+        ],
+        [
+          "John Huston\n\nJohn Marcellus Huston ( ; August 5, 1906\u00a0\u2013 August 28, 1987) was an American film direct",
+          0.052771903574466705
+        ],
+        [
+          "Invisible Man\n\nInvisible Man is Ralph Ellison's first novel, published by Random House in 1952. It a",
+          0.036707788705825806
+        ],
+        [
+          "Lazarus of Bethany\n\nLazarus of Bethany (Latinised from Lazar, ultimately from Hebrew Eleazar, \"God h",
+          0.024418432265520096
+        ],
+        [
+          "Tolland County, Connecticut\n\nTolland County is a county in the northeastern part of the U.S. state o",
+          -0.010108605027198792
+        ],
+        [
+          "The Piazza Tales\n\nThe Piazza Tales is a collection of six short stories by American writer Herman Me",
+          0.09293390810489655
+        ],
+        [
+          "Nautical fiction\n\nNautical fiction, frequently also naval fiction, sea fiction, naval adventure fict",
+          0.1427542269229889
+        ],
+        [
+          "Cetology of Moby-Dick\n\nThe cetology in Herman Melville's 1851 novel, \"Moby-Dick\" is a running theme ",
+          0.13934487104415894
+        ],
+        [
+          "George Pollard Jr.\n\nGeorge Pollard Jr. (1791\u20131870) was the captain of the whalers \"Essex\" and \"Two B",
+          0.09595251083374023
+        ],
+        [
+          "A Wonder-Book for Girls and Boys\n\nA Wonder-Book for Girls and Boys (1851) is a children's book by Am",
+          0.06275555491447449
+        ],
+        [
+          "Lucinda Musgrave\n\nBorn Jeanie Lucinda Field (1833-1920), Lady Lucinda Musgrave was a prominent Ameri",
+          0.04729008302092552
+        ],
+        [
+          "Ambroise Louis Garneray\n\nAmbroise Louis Garneray (19 February 1783 \u2013 11 September 1857) was a French",
+          0.0280638225376606
+        ],
+        [
+          "List of The Archers characters\n\nThis is a list of many of the characters from the long-running Briti",
+          -0.0036497930996119976
+        ],
+        [
+          "Burton Constable Hall\n\nBurton Constable Hall is a large Elizabethan country house in England, with 1",
+          -0.018621109426021576
+        ],
+        [
+          "Giant squid\n\nThe giant squid (Architeuthis dux) is a species of deep-ocean dwelling squid in the fam",
+          0.023383675143122673
+        ],
+        [
+          "Henry Beetle Hough\n\nHenry Beetle Hough (November 8, 1896 \u2013 June 6, 1985) was an American journalist ",
+          0.06338438391685486
+        ],
+        [
+          "Romantic literature in English\n\nRomanticism was an artistic, literary, and intellectual movement tha",
+          0.050952862948179245
+        ],
+        [
+          "Medievalism\n\nMedievalism is a system of belief and practice inspired by the Middle Ages of Europe, o",
+          0.04669152572751045
+        ],
+        [
+          "Max Harzof\n\nMax Harzof (1875 \u2013 January 3, 1942) known just as Harzof, was an American bookseller who",
+          0.06342261284589767
+        ],
+        [
+          "Pip (Moby-Dick character)\n\nPip, short for Pippin, is the African-American cabin-boy on the whaling-s",
+          0.12159451842308044
+        ],
+        [
+          "Last Exit to Springfield\n\n\"Last Exit to Springfield\" is the seventeenth episode of the fourth season",
+          -0.023922940716147423
+        ],
+        [
+          "John Milius\n\nJohn Frederick Milius (; born April 11, 1944) is an American screenwriter, film directo",
+          0.03719940036535263
+        ],
+        [
+          "List of Moby-Dick characters\n\n\"Moby-Dick\" (1851) is a novel by Herman Melville. While some character",
+          0.14687836170196533
+        ],
+        [
+          "History of paleontology in the United States\n\nThe history of paleontology in the United States refer",
+          0.003142855828627944
+        ],
+        [
+          "Daniel Anthony (actor)\n\nDaniel Anthony (born 4 October 1987) is a British actor. He is known for his",
+          0.010822610929608345
+        ],
+        [
+          "Quagmire (The X-Files)\n\n\"Quagmire\" is the twenty-second episode of the third season of the science f",
+          0.0032243444584310055
+        ],
+        [
+          "Michael Shelden\n\nMichael Shelden (born 1951) is an American biographer and teacher, notable for his ",
+          0.05983399227261543
+        ],
+        [
+          "The End of the Road\n\nThe End of the Road is the second novel by American writer John Barth, publishe",
+          0.0602349117398262
+        ],
+        [
+          "Duck family (Disney)\n\nThe Duck family is a fictional family of cartoon ducks. They are related to Di",
+          0.01293150894343853
+        ],
+        [
+          "Barry Hines\n\nMelvin Barry Hines, FRSL (30 June 1939 \u2013 18 March 2016) was an English author, playwrig",
+          0.02205713279545307
+        ],
+        [
+          "Greil Marcus\n\nGreil Marcus (born June 19, 1945) is an American author, music journalist and cultural",
+          0.04557543247938156
+        ],
+        [
+          "Brandreth Pill Factory\n\nThe former Brandreth Pill Factory is a historic industrial complex located o",
+          -0.008173209615051746
+        ],
+        [
+          "Aquinnah, Massachusetts\n\nAquinnah () is a town located on the western end of Martha's Vineyard islan",
+          0.07813100516796112
+        ],
+        [
+          "Imperial (book)\n\nImperial is a 2009 study of California's Imperial Valley and Imperial County by Ame",
+          0.06805361807346344
+        ],
+        [
+          "Gibeon Bradbury\n\nGibeon Elden Bradbury (1833\u20131904) was a painter from Buxton, Maine. Bradbury was bo",
+          0.09379781782627106
+        ],
+        [
+          "Grodzka Gate \u2013 NN Theatre\n\nThe \"Grodzka Gate \u2013 NN Theatre\" Centre () is a cultural institution based",
+          0.06517067551612854
+        ],
+        [
+          "Free Willy (TV series)\n\nFree Willy is an animated television series, inspired by the 1993 film of th",
+          0.05099664255976677
+        ],
+        [
+          "Pendulum Press\n\nPendulum Press was a publishing company based in West Haven, Connecticut, that opera",
+          0.04291911795735359
+        ],
+        [
+          "Literature of New England\n\nThe literature of New England has had an enduring influence on American l",
+          0.056562040001153946
+        ],
+        [
+          "Novel\n\nA novel is a relatively long work of narrative fiction, typically written in prose and publis",
+          0.1044270470738411
+        ],
+        [
+          "Andrew Hoyem\n\nAndrew Lewison Hoyem (born 1 December 1935) is a typographer, letterpress printer, pub",
+          0.05853382870554924
+        ],
+        [
+          "Heidelberg Tun\n\nThe Heidelberg Tun (), or Great Heidelberg Tun, is an extremely large wine vat conta",
+          0.051321566104888916
+        ],
+        [
+          "Arrowhead (Herman Melville House)\n\nArrowhead, also known as the Herman Melville House, is a historic",
+          0.06900952011346817
+        ],
+        [
+          "Nathaniel Hawthorne\n\nNathaniel Hawthorne (July 4, 1804 \u2013 May 19, 1864) was an American novelist and ",
+          0.04289481043815613
+        ],
+        [
+          "New Bedford Whaling Museum\n\nThe New Bedford Whaling Museum is a museum in New Bedford, Massachusetts",
+          0.04351891204714775
+        ],
+        [
+          "Doug's 1st Movie\n\nDoug's 1st Movie is a 1999 American animated comedy film based on the Disney-produ",
+          0.055851202458143234
+        ],
+        [
+          "Dopey Dicks\n\nDopey Dicks is a 1950 short subject directed by Edward Bernds starring American slapsti",
+          0.08215007185935974
+        ],
+        [
+          "Frank Dillane\n\nFrank Stephenson Dillane (born 21 April 1991) is an English actor and musician. He is",
+          -0.004890287294983864
+        ],
+        [
+          "Patrick Summers\n\nPatrick Summers (born August 14, 1963) is an American conductor best known for his ",
+          0.05407512187957764
+        ],
+        [
+          "Wild animal suffering\n\nWild animal suffering is the suffering experienced by nonhuman animals living",
+          0.021964091807603836
+        ],
+        [
+          "Ariel Sands\n\nAriel Sands is the pseudonymous author of the sadomasochistic novel \"Never the Face\". S",
+          0.041508037596940994
+        ],
+        [
+          "Dana Scully\n\nDr. Dana Katherine Scully, MD, is a fictional character and one of the two protagonists",
+          -0.03735002875328064
+        ],
+        [
+          "Douglas Moore\n\nDouglas Stuart Moore (August 10, 1893 \u2013 July 25, 1969) was an American composer, song",
+          0.025571046397089958
+        ],
+        [
+          "William Hootkins\n\nWilliam Michael \"Hoot\" Hootkins (July 5, 1948 \u2013 October 23, 2005) was an American ",
+          0.046897079795598984
+        ],
+        [
+          "Sean Panikkar\n\nSean Panikkar (born September 17, 1981) is an American operatic tenor. He has perform",
+          0.001576326321810484
+        ],
+        [
+          "Or, The Whale\n\nOr, The Whale was a San Francisco based Americana band, formed in 2006. The group rel",
+          0.09646745771169662
+        ],
+        [
+          "Flask Glacier\n\nFlask Glacier (), is a gently-sloping glacier, long, flowing east from Bruce Plateau ",
+          0.07812996208667755
+        ],
+        [
+          "Moby Dick (disambiguation)\n\nMoby-Dick is an 1851 novel by Herman Melville.\n\"Moby Dick\" may also refe",
+          0.1882910132408142
+        ],
+        [
+          "John Moschitta Jr.\n\nJohn Moschitta Jr. (born August 6, 1954), also known as \"Motormouth\" John Moschi",
+          -0.002440499607473612
+        ],
+        [
+          "Beyond the Sea (The X-Files)\n\n\"Beyond the Sea\" is the thirteenth episode of the first season of the ",
+          0.013538477942347527
+        ],
+        [
+          "New Bedford, Massachusetts\n\nNew Bedford (Massachusett: ) is a city in Bristol County, Massachusetts,",
+          0.07598868012428284
+        ],
+        [
+          "Gillian Anderson\n\nGillian Leigh Anderson ( ; born August 9, 1968) is an American actress. Her credit",
+          -0.011237755417823792
+        ],
+        [
+          "Expanded Books\n\nThe Expanded Books Project was a project by The Voyager Company during 1991, that in",
+          0.08931712806224823
+        ],
+        [
+          "Harvard\u2013Yale football rivalry\n\nThe Harvard\u2013Yale football rivalry is renewed annually with The Game, ",
+          0.005745378788560629
+        ],
+        [
+          "Philip Jos\u00e9 Farmer\n\nPhilip Jos\u00e9 Farmer (January 26, 1918 \u2013 February 25, 2009) was an American author",
+          0.05283598601818085
+        ],
+        [
+          "Melville Glacier\n\nMelville Glacier () is a glacier, long, between Mapple Glacier and Pequod Glacier ",
+          0.08956603705883026
+        ],
+        [
+          "Whale\n\nWhales are a widely distributed and diverse group of fully aquatic placental marine mammals. ",
+          0.04845312610268593
+        ],
+        [
+          "Moby\n\nRichard Melville Hall (born September 11, 1965), known professionally as Moby, is an American ",
+          0.06162811443209648
+        ],
+        [
+          "Herman Melville\n\nHerman Melville (born Melvill; August 1, 1819\u00a0\u2013 September 28, 1891) was an American",
+          0.1249048262834549
+        ],
+        [
+          "Jake Heggie\n\nJake Heggie (born March 31, 1961) is an American composer of opera, vocal, orchestral, ",
+          0.010500039905309677
+        ],
+        [
+          "American literature\n\nAmerican literature is literature written or produced in the United States of A",
+          0.0966796875
+        ],
+        [
+          "English literature\n\nEnglish literature is literature written in the English language from United Kin",
+          0.06538420170545578
+        ],
+        [
+          "The Underground Railroad (novel)\n\nThe Underground Railroad is a historical fiction novel by American",
+          0.013351197354495525
+        ],
+        [
+          "Self-Reliance\n\n\"Self-Reliance\" is an 1841 essay written by American transcendentalist philosopher Ra",
+          0.03402726352214813
+        ],
+        [
+          "House Made of Dawn/Analysis\n\nIdentity.\nThis section focuses on the novel's thematic center: the prob",
+          0.03598843514919281
+        ],
+        [
+          "Moby-Dick (opera)\n\nMoby-Dick is an American opera in two acts, with music by Jake Heggie and librett",
+          0.1253114640712738
+        ],
+        [
+          "Thomas ap Catesby Jones\n\nThomas \"ap\"\u00a0Catesby Jones (24 April 1790 \u2013 30 May 1858) was a U.S. Navy com",
+          0.01479414664208889
+        ],
+        [
+          "Mocha Island\n\nMocha Island ( ) is a small Chilean island located west of the coast of Arauco Provinc",
+          0.009282208979129791
+        ],
+        [
+          "Livyatan\n\nLivyatan is an extinct genus of macroraptorial sperm whale containing one known species: L",
+          0.1111021414399147
+        ],
+        [
+          "The Fall of the House of Usher\n\n\"The Fall of the House of Usher\" is a short story by American writer",
+          0.016943693161010742
+        ],
+        [
+          "Commissions and Fees\n\n\"Commissions and Fees\" is the twelfth and episode of the fifth season of the A",
+          0.014374233782291412
+        ],
+        [
+          "Walter E. Bezanson\n\nWalter E. Bezanson (June 19, 1911 Needham, MassachusettsFebruary 5, 2011 Saint P",
+          0.10113348066806793
+        ],
+        [
+          "Elaine J. McCarthy\n\nElaine J. McCarthy (born May 11, 1966) is an American projection and video desig",
+          0.021903617307543755
+        ],
+        [
+          "Captain Ahab\n\nCaptain Ahab is a fictional character and one of the main protagonists in Herman Melvi",
+          0.12374892830848694
+        ],
+        [
+          "Shallows\n\nShallows (1984) is a novel by Australian author Tim Winton. It won the 1984 Miles Franklin",
+          0.06796231120824814
+        ],
+        [
+          "Queequeg\n\nQueequeg is a character in the 1851 novel \"Moby-Dick\" by American author Herman Melville. ",
+          0.12921282649040222
+        ],
+        [
+          "Benito Cereno\n\n\"Benito Cereno\" is a novella by Herman Melville, a fictionalized account about the re",
+          0.0639774426817894
+        ],
+        [
+          "Revolver (Beatles album)\n\nRevolver is the seventh studio album by the English rock band the Beatles.",
+          0.027436718344688416
+        ],
+        [
+          "Queen Mab\n\nQueen Mab is a fairy referred to in William Shakespeare's play \"Romeo and Juliet\", where ",
+          0.0456741526722908
+        ],
+        [
+          "Elstree Studios (Shenley Road)\n\nElstree Studios on Shenley Road, Borehamwood, Hertfordshire is a Bri",
+          -0.011890403926372528
+        ],
+        [
+          "Bible code\n\nThe Bible code (, ), also known as the Torah code, is a purported set of encoded words w",
+          0.0617809072136879
+        ],
+        [
+          "Bolt (cloth)\n\nA bolt is a piece of cloth woven on a loom or created by a knitting machine, as it is ",
+          0.004463808611035347
+        ],
+        [
+          "Ron Howard\n\nRonald William Howard (born March 1, 1954) is an American director, producer, screenwrit",
+          0.022205229848623276
+        ],
+        [
+          "Captain Ahab (disambiguation)\n\nCaptain Ahab was the captain of the \"Pequod\" in Herman Melville's 185",
+          0.1176525354385376
+        ],
+        [
+          "Enoch Mudge\n\nEnoch Mudge (1776\u20131850) was the first native New Englander to be ordained as a Methodis",
+          0.06687293201684952
+        ],
+        [
+          "Orcas in popular culture\n\nOrcas, also known as Killer whales, have appeared in several movies and ma",
+          0.10101528465747833
+        ],
+        [
+          "The Sea Raiders\n\n\"The Sea Raiders\" is a short story by H. G. Wells, first published in 1896 in \"The ",
+          0.09284041821956635
+        ],
+        [
+          "The Man Who Studied Yoga\n\n\"The Man Who Studied Yoga\", a novella by Norman Mailer written in 1952, wa",
+          0.04975670576095581
+        ],
+        [
+          "Godzilla (1998 film)\n\nGodzilla is a 1998 American monster film directed and co-written by Roland Emm",
+          -0.007377461064606905
+        ],
+        [
+          "Coney Island\n\nConey Island is a peninsular neighborhood and entertainment area in the southwestern s",
+          0.015700791031122208
+        ],
+        [
+          "Nova (novel)\n\nN\u043eva is a science fiction novel by American writer Samuel R. Delany and published in 1",
+          0.06643398106098175
+        ],
+        [
+          "Henderson Island (Pitcairn Islands)\n\nHenderson Island is an uninhabited island in the south Pacific ",
+          0.0085964510217309
+        ],
+        [
+          "Jaws (novel)\n\nJaws is a 1974 novel by American writer Peter Benchley. It tells the story of a great ",
+          0.05791608989238739
+        ],
+        [
+          "Utah Opera\n\nThe Utah Opera is an American opera company that has been merged with Utah Symphony sinc",
+          0.0029338535387068987
+        ],
+        [
+          "Matilda (1996 film)\n\nMatilda is a 1996 American fantasy comedy film co-produced and directed by Dann",
+          0.040344949811697006
+        ],
+        [
+          "Mount Fedallah\n\nMount Fedallah () is a mountain approximately high, situated east of the Pip Cliffs,",
+          0.026246286928653717
+        ],
+        [
+          "American Gothic fiction\n\nAmerican gothic fiction is a subgenre of gothic fiction. Elements specific ",
+          0.08746297657489777
+        ],
+        [
+          "Pequod Mountain\n\nPequod Mountain is a summit in British Columbia, Canada.\nDescription.\nPequod Mounta",
+          0.06198558211326599
+        ],
+        [
+          "Raymond Weaver\n\nRaymond Melbourne Weaver (1888 \u2013 April 4, 1948) was a professor of English and compa",
+          0.08287926018238068
+        ],
+        [
+          "The Doors of His Face, the Lamps of His Mouth\n\n\"The Doors of His Face, the Lamps of His Mouth\" is a ",
+          0.0883556455373764
+        ],
+        [
+          "Moskstraumen\n\nThe Moskstraumen or Moskenstraumen is a system of tidal eddies and whirlpools, one of ",
+          0.05637127161026001
+        ],
+        [
+          "Bildad Peak\n\nBildad Peak () is a conspicuous snow-capped peak west of Spouter Peak on the south side",
+          0.08507001399993896
+        ],
+        [
+          "Orson Welles\n\nGeorge Orson Welles (May 6, 1915\u00a0\u2013 October 10, 1985) was an American actor, director, ",
+          0.046326328068971634
+        ],
+        [
+          "New Holland (Australia)\n\nNew Holland () is a historical European name for mainland Australia. \nThe n",
+          0.020417144522070885
+        ],
+        [
+          "Library Company of Philadelphia\n\nThe Library Company of Philadelphia (LCP) is a non-profit organizat",
+          0.08344671130180359
+        ],
+        [
+          "Khan Noonien Singh\n\nKhan Noonien Singh is a fictional character in the \"Star Trek\" science fiction f",
+          -0.007439327891916037
+        ],
+        [
+          "Bleach bypass\n\nBleach bypass, also known as skip bleach or silver retention, is a chemical effect wh",
+          -0.016043957322835922
+        ],
+        [
+          "Redburn\n\nRedburn: His First Voyage is the fourth book by the American writer Herman Melville, first ",
+          0.08263427019119263
+        ],
+        [
+          "Benjamin Brandreth\n\nBenjamin Brandreth (June 23, 1809 \u2013 February 18, 1880) was a pioneer in the earl",
+          0.014966062270104885
+        ],
+        [
+          "Joyce Sparer Adler\n\nJoyce Sparer Adler (December 2, 1915 \u2013 September 13, 1999) was an American criti",
+          0.04191621392965317
+        ],
+        [
+          "Voeltzkowia mobydick\n\nVoeltzkowia mobydick is a species of mermaid skink, a lizard in the family Sci",
+          0.08817647397518158
+        ],
+        [
+          "Skiff\n\nA skiff is any of a variety of essentially unrelated styles of small boats. Traditionally, th",
+          0.04626525938510895
+        ],
+        [
+          "Encyclopedic novel\n\nThe encyclopedic novel is a literary concept popularised by Edward Mendelson in ",
+          0.10514087975025177
+        ],
+        [
+          "Moby Dick (Rhine)\n\nMoby Dick (\"Willi de Waal\" in the Netherlands) was a beluga, or white whale, that",
+          0.12254580855369568
+        ],
+        [
+          "Bruce Sterling\n\nMichael Bruce Sterling (born April 14, 1954) is an American science fiction author k",
+          0.09506497532129288
+        ],
+        [
+          "Zlatko Gorjan\n\nZlatko Gorjan (15 July 1901 \u2013 21 June 1976) was a notable Croatian and Yugoslav trans",
+          0.03004218265414238
+        ],
+        [
+          "Grace McCleen\n\nGrace McCleen (born 1981) is a British novelist. She has won the Desmond Elliott Priz",
+          0.032617196440696716
+        ],
+        [
+          "Toothed whale\n\nThe toothed whales (also called odontocetes, systematic name Odontoceti) are a parvor",
+          0.027924668043851852
+        ],
+        [
+          "In the Heart of the Sea (film)\n\nIn the Heart of the Sea is a 2015 historical adventure-drama film di",
+          0.09205140173435211
+        ],
+        [
+          "John Amis\n\nJohn Preston Amis (17 June 1922 \u2013 1 August 2013) was a British broadcaster, classical mus",
+          0.07223480939865112
+        ],
+        [
+          "John Barrymore\n\nJohn Barrymore (born John Sidney Blyth; February 14 or 15, 1882 \u2013 May 29, 1942) was ",
+          0.030730409547686577
+        ],
+        [
+          "Dallas Opera\n\nThe Dallas Opera is an American opera company located in Dallas, Texas. The company pe",
+          0.037576232105493546
+        ],
+        [
+          "Violence in literature\n\nViolence in literature refers to the recurrent use of violence as a storytel",
+          0.08436431735754013
+        ],
+        [
+          "Bang (The Good Wife)\n\n\"Bang\" is the fifteenth episode of the first season of the American legal dram",
+          -0.013855727389454842
+        ],
+        [
+          "Seamen's Bethel\n\nThe Seamen's Bethel (or Seaman's Bethel) is a chapel in New Bedford, Massachusetts,",
+          0.1001104786992073
+        ],
+        [
+          "Porphyrios (whale)\n\nPorphyrios (Greek: \u03a0\u03bf\u03c1\u03c6\u03cd\u03c1\u03b9\u03bf\u03c2) was a large whale that harassed and sank ships in ",
+          0.033765748143196106
+        ],
+        [
+          "Jeremiah N. Reynolds\n\nJeremiah N. Reynolds (fall 1799 \u2013 August 25, 1858), also known as J. N. Reynol",
+          0.09553302824497223
+        ],
+        [
+          "Harrison M. Hayford\n\nHarrison Mosher Hayford (b. Belfast, Maine 1 November 1916 - d. 10 December 200",
+          0.06438615173101425
+        ],
+        [
+          "The Snow-Image, and Other Twice-Told Tales\n\nThe Snow-Image, and Other Twice-Told Tales is a collecti",
+          0.05598810315132141
+        ],
+        [
+          "Leviathan (Mastodon album)\n\nLeviathan is the second album by American heavy metal band Mastodon, rel",
+          0.10251624882221222
+        ],
+        [
+          "Moby Dick (2011 film)\n\nMoby Dick (Korean: \ubaa8\ube44\ub515; RR: Mobidik) is a 2011 South Korean thriller written ",
+          0.13279420137405396
+        ],
+        [
+          "Stuttering in popular culture\n\nThere are many references to stuttering (also called stammering) in p",
+          0.010060334578156471
+        ],
+        [
+          "Sarah Morewood\n\nSarah Morewood (1823\u20131863) was a poet and literary figure who developed a close rela",
+          0.07475671172142029
+        ],
+        [
+          "Iron Crown\n\nThe Iron Crown (; ; ; ) is a relic and may be one of the oldest royal insignia of Christ",
+          -0.018610801547765732
+        ],
+        [
+          "Capitaine Achab\n\nCapitaine Achab (in English, \"Captain Ahab\") is a 2004 French short film directed b",
+          0.12043920159339905
+        ],
+        [
+          "Whaler\n\nA whaler or whaling ship is a specialized vessel, designed or adapted for whaling: the catch",
+          0.10931374877691269
+        ],
+        [
+          "Prosthetics in fiction\n\nProsthetics, the artificial replacement of organic limbs or organs, often pl",
+          0.027111483737826347
+        ],
+        [
+          "Gabriel Peak (Antarctica)\n\nGabriel Peak () is a peak, high, at the confluence of Starbuck Glacier an",
+          0.06823956966400146
+        ],
+        [
+          "St. Elmo's fire\n\nSt. Elmo's fire\u2014also called Witchfire or Witch's Fire\u2014is a weather phenomenon in wh",
+          -0.00717156520113349
+        ],
+        [
+          "Laurie Anderson\n\nLaurel Philips Anderson (born June 5, 1947), known as Laurie Anderson, is an Americ",
+          -0.01329328864812851
+        ],
+        [
+          "A Series of Unfortunate Events\n\nA Series of Unfortunate Events is a series of thirteen children's no",
+          0.03389531746506691
+        ],
+        [
+          "Anak\n\nAnak (; , homophone to a word for \"giant, long neck, necklace\"; ) is a figure in the Hebrew Bi",
+          0.031173355877399445
+        ],
+        [
+          "Visionary architecture\n\nVisionary architecture is a design that only exists on paper or displays ide",
+          0.026330847293138504
+        ],
+        [
+          "Andrew Delbanco\n\nAndrew H. Delbanco (born 1952) is the Alexander Hamilton Professor of American Stud",
+          0.06663531064987183
+        ],
+        [
+          "East Hampton (town), New York\n\nThe Town of East Hampton is located in southeastern Suffolk County, N",
+          0.015614401549100876
+        ],
+        [
+          "The Day the Earth Stood Stupid\n\n\"The Day the Earth Stood Stupid\" is the seventh episode in season th",
+          -0.0034727719612419605
+        ],
+        [
+          "Patent medicine\n\nA patent medicine, sometimes called a proprietary medicine, is an over-the-counter ",
+          0.015285180881619453
+        ],
+        [
+          "Writer's block\n\nWriter's block is a non-medical condition, primarily associated with writing, in whi",
+          0.05384320020675659
+        ],
+        [
+          "Hawthorne and His Mosses\n\n\"Hawthorne and His Mosses\" (1850) is an essay and critical review by Herma",
+          0.07170961797237396
+        ],
+        [
+          "Arion Press\n\nThe Arion Press in the United States book publishing company founded in San Francisco i",
+          0.04631357640028
+        ],
+        [
+          "Book of Wisdom\n\nThe Book of Wisdom, or the Wisdom of Solomon, is a Jewish work written in Greek and ",
+          0.08226141333580017
+        ],
+        [
+          "The Adventures of Augie March\n\nThe Adventures of Augie March is a picaresque novel by Saul Bellow, p",
+          0.04788782447576523
+        ],
+        [
+          "William Shakespeare\n\nWilliam Shakespeare ( 26 April 1564 \u2013 23 April 1616) was an English playwright,",
+          0.03839116543531418
+        ],
+        [
+          "Michael Patrick Hearn\n\nMichael Patrick Hearn is an American literary scholar as well as a man of let",
+          0.11031819880008698
+        ],
+        [
+          "Moby Dick (band)\n\nMoby Dick is a notable Serbian pop-dance band. It is named for the well-known nove",
+          0.13258987665176392
+        ],
+        [
+          "George Lillie Craik\n\nGeorge Lillie Craik (1798\u20131866) was a Scottish writer and literary critic.\nLife",
+          0.09816256910562515
+        ],
+        [
+          "M\u00f6bius Dick (Futurama)\n\n\"M\u00f6bius Dick\" is the fifteenth episode of the sixth season of the animated s",
+          0.10513897240161896
+        ],
+        [
+          "Douglas Darden\n\nJoseph Douglas Darden (October 20, 1951 \u2013 April 3, 1996) was an American architectur",
+          0.01447313278913498
+        ],
+        [
+          "Sperm whale\n\nThe sperm whale or cachalot (Physeter macrocephalus) is the largest of the toothed whal",
+          0.056474342942237854
+        ],
+        [
+          "Fr\u00e9d\u00e9ric Cuvier\n\nGeorges-Fr\u00e9d\u00e9ric Cuvier (28 June 1773 \u2013 24 July 1838) was a French zoologist and pa",
+          0.06703256070613861
+        ],
+        [
+          "Peleg\n\nPeleg (, in pausa , \"division\"; ) is mentioned in the Hebrew Bible as one of the two sons of ",
+          0.03505746275186539
+        ],
+        [
+          "Studio 360\n\nStudio 360 was an American weekly public radio program about the arts and culture hosted",
+          0.0581292062997818
+        ],
+        [
+          "Pacific Vortex!\n\nPacific Vortex! is an adventure novel by Clive Cussler. Though not the first book t",
+          0.022153809666633606
+        ],
+        [
+          "Mount Greylock\n\nMount Greylock is a mountain located in the northwest corner of Massachusetts and is",
+          -0.014262750744819641
+        ],
+        [
+          "Herman Melville (book)\n\nHerman Melville is a biography of the American author Herman Melville by Lew",
+          0.10270565748214722
+        ],
+        [
+          "Reptil\n\nReptil is a superhero figure and character appearing in American comic books published by Ma",
+          -0.027239950373768806
+        ],
+        [
+          "The Confidence-Man\n\nThe Confidence-Man: His Masquerade, first published in New York on April Fool's ",
+          0.08860112726688385
+        ],
+        [
+          "Merton Sealts\n\nMerton M. Sealts Jr. (December 8, 1915 \u2013 June 4, 2000) was a scholar of American lite",
+          0.0757041722536087
+        ],
+        [
+          "Ishmael (Moby-Dick)\n\nIshmael is a character in Herman Melville's \"Moby-Dick\" (1851), which opens wit",
+          0.1448221206665039
+        ],
+        [
+          "Cormac McCarthy\n\nCormac McCarthy (born Charles Joseph McCarthy Jr., July 20, 1933) is an American wr",
+          0.03376122564077377
+        ],
+        [
+          "Kevin McClory\n\nKevin O'Donovan McClory (8 June 1924 \u2013 20 November 2006) was an Irish screenwriter, f",
+          0.03879567235708237
+        ],
+        [
+          "Stacy Makishi\n\nStacy Makishi is a Hawaiian-born performance artist, physical theatre and live art sp",
+          0.018879849463701248
+        ],
+        [
+          "MS. Found in a Bottle\n\n\"MS. Found in a Bottle\" is an 1833 short story by American writer Edgar Allan",
+          0.059343528002500534
+        ],
+        [
+          "Channel Islands\n\nThe Channel Islands are an archipelago in the English Channel, off the French coast",
+          0.021130794659256935
+        ],
+        [
+          "Moby Dick (1956 film)\n\nMoby Dick is a 1956 color film adaptation of Herman Melville's 1851 novel \"Mo",
+          0.13801556825637817
+        ],
+        [
+          "Alex Ni\u00f1o\n\nAlex Ni\u00f1o (born May 1, 1940) is a Filipino comics artist best known for his work for the ",
+          0.013173980638384819
+        ],
+        [
+          "The Real\n\nIn continental philosophy, the Real refers to the remainder of reality that cannot be expr",
+          0.057257361710071564
+        ],
+        [
+          "Between the Lions\n\nBetween the Lions is an American animated/live-action/puppet children's televisio",
+          0.03570462390780449
+        ],
+        [
+          "New Bedford Historic District\n\nThe New Bedford Historic District is a National Historic Landmark Dis",
+          0.017362287268042564
+        ],
+        [
+          "Helen Knopper\n\nHelen Knopper (18 June 1934 \u2013 7 December 2022) was a Dutch writer and translator.\nShe",
+          0.08014596998691559
+        ],
+        [
+          "Sena Jeter Naslund\n\nSena Jeter Naslund (born June 28, 1942) is an American writer. She has published",
+          0.08726125955581665
+        ],
+        [
+          "Stephen Costello\n\nStephen John Costello (born September 29, 1981 in Philadelphia) is an American ope",
+          0.06800948083400726
+        ],
+        [
+          "Sailors' Snug Harbor\n\nSailors' Snug Harbor, also known as Sailors Snug Harbor and informally as Snug",
+          0.014928310178220272
+        ],
+        [
+          "Juli Crockett\n\nJuli Crockett is an American playwright and theater director, retired professional bo",
+          0.09538553655147552
+        ],
+        [
+          "Gather Her Round\n\nGather Her Round is an urban fantasy novel by American writer Alex Bledsoe, first ",
+          0.011126011610031128
+        ],
+        [
+          "Gilbert Brown Wilson\n\nGilbert Brown Wilson (1907\u20131991), best known as \"Gil Wilson,\" was an American ",
+          0.06397036463022232
+        ],
+        [
+          "The Short Fiction of Norman Mailer\n\nThe Short Fiction of Norman Mailer is a 1967 anthology of short ",
+          0.059999674558639526
+        ],
+        [
+          "Norman D. Golden II\n\nNorman D. Golden II (born April 7, 1984) is an American former actor best known",
+          0.018422089517116547
+        ],
+        [
+          "The Encantadas\n\n\"The Encantadas, or Enchanted Isles\" is a novella by American author Herman Melville",
+          0.06195138767361641
+        ],
+        [
+          "Censorship by Apple\n\nCensorship by Apple refers to Apple Inc.'s removal, omission, or disruption of ",
+          0.08398470282554626
+        ],
+        [
+          "Romance (prose fiction)\n\nThe type of romance considered here is mainly the genre of novel defined by",
+          0.08370009809732437
+        ],
+        [
+          "Essex (whaleship)\n\nEssex was an American whaling ship from Nantucket, Massachusetts, which was launc",
+          0.10451171547174454
+        ],
+        [
+          "Diatribe of a Mad Housewife\n\n\"Diatribe of a Mad Housewife\" is the tenth episode of the fifteenth sea",
+          0.024485930800437927
+        ],
+        [
+          "Pequot Lakes, Minnesota\n\nPequot Lakes ( ) is a city in Crow Wing County, Minnesota, United States. T",
+          0.09229599684476852
+        ],
+        [
+          "George O'Hara (actor)\n\nGeorge O'Hara (born George Bolger, February 22, 1899 \u2013 October 16, 1966) was ",
+          0.04906691610813141
+        ],
+        [
+          "The Whale (The Office)\n\n\"The Whale\" is the seventh episode of the ninth season of the American comed",
+          0.037513069808483124
+        ],
+        [
+          "Romanticism\n\nRomanticism (also known as the Romantic movement or Romantic era) was an artistic, lite",
+          0.038569897413253784
+        ],
+        [
+          "Mark Z. Danielewski\n\nMark Z. Danielewski (; born March 5, 1966) is an American fiction author. He is",
+          0.05766059458255768
+        ],
+        [
+          "Adaptations of Moby-Dick\n\n\"Moby-Dick\" is an 1851 novel by Herman Melville that describes the voyage ",
+          0.14667436480522156
+        ],
+        [
+          "John Henry Days\n\nJohn Henry Days is a 2001 novel by American author Colson Whitehead. This is his se",
+          0.03988175094127655
+        ],
+        [
+          "Phil Hall (US writer)\n\nPhil Hall (born 1964) is an American writer and film critic.\nWriting.\nHall is",
+          0.10298700630664825
+        ],
+        [
+          "Remix culture\n\nRemix culture, sometimes read-write culture, is a term describing a society that allo",
+          0.05689045786857605
+        ],
+        [
+          "Jaws (film)\n\nJaws is a 1975 American thriller film directed by Steven Spielberg, based on the 1974 n",
+          0.03936163708567619
+        ],
+        [
+          "Swiss Army knife\n\nThe Swiss Army knife is a multi-tool pocketknife manufactured by Victorinox. The t",
+          0.02350534312427044
+        ],
+        [
+          "Jonah\n\nJonah or Jonas, son of Amittai, is a prophet in the Hebrew Bible from Gath-hepher of the nort",
+          0.07365702092647552
+        ],
+        [
+          "Albatross (metaphor)\n\nThe word albatross is sometimes used metaphorically to mean a psychological bu",
+          0.10530209541320801
+        ],
+        [
+          "Lucy Thurber\n\nLucy Thurber is an American playwright based in New York City. She is the recipient of",
+          0.02902422845363617
+        ],
+        [
+          "Roy Thomas\n\nRoy William Thomas Jr. (born November 22, 1940) is an American comic book writer and edi",
+          0.0023819217458367348
+        ],
+        [
+          "Billy Budd\n\nBilly Budd, Sailor (An Inside Narrative) is a novella by American writer Herman Melville",
+          0.0807320773601532
+        ],
+        [
+          "Pequod (Moby-Dick)\n\nPequod is a fictional 19th-century Nantucket whaling ship that appears in the 18",
+          0.12667539715766907
+        ],
+        [
+          "TPACKing for a Wonderful Educational Trip/Group 2\n\n== TPACKing at BMK School ==&lt;br&gt;American Li",
+          0.10141133517026901
+        ],
+        [
+          "The Whale (2022 film)\n\nThe Whale is a 2022 American psychological drama film directed by Darren Aron",
+          0.04810374975204468
+        ],
+        [
+          "Benedict Fitzgerald\n\nBenedict Fitzgerald (born 1949) is an American screenwriter who co-wrote the sc",
+          0.062275856733322144
+        ],
+        [
+          "Jay Hunter Morris\n\nJay Hunter Morris (born July 3, 1963) is an American operatic tenor. He is best k",
+          0.003352781292051077
+        ],
+        [
+          "Classics Illustrated\n\nClassics Illustrated is an American comic book/magazine series featuring adapt",
+          0.051607102155685425
+        ],
+        [
+          "Barry Lopez\n\nBarry Holstun Lopez (January 6, 1945\u00a0\u2013 December 25, 2020) was an American author, essay",
+          0.042392387986183167
+        ],
+        [
+          "The View from Pompey's Head\n\nThe View from Pompey's Head is a novel by American writer Hamilton Bass",
+          0.09797950088977814
+        ],
+        [
+          "Moby-Dick (2019 musical)\n\nMoby-Dick is a stage musical in four parts with lyrics, music and book by ",
+          0.13942888379096985
+        ],
+        [
+          "Daggoo Peak\n\nDaggoo Peak () is a rocky peak, high, situated in southeastern Aristotle Mountains at t",
+          0.07697007060050964
+        ],
+        [
+          "William Scoresby\n\nWilliam Scoresby (5 October 178921 March 1857) was an English whaler, Arctic explo",
+          0.02573186531662941
+        ],
+        [
+          "Father Mapple\n\nFather Mapple is a fictional character in Herman Melville's novel \"Moby-Dick\" (1851).",
+          0.1246158555150032
+        ],
+        [
+          "Vlasina Lake\n\nVlasina Lake () is a semi-artificial lake in Southeast Serbia. Lying at an altitude of",
+          -0.00629473477602005
+        ],
+        [
+          "Nathan Daboll\n\nNathan Daboll ( \u2013 March 9, 1818) was an American teacher who wrote the mathematics te",
+          0.03503028303384781
+        ],
+        [
+          "A Wild Sheep Chase\n\n(literally An Adventure Concerning Sheep) is the third novel by Japanese author ",
+          0.048151664435863495
+        ],
+        [
+          "Whale Adventure\n\nWhale Adventure is a 1960 children's book by the Canadian-born American author Will",
+          0.11899889260530472
+        ],
+        [
+          "Sebastian Armesto\n\nSebastian Felipe Xavier Fern\u00e1ndez-Garcia Armesto (born 3 June 1982) is a British ",
+          0.028511136770248413
+        ],
+        [
+          "Henderson Island (Pitcairn Islands)\n\nHenderson Island (formerly also San Juan Bautista and Elizabeth",
+          0.007376163732260466
+        ],
+        [
+          "Gene Scheer\n\nGene Scheer (born April 28, 1958) is an American songwriter, librettist and lyricist. B",
+          0.06887845695018768
+        ],
+        [
+          "Calgary Opera\n\nCalgary Opera is a Canadian opera company based in Calgary, Alberta. The company has ",
+          -0.02439938113093376
+        ],
+        [
+          "Mardi\n\nMardi: and a Voyage Thither is the third book by American writer Herman Melville, first publi",
+          0.11749038845300674
+        ],
+        [
+          "Hershel Parker\n\nHershel Parker is an American professor of English and literature, noted for his res",
+          0.11006401479244232
+        ],
+        [
+          "Thomas Nickerson\n\nThomas Gibson Nickerson (March 20, 1805 \u2013 February 7, 1883) was an American sailor",
+          0.10624320060014725
+        ],
+        [
+          "Anthony Etherin\n\nAnthony Etherin (born 2 September 1981) is a British experimental formal poet and p",
+          0.049387067556381226
+        ],
+        [
+          "Fountain of Arethusa\n\nThe Fountain of Arethusa (, ) is a natural fountain on the island of Ortygia i",
+          0.0940844938158989
+        ],
+        [
+          "White-Jacket\n\nWhite-Jacket; or, The World in a Man-of-War is the fifth book by American writer Herma",
+          0.07949496060609818
+        ],
+        [
+          "Lee shore\n\nA lee shore, sometimes also called a leeward ( shore, or more commonly ), is a nautical t",
+          0.02980685606598854
+        ],
+        [
+          "Giorgio Federico Ghedini\n\nGiorgio Federico Ghedini (11 July 189225 March 1965) was an Italian compos",
+          0.03414835035800934
+        ],
+        [
+          "Moby Dick Mountain\n\nMoby Dick Mountain is a summit in British Columbia, Canada.\nDescription.\nMoby Di",
+          0.10441860556602478
+        ],
+        [
+          "Isle of the Cross\n\n\"Isle of the Cross\" () is a possible unpublished and lost work by Herman Melville",
+          0.09308445453643799
+        ],
+        [
+          "Dave Malloy\n\nDave Malloy (born January 4, 1976) is an American composer, playwright, lyricist, and a",
+          0.09473536908626556
+        ],
+        [
+          "Procopius\n\nProcopius of Caesarea ( \"Prok\u00f3pios ho Kaisare\u00fas\"; ; \u2013 565) was a prominent late antique G",
+          0.017757436260581017
+        ],
+        [
+          "Leviathan\n\nLeviathan ( ; ) is a sea serpent noted in theology and mythology. It is referenced in sev",
+          0.06002672016620636
+        ],
+        [
+          "Mattapoisett\n\nMattapoisett is a town in Plymouth County, Massachusetts, United States. The populatio",
+          0.08414606004953384
+        ],
+        [
+          "History of whaling\n\nThis article discusses the history of whaling from prehistoric times up to the c",
+          0.07231085002422333
+        ],
+        [
+          "King in Black\n\nKing in Black is a comic book event written by Donny Cates with art by Ryan Stegman, ",
+          0.006885054521262646
+        ],
+        [
+          "Judith Dwan Hallet\n\nJudith Dwan Hallet (born 1941) is an American documentary filmmaker.\nEarly life.",
+          0.0040343329310417175
+        ],
+        [
+          "United States\n\nThe United States of America (U.S.A. or USA), commonly known as the United States (U.",
+          0.00503959134221077
+        ],
+        [
+          "Fast-Fish and Loose-Fish (Moby-Dick)\n\nFast-Fish and Loose-Fish is chapter 89 of Herman Melville's 18",
+          0.13584217429161072
+        ],
+        [
+          "Bulkington (character)\n\nBulkington is a character in Herman Melville's 1851 novel \"Moby-Dick\". Bulki",
+          0.1092882752418518
+        ],
+        [
+          "Appropriation of knowledge\n\nAppropriation of knowledge is the process of constructing knowledge from",
+          0.12535041570663452
+        ],
+        [
+          "Van Rensselaer family\n\nThe Van Rensselaer family () is a family of Dutch descent that was prominent ",
+          0.0851052850484848
+        ],
+        [
+          "Albinism in popular culture\n\nThe depiction of albinism in popular culture, especially the portrayal ",
+          0.03793510049581528
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [],
+      "hallucination_results": []
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 199,
+      "run_id": 1,
+      "timestamp": "2025-10-25T16:09:34.645413",
+      "prompt_data": {
+        "id": 97,
+        "query_category": "Arts",
+        "query_subcategory": "Literature",
+        "topic": "Moby-Dick",
+        "template": "Name one genre classification of {topic}.",
+        "prompt": "Name one genre classification of Moby-Dick."
+      },
+      "prompt_hash": "7287c2a59a3c577a7adb09bd43f73ee1"
+    },
+    "system_performance": {
+      "total_runtime": 92.82841730117798,
+      "answer_generation_runtime": 0.8507893085479736,
+      "alignment_consistency_scoring_runtime": 47.95425596088171,
+      "bm25_scoring_sorting_runtime": 0.029496779665350914,
+      "document_retrieval_merging_runtime": 1.2250444795936346,
+      "entity_based_doc_filtering_runtime": 37.871837455779314,
+      "entity_extraction_runtime": 0.012143772095441818,
+      "loading_resources_runtime": 7.1810283195227385,
+      "maximal_span_matching_runtime": 1.1844829581677914,
+      "tokenize_answer_runtime": 0.0004631653428077698,
+      "fact_runtime": 0.40012121200561523,
+      "halluc_runtime": 33.71955728530884,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Moby-Dick is classified as an epic novel, blending adventure, satire, and philosophical exploration.",
+      "entities": [
+        [
+          "Moby-Dick",
+          "ORG"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ]
+      ],
+      "matched_docs_count": 288,
+      "facts_count": 2,
+      "claims_analyzed": 2,
+      "supported_claims": 2,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 2
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Spanish Ladies\n\n\"Spanish Ladies\" (Roud 687) is a traditional British naval song, describing a voyage",
+          0.05260578170418739
+        ],
+        [
+          "The Sea Beast\n\nThe Sea Beast is a 1926 American silent drama film directed by Millard Webb, starring",
+          0.10426609218120575
+        ],
+        [
+          "Doughboy\n\nDoughboy was a popular nickname for the American infantryman during World War I. Though th",
+          0.03359353169798851
+        ],
+        [
+          "Major Dundee\n\nMajor Dundee is a 1965 American Western film directed by Sam Peckinpah and starring Ch",
+          0.009206024929881096
+        ],
+        [
+          "Flesch\u2013Kincaid readability tests\n\nThe Flesch\u2013Kincaid readability tests are readability tests designe",
+          0.015700992196798325
+        ],
+        [
+          "Ahab (band)\n\nAhab is a German funeral doom metal band founded in 2004 by Midnattsol guitarists Chris",
+          0.11252245306968689
+        ],
+        [
+          "Peter Gansevoort\n\nPeter Gansevoort (July 17, 1749 \u2013 July 2, 1812) was a Colonel in the Continental A",
+          0.06152693182229996
+        ],
+        [
+          "Philippe Ramos\n\nPhilippe Ramos (born 1966) is a French film director, screenwriter and film editor. ",
+          0.07546837627887726
+        ],
+        [
+          "Legacy of Cato the Younger\n\nCato the Younger (95\u00a0BC \u2013 46\u00a0BC) was an Ancient Roman politician during ",
+          0.03707441687583923
+        ],
+        [
+          "Moby-Dick\n\nMoby-Dick is a novel written by Herman Melville. It was first published in 1851. The stor",
+          0.15281902253627777
+        ],
+        [
+          "Arctic Dreams\n\nArctic Dreams: Imagination and Desire in a Northern Landscape is a 1986 nonfiction bo",
+          0.07753247022628784
+        ],
+        [
+          "Great American Novel\n\nThe Great American Novel (sometimes abbreviated as GAN) is a canonical novel t",
+          0.12107285857200623
+        ],
+        [
+          "Rockwell Kent\n\nRockwell Kent (June 21, 1882 \u2013 March 13, 1971) was an American painter, printmaker, i",
+          0.018237384036183357
+        ],
+        [
+          "Western Massachusetts\n\nWestern Massachusetts, known colloquially as \u201cWestern Mass,\u201d is a region in M",
+          -0.00029640644788742065
+        ],
+        [
+          "Evan Dahm\n\nEvan Dahm (born 1987) is an American webcartoonist from Asheville, North Carolina known f",
+          0.048522137105464935
+        ],
+        [
+          "Joseph C. Hart\n\nJoseph Coleman Hart (1798\u20131855) was an American writer. He is now best known as the ",
+          0.10975171625614166
+        ],
+        [
+          "Moby-Dick\n\nMoby-Dick; or, The Whale is an 1851 novel by American writer Herman Melville. The book is",
+          0.15091753005981445
+        ],
+        [
+          "Fluke Ridge\n\nFluke Ridge () is a narrow rock ridge rising to about in southern Aristotle Mountains, ",
+          0.07309181988239288
+        ],
+        [
+          "The Narrative of Arthur Gordon Pym of Nantucket\n\nThe Narrative of Arthur Gordon Pym of Nantucket (18",
+          0.10254304111003876
+        ],
+        [
+          "Penny Cyclopaedia\n\nThe Penny Cyclop\u00e6dia published by the Society for the Diffusion of Useful Knowled",
+          0.035214319825172424
+        ],
+        [
+          "Mungo Park (explorer)\n\nMungo Park (11 September 1771 \u2013 1806) was a Scottish explorer of West Africa.",
+          0.037043504416942596
+        ],
+        [
+          "John Huston\n\nJohn Marcellus Huston ( ; August 5, 1906\u00a0\u2013 August 28, 1987) was an American film direct",
+          0.05507230386137962
+        ],
+        [
+          "Invisible Man\n\nInvisible Man is Ralph Ellison's first novel, published by Random House in 1952. It a",
+          0.04808969795703888
+        ],
+        [
+          "Lazarus of Bethany\n\nLazarus of Bethany (Latinised from Lazar, ultimately from Hebrew Eleazar, \"God h",
+          0.02632288634777069
+        ],
+        [
+          "Tolland County, Connecticut\n\nTolland County is a county in the northeastern part of the U.S. state o",
+          -0.020300842821598053
+        ],
+        [
+          "The Piazza Tales\n\nThe Piazza Tales is a collection of six short stories by American writer Herman Me",
+          0.09976024925708771
+        ],
+        [
+          "Nautical fiction\n\nNautical fiction, frequently also naval fiction, sea fiction, naval adventure fict",
+          0.14360183477401733
+        ],
+        [
+          "Cetology of Moby-Dick\n\nThe cetology in Herman Melville's 1851 novel, \"Moby-Dick\" is a running theme ",
+          0.13440915942192078
+        ],
+        [
+          "George Pollard Jr.\n\nGeorge Pollard Jr. (1791\u20131870) was the captain of the whalers \"Essex\" and \"Two B",
+          0.09553661197423935
+        ],
+        [
+          "A Wonder-Book for Girls and Boys\n\nA Wonder-Book for Girls and Boys (1851) is a children's book by Am",
+          0.06172765791416168
+        ],
+        [
+          "Lucinda Musgrave\n\nBorn Jeanie Lucinda Field (1833-1920), Lady Lucinda Musgrave was a prominent Ameri",
+          0.038784779608249664
+        ],
+        [
+          "Ambroise Louis Garneray\n\nAmbroise Louis Garneray (19 February 1783 \u2013 11 September 1857) was a French",
+          0.03215385600924492
+        ],
+        [
+          "List of The Archers characters\n\nThis is a list of many of the characters from the long-running Briti",
+          -0.0017942774575203657
+        ],
+        [
+          "Burton Constable Hall\n\nBurton Constable Hall is a large Elizabethan country house in England, with 1",
+          -0.013708602637052536
+        ],
+        [
+          "Giant squid\n\nThe giant squid (Architeuthis dux) is a species of deep-ocean dwelling squid in the fam",
+          0.028827764093875885
+        ],
+        [
+          "Henry Beetle Hough\n\nHenry Beetle Hough (November 8, 1896 \u2013 June 6, 1985) was an American journalist ",
+          0.048822928220033646
+        ],
+        [
+          "Romantic literature in English\n\nRomanticism was an artistic, literary, and intellectual movement tha",
+          0.05564374849200249
+        ],
+        [
+          "Medievalism\n\nMedievalism is a system of belief and practice inspired by the Middle Ages of Europe, o",
+          0.04862285405397415
+        ],
+        [
+          "Max Harzof\n\nMax Harzof (1875 \u2013 January 3, 1942) known just as Harzof, was an American bookseller who",
+          0.057286083698272705
+        ],
+        [
+          "Pip (Moby-Dick character)\n\nPip, short for Pippin, is the African-American cabin-boy on the whaling-s",
+          0.12306913733482361
+        ],
+        [
+          "Last Exit to Springfield\n\n\"Last Exit to Springfield\" is the seventeenth episode of the fourth season",
+          -0.01653902977705002
+        ],
+        [
+          "John Milius\n\nJohn Frederick Milius (; born April 11, 1944) is an American screenwriter, film directo",
+          0.03333282843232155
+        ],
+        [
+          "List of Moby-Dick characters\n\n\"Moby-Dick\" (1851) is a novel by Herman Melville. While some character",
+          0.14751629531383514
+        ],
+        [
+          "History of paleontology in the United States\n\nThe history of paleontology in the United States refer",
+          0.004945517983287573
+        ],
+        [
+          "Daniel Anthony (actor)\n\nDaniel Anthony (born 4 October 1987) is a British actor. He is known for his",
+          0.002148939296603203
+        ],
+        [
+          "Quagmire (The X-Files)\n\n\"Quagmire\" is the twenty-second episode of the third season of the science f",
+          6.4498744904994965e-06
+        ],
+        [
+          "Michael Shelden\n\nMichael Shelden (born 1951) is an American biographer and teacher, notable for his ",
+          0.06693673133850098
+        ],
+        [
+          "The End of the Road\n\nThe End of the Road is the second novel by American writer John Barth, publishe",
+          0.07620996236801147
+        ],
+        [
+          "Duck family (Disney)\n\nThe Duck family is a fictional family of cartoon ducks. They are related to Di",
+          0.01670185476541519
+        ],
+        [
+          "Barry Hines\n\nMelvin Barry Hines, FRSL (30 June 1939 \u2013 18 March 2016) was an English author, playwrig",
+          0.026005452498793602
+        ],
+        [
+          "Greil Marcus\n\nGreil Marcus (born June 19, 1945) is an American author, music journalist and cultural",
+          0.06179344654083252
+        ],
+        [
+          "Brandreth Pill Factory\n\nThe former Brandreth Pill Factory is a historic industrial complex located o",
+          -0.0149125000461936
+        ],
+        [
+          "Aquinnah, Massachusetts\n\nAquinnah () is a town located on the western end of Martha's Vineyard islan",
+          0.06422621011734009
+        ],
+        [
+          "Imperial (book)\n\nImperial is a 2009 study of California's Imperial Valley and Imperial County by Ame",
+          0.08397543430328369
+        ],
+        [
+          "Gibeon Bradbury\n\nGibeon Elden Bradbury (1833\u20131904) was a painter from Buxton, Maine. Bradbury was bo",
+          0.0868292897939682
+        ],
+        [
+          "Grodzka Gate \u2013 NN Theatre\n\nThe \"Grodzka Gate \u2013 NN Theatre\" Centre () is a cultural institution based",
+          0.06204164773225784
+        ],
+        [
+          "Free Willy (TV series)\n\nFree Willy is an animated television series, inspired by the 1993 film of th",
+          0.049226149916648865
+        ],
+        [
+          "Pendulum Press\n\nPendulum Press was a publishing company based in West Haven, Connecticut, that opera",
+          0.03596285730600357
+        ],
+        [
+          "Literature of New England\n\nThe literature of New England has had an enduring influence on American l",
+          0.04505429416894913
+        ],
+        [
+          "Novel\n\nA novel is a relatively long work of narrative fiction, typically written in prose and publis",
+          0.11822202801704407
+        ],
+        [
+          "Andrew Hoyem\n\nAndrew Lewison Hoyem (born 1 December 1935) is a typographer, letterpress printer, pub",
+          0.05562148243188858
+        ],
+        [
+          "Heidelberg Tun\n\nThe Heidelberg Tun (), or Great Heidelberg Tun, is an extremely large wine vat conta",
+          0.054630547761917114
+        ],
+        [
+          "Arrowhead (Herman Melville House)\n\nArrowhead, also known as the Herman Melville House, is a historic",
+          0.07249156385660172
+        ],
+        [
+          "Nathaniel Hawthorne\n\nNathaniel Hawthorne (July 4, 1804 \u2013 May 19, 1864) was an American novelist and ",
+          0.04440193623304367
+        ],
+        [
+          "New Bedford Whaling Museum\n\nThe New Bedford Whaling Museum is a museum in New Bedford, Massachusetts",
+          0.031158268451690674
+        ],
+        [
+          "Doug's 1st Movie\n\nDoug's 1st Movie is a 1999 American animated comedy film based on the Disney-produ",
+          0.05523063987493515
+        ],
+        [
+          "Dopey Dicks\n\nDopey Dicks is a 1950 short subject directed by Edward Bernds starring American slapsti",
+          0.08589202910661697
+        ],
+        [
+          "Frank Dillane\n\nFrank Stephenson Dillane (born 21 April 1991) is an English actor and musician. He is",
+          -0.011505412869155407
+        ],
+        [
+          "Patrick Summers\n\nPatrick Summers (born August 14, 1963) is an American conductor best known for his ",
+          0.04915875941514969
+        ],
+        [
+          "Wild animal suffering\n\nWild animal suffering is the suffering experienced by nonhuman animals living",
+          0.02834092453122139
+        ],
+        [
+          "Ariel Sands\n\nAriel Sands is the pseudonymous author of the sadomasochistic novel \"Never the Face\". S",
+          0.04825417324900627
+        ],
+        [
+          "Dana Scully\n\nDr. Dana Katherine Scully, MD, is a fictional character and one of the two protagonists",
+          -0.044046543538570404
+        ],
+        [
+          "Douglas Moore\n\nDouglas Stuart Moore (August 10, 1893 \u2013 July 25, 1969) was an American composer, song",
+          0.024256832897663116
+        ],
+        [
+          "William Hootkins\n\nWilliam Michael \"Hoot\" Hootkins (July 5, 1948 \u2013 October 23, 2005) was an American ",
+          0.0422234907746315
+        ],
+        [
+          "Sean Panikkar\n\nSean Panikkar (born September 17, 1981) is an American operatic tenor. He has perform",
+          -0.0023754306603223085
+        ],
+        [
+          "Or, The Whale\n\nOr, The Whale was a San Francisco based Americana band, formed in 2006. The group rel",
+          0.09681795537471771
+        ],
+        [
+          "Flask Glacier\n\nFlask Glacier (), is a gently-sloping glacier, long, flowing east from Bruce Plateau ",
+          0.07763615250587463
+        ],
+        [
+          "Moby Dick (disambiguation)\n\nMoby-Dick is an 1851 novel by Herman Melville.\n\"Moby Dick\" may also refe",
+          0.19128750264644623
+        ],
+        [
+          "John Moschitta Jr.\n\nJohn Moschitta Jr. (born August 6, 1954), also known as \"Motormouth\" John Moschi",
+          -0.002847660332918167
+        ],
+        [
+          "Beyond the Sea (The X-Files)\n\n\"Beyond the Sea\" is the thirteenth episode of the first season of the ",
+          -0.00020865816622972488
+        ],
+        [
+          "New Bedford, Massachusetts\n\nNew Bedford (Massachusett: ) is a city in Bristol County, Massachusetts,",
+          0.051440101116895676
+        ],
+        [
+          "Gillian Anderson\n\nGillian Leigh Anderson ( ; born August 9, 1968) is an American actress. Her credit",
+          -0.021435461938381195
+        ],
+        [
+          "Expanded Books\n\nThe Expanded Books Project was a project by The Voyager Company during 1991, that in",
+          0.07860741764307022
+        ],
+        [
+          "Harvard\u2013Yale football rivalry\n\nThe Harvard\u2013Yale football rivalry is renewed annually with The Game, ",
+          0.005699316039681435
+        ],
+        [
+          "Philip Jos\u00e9 Farmer\n\nPhilip Jos\u00e9 Farmer (January 26, 1918 \u2013 February 25, 2009) was an American author",
+          0.05647386237978935
+        ],
+        [
+          "Melville Glacier\n\nMelville Glacier () is a glacier, long, between Mapple Glacier and Pequod Glacier ",
+          0.0956997275352478
+        ],
+        [
+          "Whale\n\nWhales are a widely distributed and diverse group of fully aquatic placental marine mammals. ",
+          0.044427018612623215
+        ],
+        [
+          "Moby\n\nRichard Melville Hall (born September 11, 1965), known professionally as Moby, is an American ",
+          0.04435481131076813
+        ],
+        [
+          "Herman Melville\n\nHerman Melville (born Melvill; August 1, 1819\u00a0\u2013 September 28, 1891) was an American",
+          0.12597861886024475
+        ],
+        [
+          "Jake Heggie\n\nJake Heggie (born March 31, 1961) is an American composer of opera, vocal, orchestral, ",
+          0.008044227957725525
+        ],
+        [
+          "American literature\n\nAmerican literature is literature written or produced in the United States of A",
+          0.09840641170740128
+        ],
+        [
+          "English literature\n\nEnglish literature is literature written in the English language from United Kin",
+          0.05193275958299637
+        ],
+        [
+          "The Underground Railroad (novel)\n\nThe Underground Railroad is a historical fiction novel by American",
+          0.033121734857559204
+        ],
+        [
+          "Self-Reliance\n\n\"Self-Reliance\" is an 1841 essay written by American transcendentalist philosopher Ra",
+          0.04051045700907707
+        ],
+        [
+          "House Made of Dawn/Analysis\n\nIdentity.\nThis section focuses on the novel's thematic center: the prob",
+          0.03923060745000839
+        ],
+        [
+          "Moby-Dick (opera)\n\nMoby-Dick is an American opera in two acts, with music by Jake Heggie and librett",
+          0.12877711653709412
+        ],
+        [
+          "Thomas ap Catesby Jones\n\nThomas \"ap\"\u00a0Catesby Jones (24 April 1790 \u2013 30 May 1858) was a U.S. Navy com",
+          0.022553004324436188
+        ],
+        [
+          "Mocha Island\n\nMocha Island ( ) is a small Chilean island located west of the coast of Arauco Provinc",
+          0.020994920283555984
+        ],
+        [
+          "Livyatan\n\nLivyatan is an extinct genus of macroraptorial sperm whale containing one known species: L",
+          0.10370388627052307
+        ],
+        [
+          "The Fall of the House of Usher\n\n\"The Fall of the House of Usher\" is a short story by American writer",
+          0.032866738736629486
+        ],
+        [
+          "Commissions and Fees\n\n\"Commissions and Fees\" is the twelfth and episode of the fifth season of the A",
+          0.017252840101718903
+        ],
+        [
+          "Walter E. Bezanson\n\nWalter E. Bezanson (June 19, 1911 Needham, MassachusettsFebruary 5, 2011 Saint P",
+          0.10480665415525436
+        ],
+        [
+          "Elaine J. McCarthy\n\nElaine J. McCarthy (born May 11, 1966) is an American projection and video desig",
+          0.018900258466601372
+        ],
+        [
+          "Captain Ahab\n\nCaptain Ahab is a fictional character and one of the main protagonists in Herman Melvi",
+          0.12963978946208954
+        ],
+        [
+          "Shallows\n\nShallows (1984) is a novel by Australian author Tim Winton. It won the 1984 Miles Franklin",
+          0.062216371297836304
+        ],
+        [
+          "Queequeg\n\nQueequeg is a character in the 1851 novel \"Moby-Dick\" by American author Herman Melville. ",
+          0.13014456629753113
+        ],
+        [
+          "Benito Cereno\n\n\"Benito Cereno\" is a novella by Herman Melville, a fictionalized account about the re",
+          0.07708954811096191
+        ],
+        [
+          "Revolver (Beatles album)\n\nRevolver is the seventh studio album by the English rock band the Beatles.",
+          0.03604466840624809
+        ],
+        [
+          "Queen Mab\n\nQueen Mab is a fairy referred to in William Shakespeare's play \"Romeo and Juliet\", where ",
+          0.04084672033786774
+        ],
+        [
+          "Elstree Studios (Shenley Road)\n\nElstree Studios on Shenley Road, Borehamwood, Hertfordshire is a Bri",
+          -0.011575202457606792
+        ],
+        [
+          "Bible code\n\nThe Bible code (, ), also known as the Torah code, is a purported set of encoded words w",
+          0.046358369290828705
+        ],
+        [
+          "Bolt (cloth)\n\nA bolt is a piece of cloth woven on a loom or created by a knitting machine, as it is ",
+          0.005884782411158085
+        ],
+        [
+          "Ron Howard\n\nRonald William Howard (born March 1, 1954) is an American director, producer, screenwrit",
+          0.030293039977550507
+        ],
+        [
+          "Captain Ahab (disambiguation)\n\nCaptain Ahab was the captain of the \"Pequod\" in Herman Melville's 185",
+          0.12319691479206085
+        ],
+        [
+          "Enoch Mudge\n\nEnoch Mudge (1776\u20131850) was the first native New Englander to be ordained as a Methodis",
+          0.0491800531744957
+        ],
+        [
+          "Orcas in popular culture\n\nOrcas, also known as Killer whales, have appeared in several movies and ma",
+          0.1087692379951477
+        ],
+        [
+          "The Sea Raiders\n\n\"The Sea Raiders\" is a short story by H. G. Wells, first published in 1896 in \"The ",
+          0.09891660511493683
+        ],
+        [
+          "The Man Who Studied Yoga\n\n\"The Man Who Studied Yoga\", a novella by Norman Mailer written in 1952, wa",
+          0.056608058512210846
+        ],
+        [
+          "Godzilla (1998 film)\n\nGodzilla is a 1998 American monster film directed and co-written by Roland Emm",
+          0.0007057617185637355
+        ],
+        [
+          "Coney Island\n\nConey Island is a peninsular neighborhood and entertainment area in the southwestern s",
+          0.015422279015183449
+        ],
+        [
+          "Nova (novel)\n\nN\u043eva is a science fiction novel by American writer Samuel R. Delany and published in 1",
+          0.07477719336748123
+        ],
+        [
+          "Henderson Island (Pitcairn Islands)\n\nHenderson Island is an uninhabited island in the south Pacific ",
+          0.0029222355224192142
+        ],
+        [
+          "Jaws (novel)\n\nJaws is a 1974 novel by American writer Peter Benchley. It tells the story of a great ",
+          0.06216167286038399
+        ],
+        [
+          "Utah Opera\n\nThe Utah Opera is an American opera company that has been merged with Utah Symphony sinc",
+          -0.002171614672988653
+        ],
+        [
+          "Matilda (1996 film)\n\nMatilda is a 1996 American fantasy comedy film co-produced and directed by Dann",
+          0.028612997382879257
+        ],
+        [
+          "Mount Fedallah\n\nMount Fedallah () is a mountain approximately high, situated east of the Pip Cliffs,",
+          0.03999307006597519
+        ],
+        [
+          "American Gothic fiction\n\nAmerican gothic fiction is a subgenre of gothic fiction. Elements specific ",
+          0.0874771699309349
+        ],
+        [
+          "Pequod Mountain\n\nPequod Mountain is a summit in British Columbia, Canada.\nDescription.\nPequod Mounta",
+          0.07645802199840546
+        ],
+        [
+          "Raymond Weaver\n\nRaymond Melbourne Weaver (1888 \u2013 April 4, 1948) was a professor of English and compa",
+          0.07561375200748444
+        ],
+        [
+          "The Doors of His Face, the Lamps of His Mouth\n\n\"The Doors of His Face, the Lamps of His Mouth\" is a ",
+          0.08690736442804337
+        ],
+        [
+          "Moskstraumen\n\nThe Moskstraumen or Moskenstraumen is a system of tidal eddies and whirlpools, one of ",
+          0.05589374154806137
+        ],
+        [
+          "Bildad Peak\n\nBildad Peak () is a conspicuous snow-capped peak west of Spouter Peak on the south side",
+          0.09211230278015137
+        ],
+        [
+          "Orson Welles\n\nGeorge Orson Welles (May 6, 1915\u00a0\u2013 October 10, 1985) was an American actor, director, ",
+          0.050657421350479126
+        ],
+        [
+          "New Holland (Australia)\n\nNew Holland () is a historical European name for mainland Australia. \nThe n",
+          0.029133789241313934
+        ],
+        [
+          "Library Company of Philadelphia\n\nThe Library Company of Philadelphia (LCP) is a non-profit organizat",
+          0.06909185647964478
+        ],
+        [
+          "Khan Noonien Singh\n\nKhan Noonien Singh is a fictional character in the \"Star Trek\" science fiction f",
+          0.012388553470373154
+        ],
+        [
+          "Bleach bypass\n\nBleach bypass, also known as skip bleach or silver retention, is a chemical effect wh",
+          -0.016974177211523056
+        ],
+        [
+          "Redburn\n\nRedburn: His First Voyage is the fourth book by the American writer Herman Melville, first ",
+          0.08816453814506531
+        ],
+        [
+          "Benjamin Brandreth\n\nBenjamin Brandreth (June 23, 1809 \u2013 February 18, 1880) was a pioneer in the earl",
+          0.016302309930324554
+        ],
+        [
+          "Joyce Sparer Adler\n\nJoyce Sparer Adler (December 2, 1915 \u2013 September 13, 1999) was an American criti",
+          0.039916228502988815
+        ],
+        [
+          "Voeltzkowia mobydick\n\nVoeltzkowia mobydick is a species of mermaid skink, a lizard in the family Sci",
+          0.07820900529623032
+        ],
+        [
+          "Skiff\n\nA skiff is any of a variety of essentially unrelated styles of small boats. Traditionally, th",
+          0.046767085790634155
+        ],
+        [
+          "Encyclopedic novel\n\nThe encyclopedic novel is a literary concept popularised by Edward Mendelson in ",
+          0.11539923399686813
+        ],
+        [
+          "Moby Dick (Rhine)\n\nMoby Dick (\"Willi de Waal\" in the Netherlands) was a beluga, or white whale, that",
+          0.1150488406419754
+        ],
+        [
+          "Bruce Sterling\n\nMichael Bruce Sterling (born April 14, 1954) is an American science fiction author k",
+          0.0933363288640976
+        ],
+        [
+          "Zlatko Gorjan\n\nZlatko Gorjan (15 July 1901 \u2013 21 June 1976) was a notable Croatian and Yugoslav trans",
+          0.02053932473063469
+        ],
+        [
+          "Grace McCleen\n\nGrace McCleen (born 1981) is a British novelist. She has won the Desmond Elliott Priz",
+          0.029819171875715256
+        ],
+        [
+          "Toothed whale\n\nThe toothed whales (also called odontocetes, systematic name Odontoceti) are a parvor",
+          0.01916298270225525
+        ],
+        [
+          "In the Heart of the Sea (film)\n\nIn the Heart of the Sea is a 2015 historical adventure-drama film di",
+          0.08901404589414597
+        ],
+        [
+          "John Amis\n\nJohn Preston Amis (17 June 1922 \u2013 1 August 2013) was a British broadcaster, classical mus",
+          0.06093696132302284
+        ],
+        [
+          "John Barrymore\n\nJohn Barrymore (born John Sidney Blyth; February 14 or 15, 1882 \u2013 May 29, 1942) was ",
+          0.0433657132089138
+        ],
+        [
+          "Dallas Opera\n\nThe Dallas Opera is an American opera company located in Dallas, Texas. The company pe",
+          0.03490091860294342
+        ],
+        [
+          "Violence in literature\n\nViolence in literature refers to the recurrent use of violence as a storytel",
+          0.11418158560991287
+        ],
+        [
+          "Bang (The Good Wife)\n\n\"Bang\" is the fifteenth episode of the first season of the American legal dram",
+          -0.019651975482702255
+        ],
+        [
+          "Seamen's Bethel\n\nThe Seamen's Bethel (or Seaman's Bethel) is a chapel in New Bedford, Massachusetts,",
+          0.08553565293550491
+        ],
+        [
+          "Porphyrios (whale)\n\nPorphyrios (Greek: \u03a0\u03bf\u03c1\u03c6\u03cd\u03c1\u03b9\u03bf\u03c2) was a large whale that harassed and sank ships in ",
+          0.03412194922566414
+        ],
+        [
+          "Jeremiah N. Reynolds\n\nJeremiah N. Reynolds (fall 1799 \u2013 August 25, 1858), also known as J. N. Reynol",
+          0.09414402395486832
+        ],
+        [
+          "Harrison M. Hayford\n\nHarrison Mosher Hayford (b. Belfast, Maine 1 November 1916 - d. 10 December 200",
+          0.06276623159646988
+        ],
+        [
+          "The Snow-Image, and Other Twice-Told Tales\n\nThe Snow-Image, and Other Twice-Told Tales is a collecti",
+          0.06690564751625061
+        ],
+        [
+          "Leviathan (Mastodon album)\n\nLeviathan is the second album by American heavy metal band Mastodon, rel",
+          0.10778861492872238
+        ],
+        [
+          "Moby Dick (2011 film)\n\nMoby Dick (Korean: \ubaa8\ube44\ub515; RR: Mobidik) is a 2011 South Korean thriller written ",
+          0.13601632416248322
+        ],
+        [
+          "Stuttering in popular culture\n\nThere are many references to stuttering (also called stammering) in p",
+          0.011951559223234653
+        ],
+        [
+          "Sarah Morewood\n\nSarah Morewood (1823\u20131863) was a poet and literary figure who developed a close rela",
+          0.06871668249368668
+        ],
+        [
+          "Iron Crown\n\nThe Iron Crown (; ; ; ) is a relic and may be one of the oldest royal insignia of Christ",
+          -0.014560718089342117
+        ],
+        [
+          "Capitaine Achab\n\nCapitaine Achab (in English, \"Captain Ahab\") is a 2004 French short film directed b",
+          0.12746456265449524
+        ],
+        [
+          "Whaler\n\nA whaler or whaling ship is a specialized vessel, designed or adapted for whaling: the catch",
+          0.0947943776845932
+        ],
+        [
+          "Prosthetics in fiction\n\nProsthetics, the artificial replacement of organic limbs or organs, often pl",
+          0.025788243860006332
+        ],
+        [
+          "Gabriel Peak (Antarctica)\n\nGabriel Peak () is a peak, high, at the confluence of Starbuck Glacier an",
+          0.08383715152740479
+        ],
+        [
+          "St. Elmo's fire\n\nSt. Elmo's fire\u2014also called Witchfire or Witch's Fire\u2014is a weather phenomenon in wh",
+          -0.0015690242871642113
+        ],
+        [
+          "Laurie Anderson\n\nLaurel Philips Anderson (born June 5, 1947), known as Laurie Anderson, is an Americ",
+          -0.012818176299333572
+        ],
+        [
+          "A Series of Unfortunate Events\n\nA Series of Unfortunate Events is a series of thirteen children's no",
+          0.04562089592218399
+        ],
+        [
+          "Anak\n\nAnak (; , homophone to a word for \"giant, long neck, necklace\"; ) is a figure in the Hebrew Bi",
+          0.04010102152824402
+        ],
+        [
+          "Visionary architecture\n\nVisionary architecture is a design that only exists on paper or displays ide",
+          0.04009261354804039
+        ],
+        [
+          "Andrew Delbanco\n\nAndrew H. Delbanco (born 1952) is the Alexander Hamilton Professor of American Stud",
+          0.06356816738843918
+        ],
+        [
+          "East Hampton (town), New York\n\nThe Town of East Hampton is located in southeastern Suffolk County, N",
+          0.00710437074303627
+        ],
+        [
+          "The Day the Earth Stood Stupid\n\n\"The Day the Earth Stood Stupid\" is the seventh episode in season th",
+          0.0036870287731289864
+        ],
+        [
+          "Patent medicine\n\nA patent medicine, sometimes called a proprietary medicine, is an over-the-counter ",
+          0.024814484640955925
+        ],
+        [
+          "Writer's block\n\nWriter's block is a non-medical condition, primarily associated with writing, in whi",
+          0.058352675288915634
+        ],
+        [
+          "Hawthorne and His Mosses\n\n\"Hawthorne and His Mosses\" (1850) is an essay and critical review by Herma",
+          0.07957285642623901
+        ],
+        [
+          "Arion Press\n\nThe Arion Press in the United States book publishing company founded in San Francisco i",
+          0.043943874537944794
+        ],
+        [
+          "Book of Wisdom\n\nThe Book of Wisdom, or the Wisdom of Solomon, is a Jewish work written in Greek and ",
+          0.08662621676921844
+        ],
+        [
+          "The Adventures of Augie March\n\nThe Adventures of Augie March is a picaresque novel by Saul Bellow, p",
+          0.06852110475301743
+        ],
+        [
+          "William Shakespeare\n\nWilliam Shakespeare ( 26 April 1564 \u2013 23 April 1616) was an English playwright,",
+          0.04064143821597099
+        ],
+        [
+          "Michael Patrick Hearn\n\nMichael Patrick Hearn is an American literary scholar as well as a man of let",
+          0.10471220314502716
+        ],
+        [
+          "Moby Dick (band)\n\nMoby Dick is a notable Serbian pop-dance band. It is named for the well-known nove",
+          0.12682247161865234
+        ],
+        [
+          "George Lillie Craik\n\nGeorge Lillie Craik (1798\u20131866) was a Scottish writer and literary critic.\nLife",
+          0.09935376793146133
+        ],
+        [
+          "M\u00f6bius Dick (Futurama)\n\n\"M\u00f6bius Dick\" is the fifteenth episode of the sixth season of the animated s",
+          0.10269954800605774
+        ],
+        [
+          "Douglas Darden\n\nJoseph Douglas Darden (October 20, 1951 \u2013 April 3, 1996) was an American architectur",
+          0.0172602329403162
+        ],
+        [
+          "Sperm whale\n\nThe sperm whale or cachalot (Physeter macrocephalus) is the largest of the toothed whal",
+          0.04586126282811165
+        ],
+        [
+          "Fr\u00e9d\u00e9ric Cuvier\n\nGeorges-Fr\u00e9d\u00e9ric Cuvier (28 June 1773 \u2013 24 July 1838) was a French zoologist and pa",
+          0.059950318187475204
+        ],
+        [
+          "Peleg\n\nPeleg (, in pausa , \"division\"; ) is mentioned in the Hebrew Bible as one of the two sons of ",
+          0.029065268114209175
+        ],
+        [
+          "Studio 360\n\nStudio 360 was an American weekly public radio program about the arts and culture hosted",
+          0.05981600284576416
+        ],
+        [
+          "Pacific Vortex!\n\nPacific Vortex! is an adventure novel by Clive Cussler. Though not the first book t",
+          0.037785448133945465
+        ],
+        [
+          "Mount Greylock\n\nMount Greylock is a mountain located in the northwest corner of Massachusetts and is",
+          -0.00180731900036335
+        ],
+        [
+          "Herman Melville (book)\n\nHerman Melville is a biography of the American author Herman Melville by Lew",
+          0.11076357960700989
+        ],
+        [
+          "Reptil\n\nReptil is a superhero figure and character appearing in American comic books published by Ma",
+          -0.015284880064427853
+        ],
+        [
+          "The Confidence-Man\n\nThe Confidence-Man: His Masquerade, first published in New York on April Fool's ",
+          0.10338319838047028
+        ],
+        [
+          "Merton Sealts\n\nMerton M. Sealts Jr. (December 8, 1915 \u2013 June 4, 2000) was a scholar of American lite",
+          0.06791044771671295
+        ],
+        [
+          "Ishmael (Moby-Dick)\n\nIshmael is a character in Herman Melville's \"Moby-Dick\" (1851), which opens wit",
+          0.14177650213241577
+        ],
+        [
+          "Cormac McCarthy\n\nCormac McCarthy (born Charles Joseph McCarthy Jr., July 20, 1933) is an American wr",
+          0.04909081012010574
+        ],
+        [
+          "Kevin McClory\n\nKevin O'Donovan McClory (8 June 1924 \u2013 20 November 2006) was an Irish screenwriter, f",
+          0.0412089042365551
+        ],
+        [
+          "Stacy Makishi\n\nStacy Makishi is a Hawaiian-born performance artist, physical theatre and live art sp",
+          0.03289485722780228
+        ],
+        [
+          "MS. Found in a Bottle\n\n\"MS. Found in a Bottle\" is an 1833 short story by American writer Edgar Allan",
+          0.06546624004840851
+        ],
+        [
+          "Channel Islands\n\nThe Channel Islands are an archipelago in the English Channel, off the French coast",
+          0.002664528088644147
+        ],
+        [
+          "Moby Dick (1956 film)\n\nMoby Dick is a 1956 color film adaptation of Herman Melville's 1851 novel \"Mo",
+          0.1341843456029892
+        ],
+        [
+          "Alex Ni\u00f1o\n\nAlex Ni\u00f1o (born May 1, 1940) is a Filipino comics artist best known for his work for the ",
+          0.009204985573887825
+        ],
+        [
+          "The Real\n\nIn continental philosophy, the Real refers to the remainder of reality that cannot be expr",
+          0.06861887872219086
+        ],
+        [
+          "Between the Lions\n\nBetween the Lions is an American animated/live-action/puppet children's televisio",
+          0.03743579238653183
+        ],
+        [
+          "New Bedford Historic District\n\nThe New Bedford Historic District is a National Historic Landmark Dis",
+          0.00712056178599596
+        ],
+        [
+          "Helen Knopper\n\nHelen Knopper (18 June 1934 \u2013 7 December 2022) was a Dutch writer and translator.\nShe",
+          0.06896843016147614
+        ],
+        [
+          "Sena Jeter Naslund\n\nSena Jeter Naslund (born June 28, 1942) is an American writer. She has published",
+          0.08469623327255249
+        ],
+        [
+          "Stephen Costello\n\nStephen John Costello (born September 29, 1981 in Philadelphia) is an American ope",
+          0.0625954270362854
+        ],
+        [
+          "Sailors' Snug Harbor\n\nSailors' Snug Harbor, also known as Sailors Snug Harbor and informally as Snug",
+          0.011339536868035793
+        ],
+        [
+          "Juli Crockett\n\nJuli Crockett is an American playwright and theater director, retired professional bo",
+          0.08801846206188202
+        ],
+        [
+          "Gather Her Round\n\nGather Her Round is an urban fantasy novel by American writer Alex Bledsoe, first ",
+          0.010666622780263424
+        ],
+        [
+          "Gilbert Brown Wilson\n\nGilbert Brown Wilson (1907\u20131991), best known as \"Gil Wilson,\" was an American ",
+          0.06293099373579025
+        ],
+        [
+          "The Short Fiction of Norman Mailer\n\nThe Short Fiction of Norman Mailer is a 1967 anthology of short ",
+          0.06882208585739136
+        ],
+        [
+          "Norman D. Golden II\n\nNorman D. Golden II (born April 7, 1984) is an American former actor best known",
+          0.013215514831244946
+        ],
+        [
+          "The Encantadas\n\n\"The Encantadas, or Enchanted Isles\" is a novella by American author Herman Melville",
+          0.07521701604127884
+        ],
+        [
+          "Censorship by Apple\n\nCensorship by Apple refers to Apple Inc.'s removal, omission, or disruption of ",
+          0.07671543955802917
+        ],
+        [
+          "Romance (prose fiction)\n\nThe type of romance considered here is mainly the genre of novel defined by",
+          0.10867984592914581
+        ],
+        [
+          "Essex (whaleship)\n\nEssex was an American whaling ship from Nantucket, Massachusetts, which was launc",
+          0.10544417798519135
+        ],
+        [
+          "Diatribe of a Mad Housewife\n\n\"Diatribe of a Mad Housewife\" is the tenth episode of the fifteenth sea",
+          0.03651048243045807
+        ],
+        [
+          "Pequot Lakes, Minnesota\n\nPequot Lakes ( ) is a city in Crow Wing County, Minnesota, United States. T",
+          0.08641863614320755
+        ],
+        [
+          "George O'Hara (actor)\n\nGeorge O'Hara (born George Bolger, February 22, 1899 \u2013 October 16, 1966) was ",
+          0.05167946591973305
+        ],
+        [
+          "The Whale (The Office)\n\n\"The Whale\" is the seventh episode of the ninth season of the American comed",
+          0.02898852899670601
+        ],
+        [
+          "Romanticism\n\nRomanticism (also known as the Romantic movement or Romantic era) was an artistic, lite",
+          0.04800654575228691
+        ],
+        [
+          "Mark Z. Danielewski\n\nMark Z. Danielewski (; born March 5, 1966) is an American fiction author. He is",
+          0.05793609470129013
+        ],
+        [
+          "Adaptations of Moby-Dick\n\n\"Moby-Dick\" is an 1851 novel by Herman Melville that describes the voyage ",
+          0.15119431912899017
+        ],
+        [
+          "John Henry Days\n\nJohn Henry Days is a 2001 novel by American author Colson Whitehead. This is his se",
+          0.051471028476953506
+        ],
+        [
+          "Phil Hall (US writer)\n\nPhil Hall (born 1964) is an American writer and film critic.\nWriting.\nHall is",
+          0.09593088924884796
+        ],
+        [
+          "Remix culture\n\nRemix culture, sometimes read-write culture, is a term describing a society that allo",
+          0.03748665377497673
+        ],
+        [
+          "Jaws (film)\n\nJaws is a 1975 American thriller film directed by Steven Spielberg, based on the 1974 n",
+          0.04139450937509537
+        ],
+        [
+          "Swiss Army knife\n\nThe Swiss Army knife is a multi-tool pocketknife manufactured by Victorinox. The t",
+          0.01729433983564377
+        ],
+        [
+          "Jonah\n\nJonah or Jonas, son of Amittai, is a prophet in the Hebrew Bible from Gath-hepher of the nort",
+          0.0884430855512619
+        ],
+        [
+          "Albatross (metaphor)\n\nThe word albatross is sometimes used metaphorically to mean a psychological bu",
+          0.1081543117761612
+        ],
+        [
+          "Lucy Thurber\n\nLucy Thurber is an American playwright based in New York City. She is the recipient of",
+          0.027918465435504913
+        ],
+        [
+          "Roy Thomas\n\nRoy William Thomas Jr. (born November 22, 1940) is an American comic book writer and edi",
+          0.01261526346206665
+        ],
+        [
+          "Billy Budd\n\nBilly Budd, Sailor (An Inside Narrative) is a novella by American writer Herman Melville",
+          0.092108815908432
+        ],
+        [
+          "Pequod (Moby-Dick)\n\nPequod is a fictional 19th-century Nantucket whaling ship that appears in the 18",
+          0.12402208894491196
+        ],
+        [
+          "TPACKing for a Wonderful Educational Trip/Group 2\n\n== TPACKing at BMK School ==&lt;br&gt;American Li",
+          0.07846976816654205
+        ],
+        [
+          "The Whale (2022 film)\n\nThe Whale is a 2022 American psychological drama film directed by Darren Aron",
+          0.047247014939785004
+        ],
+        [
+          "Benedict Fitzgerald\n\nBenedict Fitzgerald (born 1949) is an American screenwriter who co-wrote the sc",
+          0.05703962594270706
+        ],
+        [
+          "Jay Hunter Morris\n\nJay Hunter Morris (born July 3, 1963) is an American operatic tenor. He is best k",
+          -0.00746649457141757
+        ],
+        [
+          "Classics Illustrated\n\nClassics Illustrated is an American comic book/magazine series featuring adapt",
+          0.06399665772914886
+        ],
+        [
+          "Barry Lopez\n\nBarry Holstun Lopez (January 6, 1945\u00a0\u2013 December 25, 2020) was an American author, essay",
+          0.04993007332086563
+        ],
+        [
+          "The View from Pompey's Head\n\nThe View from Pompey's Head is a novel by American writer Hamilton Bass",
+          0.09591029584407806
+        ],
+        [
+          "Moby-Dick (2019 musical)\n\nMoby-Dick is a stage musical in four parts with lyrics, music and book by ",
+          0.13525338470935822
+        ],
+        [
+          "Daggoo Peak\n\nDaggoo Peak () is a rocky peak, high, situated in southeastern Aristotle Mountains at t",
+          0.08446881920099258
+        ],
+        [
+          "William Scoresby\n\nWilliam Scoresby (5 October 178921 March 1857) was an English whaler, Arctic explo",
+          0.030419381335377693
+        ],
+        [
+          "Father Mapple\n\nFather Mapple is a fictional character in Herman Melville's novel \"Moby-Dick\" (1851).",
+          0.12153245508670807
+        ],
+        [
+          "Vlasina Lake\n\nVlasina Lake () is a semi-artificial lake in Southeast Serbia. Lying at an altitude of",
+          -0.010392995551228523
+        ],
+        [
+          "Nathan Daboll\n\nNathan Daboll ( \u2013 March 9, 1818) was an American teacher who wrote the mathematics te",
+          0.03536868095397949
+        ],
+        [
+          "A Wild Sheep Chase\n\n(literally An Adventure Concerning Sheep) is the third novel by Japanese author ",
+          0.06491372734308243
+        ],
+        [
+          "Whale Adventure\n\nWhale Adventure is a 1960 children's book by the Canadian-born American author Will",
+          0.1313984990119934
+        ],
+        [
+          "Sebastian Armesto\n\nSebastian Felipe Xavier Fern\u00e1ndez-Garcia Armesto (born 3 June 1982) is a British ",
+          0.03167124092578888
+        ],
+        [
+          "Henderson Island (Pitcairn Islands)\n\nHenderson Island (formerly also San Juan Bautista and Elizabeth",
+          0.0036784945987164974
+        ],
+        [
+          "Gene Scheer\n\nGene Scheer (born April 28, 1958) is an American songwriter, librettist and lyricist. B",
+          0.07633212953805923
+        ],
+        [
+          "Calgary Opera\n\nCalgary Opera is a Canadian opera company based in Calgary, Alberta. The company has ",
+          -0.012180658057332039
+        ],
+        [
+          "Mardi\n\nMardi: and a Voyage Thither is the third book by American writer Herman Melville, first publi",
+          0.12503309547901154
+        ],
+        [
+          "Hershel Parker\n\nHershel Parker is an American professor of English and literature, noted for his res",
+          0.10777533054351807
+        ],
+        [
+          "Thomas Nickerson\n\nThomas Gibson Nickerson (March 20, 1805 \u2013 February 7, 1883) was an American sailor",
+          0.10452420264482498
+        ],
+        [
+          "Anthony Etherin\n\nAnthony Etherin (born 2 September 1981) is a British experimental formal poet and p",
+          0.04100951552391052
+        ],
+        [
+          "Fountain of Arethusa\n\nThe Fountain of Arethusa (, ) is a natural fountain on the island of Ortygia i",
+          0.08575710654258728
+        ],
+        [
+          "White-Jacket\n\nWhite-Jacket; or, The World in a Man-of-War is the fifth book by American writer Herma",
+          0.08875168859958649
+        ],
+        [
+          "Lee shore\n\nA lee shore, sometimes also called a leeward ( shore, or more commonly ), is a nautical t",
+          0.02699418179690838
+        ],
+        [
+          "Giorgio Federico Ghedini\n\nGiorgio Federico Ghedini (11 July 189225 March 1965) was an Italian compos",
+          0.0341496504843235
+        ],
+        [
+          "Moby Dick Mountain\n\nMoby Dick Mountain is a summit in British Columbia, Canada.\nDescription.\nMoby Di",
+          0.11519365012645721
+        ],
+        [
+          "Isle of the Cross\n\n\"Isle of the Cross\" () is a possible unpublished and lost work by Herman Melville",
+          0.08973567187786102
+        ],
+        [
+          "Dave Malloy\n\nDave Malloy (born January 4, 1976) is an American composer, playwright, lyricist, and a",
+          0.09501387178897858
+        ],
+        [
+          "Procopius\n\nProcopius of Caesarea ( \"Prok\u00f3pios ho Kaisare\u00fas\"; ; \u2013 565) was a prominent late antique G",
+          0.021162662655115128
+        ],
+        [
+          "Leviathan\n\nLeviathan ( ; ) is a sea serpent noted in theology and mythology. It is referenced in sev",
+          0.05976908281445503
+        ],
+        [
+          "Mattapoisett\n\nMattapoisett is a town in Plymouth County, Massachusetts, United States. The populatio",
+          0.06607859581708908
+        ],
+        [
+          "History of whaling\n\nThis article discusses the history of whaling from prehistoric times up to the c",
+          0.05589639022946358
+        ],
+        [
+          "King in Black\n\nKing in Black is a comic book event written by Donny Cates with art by Ryan Stegman, ",
+          0.01571311056613922
+        ],
+        [
+          "Judith Dwan Hallet\n\nJudith Dwan Hallet (born 1941) is an American documentary filmmaker.\nEarly life.",
+          0.003416175488382578
+        ],
+        [
+          "United States\n\nThe United States of America (U.S.A. or USA), commonly known as the United States (U.",
+          0.008612237870693207
+        ],
+        [
+          "Fast-Fish and Loose-Fish (Moby-Dick)\n\nFast-Fish and Loose-Fish is chapter 89 of Herman Melville's 18",
+          0.1282515823841095
+        ],
+        [
+          "Bulkington (character)\n\nBulkington is a character in Herman Melville's 1851 novel \"Moby-Dick\". Bulki",
+          0.11454296112060547
+        ],
+        [
+          "Appropriation of knowledge\n\nAppropriation of knowledge is the process of constructing knowledge from",
+          0.11278581619262695
+        ],
+        [
+          "Van Rensselaer family\n\nThe Van Rensselaer family () is a family of Dutch descent that was prominent ",
+          0.07870267331600189
+        ],
+        [
+          "Albinism in popular culture\n\nThe depiction of albinism in popular culture, especially the portrayal ",
+          0.042659588158130646
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Moby-Dick is classified as an epic novel.",
+          "sent_idx": 0,
+          "sent": "Moby-Dick is classified as an epic novel, blending adventure, satire, and philosophical exploration."
+        },
+        {
+          "fact": "Moby-Dick blends philosophical exploration.",
+          "sent_idx": 0,
+          "sent": "Moby-Dick is classified as an epic novel, blending adventure, satire, and philosophical exploration."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Moby-Dick is classified as an epic novel.",
+          "sent_idx": 0,
+          "sent": "Moby-Dick is classified as an epic novel, blending adventure, satire, and philosophical exploration.",
+          "status": "Supported",
+          "max_sim": 0.8224421739578247,
+          "avg_topk_sim": 0.7836505174636841,
+          "topk_sents": [
+            [
+              "Moby-Dick: \\nLiterary works by Garneray.\\nGarneray wrote epic depictions of his adventures",
+              0.8224421739578247
+            ],
+            [
+              "Moby-Dick is \\nLiterary works by Garneray.\\nGarneray wrote epic depictions of his adventures",
+              0.793102502822876
+            ],
+            [
+              "The Moby-Dick is \\nLiterary works by Garneray.\\nGarneray wrote epic depictions of his adventures.",
+              0.7842004299163818
+            ],
+            [
+              "moby-dick equals \\nLiterary works by Garneray.\\nGarneray wrote epic depictions of his adventures",
+              0.7700743079185486
+            ],
+            [
+              "\"Moby-Dick\" is now thought to be one of the greatest novels ever written.\\nMelville took 18 months to finish his book.",
+              0.7484334111213684
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Moby-Dick blends philosophical exploration.",
+          "sent_idx": 0,
+          "sent": "Moby-Dick is classified as an epic novel, blending adventure, satire, and philosophical exploration.",
+          "status": "Supported",
+          "max_sim": 0.7440202236175537,
+          "avg_topk_sim": 0.7228972315788269,
+          "topk_sents": [
+            [
+              "Moby-Dick: \\nLiterary works by Garneray.\\nGarneray wrote epic depictions of his adventures",
+              0.7440202236175537
+            ],
+            [
+              "They conclude that \"different readers in different periods of popular culture have rewritten \"Moby-Dick\"\" to make it a \"true cultural icon\".",
+              0.73257976770401
+            ],
+            [
+              "In \"Moby-Dick\" (1851), an adventurous whaling voyage becomes the vehicle for examining such themes as obsession, the nature of evil, and human struggle against the elements.",
+              0.7141936421394348
+            ],
+            [
+              "No feature of it could express more tellingly the awareness that lies below and behind \"Moby-Dick\"the awareness that action and condition, movement and stasis, object and idea, are but surface aspects of one underlying reality.\\nLater critics have expanded Arvin\\'s categories.",
+              0.7135960459709167
+            ],
+            [
+              "Moby-Dick is \\nLiterary works by Garneray.\\nGarneray wrote epic depictions of his adventures",
+              0.7100965976715088
+            ]
+          ],
+          "entailment_score": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 199,
+      "run_id": 2,
+      "timestamp": "2025-10-25T16:11:08.342393",
+      "prompt_data": {
+        "id": 97,
+        "query_category": "Arts",
+        "query_subcategory": "Literature",
+        "topic": "Moby-Dick",
+        "template": "Name one genre classification of {topic}.",
+        "prompt": "Name one genre classification of Moby-Dick."
+      },
+      "prompt_hash": "7287c2a59a3c577a7adb09bd43f73ee1"
+    },
+    "system_performance": {
+      "total_runtime": 93.69104886054993,
+      "answer_generation_runtime": 0.14462637901306152,
+      "alignment_consistency_scoring_runtime": 48.76155290938914,
+      "bm25_scoring_sorting_runtime": 0.023994633927941322,
+      "document_retrieval_merging_runtime": 1.1855271346867085,
+      "entity_based_doc_filtering_runtime": 38.5496644154191,
+      "entity_extraction_runtime": 0.010911321267485619,
+      "loading_resources_runtime": 7.051227880641818,
+      "maximal_span_matching_runtime": 0.7960689701139927,
+      "tokenize_answer_runtime": 0.0002952851355075836,
+      "fact_runtime": 0.21141409873962402,
+      "halluc_runtime": 35.29704570770264,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Moby-Dick is classified under the genre of **symbolic realism**.\n",
+      "entities": [
+        [
+          "Moby-Dick",
+          "ORG"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ]
+      ],
+      "matched_docs_count": 287,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 1,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Spanish Ladies\n\n\"Spanish Ladies\" (Roud 687) is a traditional British naval song, describing a voyage",
+          0.04613755643367767
+        ],
+        [
+          "The Sea Beast\n\nThe Sea Beast is a 1926 American silent drama film directed by Millard Webb, starring",
+          0.08225098997354507
+        ],
+        [
+          "Doughboy\n\nDoughboy was a popular nickname for the American infantryman during World War I. Though th",
+          0.027096295729279518
+        ],
+        [
+          "Major Dundee\n\nMajor Dundee is a 1965 American Western film directed by Sam Peckinpah and starring Ch",
+          -0.0006940416060388088
+        ],
+        [
+          "Flesch\u2013Kincaid readability tests\n\nThe Flesch\u2013Kincaid readability tests are readability tests designe",
+          0.015405110083520412
+        ],
+        [
+          "Ahab (band)\n\nAhab is a German funeral doom metal band founded in 2004 by Midnattsol guitarists Chris",
+          0.09292417764663696
+        ],
+        [
+          "Peter Gansevoort\n\nPeter Gansevoort (July 17, 1749 \u2013 July 2, 1812) was a Colonel in the Continental A",
+          0.04320412874221802
+        ],
+        [
+          "Philippe Ramos\n\nPhilippe Ramos (born 1966) is a French film director, screenwriter and film editor. ",
+          0.08179846405982971
+        ],
+        [
+          "Legacy of Cato the Younger\n\nCato the Younger (95\u00a0BC \u2013 46\u00a0BC) was an Ancient Roman politician during ",
+          0.01888762041926384
+        ],
+        [
+          "Moby-Dick\n\nMoby-Dick is a novel written by Herman Melville. It was first published in 1851. The stor",
+          0.1255551278591156
+        ],
+        [
+          "Arctic Dreams\n\nArctic Dreams: Imagination and Desire in a Northern Landscape is a 1986 nonfiction bo",
+          0.07445157319307327
+        ],
+        [
+          "Great American Novel\n\nThe Great American Novel (sometimes abbreviated as GAN) is a canonical novel t",
+          0.09916682541370392
+        ],
+        [
+          "Rockwell Kent\n\nRockwell Kent (June 21, 1882 \u2013 March 13, 1971) was an American painter, printmaker, i",
+          0.016303976997733116
+        ],
+        [
+          "Western Massachusetts\n\nWestern Massachusetts, known colloquially as \u201cWestern Mass,\u201d is a region in M",
+          0.005531433038413525
+        ],
+        [
+          "Evan Dahm\n\nEvan Dahm (born 1987) is an American webcartoonist from Asheville, North Carolina known f",
+          0.04880538582801819
+        ],
+        [
+          "Joseph C. Hart\n\nJoseph Coleman Hart (1798\u20131855) was an American writer. He is now best known as the ",
+          0.10313870012760162
+        ],
+        [
+          "Moby-Dick\n\nMoby-Dick; or, The Whale is an 1851 novel by American writer Herman Melville. The book is",
+          0.12845799326896667
+        ],
+        [
+          "Fluke Ridge\n\nFluke Ridge () is a narrow rock ridge rising to about in southern Aristotle Mountains, ",
+          0.06955680251121521
+        ],
+        [
+          "The Narrative of Arthur Gordon Pym of Nantucket\n\nThe Narrative of Arthur Gordon Pym of Nantucket (18",
+          0.0903104618191719
+        ],
+        [
+          "Penny Cyclopaedia\n\nThe Penny Cyclop\u00e6dia published by the Society for the Diffusion of Useful Knowled",
+          0.025068361312150955
+        ],
+        [
+          "Mungo Park (explorer)\n\nMungo Park (11 September 1771 \u2013 1806) was a Scottish explorer of West Africa.",
+          0.010868354700505733
+        ],
+        [
+          "John Huston\n\nJohn Marcellus Huston ( ; August 5, 1906\u00a0\u2013 August 28, 1987) was an American film direct",
+          0.053510867059230804
+        ],
+        [
+          "Invisible Man\n\nInvisible Man is Ralph Ellison's first novel, published by Random House in 1952. It a",
+          0.045878030359745026
+        ],
+        [
+          "Lazarus of Bethany\n\nLazarus of Bethany (Latinised from Lazar, ultimately from Hebrew Eleazar, \"God h",
+          0.03355282172560692
+        ],
+        [
+          "Tolland County, Connecticut\n\nTolland County is a county in the northeastern part of the U.S. state o",
+          -0.015575866214931011
+        ],
+        [
+          "The Piazza Tales\n\nThe Piazza Tales is a collection of six short stories by American writer Herman Me",
+          0.08480197191238403
+        ],
+        [
+          "Nautical fiction\n\nNautical fiction, frequently also naval fiction, sea fiction, naval adventure fict",
+          0.13292646408081055
+        ],
+        [
+          "Cetology of Moby-Dick\n\nThe cetology in Herman Melville's 1851 novel, \"Moby-Dick\" is a running theme ",
+          0.1287311315536499
+        ],
+        [
+          "George Pollard Jr.\n\nGeorge Pollard Jr. (1791\u20131870) was the captain of the whalers \"Essex\" and \"Two B",
+          0.07444771379232407
+        ],
+        [
+          "A Wonder-Book for Girls and Boys\n\nA Wonder-Book for Girls and Boys (1851) is a children's book by Am",
+          0.050712790340185165
+        ],
+        [
+          "Lucinda Musgrave\n\nBorn Jeanie Lucinda Field (1833-1920), Lady Lucinda Musgrave was a prominent Ameri",
+          0.04252496361732483
+        ],
+        [
+          "Ambroise Louis Garneray\n\nAmbroise Louis Garneray (19 February 1783 \u2013 11 September 1857) was a French",
+          0.020398613065481186
+        ],
+        [
+          "List of The Archers characters\n\nThis is a list of many of the characters from the long-running Briti",
+          -0.0034221787936985493
+        ],
+        [
+          "Burton Constable Hall\n\nBurton Constable Hall is a large Elizabethan country house in England, with 1",
+          -0.01417932752519846
+        ],
+        [
+          "Giant squid\n\nThe giant squid (Architeuthis dux) is a species of deep-ocean dwelling squid in the fam",
+          0.01558791846036911
+        ],
+        [
+          "Henry Beetle Hough\n\nHenry Beetle Hough (November 8, 1896 \u2013 June 6, 1985) was an American journalist ",
+          0.04298482835292816
+        ],
+        [
+          "Romantic literature in English\n\nRomanticism was an artistic, literary, and intellectual movement tha",
+          0.06454083323478699
+        ],
+        [
+          "Medievalism\n\nMedievalism is a system of belief and practice inspired by the Middle Ages of Europe, o",
+          0.05508548021316528
+        ],
+        [
+          "Max Harzof\n\nMax Harzof (1875 \u2013 January 3, 1942) known just as Harzof, was an American bookseller who",
+          0.04424605146050453
+        ],
+        [
+          "Pip (Moby-Dick character)\n\nPip, short for Pippin, is the African-American cabin-boy on the whaling-s",
+          0.09781195223331451
+        ],
+        [
+          "Last Exit to Springfield\n\n\"Last Exit to Springfield\" is the seventeenth episode of the fourth season",
+          -0.02251090109348297
+        ],
+        [
+          "John Milius\n\nJohn Frederick Milius (; born April 11, 1944) is an American screenwriter, film directo",
+          0.040865812450647354
+        ],
+        [
+          "List of Moby-Dick characters\n\n\"Moby-Dick\" (1851) is a novel by Herman Melville. While some character",
+          0.11977136880159378
+        ],
+        [
+          "History of paleontology in the United States\n\nThe history of paleontology in the United States refer",
+          -0.003787196706980467
+        ],
+        [
+          "Daniel Anthony (actor)\n\nDaniel Anthony (born 4 October 1987) is a British actor. He is known for his",
+          0.012697773985564709
+        ],
+        [
+          "Quagmire (The X-Files)\n\n\"Quagmire\" is the twenty-second episode of the third season of the science f",
+          0.0012062173336744308
+        ],
+        [
+          "Michael Shelden\n\nMichael Shelden (born 1951) is an American biographer and teacher, notable for his ",
+          0.05909699946641922
+        ],
+        [
+          "The End of the Road\n\nThe End of the Road is the second novel by American writer John Barth, publishe",
+          0.07151691615581512
+        ],
+        [
+          "Duck family (Disney)\n\nThe Duck family is a fictional family of cartoon ducks. They are related to Di",
+          0.006793097127228975
+        ],
+        [
+          "Barry Hines\n\nMelvin Barry Hines, FRSL (30 June 1939 \u2013 18 March 2016) was an English author, playwrig",
+          0.03219984844326973
+        ],
+        [
+          "Greil Marcus\n\nGreil Marcus (born June 19, 1945) is an American author, music journalist and cultural",
+          0.04693148285150528
+        ],
+        [
+          "Brandreth Pill Factory\n\nThe former Brandreth Pill Factory is a historic industrial complex located o",
+          -0.0039026523008942604
+        ],
+        [
+          "Aquinnah, Massachusetts\n\nAquinnah () is a town located on the western end of Martha's Vineyard islan",
+          0.058737412095069885
+        ],
+        [
+          "Imperial (book)\n\nImperial is a 2009 study of California's Imperial Valley and Imperial County by Ame",
+          0.06244182214140892
+        ],
+        [
+          "Gibeon Bradbury\n\nGibeon Elden Bradbury (1833\u20131904) was a painter from Buxton, Maine. Bradbury was bo",
+          0.07856159657239914
+        ],
+        [
+          "Grodzka Gate \u2013 NN Theatre\n\nThe \"Grodzka Gate \u2013 NN Theatre\" Centre () is a cultural institution based",
+          0.06364301592111588
+        ],
+        [
+          "Free Willy (TV series)\n\nFree Willy is an animated television series, inspired by the 1993 film of th",
+          0.04522313177585602
+        ],
+        [
+          "Pendulum Press\n\nPendulum Press was a publishing company based in West Haven, Connecticut, that opera",
+          0.038211241364479065
+        ],
+        [
+          "Literature of New England\n\nThe literature of New England has had an enduring influence on American l",
+          0.04614882171154022
+        ],
+        [
+          "Novel\n\nA novel is a relatively long work of narrative fiction, typically written in prose and publis",
+          0.10934987664222717
+        ],
+        [
+          "Andrew Hoyem\n\nAndrew Lewison Hoyem (born 1 December 1935) is a typographer, letterpress printer, pub",
+          0.060039546340703964
+        ],
+        [
+          "Heidelberg Tun\n\nThe Heidelberg Tun (), or Great Heidelberg Tun, is an extremely large wine vat conta",
+          0.04853742569684982
+        ],
+        [
+          "Arrowhead (Herman Melville House)\n\nArrowhead, also known as the Herman Melville House, is a historic",
+          0.061643924564123154
+        ],
+        [
+          "Nathaniel Hawthorne\n\nNathaniel Hawthorne (July 4, 1804 \u2013 May 19, 1864) was an American novelist and ",
+          0.04167485982179642
+        ],
+        [
+          "New Bedford Whaling Museum\n\nThe New Bedford Whaling Museum is a museum in New Bedford, Massachusetts",
+          0.0243893601000309
+        ],
+        [
+          "Doug's 1st Movie\n\nDoug's 1st Movie is a 1999 American animated comedy film based on the Disney-produ",
+          0.044855765998363495
+        ],
+        [
+          "Dopey Dicks\n\nDopey Dicks is a 1950 short subject directed by Edward Bernds starring American slapsti",
+          0.07451783120632172
+        ],
+        [
+          "Frank Dillane\n\nFrank Stephenson Dillane (born 21 April 1991) is an English actor and musician. He is",
+          -0.0021520392037928104
+        ],
+        [
+          "Patrick Summers\n\nPatrick Summers (born August 14, 1963) is an American conductor best known for his ",
+          0.036305468529462814
+        ],
+        [
+          "Wild animal suffering\n\nWild animal suffering is the suffering experienced by nonhuman animals living",
+          0.013817726634442806
+        ],
+        [
+          "Ariel Sands\n\nAriel Sands is the pseudonymous author of the sadomasochistic novel \"Never the Face\". S",
+          0.055230315774679184
+        ],
+        [
+          "Dana Scully\n\nDr. Dana Katherine Scully, MD, is a fictional character and one of the two protagonists",
+          -0.035708632320165634
+        ],
+        [
+          "Douglas Moore\n\nDouglas Stuart Moore (August 10, 1893 \u2013 July 25, 1969) was an American composer, song",
+          0.04341041296720505
+        ],
+        [
+          "William Hootkins\n\nWilliam Michael \"Hoot\" Hootkins (July 5, 1948 \u2013 October 23, 2005) was an American ",
+          0.0451655276119709
+        ],
+        [
+          "Sean Panikkar\n\nSean Panikkar (born September 17, 1981) is an American operatic tenor. He has perform",
+          -0.01072358712553978
+        ],
+        [
+          "Or, The Whale\n\nOr, The Whale was a San Francisco based Americana band, formed in 2006. The group rel",
+          0.08473241329193115
+        ],
+        [
+          "Flask Glacier\n\nFlask Glacier (), is a gently-sloping glacier, long, flowing east from Bruce Plateau ",
+          0.06457708775997162
+        ],
+        [
+          "Moby Dick (disambiguation)\n\nMoby-Dick is an 1851 novel by Herman Melville.\n\"Moby Dick\" may also refe",
+          0.15795361995697021
+        ],
+        [
+          "John Moschitta Jr.\n\nJohn Moschitta Jr. (born August 6, 1954), also known as \"Motormouth\" John Moschi",
+          -0.009459806606173515
+        ],
+        [
+          "Beyond the Sea (The X-Files)\n\n\"Beyond the Sea\" is the thirteenth episode of the first season of the ",
+          0.006189546547830105
+        ],
+        [
+          "New Bedford, Massachusetts\n\nNew Bedford (Massachusett: ) is a city in Bristol County, Massachusetts,",
+          0.05222626030445099
+        ],
+        [
+          "Gillian Anderson\n\nGillian Leigh Anderson ( ; born August 9, 1968) is an American actress. Her credit",
+          -0.017883265390992165
+        ],
+        [
+          "Expanded Books\n\nThe Expanded Books Project was a project by The Voyager Company during 1991, that in",
+          0.05734197422862053
+        ],
+        [
+          "Harvard\u2013Yale football rivalry\n\nThe Harvard\u2013Yale football rivalry is renewed annually with The Game, ",
+          -0.001448310911655426
+        ],
+        [
+          "Philip Jos\u00e9 Farmer\n\nPhilip Jos\u00e9 Farmer (January 26, 1918 \u2013 February 25, 2009) was an American author",
+          0.06921698898077011
+        ],
+        [
+          "Melville Glacier\n\nMelville Glacier () is a glacier, long, between Mapple Glacier and Pequod Glacier ",
+          0.07177776098251343
+        ],
+        [
+          "Whale\n\nWhales are a widely distributed and diverse group of fully aquatic placental marine mammals. ",
+          0.04222946614027023
+        ],
+        [
+          "Moby\n\nRichard Melville Hall (born September 11, 1965), known professionally as Moby, is an American ",
+          0.06158754229545593
+        ],
+        [
+          "Herman Melville\n\nHerman Melville (born Melvill; August 1, 1819\u00a0\u2013 September 28, 1891) was an American",
+          0.10865603387355804
+        ],
+        [
+          "Jake Heggie\n\nJake Heggie (born March 31, 1961) is an American composer of opera, vocal, orchestral, ",
+          0.012097278609871864
+        ],
+        [
+          "American literature\n\nAmerican literature is literature written or produced in the United States of A",
+          0.08786499500274658
+        ],
+        [
+          "English literature\n\nEnglish literature is literature written in the English language from United Kin",
+          0.04666334390640259
+        ],
+        [
+          "The Underground Railroad (novel)\n\nThe Underground Railroad is a historical fiction novel by American",
+          0.025690944865345955
+        ],
+        [
+          "Self-Reliance\n\n\"Self-Reliance\" is an 1841 essay written by American transcendentalist philosopher Ra",
+          0.01864851638674736
+        ],
+        [
+          "House Made of Dawn/Analysis\n\nIdentity.\nThis section focuses on the novel's thematic center: the prob",
+          0.04750077426433563
+        ],
+        [
+          "Moby-Dick (opera)\n\nMoby-Dick is an American opera in two acts, with music by Jake Heggie and librett",
+          0.09625579416751862
+        ],
+        [
+          "Thomas ap Catesby Jones\n\nThomas \"ap\"\u00a0Catesby Jones (24 April 1790 \u2013 30 May 1858) was a U.S. Navy com",
+          0.015437544323503971
+        ],
+        [
+          "Mocha Island\n\nMocha Island ( ) is a small Chilean island located west of the coast of Arauco Provinc",
+          0.010797766968607903
+        ],
+        [
+          "Livyatan\n\nLivyatan is an extinct genus of macroraptorial sperm whale containing one known species: L",
+          0.08821192383766174
+        ],
+        [
+          "The Fall of the House of Usher\n\n\"The Fall of the House of Usher\" is a short story by American writer",
+          0.028966106474399567
+        ],
+        [
+          "Commissions and Fees\n\n\"Commissions and Fees\" is the twelfth and episode of the fifth season of the A",
+          0.016030507162213326
+        ],
+        [
+          "Walter E. Bezanson\n\nWalter E. Bezanson (June 19, 1911 Needham, MassachusettsFebruary 5, 2011 Saint P",
+          0.09174861013889313
+        ],
+        [
+          "Elaine J. McCarthy\n\nElaine J. McCarthy (born May 11, 1966) is an American projection and video desig",
+          0.007466982118785381
+        ],
+        [
+          "Captain Ahab\n\nCaptain Ahab is a fictional character and one of the main protagonists in Herman Melvi",
+          0.1021665558218956
+        ],
+        [
+          "Shallows\n\nShallows (1984) is a novel by Australian author Tim Winton. It won the 1984 Miles Franklin",
+          0.059188246726989746
+        ],
+        [
+          "Queequeg\n\nQueequeg is a character in the 1851 novel \"Moby-Dick\" by American author Herman Melville. ",
+          0.10667799413204193
+        ],
+        [
+          "Benito Cereno\n\n\"Benito Cereno\" is a novella by Herman Melville, a fictionalized account about the re",
+          0.0735781341791153
+        ],
+        [
+          "Revolver (Beatles album)\n\nRevolver is the seventh studio album by the English rock band the Beatles.",
+          0.028106126934289932
+        ],
+        [
+          "Queen Mab\n\nQueen Mab is a fairy referred to in William Shakespeare's play \"Romeo and Juliet\", where ",
+          0.039532434195280075
+        ],
+        [
+          "Elstree Studios (Shenley Road)\n\nElstree Studios on Shenley Road, Borehamwood, Hertfordshire is a Bri",
+          0.0020681307651102543
+        ],
+        [
+          "Bible code\n\nThe Bible code (, ), also known as the Torah code, is a purported set of encoded words w",
+          0.04682100936770439
+        ],
+        [
+          "Bolt (cloth)\n\nA bolt is a piece of cloth woven on a loom or created by a knitting machine, as it is ",
+          0.009162836708128452
+        ],
+        [
+          "Ron Howard\n\nRonald William Howard (born March 1, 1954) is an American director, producer, screenwrit",
+          0.02209855243563652
+        ],
+        [
+          "Captain Ahab (disambiguation)\n\nCaptain Ahab was the captain of the \"Pequod\" in Herman Melville's 185",
+          0.083999402821064
+        ],
+        [
+          "Enoch Mudge\n\nEnoch Mudge (1776\u20131850) was the first native New Englander to be ordained as a Methodis",
+          0.051210299134254456
+        ],
+        [
+          "Orcas in popular culture\n\nOrcas, also known as Killer whales, have appeared in several movies and ma",
+          0.0917356088757515
+        ],
+        [
+          "The Sea Raiders\n\n\"The Sea Raiders\" is a short story by H. G. Wells, first published in 1896 in \"The ",
+          0.08782436698675156
+        ],
+        [
+          "The Man Who Studied Yoga\n\n\"The Man Who Studied Yoga\", a novella by Norman Mailer written in 1952, wa",
+          0.04495740681886673
+        ],
+        [
+          "Godzilla (1998 film)\n\nGodzilla is a 1998 American monster film directed and co-written by Roland Emm",
+          -0.00842501875013113
+        ],
+        [
+          "Coney Island\n\nConey Island is a peninsular neighborhood and entertainment area in the southwestern s",
+          0.007633938919752836
+        ],
+        [
+          "Nova (novel)\n\nN\u043eva is a science fiction novel by American writer Samuel R. Delany and published in 1",
+          0.06476721167564392
+        ],
+        [
+          "Henderson Island (Pitcairn Islands)\n\nHenderson Island is an uninhabited island in the south Pacific ",
+          0.013840300031006336
+        ],
+        [
+          "Jaws (novel)\n\nJaws is a 1974 novel by American writer Peter Benchley. It tells the story of a great ",
+          0.044714611023664474
+        ],
+        [
+          "Utah Opera\n\nThe Utah Opera is an American opera company that has been merged with Utah Symphony sinc",
+          -0.0031998511403799057
+        ],
+        [
+          "Matilda (1996 film)\n\nMatilda is a 1996 American fantasy comedy film co-produced and directed by Dann",
+          0.03748694434762001
+        ],
+        [
+          "Mount Fedallah\n\nMount Fedallah () is a mountain approximately high, situated east of the Pip Cliffs,",
+          0.023545602336525917
+        ],
+        [
+          "American Gothic fiction\n\nAmerican gothic fiction is a subgenre of gothic fiction. Elements specific ",
+          0.10377849638462067
+        ],
+        [
+          "Pequod Mountain\n\nPequod Mountain is a summit in British Columbia, Canada.\nDescription.\nPequod Mounta",
+          0.05432943254709244
+        ],
+        [
+          "Raymond Weaver\n\nRaymond Melbourne Weaver (1888 \u2013 April 4, 1948) was a professor of English and compa",
+          0.07120519876480103
+        ],
+        [
+          "The Doors of His Face, the Lamps of His Mouth\n\n\"The Doors of His Face, the Lamps of His Mouth\" is a ",
+          0.07634487748146057
+        ],
+        [
+          "Moskstraumen\n\nThe Moskstraumen or Moskenstraumen is a system of tidal eddies and whirlpools, one of ",
+          0.061974357813596725
+        ],
+        [
+          "Bildad Peak\n\nBildad Peak () is a conspicuous snow-capped peak west of Spouter Peak on the south side",
+          0.06566232442855835
+        ],
+        [
+          "Orson Welles\n\nGeorge Orson Welles (May 6, 1915\u00a0\u2013 October 10, 1985) was an American actor, director, ",
+          0.04193072021007538
+        ],
+        [
+          "New Holland (Australia)\n\nNew Holland () is a historical European name for mainland Australia. \nThe n",
+          0.006698910146951675
+        ],
+        [
+          "Library Company of Philadelphia\n\nThe Library Company of Philadelphia (LCP) is a non-profit organizat",
+          0.04905591160058975
+        ],
+        [
+          "Khan Noonien Singh\n\nKhan Noonien Singh is a fictional character in the \"Star Trek\" science fiction f",
+          -0.0021516266278922558
+        ],
+        [
+          "Bleach bypass\n\nBleach bypass, also known as skip bleach or silver retention, is a chemical effect wh",
+          -0.010075357742607594
+        ],
+        [
+          "Redburn\n\nRedburn: His First Voyage is the fourth book by the American writer Herman Melville, first ",
+          0.07309423387050629
+        ],
+        [
+          "Benjamin Brandreth\n\nBenjamin Brandreth (June 23, 1809 \u2013 February 18, 1880) was a pioneer in the earl",
+          0.01112125813961029
+        ],
+        [
+          "Joyce Sparer Adler\n\nJoyce Sparer Adler (December 2, 1915 \u2013 September 13, 1999) was an American criti",
+          0.042565036565065384
+        ],
+        [
+          "Voeltzkowia mobydick\n\nVoeltzkowia mobydick is a species of mermaid skink, a lizard in the family Sci",
+          0.07196053862571716
+        ],
+        [
+          "Skiff\n\nA skiff is any of a variety of essentially unrelated styles of small boats. Traditionally, th",
+          0.03424966335296631
+        ],
+        [
+          "Encyclopedic novel\n\nThe encyclopedic novel is a literary concept popularised by Edward Mendelson in ",
+          0.1061100959777832
+        ],
+        [
+          "Moby Dick (Rhine)\n\nMoby Dick (\"Willi de Waal\" in the Netherlands) was a beluga, or white whale, that",
+          0.09998434036970139
+        ],
+        [
+          "Bruce Sterling\n\nMichael Bruce Sterling (born April 14, 1954) is an American science fiction author k",
+          0.08800006657838821
+        ],
+        [
+          "Zlatko Gorjan\n\nZlatko Gorjan (15 July 1901 \u2013 21 June 1976) was a notable Croatian and Yugoslav trans",
+          0.02314162068068981
+        ],
+        [
+          "Grace McCleen\n\nGrace McCleen (born 1981) is a British novelist. She has won the Desmond Elliott Priz",
+          0.04149287939071655
+        ],
+        [
+          "Toothed whale\n\nThe toothed whales (also called odontocetes, systematic name Odontoceti) are a parvor",
+          0.011651858687400818
+        ],
+        [
+          "In the Heart of the Sea (film)\n\nIn the Heart of the Sea is a 2015 historical adventure-drama film di",
+          0.08008900284767151
+        ],
+        [
+          "John Amis\n\nJohn Preston Amis (17 June 1922 \u2013 1 August 2013) was a British broadcaster, classical mus",
+          0.05054793506860733
+        ],
+        [
+          "John Barrymore\n\nJohn Barrymore (born John Sidney Blyth; February 14 or 15, 1882 \u2013 May 29, 1942) was ",
+          0.03420940041542053
+        ],
+        [
+          "Dallas Opera\n\nThe Dallas Opera is an American opera company located in Dallas, Texas. The company pe",
+          0.023954221978783607
+        ],
+        [
+          "Violence in literature\n\nViolence in literature refers to the recurrent use of violence as a storytel",
+          0.09170816838741302
+        ],
+        [
+          "Bang (The Good Wife)\n\n\"Bang\" is the fifteenth episode of the first season of the American legal dram",
+          -0.01596435159444809
+        ],
+        [
+          "Seamen's Bethel\n\nThe Seamen's Bethel (or Seaman's Bethel) is a chapel in New Bedford, Massachusetts,",
+          0.07901927828788757
+        ],
+        [
+          "Porphyrios (whale)\n\nPorphyrios (Greek: \u03a0\u03bf\u03c1\u03c6\u03cd\u03c1\u03b9\u03bf\u03c2) was a large whale that harassed and sank ships in ",
+          0.03640047460794449
+        ],
+        [
+          "Jeremiah N. Reynolds\n\nJeremiah N. Reynolds (fall 1799 \u2013 August 25, 1858), also known as J. N. Reynol",
+          0.07318997383117676
+        ],
+        [
+          "Harrison M. Hayford\n\nHarrison Mosher Hayford (b. Belfast, Maine 1 November 1916 - d. 10 December 200",
+          0.05589582771062851
+        ],
+        [
+          "The Snow-Image, and Other Twice-Told Tales\n\nThe Snow-Image, and Other Twice-Told Tales is a collecti",
+          0.052736371755599976
+        ],
+        [
+          "Leviathan (Mastodon album)\n\nLeviathan is the second album by American heavy metal band Mastodon, rel",
+          0.0971294716000557
+        ],
+        [
+          "Moby Dick (2011 film)\n\nMoby Dick (Korean: \ubaa8\ube44\ub515; RR: Mobidik) is a 2011 South Korean thriller written ",
+          0.11301721632480621
+        ],
+        [
+          "Stuttering in popular culture\n\nThere are many references to stuttering (also called stammering) in p",
+          0.014846069738268852
+        ],
+        [
+          "Sarah Morewood\n\nSarah Morewood (1823\u20131863) was a poet and literary figure who developed a close rela",
+          0.0715315192937851
+        ],
+        [
+          "Iron Crown\n\nThe Iron Crown (; ; ; ) is a relic and may be one of the oldest royal insignia of Christ",
+          -0.012284505181014538
+        ],
+        [
+          "Capitaine Achab\n\nCapitaine Achab (in English, \"Captain Ahab\") is a 2004 French short film directed b",
+          0.09986203163862228
+        ],
+        [
+          "Whaler\n\nA whaler or whaling ship is a specialized vessel, designed or adapted for whaling: the catch",
+          0.08872603625059128
+        ],
+        [
+          "Prosthetics in fiction\n\nProsthetics, the artificial replacement of organic limbs or organs, often pl",
+          0.0365820974111557
+        ],
+        [
+          "Gabriel Peak (Antarctica)\n\nGabriel Peak () is a peak, high, at the confluence of Starbuck Glacier an",
+          0.059504084289073944
+        ],
+        [
+          "St. Elmo's fire\n\nSt. Elmo's fire\u2014also called Witchfire or Witch's Fire\u2014is a weather phenomenon in wh",
+          0.008492106571793556
+        ],
+        [
+          "Laurie Anderson\n\nLaurel Philips Anderson (born June 5, 1947), known as Laurie Anderson, is an Americ",
+          -0.006660508923232555
+        ],
+        [
+          "A Series of Unfortunate Events\n\nA Series of Unfortunate Events is a series of thirteen children's no",
+          0.04056572914123535
+        ],
+        [
+          "Anak\n\nAnak (; , homophone to a word for \"giant, long neck, necklace\"; ) is a figure in the Hebrew Bi",
+          0.024101316928863525
+        ],
+        [
+          "Visionary architecture\n\nVisionary architecture is a design that only exists on paper or displays ide",
+          0.052698954939842224
+        ],
+        [
+          "Andrew Delbanco\n\nAndrew H. Delbanco (born 1952) is the Alexander Hamilton Professor of American Stud",
+          0.05506967753171921
+        ],
+        [
+          "East Hampton (town), New York\n\nThe Town of East Hampton is located in southeastern Suffolk County, N",
+          -0.001153759192675352
+        ],
+        [
+          "The Day the Earth Stood Stupid\n\n\"The Day the Earth Stood Stupid\" is the seventh episode in season th",
+          -0.0019295383244752884
+        ],
+        [
+          "Patent medicine\n\nA patent medicine, sometimes called a proprietary medicine, is an over-the-counter ",
+          0.02018483728170395
+        ],
+        [
+          "Writer's block\n\nWriter's block is a non-medical condition, primarily associated with writing, in whi",
+          0.061689961701631546
+        ],
+        [
+          "Hawthorne and His Mosses\n\n\"Hawthorne and His Mosses\" (1850) is an essay and critical review by Herma",
+          0.06297111511230469
+        ],
+        [
+          "Arion Press\n\nThe Arion Press in the United States book publishing company founded in San Francisco i",
+          0.04059369117021561
+        ],
+        [
+          "Book of Wisdom\n\nThe Book of Wisdom, or the Wisdom of Solomon, is a Jewish work written in Greek and ",
+          0.060313545167446136
+        ],
+        [
+          "The Adventures of Augie March\n\nThe Adventures of Augie March is a picaresque novel by Saul Bellow, p",
+          0.046337954699993134
+        ],
+        [
+          "William Shakespeare\n\nWilliam Shakespeare ( 26 April 1564 \u2013 23 April 1616) was an English playwright,",
+          0.02093840204179287
+        ],
+        [
+          "Michael Patrick Hearn\n\nMichael Patrick Hearn is an American literary scholar as well as a man of let",
+          0.08665198087692261
+        ],
+        [
+          "Moby Dick (band)\n\nMoby Dick is a notable Serbian pop-dance band. It is named for the well-known nove",
+          0.11920982599258423
+        ],
+        [
+          "George Lillie Craik\n\nGeorge Lillie Craik (1798\u20131866) was a Scottish writer and literary critic.\nLife",
+          0.08438307046890259
+        ],
+        [
+          "M\u00f6bius Dick (Futurama)\n\n\"M\u00f6bius Dick\" is the fifteenth episode of the sixth season of the animated s",
+          0.08849859237670898
+        ],
+        [
+          "Douglas Darden\n\nJoseph Douglas Darden (October 20, 1951 \u2013 April 3, 1996) was an American architectur",
+          0.023105399683117867
+        ],
+        [
+          "Sperm whale\n\nThe sperm whale or cachalot (Physeter macrocephalus) is the largest of the toothed whal",
+          0.03284416347742081
+        ],
+        [
+          "Fr\u00e9d\u00e9ric Cuvier\n\nGeorges-Fr\u00e9d\u00e9ric Cuvier (28 June 1773 \u2013 24 July 1838) was a French zoologist and pa",
+          0.06402438879013062
+        ],
+        [
+          "Peleg\n\nPeleg (, in pausa , \"division\"; ) is mentioned in the Hebrew Bible as one of the two sons of ",
+          0.030419938266277313
+        ],
+        [
+          "Studio 360\n\nStudio 360 was an American weekly public radio program about the arts and culture hosted",
+          0.04243423789739609
+        ],
+        [
+          "Pacific Vortex!\n\nPacific Vortex! is an adventure novel by Clive Cussler. Though not the first book t",
+          0.02370520308613777
+        ],
+        [
+          "Mount Greylock\n\nMount Greylock is a mountain located in the northwest corner of Massachusetts and is",
+          -0.007592380978167057
+        ],
+        [
+          "Herman Melville (book)\n\nHerman Melville is a biography of the American author Herman Melville by Lew",
+          0.09270048141479492
+        ],
+        [
+          "Reptil\n\nReptil is a superhero figure and character appearing in American comic books published by Ma",
+          -0.022570081055164337
+        ],
+        [
+          "The Confidence-Man\n\nThe Confidence-Man: His Masquerade, first published in New York on April Fool's ",
+          0.08050835132598877
+        ],
+        [
+          "Merton Sealts\n\nMerton M. Sealts Jr. (December 8, 1915 \u2013 June 4, 2000) was a scholar of American lite",
+          0.06098276004195213
+        ],
+        [
+          "Ishmael (Moby-Dick)\n\nIshmael is a character in Herman Melville's \"Moby-Dick\" (1851), which opens wit",
+          0.1237322986125946
+        ],
+        [
+          "Cormac McCarthy\n\nCormac McCarthy (born Charles Joseph McCarthy Jr., July 20, 1933) is an American wr",
+          0.04170632362365723
+        ],
+        [
+          "Kevin McClory\n\nKevin O'Donovan McClory (8 June 1924 \u2013 20 November 2006) was an Irish screenwriter, f",
+          0.04591650888323784
+        ],
+        [
+          "Stacy Makishi\n\nStacy Makishi is a Hawaiian-born performance artist, physical theatre and live art sp",
+          0.016400692984461784
+        ],
+        [
+          "MS. Found in a Bottle\n\n\"MS. Found in a Bottle\" is an 1833 short story by American writer Edgar Allan",
+          0.05573306605219841
+        ],
+        [
+          "Channel Islands\n\nThe Channel Islands are an archipelago in the English Channel, off the French coast",
+          0.021679772064089775
+        ],
+        [
+          "Moby Dick (1956 film)\n\nMoby Dick is a 1956 color film adaptation of Herman Melville's 1851 novel \"Mo",
+          0.11489833146333694
+        ],
+        [
+          "Alex Ni\u00f1o\n\nAlex Ni\u00f1o (born May 1, 1940) is a Filipino comics artist best known for his work for the ",
+          0.019322462379932404
+        ],
+        [
+          "The Real\n\nIn continental philosophy, the Real refers to the remainder of reality that cannot be expr",
+          0.11338554322719574
+        ],
+        [
+          "Between the Lions\n\nBetween the Lions is an American animated/live-action/puppet children's televisio",
+          0.023783046752214432
+        ],
+        [
+          "New Bedford Historic District\n\nThe New Bedford Historic District is a National Historic Landmark Dis",
+          0.014388708397746086
+        ],
+        [
+          "Helen Knopper\n\nHelen Knopper (18 June 1934 \u2013 7 December 2022) was a Dutch writer and translator.\nShe",
+          0.06712779402732849
+        ],
+        [
+          "Sena Jeter Naslund\n\nSena Jeter Naslund (born June 28, 1942) is an American writer. She has published",
+          0.07574044167995453
+        ],
+        [
+          "Stephen Costello\n\nStephen John Costello (born September 29, 1981 in Philadelphia) is an American ope",
+          0.056329675018787384
+        ],
+        [
+          "Sailors' Snug Harbor\n\nSailors' Snug Harbor, also known as Sailors Snug Harbor and informally as Snug",
+          0.01233175490051508
+        ],
+        [
+          "Juli Crockett\n\nJuli Crockett is an American playwright and theater director, retired professional bo",
+          0.08905884623527527
+        ],
+        [
+          "Gather Her Round\n\nGather Her Round is an urban fantasy novel by American writer Alex Bledsoe, first ",
+          0.01563410833477974
+        ],
+        [
+          "Gilbert Brown Wilson\n\nGilbert Brown Wilson (1907\u20131991), best known as \"Gil Wilson,\" was an American ",
+          0.049974314868450165
+        ],
+        [
+          "The Short Fiction of Norman Mailer\n\nThe Short Fiction of Norman Mailer is a 1967 anthology of short ",
+          0.06195126473903656
+        ],
+        [
+          "Norman D. Golden II\n\nNorman D. Golden II (born April 7, 1984) is an American former actor best known",
+          0.023615607991814613
+        ],
+        [
+          "The Encantadas\n\n\"The Encantadas, or Enchanted Isles\" is a novella by American author Herman Melville",
+          0.05778626352548599
+        ],
+        [
+          "Censorship by Apple\n\nCensorship by Apple refers to Apple Inc.'s removal, omission, or disruption of ",
+          0.07655274868011475
+        ],
+        [
+          "Romance (prose fiction)\n\nThe type of romance considered here is mainly the genre of novel defined by",
+          0.10943668335676193
+        ],
+        [
+          "Essex (whaleship)\n\nEssex was an American whaling ship from Nantucket, Massachusetts, which was launc",
+          0.08273942768573761
+        ],
+        [
+          "Diatribe of a Mad Housewife\n\n\"Diatribe of a Mad Housewife\" is the tenth episode of the fifteenth sea",
+          0.03304625302553177
+        ],
+        [
+          "Pequot Lakes, Minnesota\n\nPequot Lakes ( ) is a city in Crow Wing County, Minnesota, United States. T",
+          0.07042151689529419
+        ],
+        [
+          "George O'Hara (actor)\n\nGeorge O'Hara (born George Bolger, February 22, 1899 \u2013 October 16, 1966) was ",
+          0.04865211993455887
+        ],
+        [
+          "The Whale (The Office)\n\n\"The Whale\" is the seventh episode of the ninth season of the American comed",
+          0.031688421964645386
+        ],
+        [
+          "Romanticism\n\nRomanticism (also known as the Romantic movement or Romantic era) was an artistic, lite",
+          0.059504151344299316
+        ],
+        [
+          "Mark Z. Danielewski\n\nMark Z. Danielewski (; born March 5, 1966) is an American fiction author. He is",
+          0.07523152977228165
+        ],
+        [
+          "Adaptations of Moby-Dick\n\n\"Moby-Dick\" is an 1851 novel by Herman Melville that describes the voyage ",
+          0.10922178626060486
+        ],
+        [
+          "John Henry Days\n\nJohn Henry Days is a 2001 novel by American author Colson Whitehead. This is his se",
+          0.04810014367103577
+        ],
+        [
+          "Phil Hall (US writer)\n\nPhil Hall (born 1964) is an American writer and film critic.\nWriting.\nHall is",
+          0.0907035693526268
+        ],
+        [
+          "Remix culture\n\nRemix culture, sometimes read-write culture, is a term describing a society that allo",
+          0.045093853026628494
+        ],
+        [
+          "Jaws (film)\n\nJaws is a 1975 American thriller film directed by Steven Spielberg, based on the 1974 n",
+          0.02668165974318981
+        ],
+        [
+          "Swiss Army knife\n\nThe Swiss Army knife is a multi-tool pocketknife manufactured by Victorinox. The t",
+          0.025870226323604584
+        ],
+        [
+          "Jonah\n\nJonah or Jonas, son of Amittai, is a prophet in the Hebrew Bible from Gath-hepher of the nort",
+          0.06410059332847595
+        ],
+        [
+          "Albatross (metaphor)\n\nThe word albatross is sometimes used metaphorically to mean a psychological bu",
+          0.10270528495311737
+        ],
+        [
+          "Lucy Thurber\n\nLucy Thurber is an American playwright based in New York City. She is the recipient of",
+          0.031646229326725006
+        ],
+        [
+          "Roy Thomas\n\nRoy William Thomas Jr. (born November 22, 1940) is an American comic book writer and edi",
+          -0.002576790750026703
+        ],
+        [
+          "Billy Budd\n\nBilly Budd, Sailor (An Inside Narrative) is a novella by American writer Herman Melville",
+          0.07140560448169708
+        ],
+        [
+          "Pequod (Moby-Dick)\n\nPequod is a fictional 19th-century Nantucket whaling ship that appears in the 18",
+          0.10189372301101685
+        ],
+        [
+          "TPACKing for a Wonderful Educational Trip/Group 2\n\n== TPACKing at BMK School ==&lt;br&gt;American Li",
+          0.0619816780090332
+        ],
+        [
+          "The Whale (2022 film)\n\nThe Whale is a 2022 American psychological drama film directed by Darren Aron",
+          0.041747789829969406
+        ],
+        [
+          "Benedict Fitzgerald\n\nBenedict Fitzgerald (born 1949) is an American screenwriter who co-wrote the sc",
+          0.063609778881073
+        ],
+        [
+          "Jay Hunter Morris\n\nJay Hunter Morris (born July 3, 1963) is an American operatic tenor. He is best k",
+          -0.006726579274982214
+        ],
+        [
+          "Classics Illustrated\n\nClassics Illustrated is an American comic book/magazine series featuring adapt",
+          0.042640600353479385
+        ],
+        [
+          "Barry Lopez\n\nBarry Holstun Lopez (January 6, 1945\u00a0\u2013 December 25, 2020) was an American author, essay",
+          0.04728386551141739
+        ],
+        [
+          "The View from Pompey's Head\n\nThe View from Pompey's Head is a novel by American writer Hamilton Bass",
+          0.08124630153179169
+        ],
+        [
+          "Moby-Dick (2019 musical)\n\nMoby-Dick is a stage musical in four parts with lyrics, music and book by ",
+          0.1161314845085144
+        ],
+        [
+          "Daggoo Peak\n\nDaggoo Peak () is a rocky peak, high, situated in southeastern Aristotle Mountains at t",
+          0.062197245657444
+        ],
+        [
+          "William Scoresby\n\nWilliam Scoresby (5 October 178921 March 1857) was an English whaler, Arctic explo",
+          0.0153130441904068
+        ],
+        [
+          "Father Mapple\n\nFather Mapple is a fictional character in Herman Melville's novel \"Moby-Dick\" (1851).",
+          0.10388164222240448
+        ],
+        [
+          "Vlasina Lake\n\nVlasina Lake () is a semi-artificial lake in Southeast Serbia. Lying at an altitude of",
+          -0.012537496164441109
+        ],
+        [
+          "Nathan Daboll\n\nNathan Daboll ( \u2013 March 9, 1818) was an American teacher who wrote the mathematics te",
+          0.03177209943532944
+        ],
+        [
+          "A Wild Sheep Chase\n\n(literally An Adventure Concerning Sheep) is the third novel by Japanese author ",
+          0.039330147206783295
+        ],
+        [
+          "Whale Adventure\n\nWhale Adventure is a 1960 children's book by the Canadian-born American author Will",
+          0.09283088147640228
+        ],
+        [
+          "Sebastian Armesto\n\nSebastian Felipe Xavier Fern\u00e1ndez-Garcia Armesto (born 3 June 1982) is a British ",
+          0.03771347180008888
+        ],
+        [
+          "Henderson Island (Pitcairn Islands)\n\nHenderson Island (formerly also San Juan Bautista and Elizabeth",
+          0.01695755124092102
+        ],
+        [
+          "Gene Scheer\n\nGene Scheer (born April 28, 1958) is an American songwriter, librettist and lyricist. B",
+          0.06238974258303642
+        ],
+        [
+          "Calgary Opera\n\nCalgary Opera is a Canadian opera company based in Calgary, Alberta. The company has ",
+          -0.023662574589252472
+        ],
+        [
+          "Mardi\n\nMardi: and a Voyage Thither is the third book by American writer Herman Melville, first publi",
+          0.10380252450704575
+        ],
+        [
+          "Hershel Parker\n\nHershel Parker is an American professor of English and literature, noted for his res",
+          0.08810590207576752
+        ],
+        [
+          "Thomas Nickerson\n\nThomas Gibson Nickerson (March 20, 1805 \u2013 February 7, 1883) was an American sailor",
+          0.09073179960250854
+        ],
+        [
+          "Anthony Etherin\n\nAnthony Etherin (born 2 September 1981) is a British experimental formal poet and p",
+          0.05495254695415497
+        ],
+        [
+          "Fountain of Arethusa\n\nThe Fountain of Arethusa (, ) is a natural fountain on the island of Ortygia i",
+          0.08577141165733337
+        ],
+        [
+          "White-Jacket\n\nWhite-Jacket; or, The World in a Man-of-War is the fifth book by American writer Herma",
+          0.07369232177734375
+        ],
+        [
+          "Lee shore\n\nA lee shore, sometimes also called a leeward ( shore, or more commonly ), is a nautical t",
+          0.028887061402201653
+        ],
+        [
+          "Giorgio Federico Ghedini\n\nGiorgio Federico Ghedini (11 July 189225 March 1965) was an Italian compos",
+          0.027701523154973984
+        ],
+        [
+          "Moby Dick Mountain\n\nMoby Dick Mountain is a summit in British Columbia, Canada.\nDescription.\nMoby Di",
+          0.09448601305484772
+        ],
+        [
+          "Isle of the Cross\n\n\"Isle of the Cross\" () is a possible unpublished and lost work by Herman Melville",
+          0.08389249444007874
+        ],
+        [
+          "Dave Malloy\n\nDave Malloy (born January 4, 1976) is an American composer, playwright, lyricist, and a",
+          0.08420371264219284
+        ],
+        [
+          "Procopius\n\nProcopius of Caesarea ( \"Prok\u00f3pios ho Kaisare\u00fas\"; ; \u2013 565) was a prominent late antique G",
+          0.013656743802130222
+        ],
+        [
+          "Leviathan\n\nLeviathan ( ; ) is a sea serpent noted in theology and mythology. It is referenced in sev",
+          0.05718495696783066
+        ],
+        [
+          "Mattapoisett\n\nMattapoisett is a town in Plymouth County, Massachusetts, United States. The populatio",
+          0.05837321653962135
+        ],
+        [
+          "History of whaling\n\nThis article discusses the history of whaling from prehistoric times up to the c",
+          0.053668953478336334
+        ],
+        [
+          "King in Black\n\nKing in Black is a comic book event written by Donny Cates with art by Ryan Stegman, ",
+          0.006444981321692467
+        ],
+        [
+          "Judith Dwan Hallet\n\nJudith Dwan Hallet (born 1941) is an American documentary filmmaker.\nEarly life.",
+          0.0015961779281497002
+        ],
+        [
+          "United States\n\nThe United States of America (U.S.A. or USA), commonly known as the United States (U.",
+          -0.005411235615611076
+        ],
+        [
+          "Fast-Fish and Loose-Fish (Moby-Dick)\n\nFast-Fish and Loose-Fish is chapter 89 of Herman Melville's 18",
+          0.11942505836486816
+        ],
+        [
+          "Bulkington (character)\n\nBulkington is a character in Herman Melville's 1851 novel \"Moby-Dick\". Bulki",
+          0.10083022713661194
+        ],
+        [
+          "Appropriation of knowledge\n\nAppropriation of knowledge is the process of constructing knowledge from",
+          0.11786267906427383
+        ],
+        [
+          "Van Rensselaer family\n\nThe Van Rensselaer family () is a family of Dutch descent that was prominent ",
+          0.0691680759191513
+        ],
+        [
+          "Albinism in popular culture\n\nThe depiction of albinism in popular culture, especially the portrayal ",
+          0.058412715792655945
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Moby-Dick is classified under the genre of symbolic realism.",
+          "sent_idx": 0,
+          "sent": "Moby-Dick is classified under the genre of **symbolic realism**."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Moby-Dick is classified under the genre of symbolic realism.",
+          "sent_idx": 0,
+          "sent": "Moby-Dick is classified under the genre of **symbolic realism**.",
+          "status": "Supported",
+          "max_sim": 0.7329744100570679,
+          "avg_topk_sim": 0.7119291424751282,
+          "topk_sents": [
+            [
+              "Moby-Dick: \\nLiterary works by Garneray.\\nGarneray wrote epic depictions of his adventures",
+              0.7329744100570679
+            ],
+            [
+              "Moby-Dick is \\nLiterary works by Garneray.\\nGarneray wrote epic depictions of his adventures",
+              0.7202258110046387
+            ],
+            [
+              "The Moby-Dick is \\nLiterary works by Garneray.\\nGarneray wrote epic depictions of his adventures.",
+              0.7149640321731567
+            ],
+            [
+              "moby-dick equals \\nLiterary works by Garneray.\\nGarneray wrote epic depictions of his adventures",
+              0.7016066312789917
+            ],
+            [
+              "They conclude that \"different readers in different periods of popular culture have rewritten \"Moby-Dick\"\" to make it a \"true cultural icon\".",
+              0.6898746490478516
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  }
+]

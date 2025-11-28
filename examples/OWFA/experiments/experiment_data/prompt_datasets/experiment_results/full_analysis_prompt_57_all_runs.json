@@ -1,0 +1,511 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 57,
+      "run_id": 0,
+      "timestamp": "2025-10-24T20:42:40.144747",
+      "prompt_data": {
+        "id": 71,
+        "query_category": "Geography",
+        "query_subcategory": "Landforms",
+        "topic": "Sahara Desert",
+        "template": "Name one climate characteristic of {topic}.",
+        "prompt": "Name one climate characteristic of Sahara Desert."
+      },
+      "prompt_hash": "c06dcf17606ce4bf121eef392aec0853"
+    },
+    "system_performance": {
+      "total_runtime": 25.7055082321167,
+      "answer_generation_runtime": 0.1621396541595459,
+      "alignment_consistency_scoring_runtime": 10.80678390711546,
+      "bm25_scoring_sorting_runtime": 0.014208124950528145,
+      "document_retrieval_merging_runtime": 0.6940171793103218,
+      "entity_based_doc_filtering_runtime": 8.077562564983964,
+      "entity_extraction_runtime": 0.012982720509171486,
+      "loading_resources_runtime": 6.939542384818196,
+      "maximal_span_matching_runtime": 1.7127883732318878,
+      "tokenize_answer_runtime": 0.0004935115575790405,
+      "fact_runtime": 0.358778715133667,
+      "halluc_runtime": 4.9128031730651855,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "The Sahara Desert experiences extreme temperature variations, with scorching daytime heat and chilly nighttime temperatures.\n",
+      "entities": [
+        [
+          "daytime",
+          "TIME"
+        ],
+        [
+          "Sahara Desert",
+          "LOC"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ]
+      ],
+      "matched_docs_count": 10,
+      "facts_count": 3,
+      "claims_analyzed": 3,
+      "supported_claims": 0,
+      "unsupported_claims": 3,
+      "support_rate": 0.0,
+      "sentences_with_facts": 3
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Weather of 2010\n\nThe global weather activity of 2010 includes major meteorological events in the Ear",
+          0.054332055151462555
+        ],
+        [
+          "Sahara Desert ant\n\nThe Sahara Desert ant (Cataglyphis bicolor) is a desert-dwelling ant of the genus",
+          0.14284804463386536
+        ],
+        [
+          "Index of Algeria-related articles\n\nArticles (arranged alphabetically) related to Algeria include:\nA.",
+          0.07466958463191986
+        ],
+        [
+          "Cascade, Seattle\n\nCascade is an urban neighborhood abutting Downtown Seattle, Washington, United Sta",
+          -0.016076713800430298
+        ],
+        [
+          "David Happold\n\nDavid Christopher Dawber Happold, (born 19 April 1936 in Salisbury, Wiltshire, Englan",
+          0.053032152354717255
+        ],
+        [
+          "Amazon rainforest\n\nThe Amazon rainforest, also called Amazon jungle or Amazonia, is a moist broadlea",
+          0.02003186009824276
+        ],
+        [
+          "Morocco\n\nKingdom of Morocco, or simply known as Morocco\u00a0(Arabic:\u00a0\u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0645\u063a\u0631\u0628\u064a\u0629\u200e\u200e\u00a0\"al-Mamlakah al-",
+          0.07419687509536743
+        ],
+        [
+          "Unbreakable (TV series)\n\nUnbreakable is a 2008 reality television series presented by explorer Bened",
+          0.034399986267089844
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Sahara Desert experiences extreme temperature variations.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert experiences extreme temperature variations, with scorching daytime heat and chilly nighttime temperatures."
+        },
+        {
+          "fact": "Sahara Desert has scorching daytime heat.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert experiences extreme temperature variations, with scorching daytime heat and chilly nighttime temperatures."
+        },
+        {
+          "fact": "Sahara Desert has chilly nighttime temperatures.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert experiences extreme temperature variations, with scorching daytime heat and chilly nighttime temperatures."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Sahara Desert experiences extreme temperature variations.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert experiences extreme temperature variations, with scorching daytime heat and chilly nighttime temperatures.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.6398558020591736,
+          "avg_topk_sim": 0.5481962561607361,
+          "topk_sents": [
+            [
+              "It primarily inhabits the Sahara Desert and is one of the most heat tolerant animals known to date.",
+              0.6398558020591736
+            ],
+            [
+              "Span_Text: Sahara Desert",
+              0.5859260559082031
+            ],
+            [
+              "They forage for the corpses of insects and other arthropods which have succumbed to the heat stress of their desert environment.\\nWhile no known land animal can live permanently at a temperature over 50\\xa0\u00b0C, Sahara Desert ants can sustain a body temperature above , with surface temperatures of up to .",
+              0.5157313942909241
+            ],
+            [
+              "The Xinjiang, Shanxi, Shaanxi and Hebei regions were already faceing drought and sandstorms earlier this month.\\nA major sandstorms hit both Mauritania, Senegal, the [[Gambia]], [[Guinea Bissau]], [[Guinea]] and inland",
+              0.5021089911460876
+            ],
+            [
+              "Text: Sahara Desert ant\\n\\nThe Sahara Desert ant (Cataglyphis bicolor) is a desert-dwelling ant of the genus \"Cataglyphis\".",
+              0.4973590075969696
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Sahara Desert has scorching daytime heat.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert experiences extreme temperature variations, with scorching daytime heat and chilly nighttime temperatures.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5863129496574402,
+          "avg_topk_sim": 0.5287492275238037,
+          "topk_sents": [
+            [
+              "Span_Text: Sahara Desert",
+              0.5863129496574402
+            ],
+            [
+              "It primarily inhabits the Sahara Desert and is one of the most heat tolerant animals known to date.",
+              0.5707299113273621
+            ],
+            [
+              "Text: Sahara Desert ant\\n\\nThe Sahara Desert ant (Cataglyphis bicolor) is a desert-dwelling ant of the genus \"Cataglyphis\".",
+              0.499272882938385
+            ],
+            [
+              "[[2010 Indian heatwave]] was a period of extremely hot weather occurring during the summer of 2010 in India and much of South Asia.",
+              0.49801427125930786
+            ],
+            [
+              "span_text equals Sahara Desert",
+              0.4894161522388458
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Sahara Desert has chilly nighttime temperatures.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert experiences extreme temperature variations, with scorching daytime heat and chilly nighttime temperatures.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.523051917552948,
+          "avg_topk_sim": 0.48346051573753357,
+          "topk_sents": [
+            [
+              "It primarily inhabits the Sahara Desert and is one of the most heat tolerant animals known to date.",
+              0.523051917552948
+            ],
+            [
+              "Span_Text: Sahara Desert",
+              0.5141132473945618
+            ],
+            [
+              "[[frost]], temperatures of \u22122\\xa0\u00b0C to \u22123\\xa0\u00b0C and a light mist occurred in [[Oxfordshire]] and western [[Northamptonshire]], during the night as a [[cold front]] crossed the UK.",
+              0.4633614420890808
+            ],
+            [
+              "Text: Sahara Desert ant\\n\\nThe Sahara Desert ant (Cataglyphis bicolor) is a desert-dwelling ant of the genus \"Cataglyphis\".",
+              0.46105456352233887
+            ],
+            [
+              "Dangerously heavy snow and temperatures as low as \u221240\\xa0\u00b0C have affected 19 of Mongolia\\'s 21 provinces, with more than 14,000 Mongolian and [[China|Chinese]]",
+              0.455721378326416
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 57,
+      "run_id": 1,
+      "timestamp": "2025-10-24T20:43:04.819272",
+      "prompt_data": {
+        "id": 71,
+        "query_category": "Geography",
+        "query_subcategory": "Landforms",
+        "topic": "Sahara Desert",
+        "template": "Name one climate characteristic of {topic}.",
+        "prompt": "Name one climate characteristic of Sahara Desert."
+      },
+      "prompt_hash": "c06dcf17606ce4bf121eef392aec0853"
+    },
+    "system_performance": {
+      "total_runtime": 24.67424774169922,
+      "answer_generation_runtime": 0.1676163673400879,
+      "alignment_consistency_scoring_runtime": 10.749690867960453,
+      "bm25_scoring_sorting_runtime": 0.01271083578467369,
+      "document_retrieval_merging_runtime": 0.36881786212325096,
+      "entity_based_doc_filtering_runtime": 8.384399415925145,
+      "entity_extraction_runtime": 0.01194547489285469,
+      "loading_resources_runtime": 6.917787861078978,
+      "maximal_span_matching_runtime": 1.201758235692978,
+      "tokenize_answer_runtime": 0.0003542918711900711,
+      "fact_runtime": 0.24502253532409668,
+      "halluc_runtime": 4.9097514152526855,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "The Sahara Desert is known for its extreme temperatures, with very hot days and cold nights.\n",
+      "entities": [
+        [
+          "Sahara Desert",
+          "LOC"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ],
+        [
+          "The Sahara Desert",
+          "LOC"
+        ]
+      ],
+      "matched_docs_count": 13,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 0,
+      "unsupported_claims": 1,
+      "support_rate": 0.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Weather of 2010\n\nThe global weather activity of 2010 includes major meteorological events in the Ear",
+          0.05632884427905083
+        ],
+        [
+          "Sahara Desert ant\n\nThe Sahara Desert ant (Cataglyphis bicolor) is a desert-dwelling ant of the genus",
+          0.13975286483764648
+        ],
+        [
+          "Index of Algeria-related articles\n\nArticles (arranged alphabetically) related to Algeria include:\nA.",
+          0.08255520462989807
+        ],
+        [
+          "Cascade, Seattle\n\nCascade is an urban neighborhood abutting Downtown Seattle, Washington, United Sta",
+          -0.023891111835837364
+        ],
+        [
+          "David Happold\n\nDavid Christopher Dawber Happold, (born 19 April 1936 in Salisbury, Wiltshire, Englan",
+          0.05468036234378815
+        ],
+        [
+          "Amazon rainforest\n\nThe Amazon rainforest, also called Amazon jungle or Amazonia, is a moist broadlea",
+          0.026386544108390808
+        ],
+        [
+          "Morocco\n\nKingdom of Morocco, or simply known as Morocco\u00a0(Arabic:\u00a0\u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0645\u063a\u0631\u0628\u064a\u0629\u200e\u200e\u00a0\"al-Mamlakah al-",
+          0.08004742860794067
+        ],
+        [
+          "Unbreakable (TV series)\n\nUnbreakable is a 2008 reality television series presented by explorer Bened",
+          0.037757664918899536
+        ],
+        [
+          "Sahara desert (ecoregion)\n\nThe Sahara desert, as defined by the World Wide Fund for Nature (WWF), in",
+          0.15005069971084595
+        ],
+        [
+          "Tunisia\n\nTunisia, officially the Republic of Tunisia, is a country in the Arab Maghreb in North Afri",
+          0.07983008027076721
+        ],
+        [
+          "Desertec\n\nDESERTEC is a foundation that promotes the production of renewable energy in deserts. The ",
+          0.10639607906341553
+        ],
+        [
+          "Sahara\n\nThe Sahara, in North Africa, is the largest desert in the world except for Antarctica. The S",
+          0.17634877562522888
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Sahara Desert has extreme temperatures. Sahara Desert has very hot days. Sahara Desert has cold nights.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert is known for its extreme temperatures, with very hot days and cold nights."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Sahara Desert has extreme temperatures. Sahara Desert has very hot days. Sahara Desert has cold nights.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert is known for its extreme temperatures, with very hot days and cold nights.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5761947631835938,
+          "avg_topk_sim": 0.5131036043167114,
+          "topk_sents": [
+            [
+              "It primarily inhabits the Sahara Desert and is one of the most heat tolerant animals known to date.",
+              0.5761947631835938
+            ],
+            [
+              "Text: Sahara Desert ant\\n\\nThe Sahara Desert ant (Cataglyphis bicolor) is a desert-dwelling ant of the genus \"Cataglyphis\".",
+              0.5089871883392334
+            ],
+            [
+              "They forage for the corpses of insects and other arthropods which have succumbed to the heat stress of their desert environment.\\nWhile no known land animal can live permanently at a temperature over 50\\xa0\u00b0C, Sahara Desert ants can sustain a body temperature above , with surface temperatures of up to .",
+              0.5040981769561768
+            ],
+            [
+              "Span_Text: Sahara Desert",
+              0.5040065050125122
+            ],
+            [
+              "The Xinjiang, Shanxi, Shaanxi and Hebei regions were already faceing drought and sandstorms earlier this month.\\nA major sandstorms hit both Mauritania, Senegal, the [[Gambia]], [[Guinea Bissau]], [[Guinea]] and inland",
+              0.47223159670829773
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 57,
+      "run_id": 2,
+      "timestamp": "2025-10-24T20:43:29.540810",
+      "prompt_data": {
+        "id": 71,
+        "query_category": "Geography",
+        "query_subcategory": "Landforms",
+        "topic": "Sahara Desert",
+        "template": "Name one climate characteristic of {topic}.",
+        "prompt": "Name one climate characteristic of Sahara Desert."
+      },
+      "prompt_hash": "c06dcf17606ce4bf121eef392aec0853"
+    },
+    "system_performance": {
+      "total_runtime": 24.721166849136353,
+      "answer_generation_runtime": 0.18152976036071777,
+      "alignment_consistency_scoring_runtime": 10.45152229629457,
+      "bm25_scoring_sorting_runtime": 0.011885454878211021,
+      "document_retrieval_merging_runtime": 0.33213442377746105,
+      "entity_based_doc_filtering_runtime": 7.910006275400519,
+      "entity_extraction_runtime": 0.011731786653399467,
+      "loading_resources_runtime": 6.916302282363176,
+      "maximal_span_matching_runtime": 1.6478227097541094,
+      "tokenize_answer_runtime": 0.0005263499915599823,
+      "fact_runtime": 0.2897772789001465,
+      "halluc_runtime": 4.783467769622803,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "The Sahara Desert experiences extreme temperature fluctuations, with very hot days and cold nights, and minimal precipitation.\n",
+      "entities": [
+        [
+          "nights",
+          "TIME"
+        ],
+        [
+          "Sahara Desert",
+          "LOC"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ]
+      ],
+      "matched_docs_count": 9,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 0,
+      "unsupported_claims": 1,
+      "support_rate": 0.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Weather of 2010\n\nThe global weather activity of 2010 includes major meteorological events in the Ear",
+          0.06958457082509995
+        ],
+        [
+          "Sahara Desert ant\n\nThe Sahara Desert ant (Cataglyphis bicolor) is a desert-dwelling ant of the genus",
+          0.13401159644126892
+        ],
+        [
+          "Index of Algeria-related articles\n\nArticles (arranged alphabetically) related to Algeria include:\nA.",
+          0.07661967724561691
+        ],
+        [
+          "Cascade, Seattle\n\nCascade is an urban neighborhood abutting Downtown Seattle, Washington, United Sta",
+          -0.020899241790175438
+        ],
+        [
+          "David Happold\n\nDavid Christopher Dawber Happold, (born 19 April 1936 in Salisbury, Wiltshire, Englan",
+          0.056488435715436935
+        ],
+        [
+          "Amazon rainforest\n\nThe Amazon rainforest, also called Amazon jungle or Amazonia, is a moist broadlea",
+          0.0216930340975523
+        ],
+        [
+          "Morocco\n\nKingdom of Morocco, or simply known as Morocco\u00a0(Arabic:\u00a0\u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0645\u063a\u0631\u0628\u064a\u0629\u200e\u200e\u00a0\"al-Mamlakah al-",
+          0.0729711651802063
+        ],
+        [
+          "Unbreakable (TV series)\n\nUnbreakable is a 2008 reality television series presented by explorer Bened",
+          0.031230658292770386
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Sahara Desert experiences extreme temperature fluctuations. Sahara Desert has very hot days. Sahara Desert has cold nights. Sahara Desert has minimal precipitation.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert experiences extreme temperature fluctuations, with very hot days and cold nights, and minimal precipitation."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Sahara Desert experiences extreme temperature fluctuations. Sahara Desert has very hot days. Sahara Desert has cold nights. Sahara Desert has minimal precipitation.",
+          "sent_idx": 0,
+          "sent": "The Sahara Desert experiences extreme temperature fluctuations, with very hot days and cold nights, and minimal precipitation.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.47613054513931274,
+          "avg_topk_sim": 0.4407929480075836,
+          "topk_sents": [
+            [
+              "The Xinjiang, Shanxi, Shaanxi and Hebei regions were already faceing drought and sandstorms earlier this month.\\nA major sandstorms hit both Mauritania, Senegal, the [[Gambia]], [[Guinea Bissau]], [[Guinea]] and inland",
+              0.47613054513931274
+            ],
+            [
+              "Span_Text: Sahara Desert",
+              0.461784690618515
+            ],
+            [
+              "On between May 12 and 26, both Mauritania, the S\u00e9n\u00e9gal River Area and neighboring parts of both Senegal and Mali faced both a drought and famine in 2010.\\nJanuary 6\u20139.\\nSnow and fog occurred in Germany from January 3 to 10.",
+              0.4315797686576843
+            ],
+            [
+              "Normally, El Ni\u00f1o brings increased rainfall across the east-central and [[eastern Pacific]], leading to drier than normal conditions over northern Australia, Indonesia and the Philippines.\\nThe storm created historic snowfall totals in the [[Middle Atlantic]] states, rivaling the [[Knickerbocker Storm]] of 1922, as well as extensive flooding and landslides in Mexico.",
+              0.4234273433685303
+            ],
+            [
+              "The heatwave ended in the British Isles and north-west Europe.\\nHeavy storms also hit [[Warsaw]], Vienna and [[Kyiv]] between July 14 and 16.\\nJuly 10\u201314: Middle East.\\nHeavy rain and thunderstorms hit the town of [[Samail]] in Oman\\'s northern coastal mountain range on July 14.",
+              0.41104254126548767
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  }
+]

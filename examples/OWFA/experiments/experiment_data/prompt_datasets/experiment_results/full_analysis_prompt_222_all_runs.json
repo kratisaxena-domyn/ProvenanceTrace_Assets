@@ -1,0 +1,1067 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 222,
+      "run_id": 0,
+      "timestamp": "2025-10-25T19:14:40.982688",
+      "prompt_data": {
+        "id": 152,
+        "query_category": "People",
+        "query_subcategory": "Scientists",
+        "topic": "Marie Curie",
+        "template": "In what year was {topic} born?",
+        "prompt": "In what year was Marie Curie born?"
+      },
+      "prompt_hash": "940392ee6968af6cc45701fd883f84c5"
+    },
+    "system_performance": {
+      "total_runtime": 44.93962645530701,
+      "answer_generation_runtime": 0.1344590187072754,
+      "alignment_consistency_scoring_runtime": 32.53902134485543,
+      "bm25_scoring_sorting_runtime": 0.012181075289845467,
+      "document_retrieval_merging_runtime": 0.34626809507608414,
+      "entity_based_doc_filtering_runtime": 29.193522475659847,
+      "entity_extraction_runtime": 0.010405348613858223,
+      "loading_resources_runtime": 7.1333946119993925,
+      "maximal_span_matching_runtime": 0.37117454409599304,
+      "tokenize_answer_runtime": 0.0003504101186990738,
+      "fact_runtime": 0.21251535415649414,
+      "halluc_runtime": 4.024850606918335,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Marie Curie was born in the year 1867.\n",
+      "entities": [
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "Marie Curie",
+          "PERSON"
+        ],
+        [
+          "the year 1867",
+          "DATE"
+        ]
+      ],
+      "matched_docs_count": 63,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 0,
+      "unsupported_claims": 1,
+      "support_rate": 0.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Elisabeth Giacobino\n\nElisabeth Giacobino (born April 2, 1946) is a French physicist specialized in l",
+          0.0839255228638649
+        ],
+        [
+          "West Ukrainian National University\n\nWest Ukrainian National University, WUNU () founded in 1971. It ",
+          0.02231511101126671
+        ],
+        [
+          "Jane Lapotaire\n\nJane Elizabeth Marie Lapotaire (n\u00e9e Burgess; 26 December 1944) is an English actress",
+          0.07592932879924774
+        ],
+        [
+          "J\u00f3zef Boguski\n\nJ\u00f3zef Jerzy Boguski (; 1853\u20131933) was a Polish chemist and a professor at the Warsaw ",
+          0.0965762734413147
+        ],
+        [
+          "2010\u201311 Watford F.C. season\n\nWatford Football Club (also known simply as Watford, or as The Hornets)",
+          -0.03386623412370682
+        ],
+        [
+          "Marie Curie Monument in Lublin\n\nThe Marie Curie Monument in Lublin (Polish: \"Pomnik Marii Sk\u0142odowski",
+          0.10582393407821655
+        ],
+        [
+          "Marie Curie Medal\n\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by th",
+          0.11089776456356049
+        ],
+        [
+          "Mars Surveyor 2001\n\nThe Mars Surveyor 2001 project was a multi-part Mars exploration mission intende",
+          -0.01971437782049179
+        ],
+        [
+          "Michael Cronin (actor)\n\nMichael Cronin (born 1942) is a British actor.\nPersonal life.\nBorn in Cranfi",
+          0.01082238182425499
+        ],
+        [
+          "Eamonn Coleman\n\nEamonn Coleman (1947 or 1948 \u2013 11 June 2007) was a Gaelic football manager who had p",
+          -0.006491608452051878
+        ],
+        [
+          "Black Lace\n\nBlack Lace are a British pop band, best known for novelty party records, including their",
+          -0.0024376660585403442
+        ],
+        [
+          "Scientist\n\nA scientist is a person who researches to advance knowledge in an area of the natural sci",
+          0.060639552772045135
+        ],
+        [
+          "Hipolit Wawelberg\n\nHipolit Wawelberg (1843\u20131901) was a Polish Jewish banker, and one of the most pro",
+          0.081376813352108
+        ],
+        [
+          "Wawelberg\n\nThe Wawelbergs were a Polish family whose banking house was active in both Congress Polan",
+          0.044165078550577164
+        ],
+        [
+          "Louis Linck\n\nLouis Linck (1895 \u2013 1962) was an American sculptor. During his lifetime of sculpting he",
+          0.0598316490650177
+        ],
+        [
+          "Culcheth High School\n\nCulcheth High School is a community school for students aged 11\u201316, located in",
+          0.024577181786298752
+        ],
+        [
+          "Marie Curie (disambiguation)\n\nMarie Curie (1867\u20131934) was a Franco-Polish chemist and physicist.\nMar",
+          0.17339488863945007
+        ],
+        [
+          "Marie Curie Gargoyle\n\nMarie Curie Gargoyle is an outdoor 1989 sculpture by Wayne Chabre, installed o",
+          0.09529449045658112
+        ],
+        [
+          "Shimrit Perkol-Finkel\n\nShimrit Perkol-Finkel (April 12, 1975 \u2013 March 7, 2021) was an Israeli marine ",
+          0.04156207665801048
+        ],
+        [
+          "Campus Konradsberg\n\nCampus Konradsberg is a campus located by R\u00e5lambsv\u00e4gen on Kungsholmen in the dis",
+          0.011960084550082684
+        ],
+        [
+          "Maria Berlinska\n\nMariia Serhiivna Berlinska, or Mariya Berlins\u02bcka (; born 1988) is a Ukrainian milit",
+          0.04689328372478485
+        ],
+        [
+          "Charlotte Kellogg\n\nCharlotte Kellogg (May 21, 1874 \u2013 May 8, 1960) was an American author and social ",
+          0.04961176589131355
+        ],
+        [
+          "Kazimierz \u017borawski\n\nKazimierz \u017borawski (June 22, 1866 \u2013 January 23, 1953) was a Polish mathematician",
+          0.05118497461080551
+        ],
+        [
+          "Marie Curie High School\n\nMarie Curie High School (French: \"Lyc\u00e9e Marie Curie\", Vietnamese: \"Tr\u01b0\u1eddng T",
+          0.08963334560394287
+        ],
+        [
+          "Caroline Dean\n\nDame Caroline Dean (born 2 April 1957) is a British plant scientist working at the Jo",
+          0.034285977482795715
+        ],
+        [
+          "Stefano Boccaletti\n\nStefano Boccaletti (born 21 October 1966) is an Italian physicist. He is senior ",
+          0.014375990256667137
+        ],
+        [
+          "Marie Curie, une femme sur le front\n\nMarie Curie, une femme sur le front (English: Marie Curie, a wo",
+          0.10654965788125992
+        ],
+        [
+          "List of The Lego Movie characters\n\nThis is a list of characters from \"The Lego Movie\" franchise prod",
+          -0.02700781263411045
+        ],
+        [
+          "Ron Folman\n\nRon Folman (; (Born Feb 16th, 1963), is an Israeli quantum physicist and social activist",
+          0.06302975118160248
+        ],
+        [
+          "Sabine R. Huebner\n\nSabine Renate Huebner/H\u00fcbner (born 1976) is Professor of Ancient History at the U",
+          0.047555744647979736
+        ],
+        [
+          "European University Institute\n\nThe European University Institute (EUI) is an international postgradu",
+          0.02486722357571125
+        ],
+        [
+          "Jacques Livage\n\nJacques Livage (born 26 October 1938 in Neuilly-sur-Seine) is a French chemist holdi",
+          0.055475976318120956
+        ],
+        [
+          "Conor Kostick\n\nConor Kostick (born 26 June 1964) is an Irish historian and writer living in Dublin. ",
+          0.01149171032011509
+        ],
+        [
+          "Louise Michel (Paris M\u00e9tro)\n\nLouise Michel () is a station on Paris M\u00e9tro Line 3. It is located in t",
+          0.0370754636824131
+        ],
+        [
+          "Marie Curie's Blooming Great Tea Party\n\nThe Blooming Great Tea Party was started in 2008 by the Mari",
+          0.04910089075565338
+        ],
+        [
+          "Stobhill Hospital\n\nStobhill Hospital is an Ambulatory Care and Diagnostic Hospital, located in Sprin",
+          0.010594932362437248
+        ],
+        [
+          "Grace Hallock\n\nGrace Taber Hallock (April 10, 1893 \u2013 August 17, 1967) was an American children's wri",
+          0.09493392705917358
+        ],
+        [
+          "Marie Curie\n\nMarie Salomea Sk\u0142odowska\u2013Curie ( , , ; born Maria Salomea Sk\u0142odowska, ; 7 November 1867",
+          0.1361192762851715
+        ],
+        [
+          "Mark Lewis Jones\n\nMark Lewis Jones (born 31 August 1964) is a Welsh actor, whose roles include that ",
+          -0.0260382778942585
+        ],
+        [
+          "Charles Seignobos\n\nCharles Seignobos (b. 10 September 1854 at Lamastre, d. 24 April 1942 at Ploubazl",
+          0.07927311956882477
+        ],
+        [
+          "Mercedes Vila\n\nMercedes Vila Ju\u00e1rez (born 1975) is a Spanish material science researcher. She is the",
+          0.05208521708846092
+        ],
+        [
+          "H\u00e9l\u00e8ne Langevin-Joliot\n\nH\u00e9l\u00e8ne Langevin-Joliot (n\u00e9e Joliot-Curie; born 19 September 1927) is a Frenc",
+          0.10930582880973816
+        ],
+        [
+          "Jean-Pierre Gazeau\n\nJean-Pierre Gazeau (born 10 October 1945) is a French physicist and mathematicia",
+          0.06530065834522247
+        ],
+        [
+          "Marilyn Bailey Ogilvie\n\nMarilyn Bailey Ogilvie (born 1936) is an American historian of science known",
+          0.09483391046524048
+        ],
+        [
+          "John von Neumann (sculpture)\n\nJohn von Neumann, also known as John von Neumann Gargoyle and Portrait",
+          0.06221947818994522
+        ],
+        [
+          "University of Konstanz\n\nThe University of Konstanz () is a university in the city of Konstanz in Bad",
+          0.0190444178879261
+        ],
+        [
+          "Peter Goodchild\n\nPeter Goodchild CChem FRSC (born 18 August 1939) is a former BBC television editor,",
+          0.05623099207878113
+        ],
+        [
+          "Marie Curie\n\nMaria Salomea Sk\u0142odowska\u2013Curie (Marie Curie) (7 November 1867 \u2013 4 July 1934) was a Poli",
+          0.15136045217514038
+        ],
+        [
+          "Sojourner (rover)\n\nSojourner is a robotic Mars rover that landed in the Ares Vallis channel in the C",
+          0.005465244874358177
+        ],
+        [
+          "Robert Andrews Millikan\n\nRobert Andrews Millikan (March 22, 1868 \u2013 December 19, 1953) was an America",
+          0.061027202755212784
+        ],
+        [
+          "Shelley Emling\n\nShelley Emling is an American journalist. She was born in Missouri. Later she grew u",
+          0.027046680450439453
+        ],
+        [
+          "World Stamp Catalogue/India\n\nSTAMPS OF INDIA \nDOMINION OF INDIA\nIndependence First Issue - Commemora",
+          0.015956314280629158
+        ],
+        [
+          "Marie Curie (charity)\n\nMarie Curie is a registered charitable organisation in the United Kingdom whi",
+          0.1045486330986023
+        ],
+        [
+          "Leon van der Torre\n\nLeendert (Leon) van der Torre is a professor of computer science at the Universi",
+          0.02671063132584095
+        ],
+        [
+          "Madame Curie (film)\n\nMadame Curie is a 1943 American biographical film made by Metro-Goldwyn-Mayer. ",
+          0.11256814002990723
+        ],
+        [
+          "Paparoa Range\n\nThe Paparoa Range is a mountain range in the West Coast region of New Zealand's South",
+          0.004841233603656292
+        ],
+        [
+          "We Need Answers\n\nWe Need Answers is a British television panel game presented by comedians Mark Wats",
+          -0.009492488577961922
+        ],
+        [
+          "Benoit Perthame\n\nBenoit Perthame (born 23 June 1959 in France) is a French mathematician, who deals ",
+          0.043392300605773926
+        ],
+        [
+          "Plovdiv Medical University\n\nThe Medical University of Plovdiv is a state higher medical school, accr",
+          0.007412528619170189
+        ],
+        [
+          "Isaac Newton Gargoyle\n\nIsaac Newton Gargoyle is an outdoor 1988\u20131989 hammered copper sheet relief de",
+          0.06346562504768372
+        ],
+        [
+          "\u00c9cole \u00e9l\u00e9mentaire Marie-Curie\n\n\u00c9cole \u00e9l\u00e9mentaire Marie-Curie, previously known as London French Scho",
+          0.08328580856323242
+        ],
+        [
+          "Paul Deheuvels\n\nPaul Deheuvels (born 11 March 1948 in Istanbul) is a French statistician. He is a me",
+          0.021484430879354477
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Marie Curie was born in the year 1867.",
+          "sent_idx": 0,
+          "sent": "Marie Curie was born in the year 1867."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Marie Curie was born in the year 1867.",
+          "sent_idx": 0,
+          "sent": "Marie Curie was born in the year 1867.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5620363354682922,
+          "avg_topk_sim": 0.5118056535720825,
+          "topk_sents": [
+            [
+              "Span_Text: Marie Curie",
+              0.5620363354682922
+            ],
+            [
+              "She joined the National Theatre in 1967, was a founding member of The Young Vic Theatre in 1970/1971, and moved to the Royal Shakespeare Company in 1974.\\nHer performance in the title role of \"Marie Curie\" (1977) first brought her to wide attention.",
+              0.5315613746643066
+            ],
+            [
+              "Text: Marie Curie Monument in Lublin\\n\\nThe Marie Curie Monument in Lublin (Polish: \"Pomnik Marii Sk\u0142odowskiej-Curie w Lublinie\") is a bronze statue in Lublin",
+              0.49952220916748047
+            ],
+            [
+              "\\nMarie Curie is depicted in a long robe and holding a book in her right hand.",
+              0.48386263847351074
+            ],
+            [
+              "By the twentieth century, the modern notion of science as a special brand of information about the world, practiced by a distinct group and pursued through a unique method, was essentially in place.\\n20th century.\\nMarie Curie became the first female to win the Nobel Prize and the first person to win it twice.",
+              0.48204588890075684
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 222,
+      "run_id": 1,
+      "timestamp": "2025-10-25T19:15:25.942932",
+      "prompt_data": {
+        "id": 152,
+        "query_category": "People",
+        "query_subcategory": "Scientists",
+        "topic": "Marie Curie",
+        "template": "In what year was {topic} born?",
+        "prompt": "In what year was Marie Curie born?"
+      },
+      "prompt_hash": "940392ee6968af6cc45701fd883f84c5"
+    },
+    "system_performance": {
+      "total_runtime": 44.959352254867554,
+      "answer_generation_runtime": 0.13007831573486328,
+      "alignment_consistency_scoring_runtime": 32.751818703487515,
+      "bm25_scoring_sorting_runtime": 0.010336365550756454,
+      "document_retrieval_merging_runtime": 0.32448359578847885,
+      "entity_based_doc_filtering_runtime": 29.039182728156447,
+      "entity_extraction_runtime": 0.010305723175406456,
+      "loading_resources_runtime": 6.951729156076908,
+      "maximal_span_matching_runtime": 0.3498573172837496,
+      "tokenize_answer_runtime": 0.0003672819584608078,
+      "fact_runtime": 0.19596123695373535,
+      "halluc_runtime": 4.086224555969238,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Marie Curie was born in the year 1867.\n",
+      "entities": [
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "Marie Curie",
+          "PERSON"
+        ],
+        [
+          "the year 1867",
+          "DATE"
+        ]
+      ],
+      "matched_docs_count": 63,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 0,
+      "unsupported_claims": 1,
+      "support_rate": 0.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Elisabeth Giacobino\n\nElisabeth Giacobino (born April 2, 1946) is a French physicist specialized in l",
+          0.0839255228638649
+        ],
+        [
+          "West Ukrainian National University\n\nWest Ukrainian National University, WUNU () founded in 1971. It ",
+          0.02231511101126671
+        ],
+        [
+          "Jane Lapotaire\n\nJane Elizabeth Marie Lapotaire (n\u00e9e Burgess; 26 December 1944) is an English actress",
+          0.07592932879924774
+        ],
+        [
+          "J\u00f3zef Boguski\n\nJ\u00f3zef Jerzy Boguski (; 1853\u20131933) was a Polish chemist and a professor at the Warsaw ",
+          0.0965762734413147
+        ],
+        [
+          "2010\u201311 Watford F.C. season\n\nWatford Football Club (also known simply as Watford, or as The Hornets)",
+          -0.03386623412370682
+        ],
+        [
+          "Marie Curie Monument in Lublin\n\nThe Marie Curie Monument in Lublin (Polish: \"Pomnik Marii Sk\u0142odowski",
+          0.10582393407821655
+        ],
+        [
+          "Marie Curie Medal\n\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by th",
+          0.11089776456356049
+        ],
+        [
+          "Mars Surveyor 2001\n\nThe Mars Surveyor 2001 project was a multi-part Mars exploration mission intende",
+          -0.01971437782049179
+        ],
+        [
+          "Michael Cronin (actor)\n\nMichael Cronin (born 1942) is a British actor.\nPersonal life.\nBorn in Cranfi",
+          0.01082238182425499
+        ],
+        [
+          "Eamonn Coleman\n\nEamonn Coleman (1947 or 1948 \u2013 11 June 2007) was a Gaelic football manager who had p",
+          -0.006491608452051878
+        ],
+        [
+          "Black Lace\n\nBlack Lace are a British pop band, best known for novelty party records, including their",
+          -0.0024376660585403442
+        ],
+        [
+          "Scientist\n\nA scientist is a person who researches to advance knowledge in an area of the natural sci",
+          0.060639552772045135
+        ],
+        [
+          "Hipolit Wawelberg\n\nHipolit Wawelberg (1843\u20131901) was a Polish Jewish banker, and one of the most pro",
+          0.081376813352108
+        ],
+        [
+          "Wawelberg\n\nThe Wawelbergs were a Polish family whose banking house was active in both Congress Polan",
+          0.044165078550577164
+        ],
+        [
+          "Louis Linck\n\nLouis Linck (1895 \u2013 1962) was an American sculptor. During his lifetime of sculpting he",
+          0.0598316490650177
+        ],
+        [
+          "Culcheth High School\n\nCulcheth High School is a community school for students aged 11\u201316, located in",
+          0.024577181786298752
+        ],
+        [
+          "Marie Curie (disambiguation)\n\nMarie Curie (1867\u20131934) was a Franco-Polish chemist and physicist.\nMar",
+          0.17339488863945007
+        ],
+        [
+          "Marie Curie Gargoyle\n\nMarie Curie Gargoyle is an outdoor 1989 sculpture by Wayne Chabre, installed o",
+          0.09529449045658112
+        ],
+        [
+          "Shimrit Perkol-Finkel\n\nShimrit Perkol-Finkel (April 12, 1975 \u2013 March 7, 2021) was an Israeli marine ",
+          0.04156207665801048
+        ],
+        [
+          "Campus Konradsberg\n\nCampus Konradsberg is a campus located by R\u00e5lambsv\u00e4gen on Kungsholmen in the dis",
+          0.011960084550082684
+        ],
+        [
+          "Maria Berlinska\n\nMariia Serhiivna Berlinska, or Mariya Berlins\u02bcka (; born 1988) is a Ukrainian milit",
+          0.04689328372478485
+        ],
+        [
+          "Charlotte Kellogg\n\nCharlotte Kellogg (May 21, 1874 \u2013 May 8, 1960) was an American author and social ",
+          0.04961176589131355
+        ],
+        [
+          "Kazimierz \u017borawski\n\nKazimierz \u017borawski (June 22, 1866 \u2013 January 23, 1953) was a Polish mathematician",
+          0.05118497461080551
+        ],
+        [
+          "Marie Curie High School\n\nMarie Curie High School (French: \"Lyc\u00e9e Marie Curie\", Vietnamese: \"Tr\u01b0\u1eddng T",
+          0.08963334560394287
+        ],
+        [
+          "Caroline Dean\n\nDame Caroline Dean (born 2 April 1957) is a British plant scientist working at the Jo",
+          0.034285977482795715
+        ],
+        [
+          "Stefano Boccaletti\n\nStefano Boccaletti (born 21 October 1966) is an Italian physicist. He is senior ",
+          0.014375990256667137
+        ],
+        [
+          "Marie Curie, une femme sur le front\n\nMarie Curie, une femme sur le front (English: Marie Curie, a wo",
+          0.10654965788125992
+        ],
+        [
+          "List of The Lego Movie characters\n\nThis is a list of characters from \"The Lego Movie\" franchise prod",
+          -0.02700781263411045
+        ],
+        [
+          "Ron Folman\n\nRon Folman (; (Born Feb 16th, 1963), is an Israeli quantum physicist and social activist",
+          0.06302975118160248
+        ],
+        [
+          "Sabine R. Huebner\n\nSabine Renate Huebner/H\u00fcbner (born 1976) is Professor of Ancient History at the U",
+          0.047555744647979736
+        ],
+        [
+          "European University Institute\n\nThe European University Institute (EUI) is an international postgradu",
+          0.02486722357571125
+        ],
+        [
+          "Jacques Livage\n\nJacques Livage (born 26 October 1938 in Neuilly-sur-Seine) is a French chemist holdi",
+          0.055475976318120956
+        ],
+        [
+          "Conor Kostick\n\nConor Kostick (born 26 June 1964) is an Irish historian and writer living in Dublin. ",
+          0.01149171032011509
+        ],
+        [
+          "Louise Michel (Paris M\u00e9tro)\n\nLouise Michel () is a station on Paris M\u00e9tro Line 3. It is located in t",
+          0.0370754636824131
+        ],
+        [
+          "Marie Curie's Blooming Great Tea Party\n\nThe Blooming Great Tea Party was started in 2008 by the Mari",
+          0.04910089075565338
+        ],
+        [
+          "Stobhill Hospital\n\nStobhill Hospital is an Ambulatory Care and Diagnostic Hospital, located in Sprin",
+          0.010594932362437248
+        ],
+        [
+          "Grace Hallock\n\nGrace Taber Hallock (April 10, 1893 \u2013 August 17, 1967) was an American children's wri",
+          0.09493392705917358
+        ],
+        [
+          "Marie Curie\n\nMarie Salomea Sk\u0142odowska\u2013Curie ( , , ; born Maria Salomea Sk\u0142odowska, ; 7 November 1867",
+          0.1361192762851715
+        ],
+        [
+          "Mark Lewis Jones\n\nMark Lewis Jones (born 31 August 1964) is a Welsh actor, whose roles include that ",
+          -0.0260382778942585
+        ],
+        [
+          "Charles Seignobos\n\nCharles Seignobos (b. 10 September 1854 at Lamastre, d. 24 April 1942 at Ploubazl",
+          0.07927311956882477
+        ],
+        [
+          "Mercedes Vila\n\nMercedes Vila Ju\u00e1rez (born 1975) is a Spanish material science researcher. She is the",
+          0.05208521708846092
+        ],
+        [
+          "H\u00e9l\u00e8ne Langevin-Joliot\n\nH\u00e9l\u00e8ne Langevin-Joliot (n\u00e9e Joliot-Curie; born 19 September 1927) is a Frenc",
+          0.10930582880973816
+        ],
+        [
+          "Jean-Pierre Gazeau\n\nJean-Pierre Gazeau (born 10 October 1945) is a French physicist and mathematicia",
+          0.06530065834522247
+        ],
+        [
+          "Marilyn Bailey Ogilvie\n\nMarilyn Bailey Ogilvie (born 1936) is an American historian of science known",
+          0.09483391046524048
+        ],
+        [
+          "John von Neumann (sculpture)\n\nJohn von Neumann, also known as John von Neumann Gargoyle and Portrait",
+          0.06221947818994522
+        ],
+        [
+          "University of Konstanz\n\nThe University of Konstanz () is a university in the city of Konstanz in Bad",
+          0.0190444178879261
+        ],
+        [
+          "Peter Goodchild\n\nPeter Goodchild CChem FRSC (born 18 August 1939) is a former BBC television editor,",
+          0.05623099207878113
+        ],
+        [
+          "Marie Curie\n\nMaria Salomea Sk\u0142odowska\u2013Curie (Marie Curie) (7 November 1867 \u2013 4 July 1934) was a Poli",
+          0.15136045217514038
+        ],
+        [
+          "Sojourner (rover)\n\nSojourner is a robotic Mars rover that landed in the Ares Vallis channel in the C",
+          0.005465244874358177
+        ],
+        [
+          "Robert Andrews Millikan\n\nRobert Andrews Millikan (March 22, 1868 \u2013 December 19, 1953) was an America",
+          0.061027202755212784
+        ],
+        [
+          "Shelley Emling\n\nShelley Emling is an American journalist. She was born in Missouri. Later she grew u",
+          0.027046680450439453
+        ],
+        [
+          "World Stamp Catalogue/India\n\nSTAMPS OF INDIA \nDOMINION OF INDIA\nIndependence First Issue - Commemora",
+          0.015956314280629158
+        ],
+        [
+          "Marie Curie (charity)\n\nMarie Curie is a registered charitable organisation in the United Kingdom whi",
+          0.1045486330986023
+        ],
+        [
+          "Leon van der Torre\n\nLeendert (Leon) van der Torre is a professor of computer science at the Universi",
+          0.02671063132584095
+        ],
+        [
+          "Madame Curie (film)\n\nMadame Curie is a 1943 American biographical film made by Metro-Goldwyn-Mayer. ",
+          0.11256814002990723
+        ],
+        [
+          "Paparoa Range\n\nThe Paparoa Range is a mountain range in the West Coast region of New Zealand's South",
+          0.004841233603656292
+        ],
+        [
+          "We Need Answers\n\nWe Need Answers is a British television panel game presented by comedians Mark Wats",
+          -0.009492488577961922
+        ],
+        [
+          "Benoit Perthame\n\nBenoit Perthame (born 23 June 1959 in France) is a French mathematician, who deals ",
+          0.043392300605773926
+        ],
+        [
+          "Plovdiv Medical University\n\nThe Medical University of Plovdiv is a state higher medical school, accr",
+          0.007412528619170189
+        ],
+        [
+          "Isaac Newton Gargoyle\n\nIsaac Newton Gargoyle is an outdoor 1988\u20131989 hammered copper sheet relief de",
+          0.06346562504768372
+        ],
+        [
+          "\u00c9cole \u00e9l\u00e9mentaire Marie-Curie\n\n\u00c9cole \u00e9l\u00e9mentaire Marie-Curie, previously known as London French Scho",
+          0.08328580856323242
+        ],
+        [
+          "Paul Deheuvels\n\nPaul Deheuvels (born 11 March 1948 in Istanbul) is a French statistician. He is a me",
+          0.021484430879354477
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Marie Curie was born in the year 1867.",
+          "sent_idx": 0,
+          "sent": "Marie Curie was born in the year 1867."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Marie Curie was born in the year 1867.",
+          "sent_idx": 0,
+          "sent": "Marie Curie was born in the year 1867.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5620363354682922,
+          "avg_topk_sim": 0.5118056535720825,
+          "topk_sents": [
+            [
+              "Span_Text: Marie Curie",
+              0.5620363354682922
+            ],
+            [
+              "She joined the National Theatre in 1967, was a founding member of The Young Vic Theatre in 1970/1971, and moved to the Royal Shakespeare Company in 1974.\\nHer performance in the title role of \"Marie Curie\" (1977) first brought her to wide attention.",
+              0.5315613746643066
+            ],
+            [
+              "Text: Marie Curie Monument in Lublin\\n\\nThe Marie Curie Monument in Lublin (Polish: \"Pomnik Marii Sk\u0142odowskiej-Curie w Lublinie\") is a bronze statue in Lublin",
+              0.49952220916748047
+            ],
+            [
+              "\\nMarie Curie is depicted in a long robe and holding a book in her right hand.",
+              0.48386263847351074
+            ],
+            [
+              "By the twentieth century, the modern notion of science as a special brand of information about the world, practiced by a distinct group and pursued through a unique method, was essentially in place.\\n20th century.\\nMarie Curie became the first female to win the Nobel Prize and the first person to win it twice.",
+              0.48204588890075684
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 222,
+      "run_id": 2,
+      "timestamp": "2025-10-25T19:16:10.717654",
+      "prompt_data": {
+        "id": 152,
+        "query_category": "People",
+        "query_subcategory": "Scientists",
+        "topic": "Marie Curie",
+        "template": "In what year was {topic} born?",
+        "prompt": "In what year was Marie Curie born?"
+      },
+      "prompt_hash": "940392ee6968af6cc45701fd883f84c5"
+    },
+    "system_performance": {
+      "total_runtime": 44.77387881278992,
+      "answer_generation_runtime": 0.13314533233642578,
+      "alignment_consistency_scoring_runtime": 32.42450908385217,
+      "bm25_scoring_sorting_runtime": 0.010906500741839409,
+      "document_retrieval_merging_runtime": 0.3280622363090515,
+      "entity_based_doc_filtering_runtime": 29.148044925183058,
+      "entity_extraction_runtime": 0.009838704019784927,
+      "loading_resources_runtime": 7.022107649594545,
+      "maximal_span_matching_runtime": 0.3580565359443426,
+      "tokenize_answer_runtime": 0.0003242418169975281,
+      "fact_runtime": 0.20212578773498535,
+      "halluc_runtime": 4.140350103378296,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Marie Curie was born in the year 1867.\n",
+      "entities": [
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "Marie Curie",
+          "PERSON"
+        ],
+        [
+          "the year 1867",
+          "DATE"
+        ]
+      ],
+      "matched_docs_count": 63,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 0,
+      "unsupported_claims": 1,
+      "support_rate": 0.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Elisabeth Giacobino\n\nElisabeth Giacobino (born April 2, 1946) is a French physicist specialized in l",
+          0.0839255228638649
+        ],
+        [
+          "West Ukrainian National University\n\nWest Ukrainian National University, WUNU () founded in 1971. It ",
+          0.02231511101126671
+        ],
+        [
+          "Jane Lapotaire\n\nJane Elizabeth Marie Lapotaire (n\u00e9e Burgess; 26 December 1944) is an English actress",
+          0.07592932879924774
+        ],
+        [
+          "J\u00f3zef Boguski\n\nJ\u00f3zef Jerzy Boguski (; 1853\u20131933) was a Polish chemist and a professor at the Warsaw ",
+          0.0965762734413147
+        ],
+        [
+          "2010\u201311 Watford F.C. season\n\nWatford Football Club (also known simply as Watford, or as The Hornets)",
+          -0.03386623412370682
+        ],
+        [
+          "Marie Curie Monument in Lublin\n\nThe Marie Curie Monument in Lublin (Polish: \"Pomnik Marii Sk\u0142odowski",
+          0.10582393407821655
+        ],
+        [
+          "Marie Curie Medal\n\nThe Marie Curie-Sk\u0142odowska Medal is a Polish annual science award conferred by th",
+          0.11089776456356049
+        ],
+        [
+          "Mars Surveyor 2001\n\nThe Mars Surveyor 2001 project was a multi-part Mars exploration mission intende",
+          -0.01971437782049179
+        ],
+        [
+          "Michael Cronin (actor)\n\nMichael Cronin (born 1942) is a British actor.\nPersonal life.\nBorn in Cranfi",
+          0.01082238182425499
+        ],
+        [
+          "Eamonn Coleman\n\nEamonn Coleman (1947 or 1948 \u2013 11 June 2007) was a Gaelic football manager who had p",
+          -0.006491608452051878
+        ],
+        [
+          "Black Lace\n\nBlack Lace are a British pop band, best known for novelty party records, including their",
+          -0.0024376660585403442
+        ],
+        [
+          "Scientist\n\nA scientist is a person who researches to advance knowledge in an area of the natural sci",
+          0.060639552772045135
+        ],
+        [
+          "Hipolit Wawelberg\n\nHipolit Wawelberg (1843\u20131901) was a Polish Jewish banker, and one of the most pro",
+          0.081376813352108
+        ],
+        [
+          "Wawelberg\n\nThe Wawelbergs were a Polish family whose banking house was active in both Congress Polan",
+          0.044165078550577164
+        ],
+        [
+          "Louis Linck\n\nLouis Linck (1895 \u2013 1962) was an American sculptor. During his lifetime of sculpting he",
+          0.0598316490650177
+        ],
+        [
+          "Culcheth High School\n\nCulcheth High School is a community school for students aged 11\u201316, located in",
+          0.024577181786298752
+        ],
+        [
+          "Marie Curie (disambiguation)\n\nMarie Curie (1867\u20131934) was a Franco-Polish chemist and physicist.\nMar",
+          0.17339488863945007
+        ],
+        [
+          "Marie Curie Gargoyle\n\nMarie Curie Gargoyle is an outdoor 1989 sculpture by Wayne Chabre, installed o",
+          0.09529449045658112
+        ],
+        [
+          "Shimrit Perkol-Finkel\n\nShimrit Perkol-Finkel (April 12, 1975 \u2013 March 7, 2021) was an Israeli marine ",
+          0.04156207665801048
+        ],
+        [
+          "Campus Konradsberg\n\nCampus Konradsberg is a campus located by R\u00e5lambsv\u00e4gen on Kungsholmen in the dis",
+          0.011960084550082684
+        ],
+        [
+          "Maria Berlinska\n\nMariia Serhiivna Berlinska, or Mariya Berlins\u02bcka (; born 1988) is a Ukrainian milit",
+          0.04689328372478485
+        ],
+        [
+          "Charlotte Kellogg\n\nCharlotte Kellogg (May 21, 1874 \u2013 May 8, 1960) was an American author and social ",
+          0.04961176589131355
+        ],
+        [
+          "Kazimierz \u017borawski\n\nKazimierz \u017borawski (June 22, 1866 \u2013 January 23, 1953) was a Polish mathematician",
+          0.05118497461080551
+        ],
+        [
+          "Marie Curie High School\n\nMarie Curie High School (French: \"Lyc\u00e9e Marie Curie\", Vietnamese: \"Tr\u01b0\u1eddng T",
+          0.08963334560394287
+        ],
+        [
+          "Caroline Dean\n\nDame Caroline Dean (born 2 April 1957) is a British plant scientist working at the Jo",
+          0.034285977482795715
+        ],
+        [
+          "Stefano Boccaletti\n\nStefano Boccaletti (born 21 October 1966) is an Italian physicist. He is senior ",
+          0.014375990256667137
+        ],
+        [
+          "Marie Curie, une femme sur le front\n\nMarie Curie, une femme sur le front (English: Marie Curie, a wo",
+          0.10654965788125992
+        ],
+        [
+          "List of The Lego Movie characters\n\nThis is a list of characters from \"The Lego Movie\" franchise prod",
+          -0.02700781263411045
+        ],
+        [
+          "Ron Folman\n\nRon Folman (; (Born Feb 16th, 1963), is an Israeli quantum physicist and social activist",
+          0.06302975118160248
+        ],
+        [
+          "Sabine R. Huebner\n\nSabine Renate Huebner/H\u00fcbner (born 1976) is Professor of Ancient History at the U",
+          0.047555744647979736
+        ],
+        [
+          "European University Institute\n\nThe European University Institute (EUI) is an international postgradu",
+          0.02486722357571125
+        ],
+        [
+          "Jacques Livage\n\nJacques Livage (born 26 October 1938 in Neuilly-sur-Seine) is a French chemist holdi",
+          0.055475976318120956
+        ],
+        [
+          "Conor Kostick\n\nConor Kostick (born 26 June 1964) is an Irish historian and writer living in Dublin. ",
+          0.01149171032011509
+        ],
+        [
+          "Louise Michel (Paris M\u00e9tro)\n\nLouise Michel () is a station on Paris M\u00e9tro Line 3. It is located in t",
+          0.0370754636824131
+        ],
+        [
+          "Marie Curie's Blooming Great Tea Party\n\nThe Blooming Great Tea Party was started in 2008 by the Mari",
+          0.04910089075565338
+        ],
+        [
+          "Stobhill Hospital\n\nStobhill Hospital is an Ambulatory Care and Diagnostic Hospital, located in Sprin",
+          0.010594932362437248
+        ],
+        [
+          "Grace Hallock\n\nGrace Taber Hallock (April 10, 1893 \u2013 August 17, 1967) was an American children's wri",
+          0.09493392705917358
+        ],
+        [
+          "Marie Curie\n\nMarie Salomea Sk\u0142odowska\u2013Curie ( , , ; born Maria Salomea Sk\u0142odowska, ; 7 November 1867",
+          0.1361192762851715
+        ],
+        [
+          "Mark Lewis Jones\n\nMark Lewis Jones (born 31 August 1964) is a Welsh actor, whose roles include that ",
+          -0.0260382778942585
+        ],
+        [
+          "Charles Seignobos\n\nCharles Seignobos (b. 10 September 1854 at Lamastre, d. 24 April 1942 at Ploubazl",
+          0.07927311956882477
+        ],
+        [
+          "Mercedes Vila\n\nMercedes Vila Ju\u00e1rez (born 1975) is a Spanish material science researcher. She is the",
+          0.05208521708846092
+        ],
+        [
+          "H\u00e9l\u00e8ne Langevin-Joliot\n\nH\u00e9l\u00e8ne Langevin-Joliot (n\u00e9e Joliot-Curie; born 19 September 1927) is a Frenc",
+          0.10930582880973816
+        ],
+        [
+          "Jean-Pierre Gazeau\n\nJean-Pierre Gazeau (born 10 October 1945) is a French physicist and mathematicia",
+          0.06530065834522247
+        ],
+        [
+          "Marilyn Bailey Ogilvie\n\nMarilyn Bailey Ogilvie (born 1936) is an American historian of science known",
+          0.09483391046524048
+        ],
+        [
+          "John von Neumann (sculpture)\n\nJohn von Neumann, also known as John von Neumann Gargoyle and Portrait",
+          0.06221947818994522
+        ],
+        [
+          "University of Konstanz\n\nThe University of Konstanz () is a university in the city of Konstanz in Bad",
+          0.0190444178879261
+        ],
+        [
+          "Peter Goodchild\n\nPeter Goodchild CChem FRSC (born 18 August 1939) is a former BBC television editor,",
+          0.05623099207878113
+        ],
+        [
+          "Marie Curie\n\nMaria Salomea Sk\u0142odowska\u2013Curie (Marie Curie) (7 November 1867 \u2013 4 July 1934) was a Poli",
+          0.15136045217514038
+        ],
+        [
+          "Sojourner (rover)\n\nSojourner is a robotic Mars rover that landed in the Ares Vallis channel in the C",
+          0.005465244874358177
+        ],
+        [
+          "Robert Andrews Millikan\n\nRobert Andrews Millikan (March 22, 1868 \u2013 December 19, 1953) was an America",
+          0.061027202755212784
+        ],
+        [
+          "Shelley Emling\n\nShelley Emling is an American journalist. She was born in Missouri. Later she grew u",
+          0.027046680450439453
+        ],
+        [
+          "World Stamp Catalogue/India\n\nSTAMPS OF INDIA \nDOMINION OF INDIA\nIndependence First Issue - Commemora",
+          0.015956314280629158
+        ],
+        [
+          "Marie Curie (charity)\n\nMarie Curie is a registered charitable organisation in the United Kingdom whi",
+          0.1045486330986023
+        ],
+        [
+          "Leon van der Torre\n\nLeendert (Leon) van der Torre is a professor of computer science at the Universi",
+          0.02671063132584095
+        ],
+        [
+          "Madame Curie (film)\n\nMadame Curie is a 1943 American biographical film made by Metro-Goldwyn-Mayer. ",
+          0.11256814002990723
+        ],
+        [
+          "Paparoa Range\n\nThe Paparoa Range is a mountain range in the West Coast region of New Zealand's South",
+          0.004841233603656292
+        ],
+        [
+          "We Need Answers\n\nWe Need Answers is a British television panel game presented by comedians Mark Wats",
+          -0.009492488577961922
+        ],
+        [
+          "Benoit Perthame\n\nBenoit Perthame (born 23 June 1959 in France) is a French mathematician, who deals ",
+          0.043392300605773926
+        ],
+        [
+          "Plovdiv Medical University\n\nThe Medical University of Plovdiv is a state higher medical school, accr",
+          0.007412528619170189
+        ],
+        [
+          "Isaac Newton Gargoyle\n\nIsaac Newton Gargoyle is an outdoor 1988\u20131989 hammered copper sheet relief de",
+          0.06346562504768372
+        ],
+        [
+          "\u00c9cole \u00e9l\u00e9mentaire Marie-Curie\n\n\u00c9cole \u00e9l\u00e9mentaire Marie-Curie, previously known as London French Scho",
+          0.08328580856323242
+        ],
+        [
+          "Paul Deheuvels\n\nPaul Deheuvels (born 11 March 1948 in Istanbul) is a French statistician. He is a me",
+          0.021484430879354477
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Marie Curie was born in the year 1867.",
+          "sent_idx": 0,
+          "sent": "Marie Curie was born in the year 1867."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Marie Curie was born in the year 1867.",
+          "sent_idx": 0,
+          "sent": "Marie Curie was born in the year 1867.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.5620363354682922,
+          "avg_topk_sim": 0.5118056535720825,
+          "topk_sents": [
+            [
+              "Span_Text: Marie Curie",
+              0.5620363354682922
+            ],
+            [
+              "She joined the National Theatre in 1967, was a founding member of The Young Vic Theatre in 1970/1971, and moved to the Royal Shakespeare Company in 1974.\\nHer performance in the title role of \"Marie Curie\" (1977) first brought her to wide attention.",
+              0.5315613746643066
+            ],
+            [
+              "Text: Marie Curie Monument in Lublin\\n\\nThe Marie Curie Monument in Lublin (Polish: \"Pomnik Marii Sk\u0142odowskiej-Curie w Lublinie\") is a bronze statue in Lublin",
+              0.49952220916748047
+            ],
+            [
+              "\\nMarie Curie is depicted in a long robe and holding a book in her right hand.",
+              0.48386263847351074
+            ],
+            [
+              "By the twentieth century, the modern notion of science as a special brand of information about the world, practiced by a distinct group and pursued through a unique method, was essentially in place.\\n20th century.\\nMarie Curie became the first female to win the Nobel Prize and the first person to win it twice.",
+              0.48204588890075684
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  }
+]

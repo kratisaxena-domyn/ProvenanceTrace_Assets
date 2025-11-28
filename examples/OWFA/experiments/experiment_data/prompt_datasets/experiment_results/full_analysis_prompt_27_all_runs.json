@@ -1,0 +1,4271 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 27,
+      "run_id": 0,
+      "timestamp": "2025-10-24T17:07:34.156365",
+      "prompt_data": {
+        "id": 114,
+        "query_category": "Arts",
+        "query_subcategory": "Music",
+        "topic": "The Beatles",
+        "template": "Name one award received by {topic}.",
+        "prompt": "Name one award received by The Beatles."
+      },
+      "prompt_hash": "f06af97d8f1f37afd617ba35813d71f5"
+    },
+    "system_performance": {
+      "total_runtime": 105.94651985168457,
+      "answer_generation_runtime": 0.27315473556518555,
+      "alignment_consistency_scoring_runtime": 48.20965830236673,
+      "bm25_scoring_sorting_runtime": 0.11459140479564667,
+      "document_retrieval_merging_runtime": 3.9195621497929096,
+      "entity_based_doc_filtering_runtime": 37.37793603911996,
+      "entity_extraction_runtime": 0.012134270742535591,
+      "loading_resources_runtime": 7.084892552345991,
+      "maximal_span_matching_runtime": 2.4472498204559088,
+      "tokenize_answer_runtime": 0.0004256870597600937,
+      "fact_runtime": 0.34871602058410645,
+      "halluc_runtime": 43.314029932022095,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "The Beatles received the Grammy Award for Album of the Year for \"Sgt. Pepper's Lonely Hearts Club Band\" in 1968.\n",
+      "entities": [
+        [
+          "Beatles",
+          "PERSON"
+        ],
+        [
+          "the Grammy Award for Album of",
+          "WORK_OF_ART"
+        ],
+        [
+          "1968",
+          "DATE"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ]
+      ],
+      "matched_docs_count": 323,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 1,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Awaiting on You All\n\n\"Awaiting on You All\" is a song by English musician George Harrison, released o",
+          0.078588105738163
+        ],
+        [
+          "Give Ireland Back to the Irish\n\n\"Give Ireland Back to the Irish\" is the debut single by the British\u2013",
+          0.04373738914728165
+        ],
+        [
+          "Straight Up (Badfinger album)\n\nStraight Up is the fourth studio album by the British rock band Badfi",
+          0.07669869065284729
+        ],
+        [
+          "Circles (George Harrison song)\n\n\"Circles\" is a song by English rock musician George Harrison, releas",
+          0.10086148977279663
+        ],
+        [
+          "Giora Godik\n\nGiora Godik (1921\u20131977) was a Polish-born Jewish Israeli theater producer and impresari",
+          0.02088460884988308
+        ],
+        [
+          "Hurriganes\n\nHurriganes was a Finnish rock band that was formed in the early 1970s. They were very po",
+          0.015953470021486282
+        ],
+        [
+          "Guajeo\n\nA guajeo (Anglicized pronunciation: \"wa-hey-yo\") is a typical Cuban ostinato melody, most of",
+          0.008786322548985481
+        ],
+        [
+          "Gone Troppo\n\nGone Troppo is the tenth studio album by English rock musician George Harrison, release",
+          0.06528596580028534
+        ],
+        [
+          "All Shook Up\n\n\"All Shook Up\" is a song recorded by Elvis Presley, published by Elvis Presley Music, ",
+          0.052435439079999924
+        ],
+        [
+          "Googleshare\n\nGoogleshare is a measure of mindshare based on the results of Google search engine quer",
+          0.041713111102581024
+        ],
+        [
+          "11 Transistor\n\n11 Transistor is the debut album by the band Lazlo Bane, which was released on the Al",
+          0.027162626385688782
+        ],
+        [
+          "Deep Blue (song)\n\n\"Deep Blue\" is a song by English rock musician George Harrison that was released a",
+          0.0797763392329216
+        ],
+        [
+          "All Things Must Pass (song)\n\n\"All Things Must Pass\" is a song by English rock musician George Harris",
+          0.10215127468109131
+        ],
+        [
+          "Ravi Shankar\n\nRavi Shankar, (; born Robindro Shaunkor Chowdhury, sometimes spelled as Rabindra Shank",
+          0.07445944845676422
+        ],
+        [
+          "American Gangster (film)\n\nAmerican Gangster is a 2007 American biographical crime film directed and ",
+          0.002956216223537922
+        ],
+        [
+          "Northern Songs\n\nNorthern Songs Ltd was a limited company founded in 1963, by music publisher Dick Ja",
+          0.08889812231063843
+        ],
+        [
+          "Joi Bangla\n\nJoi Bangla is an EP by Indian sitar virtuoso Ravi Shankar, issued in August 1971 on Appl",
+          0.09349683672189713
+        ],
+        [
+          "My Sweet Lord\n\n\"My Sweet Lord\" is a song by English musician George Harrison, released in November 1",
+          0.08340702205896378
+        ],
+        [
+          "Wonderwall Music\n\nWonderwall Music is the debut solo album by English musician George Harrison and t",
+          0.10770456492900848
+        ],
+        [
+          "Kelly Groucutt\n\nKelly Groucutt (born Michael William Groucutt; 8 September 1945 \u2013 19 February 2009) ",
+          0.03495984897017479
+        ],
+        [
+          "Brian Epstein\n\nBrian Samuel Epstein (; 19 September 1934\u00a0\u2013 27 August 1967) was a British music entre",
+          0.09286005795001984
+        ],
+        [
+          "Beatles for Sale\n\nBeatles for Sale is the fourth studio album by the English rock band the Beatles. ",
+          0.13562357425689697
+        ],
+        [
+          "George Martin\n\nSir George Henry Martin (3 January 1926 \u2013 8 March 2016) was an English record produce",
+          0.17026442289352417
+        ],
+        [
+          "Scared (John Lennon song)\n\n\"Scared\" is a song written by John Lennon that was first released on his ",
+          0.05455023795366287
+        ],
+        [
+          "Vaughn Meader\n\nAbbott Vaughn Meader (March 20, 1936 \u2013 October 29, 2004) was an American comedian, im",
+          0.010724716819822788
+        ],
+        [
+          "GI (group)\n\nGlobal Icon (Hangul: \uc9c0\uc544\uc774; acronym: GI) were a South Korean girl group formed by Simtong ",
+          0.06267513334751129
+        ],
+        [
+          "Hari's on Tour (Express)\n\n\"Hari's on Tour (Express)\" is an instrumental by English musician George H",
+          0.09371618926525116
+        ],
+        [
+          "Nits (band)\n\nNits (known until 1989 as The Nits) are a Dutch pop group founded in 1974. Their musica",
+          0.06373664736747742
+        ],
+        [
+          "Plays the Music of Oasis\n\nPlays the Music of Oasis is an album by the Royal Philharmonic Orchestra, ",
+          0.06773442029953003
+        ],
+        [
+          "Hoagy Carmichael\n\nHoagland Howard Carmichael (November 22, 1899\u00a0\u2013 December 27, 1981) was an American",
+          0.052888985723257065
+        ],
+        [
+          "Jeon In-kwon\n\nJeon In-kwon (; born September 4, 1954) is a South Korean singer-songwriter and former",
+          0.09432680159807205
+        ],
+        [
+          "Larry (rapper)\n\nAbdelmalik Yahyaoui better known by the stage name Larry (born 10 February 1998 in S",
+          0.017060089856386185
+        ],
+        [
+          "Appoggiatura\n\nAn appoggiatura ( , ; or ; ) is a musical ornament that consists of an added non-chord",
+          0.01039387658238411
+        ],
+        [
+          "Be Here Now (George Harrison song)\n\n\"Be Here Now\" is a song by English rock musician George Harrison",
+          0.09149771928787231
+        ],
+        [
+          "Come Together\n\n\"Come Together\" is a song by the English rock band the Beatles, written by John Lenno",
+          0.09238135814666748
+        ],
+        [
+          "Thinking of Linking\n\n\"Thinking of Linking\" is one of the first songs written by English musician Pau",
+          0.06989890336990356
+        ],
+        [
+          "Beatles-Platz\n\nThe Beatles-Platz () is a plaza in the St. Pauli quarter in Hamburg, Germany, at the ",
+          0.0832078754901886
+        ],
+        [
+          "Rubber Soul\n\nRubber Soul is the sixth studio album by the English rock band the Beatles. It was rele",
+          0.1256406605243683
+        ],
+        [
+          "MPL Communications\n\nMPL Communications (which stands for McCartney Productions Ltd.) (NAICS 512230, ",
+          0.10433755815029144
+        ],
+        [
+          "Mickey &amp; Sylvia\n\nMickey &amp; Sylvia was an American R&amp;B duo composed of Mickey Baker and Sy",
+          0.049280546605587006
+        ],
+        [
+          "Memphis, Tennessee (song)\n\n\"Memphis, Tennessee\", sometimes shortened to \"Memphis\", is a song by Chuc",
+          0.06164015084505081
+        ],
+        [
+          "You and Me (Babe)\n\n\"You and Me (Babe)\" is a song by English musician Ringo Starr, released as the fi",
+          0.09046894311904907
+        ],
+        [
+          "Apple Scruffs (song)\n\n\"Apple Scruffs\" is a song by English rock musician George Harrison from his 19",
+          0.1079067587852478
+        ],
+        [
+          "Yellow Submarine (song)\n\n\"Yellow Submarine\" is a song by the English rock band the Beatles from thei",
+          0.11818793416023254
+        ],
+        [
+          "Ram (album)\n\nRam is the only album credited to the husband-and-wife music duo Paul and Linda McCartn",
+          0.09755029529333115
+        ],
+        [
+          "20 Greatest Hits (Beatles album)\n\n20 Greatest Hits is a compilation album featuring a selection of s",
+          0.11547556519508362
+        ],
+        [
+          "Taxman\n\n\"Taxman\" is a song by the English rock band the Beatles from their 1966 album \"Revolver\". Wr",
+          0.0988316684961319
+        ],
+        [
+          "Buddy Holly\n\nCharles Hardin Holley (September 7, 1936 \u2013 February 3, 1959), known as Buddy Holly, was",
+          0.05999884009361267
+        ],
+        [
+          "Savoy Truffle\n\n\"Savoy Truffle\" is a song by the English rock band the Beatles from their 1968 album ",
+          0.10628580302000046
+        ],
+        [
+          "Fifth Beatle\n\nThe fifth Beatle is an informal title that has been applied to people who were at one ",
+          0.09885531663894653
+        ],
+        [
+          "James K. Polk (song)\n\n\"James K. Polk\" is a song by alternative rock band They Might Be Giants, about",
+          0.028534552082419395
+        ],
+        [
+          "Reeperbahn\n\nThe Reeperbahn () is a street and entertainment district in Hamburg's St. Pauli district",
+          -0.005714135244488716
+        ],
+        [
+          "Songs of Experience (U2 album)\n\nSongs of Experience is the fourteenth studio album by Irish rock ban",
+          0.04450646787881851
+        ],
+        [
+          "It Ain't Easy (Three Dog Night album)\n\nIt Ain't Easy is the fourth album by American rock band Three",
+          0.05152673274278641
+        ],
+        [
+          "Love Songs (Beatles album)\n\nLove Songs is a compilation album that comprises love songs recorded by ",
+          0.11884991824626923
+        ],
+        [
+          "Faerie Stories\n\nFaerie Stories is the second album by Scottish Celtic fusion group Peatbog Faeries, ",
+          0.017964106053113937
+        ],
+        [
+          "I'll Follow the Sun\n\n\"I'll Follow the Sun\" is a song by the English rock band the Beatles. It is a b",
+          0.06200292706489563
+        ],
+        [
+          "Every Little Thing (Beatles song)\n\n\"Every Little Thing\" is a song by the English rock band the Beatl",
+          0.09956219792366028
+        ],
+        [
+          "All My Loving\n\n\"All My Loving\" is a song by the English rock band the Beatles, from their second UK ",
+          0.08421556651592255
+        ],
+        [
+          "Pure Smokey (song)\n\n\"Pure Smokey\" is a song by English musician George Harrison, released in 1976 on",
+          0.08353815972805023
+        ],
+        [
+          "Ringo the 4th\n\nRingo the 4th is the sixth studio album by English musician Ringo Starr, released on ",
+          0.1092277392745018
+        ],
+        [
+          "Uncle Albert/Admiral Halsey\n\n\"Uncle Albert/Admiral Halsey\" is a song by Paul and Linda McCartney fro",
+          0.09045462310314178
+        ],
+        [
+          "Something New (Beatles album)\n\nSomething New is an album by English rock band the Beatles, released ",
+          0.0994289442896843
+        ],
+        [
+          "What You're Doing\n\n\"What You're Doing\" is a song by the English rock band the Beatles from their alb",
+          0.07281456887722015
+        ],
+        [
+          "The Beatles at Abbey Road\n\nThe Beatles at Abbey Road is a multimedia presentation hosted by Abbey Ro",
+          0.12036097049713135
+        ],
+        [
+          "John Lennon/Plastic Ono Band\n\nJohn Lennon/Plastic Ono Band is the debut solo album by English musici",
+          0.10608714818954468
+        ],
+        [
+          "Religious views of the Beatles\n\nThe religious views of the English rock band the Beatles evolved ove",
+          0.11715972423553467
+        ],
+        [
+          "The Masked Marauders\n\nThe Masked Marauders is a record album released on the Warner Bros Reprise/Dei",
+          0.061140578240156174
+        ],
+        [
+          "Midnight movie\n\nThe term midnight movie is rooted in the practice that emerged in the 1950s of local",
+          0.00920712761580944
+        ],
+        [
+          "Electronic Sound\n\nElectronic Sound is the second studio album by English rock musician George Harris",
+          0.09625545889139175
+        ],
+        [
+          "The Beatles' 1965 UK tour\n\nThe Beatles' 1965 tour of the United Kingdom was a concert tour that took",
+          0.11528473347425461
+        ],
+        [
+          "Leave My Kitten Alone\n\n\"Leave My Kitten Alone\" is a 1959 R&amp;B hit, written by Little Willie John,",
+          0.07282895594835281
+        ],
+        [
+          "WMYI\n\nWMYI (102.5 FM) is a commercial radio station licensed to Hendersonville, North Carolina. It s",
+          0.021275212988257408
+        ],
+        [
+          "Ringo Starr\n\nSir Richard Starkey (born 7 July 1940), known professionally as Ringo Starr, is an Engl",
+          0.11117925494909286
+        ],
+        [
+          "Drug use in music\n\nDrug use in music has been a topic of discussion and debate since at least the 19",
+          0.05449177697300911
+        ],
+        [
+          "I'd Have You Anytime\n\n\"I'd Have You Anytime\" is a song written by George Harrison and Bob Dylan, rel",
+          0.048598334193229675
+        ],
+        [
+          "Sessions (Beatles album)\n\nSessions is a cancelled compilation album of previously unreleased tracks ",
+          0.12740479409694672
+        ],
+        [
+          "Julian Lennon\n\nJulian Charles John Lennon (born John Charles Julian Lennon; 8 April 1963) is an Engl",
+          0.11371129006147385
+        ],
+        [
+          "Secret Messages\n\nSecret Messages is the tenth studio album by Electric Light Orchestra (ELO), releas",
+          0.03692469373345375
+        ],
+        [
+          "British folk rock\n\nBritish folk rock is a form of folk rock which developed in the United Kingdom fr",
+          0.081937775015831
+        ],
+        [
+          "The Beatles (The Original Studio Recordings)\n\nThe Beatles (The Original Studio Recordings), also kno",
+          0.13756440579891205
+        ],
+        [
+          "Ken Mansfield\n\nKen Mansfield (October 14, 1937 \u2013 November 17, 2022) was an American record producer ",
+          0.05566501244902611
+        ],
+        [
+          "Terry Doran\n\nTerence James Doran (14 December 1939 \u2013 18 April 2020) was an English luxury car dealer",
+          0.08701932430267334
+        ],
+        [
+          "Beatlesque\n\n\"Beatlesque\" () or \"Beatles-esque\" describes a musical resemblance to the English rock b",
+          0.11656206846237183
+        ],
+        [
+          "Greatest Hits Volume 1 (Beatles album)\n\nGreatest Hits Volume 1 is a greatest hits compilation album ",
+          0.11937343329191208
+        ],
+        [
+          "Isn't It a Pity\n\n\"Isn't It a Pity\" is a song by English rock musician George Harrison from his 1970 ",
+          0.09214974194765091
+        ],
+        [
+          "KDOK\n\nKDOK (1240 AM) is a terrestrial radio station licensed to Kilgore, Texas, United States, paire",
+          0.019303612411022186
+        ],
+        [
+          "Pure McCartney (2013 album)\n\nPure McCartney is a live DVD/CD and DVD/2-LP album by singer-songwriter",
+          0.09495510160923004
+        ],
+        [
+          "Go Your Own Way\n\n\"Go Your Own Way\" is a song by British-American rock band Fleetwood Mac from their ",
+          0.03376133367419243
+        ],
+        [
+          "Olivia Harrison\n\nOlivia Trinidad Harrison (n\u00e9e Arias; born May 18, 1948) is an American author and f",
+          0.11115066707134247
+        ],
+        [
+          "Not Guilty (song)\n\n\"Not Guilty\" is a song by English rock musician George Harrison from his 1979 alb",
+          0.1034645289182663
+        ],
+        [
+          "Apple scruffs\n\nThe Apple scruffs were a group of devoted Beatles fans who congregated outside the Ap",
+          0.11729641258716583
+        ],
+        [
+          "Edmond Leung\n\nEdmond Leung Hon-man (; born 5 November 1971) is a Hong Kong singer-songwriter, record",
+          0.04826200753450394
+        ],
+        [
+          "World of Stone\n\n\"World of Stone\" is a song by English rock musician George Harrison, released in 197",
+          0.0955209732055664
+        ],
+        [
+          "The Beatles Anthology\n\nThe Beatles Anthology is a multimedia retrospective project consisting of a t",
+          0.12327686697244644
+        ],
+        [
+          "Hell on the Heart\n\n\"Hell on the Heart\" is a song co-written and recorded by American country music s",
+          0.028705112636089325
+        ],
+        [
+          "Por Siempre Beatles\n\nPor Siempre Beatles is a compilation album by the English rock group the Beatle",
+          0.11526113003492355
+        ],
+        [
+          "That's When Your Heartaches Begin\n\n\"That's When Your Heartaches Begin\" is a 1937 song by Fred Fisher",
+          0.09084822237491608
+        ],
+        [
+          "Daler Nazarov\n\nDaler Nazarov () (born September 8, 1959) is a Tajik singer, composer and actor of Pa",
+          0.019790304824709892
+        ],
+        [
+          "The Go!! Show\n\nThe Go!! Show (also known simply as Go!!) was an Australian popular music television ",
+          0.029766742140054703
+        ],
+        [
+          "I'm the Greatest\n\n\"I'm the Greatest\" is a song written by English musician John Lennon that was rele",
+          0.10248086601495743
+        ],
+        [
+          "Motion Potion\n\nRobbie Kowal (born August 1973), also known by his professional names Motion Potion o",
+          0.021520888432860374
+        ],
+        [
+          "In the Beginning (Circa 1960)\n\nIn the Beginning (Circa 1960) is the first American packaging of the ",
+          0.13406877219676971
+        ],
+        [
+          "KFXR (AM)\n\nKFXR (1190 kHz) is a commercial AM radio station in Dallas, Texas, and serving the Dallas",
+          -0.030362633988261223
+        ],
+        [
+          "KDMX\n\nKDMX () is a radio station serving the Dallas/Fort Worth Metroplex in Texas. It is currently o",
+          -0.003275014692917466
+        ],
+        [
+          "KMZT (AM)\n\nKMZT (1260 AM, K-Mozart 1260) is a commercial radio station licensed to Beverly Hills, Ca",
+          0.0060016075149178505
+        ],
+        [
+          "The Grammy Museum Mississippi\n\nThe GRAMMY Museum Mississippi is an interactive museum located in Cle",
+          0.10112152993679047
+        ],
+        [
+          "Linn Sk\u00e5ber\n\nLinn Sk\u00e5ber (born 31 March 1970) is a Norwegian actress, singer, comedian, text writer ",
+          0.008518842980265617
+        ],
+        [
+          "Off the Beatle Track\n\nOff the Beatle Track is a 1964 album by George Martin &amp; His Orchestra, rel",
+          0.11760272830724716
+        ],
+        [
+          "Karrigell/Managing The Database\n\nDatabase engine.\nKarrigell can use any database engine (MySQL, SQLi",
+          0.02605302631855011
+        ],
+        [
+          "Superman III (soundtrack)\n\nSuperman III: Original Motion Picture Soundtrack, based on the film \"Supe",
+          0.025286942720413208
+        ],
+        [
+          "The Beatles' First\n\nThe Beatles' First! (subtitled \"Recorded in Hamburg 1961 - Featuring Tony Sherid",
+          0.11077152192592621
+        ],
+        [
+          "Mayday (Taiwanese band)\n\nMayday () is a Taiwanese band that released their first album in 1999 with ",
+          0.07794791460037231
+        ],
+        [
+          "Peter Lipa\n\nPeter Lipa (born May 30, 1943) is a Slovak singer, composer, and promoter of jazz. He ha",
+          0.06728178262710571
+        ],
+        [
+          "Hey Jude (Beatles album)\n\nHey Jude (original title: The Beatles Again) is a 1970 collection of non-a",
+          0.12056639790534973
+        ],
+        [
+          "Municipal Stadium (Kansas City, Missouri)\n\nKansas City Municipal Stadium was an American baseball an",
+          0.022036932408809662
+        ],
+        [
+          "Rex Griffin\n\nAlsie \"Rex\" Griffin ( \u2013 ) was an American country musician and songwriter.\nBiography.\nE",
+          0.03776518255472183
+        ],
+        [
+          "Temporary Secretary\n\n\"Temporary Secretary\" is a song by Paul McCartney, featured on his 1980 album \"",
+          0.04899744689464569
+        ],
+        [
+          "Alexanda Kotey\n\nAlexanda Amon Kotey (born 13 December 1983), known as Jihadi George, is a former Bri",
+          0.03676542639732361
+        ],
+        [
+          "Beatles (novel)\n\nBeatles is a novel written by the Norwegian author Lars Saabye Christensen. The boo",
+          0.11417976766824722
+        ],
+        [
+          "Go Cat Go!\n\nGo Cat Go! is an album by the American musician Carl Perkins, released in 1996. For most",
+          0.06421102583408356
+        ],
+        [
+          "Breakfast with the Beatles\n\nBreakfast with the Beatles is a popular programming segment format on FM",
+          0.08396676182746887
+        ],
+        [
+          "Shotstar\n\nShotstar was a rock band from Tucson, Arizona.\nHistory.\nInspired by 60s classic rock as we",
+          0.017940836027264595
+        ],
+        [
+          "Revolver (Beatles album)\n\nRevolver is a 1966 album by British rock band The Beatles. It was their 7t",
+          0.12781181931495667
+        ],
+        [
+          "Brian Duffy (photographer)\n\nBrian Duffy (15 June 193331 May 2010) was an English photographer and fi",
+          -0.0036532236263155937
+        ],
+        [
+          "Far East Man\n\n\"Far East Man\" is a song written by English rock musicians George Harrison and Ronnie ",
+          0.07952786237001419
+        ],
+        [
+          "Revolver (Beatles album)\n\nRevolver is the seventh studio album by the English rock band the Beatles.",
+          0.122572161257267
+        ],
+        [
+          "God (John Lennon song)\n\n\"God\" is a song by English musician John Lennon, from his first post-Beatles",
+          0.08720061182975769
+        ],
+        [
+          "Derek and the Dominos\n\nDerek and the Dominos was a short-lived English\u2013American blues rock band form",
+          0.06350436806678772
+        ],
+        [
+          "The Beatles' 1966 tour of Germany, Japan and the Philippines\n\nThe English rock group the Beatles tou",
+          0.11335597187280655
+        ],
+        [
+          "Beatles (Emmerson Nogueira album)\n\nEmmerson Nogueira \u2013 Beatles is the fourth studio album by Brazili",
+          0.13712537288665771
+        ],
+        [
+          "Beatles Forever\n\n\"Beatles Forever\" is an unreleased song by Electric Light Orchestra in 1983, writte",
+          0.11278528720140457
+        ],
+        [
+          "Tony Sheridan\n\nAnthony Esmond Sheridan McGinnity (21 May 1940 \u2013 16 February 2013), known professiona",
+          0.07696966826915741
+        ],
+        [
+          "The Beatles in Hamburg\n\nThe original lineup of the Beatles, John Lennon, Paul McCartney, George Harr",
+          0.08060029149055481
+        ],
+        [
+          "John Henry Cordner-James\n\nJohn Henry Cordner-James (1858 in Redruth, Cornwall, UK \u2013 1946 in Aldeburg",
+          0.04539300873875618
+        ],
+        [
+          "Harrisongs\n\nHarrisongs Ltd is a music publishing company, founded in 1964 by English musician and so",
+          0.12006159126758575
+        ],
+        [
+          "Mandolin Society of Peterborough\n\nThe Mandolin Society of Peterborough (MSOP) was a non-profit commu",
+          0.030618123710155487
+        ],
+        [
+          "Kolya Vasin\n\nNikolai Ivanovich \"Kolya\" Vasin (, 24 August 1945 \u2013 29 August 2018) was a Russian music",
+          0.102007657289505
+        ],
+        [
+          "Undermind (album)\n\nUndermind is the eleventh studio album by American rock band Phish, released on J",
+          0.05639234185218811
+        ],
+        [
+          "Late Again\n\nLate Again is the n\u0456nth studio album by folk-pop trio, Peter, Paul and Mary and reached ",
+          0.04830986261367798
+        ],
+        [
+          "Dylan Gardner\n\nDylan Gardner (born June 27, 1996) is an American singer-songwriter, producer, and mu",
+          0.03944192826747894
+        ],
+        [
+          "Cultural impact of the Beatles\n\nThe English rock band the Beatles are commonly regarded as the forem",
+          0.17780907452106476
+        ],
+        [
+          "Breakfast in America\n\nBreakfast in America is the sixth studio album by the English rock band Supert",
+          0.05502324551343918
+        ],
+        [
+          "Mount Vernon, Illinois\n\nMount Vernon is a city in and the county seat of Jefferson County, Illinois,",
+          0.0097590871155262
+        ],
+        [
+          "Eric Hobsbawm\n\nEric John Ernest Hobsbawm (; 9 June 1917 \u2013 1 October 2012) was a British historian of",
+          0.012201186269521713
+        ],
+        [
+          "KTRL (FM)\n\nKTRL (90.5 MHz) is a noncommercial public radio station owned by Tarleton State Universit",
+          -0.003265158273279667
+        ],
+        [
+          "Back in the U.S.S.R.\n\n\"Back in the U.S.S.R.\" is a song by the English rock band the Beatles and the ",
+          0.07566745579242706
+        ],
+        [
+          "Pete Best\n\nRandolph Peter Best (n\u00e9 Scanland; born 24 November 1941) is an English musician known as ",
+          0.10121828317642212
+        ],
+        [
+          "Blur (Blur album)\n\nBlur is the fifth studio album by the English rock band Blur, released on 10 Febr",
+          0.058749809861183167
+        ],
+        [
+          "Beware of Darkness (song)\n\n\"Beware of Darkness\" is a song by English rock musician George Harrison f",
+          0.07840519398450851
+        ],
+        [
+          "What Is Life\n\n\"What Is Life\" is a song by English rock musician George Harrison from his 1970 triple",
+          0.07766257226467133
+        ],
+        [
+          "Photograph (Ringo Starr song)\n\n\"Photograph\" is a song by English rock musician Ringo Starr that was ",
+          0.10829278826713562
+        ],
+        [
+          "The New Way Out\n\nThe New Way Out is the sixth studio album by the Portland, Maine, band Rustic Overt",
+          0.0018838020041584969
+        ],
+        [
+          "Chris Carter (American musician)\n\nChris Paul Carter (born September 2, 1959) is an American disc joc",
+          0.08403736352920532
+        ],
+        [
+          "The Lord Loves the One (That Loves the Lord)\n\n\"The Lord Loves the One (That Loves the Lord)\" is a so",
+          0.06336072087287903
+        ],
+        [
+          "Power pop\n\nPower pop (also typeset as powerpop) is a form of pop rock based on the early music of ba",
+          0.0630171149969101
+        ],
+        [
+          "You Know What to Do\n\n\"You Know What to Do\" was the second song written and recorded by George Harris",
+          0.09688130021095276
+        ],
+        [
+          "Monaural\n\nMonaural or monophonic sound reproduction (often shortened to mono) is sound intended to b",
+          0.02032305859029293
+        ],
+        [
+          "Stone Temple Pilots (2010 album)\n\nStone Temple Pilots is the sixth studio album by American rock ban",
+          0.048567041754722595
+        ],
+        [
+          "Al-Muhajiroun\n\nAl-Muhajiroun (, \"The Emigrants\") is a proscribed militant network based in Saudi Ara",
+          0.008594529703259468
+        ],
+        [
+          "Heartbreak Hotel\n\n\"Heartbreak Hotel\" is a song recorded by American singer Elvis Presley. It was rel",
+          0.07166586816310883
+        ],
+        [
+          "New York Mining Disaster 1941\n\n\"New York Mining Disaster 1941\" is the debut American single by the B",
+          0.04555586725473404
+        ],
+        [
+          "Cherub (song)\n\n\"Cherub\" is a song by Australian indie rock band Ball Park Music, released on 27 Augu",
+          0.0188424251973629
+        ],
+        [
+          "Todd McHatton\n\nTodd McHatton (Todd Martin McHatton) is an American singer, songwriter, musician, per",
+          0.027731604874134064
+        ],
+        [
+          "The Beatles' 1966 US tour\n\nThe Beatles staged their third and final concert tour of North America in",
+          0.11217422783374786
+        ],
+        [
+          "Roy Lee Johnson\n\nRoy Lee Johnson (born December 31, 1938) is an American R&amp;B and soul songwriter",
+          0.08563587069511414
+        ],
+        [
+          "The Beatles' 1964 North American tour\n\nThe English rock group the Beatles toured the United States a",
+          0.1301400065422058
+        ],
+        [
+          "Apple Corps\n\nApple Corps Limited is a multi-armed multimedia corporation founded in London in Januar",
+          0.09135765582323074
+        ],
+        [
+          "Break-up of the Beatles\n\nFrom August 18, 1962 to September 20, 1969, the Beatles consisted of John L",
+          0.1334235668182373
+        ],
+        [
+          "That Means a Lot\n\n\"That Means a Lot\" is a song written mainly by Paul McCartney, and credited to Len",
+          0.08276194334030151
+        ],
+        [
+          "Radha Krishna Temple\n\nThis article discusses the London Radha Krishna Temple (also Radha Krsna Templ",
+          0.09130986779928207
+        ],
+        [
+          "Extra Texture (Read All About It)\n\nExtra Texture (Read All About It) is the sixth studio album by En",
+          0.08865988254547119
+        ],
+        [
+          "Colors (Beck album)\n\nColors is the thirteenth studio album by American musician Beck, released on Oc",
+          0.043286435306072235
+        ],
+        [
+          "Who Can See It\n\n\"Who Can See It\" is a song by English musician George Harrison, released on his 1973",
+          0.09161302447319031
+        ],
+        [
+          "ABKCO Records\n\nABKCO Music &amp; Records, Inc. (Allen &amp; Betty Klein Company) is an American inde",
+          0.047661758959293365
+        ],
+        [
+          "Sweden in the Eurovision Song Contest 1977\n\nSweden selected their entry for ESC 1977 in the show \"Me",
+          0.07964883744716644
+        ],
+        [
+          "Fotovision\n\nFotovision was a non-profit organization based in the San Francisco Bay Area. It was fou",
+          0.011187676340341568
+        ],
+        [
+          "I'll Still Love You\n\n\"I'll Still Love You\" is a song written by English rock musician George Harriso",
+          0.06892581284046173
+        ],
+        [
+          "Rewind (Rascal Flatts song)\n\n\"Rewind\" is a song written by Chris DeStefano, Ashley Gorley, and Eric ",
+          -0.003989457152783871
+        ],
+        [
+          "Give Me Love (Give Me Peace on Earth)\n\n\"Give Me Love (Give Me Peace on Earth)\" is a song by English ",
+          0.10380437970161438
+        ],
+        [
+          "Let It Be (Beatles album)\n\nLet It Be is the twelfth and final studio album by the English rock band ",
+          0.11389803886413574
+        ],
+        [
+          "Paperback Writer\n\n\"Paperback Writer\" is a song by the English rock band the Beatles. Written primari",
+          0.08354765921831131
+        ],
+        [
+          "Beetlebum\n\n\"Beetlebum\" is a song by English alternative rock band Blur. It was released on 20 Januar",
+          0.0453004390001297
+        ],
+        [
+          "Everybody's Trying to Be My Baby\n\n\"Everybody's Trying to Be My Baby\" is a rockabilly song often cred",
+          0.04634491354227066
+        ],
+        [
+          "John Lennon\n\nJohn Winston Ono Lennon (born John Winston Lennon; 9 October 19408 December 1980) was a",
+          0.12622535228729248
+        ],
+        [
+          "The Beatles with Tony Sheridan and Their Guests\n\nThe Beatles with Tony Sheridan and Their Guests was",
+          0.11059172451496124
+        ],
+        [
+          "Sing One for the Lord\n\n\"Sing One for the Lord\" is a song by American soul musician Billy Preston tha",
+          0.09034755080938339
+        ],
+        [
+          "David Costa (graphic designer)\n\nDavid Costa (born 18 November 1947) is an English graphic designer, ",
+          0.0573299303650856
+        ],
+        [
+          "1 (Beatles album)\n\n1 is a compilation album of the English rock band the Beatles, originally release",
+          0.11446784436702728
+        ],
+        [
+          "Steve Barnett (music executive)\n\nSteve Barnett is the former Chairman and CEO of Capitol Music Group",
+          0.04774506390094757
+        ],
+        [
+          "Lori Burton\n\nLori Burton (born Dolores Diana Squeglia, September 30, 1940 - May 20, 2021) was an Ame",
+          0.03335830569267273
+        ],
+        [
+          "Lagos\n\nLagos (Nigerian English: ; ) is the most populous city in Africa with an estimated population",
+          0.012265997007489204
+        ],
+        [
+          "Recording studio as an instrument\n\nIn music production, the recording studio is often treated as a m",
+          0.056539472192525864
+        ],
+        [
+          "Manila (song)\n\n\"Manila\" is a song by Filipino band Hotdog. The song is written about love for the Ph",
+          0.04126666858792305
+        ],
+        [
+          "Layla\n\n\"Layla\" is a song written by Eric Clapton and Jim Gordon, originally recorded with their band",
+          0.07623365521430969
+        ],
+        [
+          "List of Melody Maker UK number one albums\n\nThis is a complete list of the \"Melody Maker\" number-one ",
+          0.08980190753936768
+        ],
+        [
+          "WMCA (AM)\n\nWMCA (570 AM) is a radio station licensed to New York, New York. Owned by Salem Media Gro",
+          0.055174462497234344
+        ],
+        [
+          "All Things Must Pass\n\nAll Things Must Pass is the third studio album by English rock musician George",
+          0.11145949363708496
+        ],
+        [
+          "Tomorrow Never Knows (Beatles album)\n\nTomorrow Never Knows is a compilation album of songs by the En",
+          0.08816090226173401
+        ],
+        [
+          "Beatlemania\n\nBeatlemania was the fanaticism surrounding the English rock band the Beatles in the 196",
+          0.12069283425807953
+        ],
+        [
+          "Abbey Road\n\nAbbey Road is the eleventh studio album by the English rock band the Beatles. It is the ",
+          0.12709946930408478
+        ],
+        [
+          "I Don't Want to Spoil the Party\n\n\"I Don't Want to Spoil the Party\" is a song by the English rock ban",
+          0.08548498153686523
+        ],
+        [
+          "The Fabulous Little Richard\n\nThe Fabulous Little Richard was the third album from Little Richard, an",
+          0.0793728455901146
+        ],
+        [
+          "Now or Never (Yoko Ono song)\n\n\"Now or Never\" is a song written by Yoko Ono that was first released o",
+          0.05343373119831085
+        ],
+        [
+          "H\u00f6fner\n\nKarl H\u00f6fner GmbH &amp; Co. KG is a German (originally Austro-Bohemian) manufacturer of music",
+          0.03765804320573807
+        ],
+        [
+          "Ordinary People (Steve Harley song)\n\n\"Ordinary People\" is a song by the British singer-songwriter St",
+          0.014836103655397892
+        ],
+        [
+          "Sexepil\n\nSexepil is a Hungarian indie-alternative rock band based in Budapest, Hungary. The band was",
+          0.016721211373806
+        ],
+        [
+          "Moville\n\nMoville (; ) is a coastal town located on the Inishowen Peninsula of County Donegal, Irelan",
+          -0.02187199518084526
+        ],
+        [
+          "Live Peace in Toronto 1969\n\nLive Peace in Toronto 1969 is a live album by the Plastic Ono Band, rele",
+          0.09413427859544754
+        ],
+        [
+          "Ticket to Ride (song)\n\n\"Ticket to Ride\" is a song by the English rock band the Beatles, written prim",
+          0.10511991381645203
+        ],
+        [
+          "Lennon\u2013McCartney\n\nLennon\u2013McCartney was the songwriting partnership between English musicians John Le",
+          0.11926139891147614
+        ],
+        [
+          "Tomorrow (Paul McCartney song)\n\n\"Tomorrow\" is a song by the British\u2013American band Wings from their d",
+          0.04959297925233841
+        ],
+        [
+          "Boulders (album)\n\nBoulders is the debut solo album by English musician Roy Wood, recorded from 1969 ",
+          0.0582185834646225
+        ],
+        [
+          "Sgt. Pepper's Lonely Hearts Club Band (soundtrack)\n\nSgt. Pepper's Lonely Hearts Club Band is a doubl",
+          0.13781780004501343
+        ],
+        [
+          "If Not for You\n\n\"If Not for You\" is a song by American singer-songwriter Bob Dylan from his October ",
+          0.04654321074485779
+        ],
+        [
+          "Dark Horse (George Harrison album)\n\nDark Horse is the fifth studio album by English rock musician Ge",
+          0.10456549376249313
+        ],
+        [
+          "Don Preston (guitarist)\n\nDon Preston (n\u00e9 Donald Jack Preston) is an American guitarist, singer, and ",
+          0.06007695943117142
+        ],
+        [
+          "Hello (Turn Your Radio On)\n\n\"Hello (Turn Your Radio On)\" is a song by British-based pop duo Shakespe",
+          0.04327850416302681
+        ],
+        [
+          "Jeff Jones (music industry executive)\n\nJeff Jones is a music industry executive best known as the CE",
+          0.10797784477472305
+        ],
+        [
+          "Love (Beatles album)\n\nLove is a soundtrack remix album of music recorded by the Beatles, released in",
+          0.12066078186035156
+        ],
+        [
+          "Taking Back Sunday (album)\n\nTaking Back Sunday is the fifth studio album by American rock band Takin",
+          0.024262819439172745
+        ],
+        [
+          "Living in the Material World (song)\n\n\"Living in the Material World\" is a song by English rock musici",
+          0.09739597141742706
+        ],
+        [
+          "Too Much (Cheap Trick song)\n\n\"Too Much\" is a single by American rock band Cheap Trick, released as t",
+          0.017141560092568398
+        ],
+        [
+          "Kachi Ikusa\n\n, also known by its English language title \"Win Every Fight\", is a song by Japanese roc",
+          0.02431831881403923
+        ],
+        [
+          "WABC (AM)\n\nWABC (770 AM) is a commercial radio station licensed to New York, New York, carrying a co",
+          0.008022908121347427
+        ],
+        [
+          "Paul McCartney and Wings\n\nPaul McCartney and Wings, often billed simply as Wings, were a British-Ame",
+          0.07381042093038559
+        ],
+        [
+          "The Fab Four (tribute)\n\nThe Fab Four is a California-based tribute band paying homage to The Beatles",
+          0.10208604484796524
+        ],
+        [
+          "The Concert for Bangladesh (album)\n\nThe Concert for Bangladesh (originally spelt The Concert for Ban",
+          0.10415120422840118
+        ],
+        [
+          "Beatles for Sale\n\nBeatles for Sale is The Beatles' fourth album. It was released in late 1964. Many ",
+          0.12230713665485382
+        ],
+        [
+          "The Light That Has Lighted the World\n\n\"The Light That Has Lighted the World\" is a song by English mu",
+          0.09209690988063812
+        ],
+        [
+          "Derek Taylor\n\nDerek Taylor (7 May 1932 \u2013 8 September 1997) was an English journalist, writer, public",
+          0.11521624028682709
+        ],
+        [
+          "The Beatles\n\nThe Beatles were an English rock band, formed in Liverpool in 1960, that comprised John",
+          0.1492893099784851
+        ],
+        [
+          "Penny Lane\n\n\"Penny Lane\" is a song by the English rock band the Beatles that was released in Februar",
+          0.08002949506044388
+        ],
+        [
+          "KZEE\n\nKZEE (1220 kHz Radio Hot Pepper 1220 AM) is a commercial AM radio station licensed to Weatherf",
+          0.03798028081655502
+        ],
+        [
+          "Concert for George\n\nThe Concert for George was held at the Royal Albert Hall in London on 29 Novembe",
+          0.09097213298082352
+        ],
+        [
+          "D. A. Wallach\n\nD.A. Wallach (also known as D.A.) is an American musician and business executive. He ",
+          0.05568418651819229
+        ],
+        [
+          "(Drawing) Rings Around the World\n\n\"(Drawing) Rings Around the World\" is a song by Super Furry Animal",
+          0.02300463616847992
+        ],
+        [
+          "Aref (singer)\n\nAref Arefkia (), known as Aref (; also Romanized as \"\u0100ref\", born August 10, 1940) is ",
+          0.0318744033575058
+        ],
+        [
+          "Marty O'Kane\n\nMarty O'Kane played guitar for the rock band Spiraling from 2002-2008. In 2010, Marty ",
+          0.045978762209415436
+        ],
+        [
+          "Energy Crisis '74\n\nEnergy Crisis '74 is a novelty single by Dickie Goodman released on Rainy Wednesd",
+          0.037815459072589874
+        ],
+        [
+          "Rose Red Violent Blue (This Song Is Dumb &amp; So Am I)\n\n\"Rose Red Violent Blue (This Song Is Dumb &",
+          0.006945669651031494
+        ],
+        [
+          "The Myddle Class\n\nThe Myddle Class was an American garage rock band from Berkeley Heights, New Jerse",
+          0.05341343581676483
+        ],
+        [
+          "Greatest Hits Volume 2 (Beatles album)\n\nGreatest Hits Volume 2 is a greatest hits compilation album ",
+          0.13205917179584503
+        ],
+        [
+          "Disc (magazine)\n\nDisc was a weekly British popular music magazine, published between 1958 and 1975, ",
+          0.0795886218547821
+        ],
+        [
+          "Roll On John\n\n\"Roll On John\" is a song written and performed by American singer-songwriter Bob Dylan",
+          0.05679669231176376
+        ],
+        [
+          "Lovely Rita\n\n\"Lovely Rita\" is a song by the English rock band the Beatles from their 1967 album \"Sgt",
+          0.06624254584312439
+        ],
+        [
+          "Mark Lewisohn\n\nMark Lewisohn (born 16 June 1958) is an English historian and biographer. Since the 1",
+          0.1251857876777649
+        ],
+        [
+          "George Harrison\n\nGeorge Harrison (25 February 1943\u00a0\u2013 29 November 2001) was an English musician and s",
+          0.12792442739009857
+        ],
+        [
+          "Across the Universe\n\n\"Across the Universe\" is a song by the English rock band the Beatles. It was wr",
+          0.0632222592830658
+        ],
+        [
+          "Kenwood, St George's Hill\n\nKenwood is a house on the St George's Hill estate, Weybridge, Surrey, Eng",
+          0.056688301265239716
+        ],
+        [
+          "Joe Cocker\n\nJohn Robert \"Joe\" Cocker (20 May 1944 \u2013 22 December 2014) was an English singer known fo",
+          0.08169285953044891
+        ],
+        [
+          "Collaborations between ex-Beatles\n\nAfter the break-up of the Beatles in April 1970, John Lennon, Pau",
+          0.13107560575008392
+        ],
+        [
+          "Neil Aspinall\n\nNeil Stanley Aspinall (13 October 1941 24 March 2008) was a British music industry ex",
+          0.07995036244392395
+        ],
+        [
+          "Theme One\n\nTheme One is a 1967 instrumental piece by George Martin used from 1967 to the mid 1970s a",
+          0.06889644265174866
+        ],
+        [
+          "Fiona Adams\n\nFiona Adams (26 September 1935 \u2013 26 June 2020) was a British photographer. She is most ",
+          0.06552775949239731
+        ],
+        [
+          "My Boomerang Won't Come Back\n\n\"My Boomerang Won't Come Back\" was a novelty record by British comedia",
+          0.03557012230157852
+        ],
+        [
+          "KPNW-FM\n\nKPNW-FM (98.9 MHz \"98.9 KPNW\") is a commercial radio station in Seattle, Washington. The st",
+          0.014820536598563194
+        ],
+        [
+          "Muhammad Ali\n\nMuhammad Ali (; born Cassius Marcellus Clay Jr.; January 17, 1942 \u2013 June 3, 2016) was ",
+          0.026317378506064415
+        ],
+        [
+          "Venus and Mars (Wings album)\n\nVenus and Mars is the fourth studio album by the British\u2013American rock",
+          0.07866062223911285
+        ],
+        [
+          "Louis Schefano\n\nLouis Schefano (born January 26, 1970) is an American singer-songwriter, producer/en",
+          0.016077212989330292
+        ],
+        [
+          "Tabitha and Napoleon D'umo\n\nTabitha A. D'umo (n\u00e9e Cortopassi) and Napoleon Buddy D'umo, known togeth",
+          0.016560247167944908
+        ],
+        [
+          "Video!\n\n\"Video!\" is a song by Jeff Lynne from the soundtrack to the film \"Electric Dreams\" in 1984. ",
+          0.0912768691778183
+        ],
+        [
+          "On Air \u2013 Live at the BBC Volume 2\n\nOn Air\u00a0\u2013 Live at the BBC Volume 2 is a 2013 live/compilation albu",
+          0.08791223913431168
+        ],
+        [
+          "I'll Cry Instead\n\n\"I'll Cry Instead\" is a song written by John Lennon (credited to Lennon\u2013McCartney)",
+          0.06923812627792358
+        ],
+        [
+          "Lars Saabye Christensen\n\nLars Saabye Christensen (born 21 September 1953 in Oslo) is a Norwegian/Dan",
+          0.06338019669055939
+        ],
+        [
+          "Live at the BBC (Beatles album)\n\nLive at the BBC is a 1994 compilation album featuring performances ",
+          0.1200365424156189
+        ],
+        [
+          "Rock and Roll Music (song)\n\n\"Rock and Roll Music\" is a song written and recorded (in May 1957) by Ch",
+          0.11100082099437714
+        ],
+        [
+          "List of book-burning incidents\n\nNotable book burnings \u2013 the public burning of books for ideological ",
+          -0.011763568967580795
+        ],
+        [
+          "Forbes (band)\n\nForbes was a Swedish \"dansband\" (literal translation: \"dance band\") of the 1970s.\nThe",
+          0.07674456387758255
+        ],
+        [
+          "Super Duper Alice Cooper\n\nSuper Duper Alice Cooper is a 2014 Canadian biographical documentary film ",
+          0.02758595161139965
+        ],
+        [
+          "Global Beatles Day\n\nGlobal Beatles Day (also known as World Beatles Day) is an annual holiday occurr",
+          0.1153707206249237
+        ],
+        [
+          "Hungarian Americans\n\nHungarian Americans (Hungarian: \"Amerikai magyarok\") are Americans of Hungarian",
+          -0.013249509036540985
+        ],
+        [
+          "Lenny (album)\n\nLenny is the sixth studio album by American rock musician Lenny Kravitz, released in ",
+          0.04703500494360924
+        ],
+        [
+          "Rain (Beatles song)\n\n\"Rain\" is a song by the English rock band the Beatles, released on 30 May 1966 ",
+          0.09918539226055145
+        ],
+        [
+          "Pneumonia (album)\n\nPneumonia is the third and final studio album by the alternative country band Whi",
+          0.02589159458875656
+        ],
+        [
+          "Living on Tokyo Time\n\nLiving on Tokyo Time is a 1987 film starring Minako Ohashi and Ken Nakagawa an",
+          0.04118841513991356
+        ],
+        [
+          "Billy Preston\n\nWilliam Everett Preston (September 2, 1946 \u2013 June 6, 2006) was an American keyboardis",
+          0.0857362225651741
+        ],
+        [
+          "Band on the Run\n\nBand on the Run is the third studio album by the British\u2013American rock band Paul Mc",
+          0.09840977936983109
+        ],
+        [
+          "WSEN (FM)\n\nWSEN (103.9 MHz) is an FM radio station licensed to Mexico, New York, United States. The ",
+          0.005405225791037083
+        ],
+        [
+          "KYTV (TV series)\n\nKYTV is a British television comedy series about a fictional television station. I",
+          0.013757074251770973
+        ],
+        [
+          "KCAA\n\nKCAA (1050 AM) is a commercial radio station located in Loma Linda, California, United States,",
+          0.010973877273499966
+        ],
+        [
+          "Real Love (Beatles song)\n\n\"Real Love\" is a song written by the English musician John Lennon, formerl",
+          0.07580076158046722
+        ],
+        [
+          "Yesterday (2019 film)\n\nYesterday is a 2019 romantic comedy film directed by Danny Boyle and written ",
+          0.07042981684207916
+        ],
+        [
+          "I Dig Love\n\n\"I Dig Love\" is a song by English rock musician George Harrison from his 1970 triple alb",
+          0.06954340636730194
+        ],
+        [
+          "Future Clouds and Radar\n\nFuture Clouds and Radar is an American rock group from Austin, Texas. It wa",
+          0.027530960738658905
+        ],
+        [
+          "Strip Me\n\nStrip Me is the third studio album by the English singer and songwriter Natasha Bedingfiel",
+          0.017604384571313858
+        ],
+        [
+          "Band on the Run (song)\n\n\"Band on the Run\" is a song by the British\u2013American rock band Paul McCartney",
+          0.08273854851722717
+        ],
+        [
+          "Paul McCartney\n\nSir James Paul McCartney (born 18 June 1942) is an English singer, songwriter and mu",
+          0.12212566286325455
+        ],
+        [
+          "Beatles Bop \u2013 Hamburg Days\n\nBeatles Bop \u2013 Hamburg Days is a compilation album of the 1961-1962 recor",
+          0.09991554915904999
+        ],
+        [
+          "Sean O'Mahony (journalist)\n\nSean O'Mahony (1932 \u2013 21 July 2020) was a British music writer and magaz",
+          0.1019148901104927
+        ],
+        [
+          "Beatles Arias\n\nBeatles Arias is a 1967 LP recorded by American-born mezzo-soprano Cathy Berberian. T",
+          0.09228125214576721
+        ],
+        [
+          "Coral Island (album)\n\nCoral Island is the tenth studio album by English rock band the Coral. Run On ",
+          0.033739183098077774
+        ],
+        [
+          "Jihadi John\n\nMohammed Emwazi (born Muhammad Jassim Abdulkarim Olayan al-Dhafiri; ; 17 August 1988\u00a0\u2013 ",
+          0.012539452873170376
+        ],
+        [
+          "If You Believe (George Harrison song)\n\n\"If You Believe\" is a song by English musician George Harriso",
+          0.043977975845336914
+        ],
+        [
+          "More popular than Jesus\n\n\"More popular than Jesus\" is part of a remark made by John Lennon of the Be",
+          0.10178263485431671
+        ],
+        [
+          "Daddy's Gone\n\n\"Daddy's Gone\" is a song by Scottish indie rock band Glasvegas. The song was written a",
+          -0.001619061455130577
+        ],
+        [
+          "WMWX\n\nWMWX (88.9 FM) \u2013 branded as ClassX Radio \u2013 is a non-commercial classic rock radio station lice",
+          0.04306912049651146
+        ],
+        [
+          "WNWR\n\nWNWR (1540 AM) is a commercial radio station in Philadelphia, Pennsylvania owned by Aztec Capi",
+          0.01824134960770607
+        ],
+        [
+          "Rickenbacker\n\nRickenbacker International Corporation is a string instrument manufacturer based in Sa",
+          0.04281853884458542
+        ],
+        [
+          "Cathy Berberian\n\nCatherine Anahid Berberian (July 4, 1925 \u2013 March 6, 1983) was an American mezzo-sop",
+          0.04124453663825989
+        ],
+        [
+          "Rockabilly\n\nRockabilly is the earliest style of rock and roll music. It dates back to the early 1950",
+          0.041809987276792526
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "The Beatles received the Grammy Award for Album of the Year for \"Sgt. Pepper's Lonely Hearts Club Band\" in 1968.",
+          "sent_idx": 0,
+          "sent": "The Beatles received the Grammy Award for Album of the Year for \"Sgt. Pepper's Lonely Hearts Club Band\" in 1968."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "The Beatles received the Grammy Award for Album of the Year for \"Sgt. Pepper's Lonely Hearts Club Band\" in 1968.",
+          "sent_idx": 0,
+          "sent": "The Beatles received the Grammy Award for Album of the Year for \"Sgt. Pepper's Lonely Hearts Club Band\" in 1968.",
+          "status": "Supported",
+          "max_sim": 0.8047400712966919,
+          "avg_topk_sim": 0.712927520275116,
+          "topk_sents": [
+            [
+              "Martin and three of the Beatles received a 1970 Grammy nomination for Best Sound Track Album.\\n\"The Beatles\" (\"White Album\").\\nThe Beatles gathered for a brief spate of sessions in February 1968 before their planned retreat to India with the Maharishi Mahesh Yogi.",
+              0.8047400712966919
+            ],
+            [
+              "Pepper\\'s Lonely Hearts Club Band\".\\nThe Beatles\\' late 1966 sessions stretched into April 1967, forming what became \"Sgt. Pepper\\'s Lonely Hearts Club Band\"\u2014a record continuing the Beatles\\' and Martin\\'s imaginative use of the studio to create new sounds on record.",
+              0.708781361579895
+            ],
+            [
+              "In 2013, \"Rubber Soul\" was certified platinum by the BPI for UK sales since 1994.\\nBackground.\\nMost of the songs on \"Rubber Soul\" were composed soon after the Beatles\\' return to London following their August 1965 North American tour.",
+              0.691128134727478
+            ],
+            [
+              "\"Beatles \\'65\" was released eleven days after \"Beatles for Sale\" and became the fastest-selling album of the year in the United States.\\nThe cover of the Australian release of the LP featured individual photographs of the Beatles taken at one of the group\\'s Sydney concerts in June 1964.",
+              0.6824724078178406
+            ],
+            [
+              "Released in November 1968, it was the first solo album by a member of the Beatles, and the first album issued on the band\\'s Apple record label.",
+              0.6775158047676086
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 27,
+      "run_id": 1,
+      "timestamp": "2025-10-24T17:09:20.871281",
+      "prompt_data": {
+        "id": 114,
+        "query_category": "Arts",
+        "query_subcategory": "Music",
+        "topic": "The Beatles",
+        "template": "Name one award received by {topic}.",
+        "prompt": "Name one award received by The Beatles."
+      },
+      "prompt_hash": "f06af97d8f1f37afd617ba35813d71f5"
+    },
+    "system_performance": {
+      "total_runtime": 106.7086169719696,
+      "answer_generation_runtime": 0.2716379165649414,
+      "alignment_consistency_scoring_runtime": 48.78117862902582,
+      "bm25_scoring_sorting_runtime": 0.10911127738654613,
+      "document_retrieval_merging_runtime": 4.047545673325658,
+      "entity_based_doc_filtering_runtime": 37.802759148180485,
+      "entity_extraction_runtime": 0.012298056855797768,
+      "loading_resources_runtime": 7.434873338788748,
+      "maximal_span_matching_runtime": 2.455569013953209,
+      "tokenize_answer_runtime": 0.00037957727909088135,
+      "fact_runtime": 0.32260799407958984,
+      "halluc_runtime": 43.01192855834961,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "The Beatles received the Grammy Award for Album of the Year for \"Sgt. Pepper's Lonely Hearts Club Band\" in 1968.\n",
+      "entities": [
+        [
+          "Beatles",
+          "PERSON"
+        ],
+        [
+          "the Grammy Award for Album of",
+          "WORK_OF_ART"
+        ],
+        [
+          "1968",
+          "DATE"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ]
+      ],
+      "matched_docs_count": 323,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 1,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Awaiting on You All\n\n\"Awaiting on You All\" is a song by English musician George Harrison, released o",
+          0.078588105738163
+        ],
+        [
+          "Give Ireland Back to the Irish\n\n\"Give Ireland Back to the Irish\" is the debut single by the British\u2013",
+          0.04373738914728165
+        ],
+        [
+          "Straight Up (Badfinger album)\n\nStraight Up is the fourth studio album by the British rock band Badfi",
+          0.07669869065284729
+        ],
+        [
+          "Circles (George Harrison song)\n\n\"Circles\" is a song by English rock musician George Harrison, releas",
+          0.10086148977279663
+        ],
+        [
+          "Giora Godik\n\nGiora Godik (1921\u20131977) was a Polish-born Jewish Israeli theater producer and impresari",
+          0.02088460884988308
+        ],
+        [
+          "Hurriganes\n\nHurriganes was a Finnish rock band that was formed in the early 1970s. They were very po",
+          0.015953470021486282
+        ],
+        [
+          "Guajeo\n\nA guajeo (Anglicized pronunciation: \"wa-hey-yo\") is a typical Cuban ostinato melody, most of",
+          0.008786322548985481
+        ],
+        [
+          "Gone Troppo\n\nGone Troppo is the tenth studio album by English rock musician George Harrison, release",
+          0.06528596580028534
+        ],
+        [
+          "All Shook Up\n\n\"All Shook Up\" is a song recorded by Elvis Presley, published by Elvis Presley Music, ",
+          0.052435439079999924
+        ],
+        [
+          "Googleshare\n\nGoogleshare is a measure of mindshare based on the results of Google search engine quer",
+          0.041713111102581024
+        ],
+        [
+          "11 Transistor\n\n11 Transistor is the debut album by the band Lazlo Bane, which was released on the Al",
+          0.027162626385688782
+        ],
+        [
+          "Deep Blue (song)\n\n\"Deep Blue\" is a song by English rock musician George Harrison that was released a",
+          0.0797763392329216
+        ],
+        [
+          "All Things Must Pass (song)\n\n\"All Things Must Pass\" is a song by English rock musician George Harris",
+          0.10215127468109131
+        ],
+        [
+          "Ravi Shankar\n\nRavi Shankar, (; born Robindro Shaunkor Chowdhury, sometimes spelled as Rabindra Shank",
+          0.07445944845676422
+        ],
+        [
+          "American Gangster (film)\n\nAmerican Gangster is a 2007 American biographical crime film directed and ",
+          0.002956216223537922
+        ],
+        [
+          "Northern Songs\n\nNorthern Songs Ltd was a limited company founded in 1963, by music publisher Dick Ja",
+          0.08889812231063843
+        ],
+        [
+          "Joi Bangla\n\nJoi Bangla is an EP by Indian sitar virtuoso Ravi Shankar, issued in August 1971 on Appl",
+          0.09349683672189713
+        ],
+        [
+          "My Sweet Lord\n\n\"My Sweet Lord\" is a song by English musician George Harrison, released in November 1",
+          0.08340702205896378
+        ],
+        [
+          "Wonderwall Music\n\nWonderwall Music is the debut solo album by English musician George Harrison and t",
+          0.10770456492900848
+        ],
+        [
+          "Kelly Groucutt\n\nKelly Groucutt (born Michael William Groucutt; 8 September 1945 \u2013 19 February 2009) ",
+          0.03495984897017479
+        ],
+        [
+          "Brian Epstein\n\nBrian Samuel Epstein (; 19 September 1934\u00a0\u2013 27 August 1967) was a British music entre",
+          0.09286005795001984
+        ],
+        [
+          "Beatles for Sale\n\nBeatles for Sale is the fourth studio album by the English rock band the Beatles. ",
+          0.13562357425689697
+        ],
+        [
+          "George Martin\n\nSir George Henry Martin (3 January 1926 \u2013 8 March 2016) was an English record produce",
+          0.17026442289352417
+        ],
+        [
+          "Scared (John Lennon song)\n\n\"Scared\" is a song written by John Lennon that was first released on his ",
+          0.05455023795366287
+        ],
+        [
+          "Vaughn Meader\n\nAbbott Vaughn Meader (March 20, 1936 \u2013 October 29, 2004) was an American comedian, im",
+          0.010724716819822788
+        ],
+        [
+          "GI (group)\n\nGlobal Icon (Hangul: \uc9c0\uc544\uc774; acronym: GI) were a South Korean girl group formed by Simtong ",
+          0.06267513334751129
+        ],
+        [
+          "Hari's on Tour (Express)\n\n\"Hari's on Tour (Express)\" is an instrumental by English musician George H",
+          0.09371618926525116
+        ],
+        [
+          "Nits (band)\n\nNits (known until 1989 as The Nits) are a Dutch pop group founded in 1974. Their musica",
+          0.06373664736747742
+        ],
+        [
+          "Plays the Music of Oasis\n\nPlays the Music of Oasis is an album by the Royal Philharmonic Orchestra, ",
+          0.06773442029953003
+        ],
+        [
+          "Hoagy Carmichael\n\nHoagland Howard Carmichael (November 22, 1899\u00a0\u2013 December 27, 1981) was an American",
+          0.052888985723257065
+        ],
+        [
+          "Jeon In-kwon\n\nJeon In-kwon (; born September 4, 1954) is a South Korean singer-songwriter and former",
+          0.09432680159807205
+        ],
+        [
+          "Larry (rapper)\n\nAbdelmalik Yahyaoui better known by the stage name Larry (born 10 February 1998 in S",
+          0.017060089856386185
+        ],
+        [
+          "Appoggiatura\n\nAn appoggiatura ( , ; or ; ) is a musical ornament that consists of an added non-chord",
+          0.01039387658238411
+        ],
+        [
+          "Be Here Now (George Harrison song)\n\n\"Be Here Now\" is a song by English rock musician George Harrison",
+          0.09149771928787231
+        ],
+        [
+          "Come Together\n\n\"Come Together\" is a song by the English rock band the Beatles, written by John Lenno",
+          0.09238135814666748
+        ],
+        [
+          "Thinking of Linking\n\n\"Thinking of Linking\" is one of the first songs written by English musician Pau",
+          0.06989890336990356
+        ],
+        [
+          "Beatles-Platz\n\nThe Beatles-Platz () is a plaza in the St. Pauli quarter in Hamburg, Germany, at the ",
+          0.0832078754901886
+        ],
+        [
+          "Rubber Soul\n\nRubber Soul is the sixth studio album by the English rock band the Beatles. It was rele",
+          0.1256406605243683
+        ],
+        [
+          "MPL Communications\n\nMPL Communications (which stands for McCartney Productions Ltd.) (NAICS 512230, ",
+          0.10433755815029144
+        ],
+        [
+          "Mickey &amp; Sylvia\n\nMickey &amp; Sylvia was an American R&amp;B duo composed of Mickey Baker and Sy",
+          0.049280546605587006
+        ],
+        [
+          "Memphis, Tennessee (song)\n\n\"Memphis, Tennessee\", sometimes shortened to \"Memphis\", is a song by Chuc",
+          0.06164015084505081
+        ],
+        [
+          "You and Me (Babe)\n\n\"You and Me (Babe)\" is a song by English musician Ringo Starr, released as the fi",
+          0.09046894311904907
+        ],
+        [
+          "Apple Scruffs (song)\n\n\"Apple Scruffs\" is a song by English rock musician George Harrison from his 19",
+          0.1079067587852478
+        ],
+        [
+          "Yellow Submarine (song)\n\n\"Yellow Submarine\" is a song by the English rock band the Beatles from thei",
+          0.11818793416023254
+        ],
+        [
+          "Ram (album)\n\nRam is the only album credited to the husband-and-wife music duo Paul and Linda McCartn",
+          0.09755029529333115
+        ],
+        [
+          "20 Greatest Hits (Beatles album)\n\n20 Greatest Hits is a compilation album featuring a selection of s",
+          0.11547556519508362
+        ],
+        [
+          "Taxman\n\n\"Taxman\" is a song by the English rock band the Beatles from their 1966 album \"Revolver\". Wr",
+          0.0988316684961319
+        ],
+        [
+          "Buddy Holly\n\nCharles Hardin Holley (September 7, 1936 \u2013 February 3, 1959), known as Buddy Holly, was",
+          0.05999884009361267
+        ],
+        [
+          "Savoy Truffle\n\n\"Savoy Truffle\" is a song by the English rock band the Beatles from their 1968 album ",
+          0.10628580302000046
+        ],
+        [
+          "Fifth Beatle\n\nThe fifth Beatle is an informal title that has been applied to people who were at one ",
+          0.09885531663894653
+        ],
+        [
+          "James K. Polk (song)\n\n\"James K. Polk\" is a song by alternative rock band They Might Be Giants, about",
+          0.028534552082419395
+        ],
+        [
+          "Reeperbahn\n\nThe Reeperbahn () is a street and entertainment district in Hamburg's St. Pauli district",
+          -0.005714135244488716
+        ],
+        [
+          "Songs of Experience (U2 album)\n\nSongs of Experience is the fourteenth studio album by Irish rock ban",
+          0.04450646787881851
+        ],
+        [
+          "It Ain't Easy (Three Dog Night album)\n\nIt Ain't Easy is the fourth album by American rock band Three",
+          0.05152673274278641
+        ],
+        [
+          "Love Songs (Beatles album)\n\nLove Songs is a compilation album that comprises love songs recorded by ",
+          0.11884991824626923
+        ],
+        [
+          "Faerie Stories\n\nFaerie Stories is the second album by Scottish Celtic fusion group Peatbog Faeries, ",
+          0.017964106053113937
+        ],
+        [
+          "I'll Follow the Sun\n\n\"I'll Follow the Sun\" is a song by the English rock band the Beatles. It is a b",
+          0.06200292706489563
+        ],
+        [
+          "Every Little Thing (Beatles song)\n\n\"Every Little Thing\" is a song by the English rock band the Beatl",
+          0.09956219792366028
+        ],
+        [
+          "All My Loving\n\n\"All My Loving\" is a song by the English rock band the Beatles, from their second UK ",
+          0.08421556651592255
+        ],
+        [
+          "Pure Smokey (song)\n\n\"Pure Smokey\" is a song by English musician George Harrison, released in 1976 on",
+          0.08353815972805023
+        ],
+        [
+          "Ringo the 4th\n\nRingo the 4th is the sixth studio album by English musician Ringo Starr, released on ",
+          0.1092277392745018
+        ],
+        [
+          "Uncle Albert/Admiral Halsey\n\n\"Uncle Albert/Admiral Halsey\" is a song by Paul and Linda McCartney fro",
+          0.09045462310314178
+        ],
+        [
+          "Something New (Beatles album)\n\nSomething New is an album by English rock band the Beatles, released ",
+          0.0994289442896843
+        ],
+        [
+          "What You're Doing\n\n\"What You're Doing\" is a song by the English rock band the Beatles from their alb",
+          0.07281456887722015
+        ],
+        [
+          "The Beatles at Abbey Road\n\nThe Beatles at Abbey Road is a multimedia presentation hosted by Abbey Ro",
+          0.12036097049713135
+        ],
+        [
+          "John Lennon/Plastic Ono Band\n\nJohn Lennon/Plastic Ono Band is the debut solo album by English musici",
+          0.10608714818954468
+        ],
+        [
+          "Religious views of the Beatles\n\nThe religious views of the English rock band the Beatles evolved ove",
+          0.11715972423553467
+        ],
+        [
+          "The Masked Marauders\n\nThe Masked Marauders is a record album released on the Warner Bros Reprise/Dei",
+          0.061140578240156174
+        ],
+        [
+          "Midnight movie\n\nThe term midnight movie is rooted in the practice that emerged in the 1950s of local",
+          0.00920712761580944
+        ],
+        [
+          "Electronic Sound\n\nElectronic Sound is the second studio album by English rock musician George Harris",
+          0.09625545889139175
+        ],
+        [
+          "The Beatles' 1965 UK tour\n\nThe Beatles' 1965 tour of the United Kingdom was a concert tour that took",
+          0.11528473347425461
+        ],
+        [
+          "Leave My Kitten Alone\n\n\"Leave My Kitten Alone\" is a 1959 R&amp;B hit, written by Little Willie John,",
+          0.07282895594835281
+        ],
+        [
+          "WMYI\n\nWMYI (102.5 FM) is a commercial radio station licensed to Hendersonville, North Carolina. It s",
+          0.021275212988257408
+        ],
+        [
+          "Ringo Starr\n\nSir Richard Starkey (born 7 July 1940), known professionally as Ringo Starr, is an Engl",
+          0.11117925494909286
+        ],
+        [
+          "Drug use in music\n\nDrug use in music has been a topic of discussion and debate since at least the 19",
+          0.05449177697300911
+        ],
+        [
+          "I'd Have You Anytime\n\n\"I'd Have You Anytime\" is a song written by George Harrison and Bob Dylan, rel",
+          0.048598334193229675
+        ],
+        [
+          "Sessions (Beatles album)\n\nSessions is a cancelled compilation album of previously unreleased tracks ",
+          0.12740479409694672
+        ],
+        [
+          "Julian Lennon\n\nJulian Charles John Lennon (born John Charles Julian Lennon; 8 April 1963) is an Engl",
+          0.11371129006147385
+        ],
+        [
+          "Secret Messages\n\nSecret Messages is the tenth studio album by Electric Light Orchestra (ELO), releas",
+          0.03692469373345375
+        ],
+        [
+          "British folk rock\n\nBritish folk rock is a form of folk rock which developed in the United Kingdom fr",
+          0.081937775015831
+        ],
+        [
+          "The Beatles (The Original Studio Recordings)\n\nThe Beatles (The Original Studio Recordings), also kno",
+          0.13756440579891205
+        ],
+        [
+          "Ken Mansfield\n\nKen Mansfield (October 14, 1937 \u2013 November 17, 2022) was an American record producer ",
+          0.05566501244902611
+        ],
+        [
+          "Terry Doran\n\nTerence James Doran (14 December 1939 \u2013 18 April 2020) was an English luxury car dealer",
+          0.08701932430267334
+        ],
+        [
+          "Beatlesque\n\n\"Beatlesque\" () or \"Beatles-esque\" describes a musical resemblance to the English rock b",
+          0.11656206846237183
+        ],
+        [
+          "Greatest Hits Volume 1 (Beatles album)\n\nGreatest Hits Volume 1 is a greatest hits compilation album ",
+          0.11937343329191208
+        ],
+        [
+          "Isn't It a Pity\n\n\"Isn't It a Pity\" is a song by English rock musician George Harrison from his 1970 ",
+          0.09214974194765091
+        ],
+        [
+          "KDOK\n\nKDOK (1240 AM) is a terrestrial radio station licensed to Kilgore, Texas, United States, paire",
+          0.019303612411022186
+        ],
+        [
+          "Pure McCartney (2013 album)\n\nPure McCartney is a live DVD/CD and DVD/2-LP album by singer-songwriter",
+          0.09495510160923004
+        ],
+        [
+          "Go Your Own Way\n\n\"Go Your Own Way\" is a song by British-American rock band Fleetwood Mac from their ",
+          0.03376133367419243
+        ],
+        [
+          "Olivia Harrison\n\nOlivia Trinidad Harrison (n\u00e9e Arias; born May 18, 1948) is an American author and f",
+          0.11115066707134247
+        ],
+        [
+          "Not Guilty (song)\n\n\"Not Guilty\" is a song by English rock musician George Harrison from his 1979 alb",
+          0.1034645289182663
+        ],
+        [
+          "Apple scruffs\n\nThe Apple scruffs were a group of devoted Beatles fans who congregated outside the Ap",
+          0.11729641258716583
+        ],
+        [
+          "Edmond Leung\n\nEdmond Leung Hon-man (; born 5 November 1971) is a Hong Kong singer-songwriter, record",
+          0.04826200753450394
+        ],
+        [
+          "World of Stone\n\n\"World of Stone\" is a song by English rock musician George Harrison, released in 197",
+          0.0955209732055664
+        ],
+        [
+          "The Beatles Anthology\n\nThe Beatles Anthology is a multimedia retrospective project consisting of a t",
+          0.12327686697244644
+        ],
+        [
+          "Hell on the Heart\n\n\"Hell on the Heart\" is a song co-written and recorded by American country music s",
+          0.028705112636089325
+        ],
+        [
+          "Por Siempre Beatles\n\nPor Siempre Beatles is a compilation album by the English rock group the Beatle",
+          0.11526113003492355
+        ],
+        [
+          "That's When Your Heartaches Begin\n\n\"That's When Your Heartaches Begin\" is a 1937 song by Fred Fisher",
+          0.09084822237491608
+        ],
+        [
+          "Daler Nazarov\n\nDaler Nazarov () (born September 8, 1959) is a Tajik singer, composer and actor of Pa",
+          0.019790304824709892
+        ],
+        [
+          "The Go!! Show\n\nThe Go!! Show (also known simply as Go!!) was an Australian popular music television ",
+          0.029766742140054703
+        ],
+        [
+          "I'm the Greatest\n\n\"I'm the Greatest\" is a song written by English musician John Lennon that was rele",
+          0.10248086601495743
+        ],
+        [
+          "Motion Potion\n\nRobbie Kowal (born August 1973), also known by his professional names Motion Potion o",
+          0.021520888432860374
+        ],
+        [
+          "In the Beginning (Circa 1960)\n\nIn the Beginning (Circa 1960) is the first American packaging of the ",
+          0.13406877219676971
+        ],
+        [
+          "KFXR (AM)\n\nKFXR (1190 kHz) is a commercial AM radio station in Dallas, Texas, and serving the Dallas",
+          -0.030362633988261223
+        ],
+        [
+          "KDMX\n\nKDMX () is a radio station serving the Dallas/Fort Worth Metroplex in Texas. It is currently o",
+          -0.003275014692917466
+        ],
+        [
+          "KMZT (AM)\n\nKMZT (1260 AM, K-Mozart 1260) is a commercial radio station licensed to Beverly Hills, Ca",
+          0.0060016075149178505
+        ],
+        [
+          "The Grammy Museum Mississippi\n\nThe GRAMMY Museum Mississippi is an interactive museum located in Cle",
+          0.10112152993679047
+        ],
+        [
+          "Linn Sk\u00e5ber\n\nLinn Sk\u00e5ber (born 31 March 1970) is a Norwegian actress, singer, comedian, text writer ",
+          0.008518842980265617
+        ],
+        [
+          "Off the Beatle Track\n\nOff the Beatle Track is a 1964 album by George Martin &amp; His Orchestra, rel",
+          0.11760272830724716
+        ],
+        [
+          "Karrigell/Managing The Database\n\nDatabase engine.\nKarrigell can use any database engine (MySQL, SQLi",
+          0.02605302631855011
+        ],
+        [
+          "Superman III (soundtrack)\n\nSuperman III: Original Motion Picture Soundtrack, based on the film \"Supe",
+          0.025286942720413208
+        ],
+        [
+          "The Beatles' First\n\nThe Beatles' First! (subtitled \"Recorded in Hamburg 1961 - Featuring Tony Sherid",
+          0.11077152192592621
+        ],
+        [
+          "Mayday (Taiwanese band)\n\nMayday () is a Taiwanese band that released their first album in 1999 with ",
+          0.07794791460037231
+        ],
+        [
+          "Peter Lipa\n\nPeter Lipa (born May 30, 1943) is a Slovak singer, composer, and promoter of jazz. He ha",
+          0.06728178262710571
+        ],
+        [
+          "Hey Jude (Beatles album)\n\nHey Jude (original title: The Beatles Again) is a 1970 collection of non-a",
+          0.12056639790534973
+        ],
+        [
+          "Municipal Stadium (Kansas City, Missouri)\n\nKansas City Municipal Stadium was an American baseball an",
+          0.022036932408809662
+        ],
+        [
+          "Rex Griffin\n\nAlsie \"Rex\" Griffin ( \u2013 ) was an American country musician and songwriter.\nBiography.\nE",
+          0.03776518255472183
+        ],
+        [
+          "Temporary Secretary\n\n\"Temporary Secretary\" is a song by Paul McCartney, featured on his 1980 album \"",
+          0.04899744689464569
+        ],
+        [
+          "Alexanda Kotey\n\nAlexanda Amon Kotey (born 13 December 1983), known as Jihadi George, is a former Bri",
+          0.03676542639732361
+        ],
+        [
+          "Beatles (novel)\n\nBeatles is a novel written by the Norwegian author Lars Saabye Christensen. The boo",
+          0.11417976766824722
+        ],
+        [
+          "Go Cat Go!\n\nGo Cat Go! is an album by the American musician Carl Perkins, released in 1996. For most",
+          0.06421102583408356
+        ],
+        [
+          "Breakfast with the Beatles\n\nBreakfast with the Beatles is a popular programming segment format on FM",
+          0.08396676182746887
+        ],
+        [
+          "Shotstar\n\nShotstar was a rock band from Tucson, Arizona.\nHistory.\nInspired by 60s classic rock as we",
+          0.017940836027264595
+        ],
+        [
+          "Revolver (Beatles album)\n\nRevolver is a 1966 album by British rock band The Beatles. It was their 7t",
+          0.12781181931495667
+        ],
+        [
+          "Brian Duffy (photographer)\n\nBrian Duffy (15 June 193331 May 2010) was an English photographer and fi",
+          -0.0036532236263155937
+        ],
+        [
+          "Far East Man\n\n\"Far East Man\" is a song written by English rock musicians George Harrison and Ronnie ",
+          0.07952786237001419
+        ],
+        [
+          "Revolver (Beatles album)\n\nRevolver is the seventh studio album by the English rock band the Beatles.",
+          0.122572161257267
+        ],
+        [
+          "God (John Lennon song)\n\n\"God\" is a song by English musician John Lennon, from his first post-Beatles",
+          0.08720061182975769
+        ],
+        [
+          "Derek and the Dominos\n\nDerek and the Dominos was a short-lived English\u2013American blues rock band form",
+          0.06350436806678772
+        ],
+        [
+          "The Beatles' 1966 tour of Germany, Japan and the Philippines\n\nThe English rock group the Beatles tou",
+          0.11335597187280655
+        ],
+        [
+          "Beatles (Emmerson Nogueira album)\n\nEmmerson Nogueira \u2013 Beatles is the fourth studio album by Brazili",
+          0.13712537288665771
+        ],
+        [
+          "Beatles Forever\n\n\"Beatles Forever\" is an unreleased song by Electric Light Orchestra in 1983, writte",
+          0.11278528720140457
+        ],
+        [
+          "Tony Sheridan\n\nAnthony Esmond Sheridan McGinnity (21 May 1940 \u2013 16 February 2013), known professiona",
+          0.07696966826915741
+        ],
+        [
+          "The Beatles in Hamburg\n\nThe original lineup of the Beatles, John Lennon, Paul McCartney, George Harr",
+          0.08060029149055481
+        ],
+        [
+          "John Henry Cordner-James\n\nJohn Henry Cordner-James (1858 in Redruth, Cornwall, UK \u2013 1946 in Aldeburg",
+          0.04539300873875618
+        ],
+        [
+          "Harrisongs\n\nHarrisongs Ltd is a music publishing company, founded in 1964 by English musician and so",
+          0.12006159126758575
+        ],
+        [
+          "Mandolin Society of Peterborough\n\nThe Mandolin Society of Peterborough (MSOP) was a non-profit commu",
+          0.030618123710155487
+        ],
+        [
+          "Kolya Vasin\n\nNikolai Ivanovich \"Kolya\" Vasin (, 24 August 1945 \u2013 29 August 2018) was a Russian music",
+          0.102007657289505
+        ],
+        [
+          "Undermind (album)\n\nUndermind is the eleventh studio album by American rock band Phish, released on J",
+          0.05639234185218811
+        ],
+        [
+          "Late Again\n\nLate Again is the n\u0456nth studio album by folk-pop trio, Peter, Paul and Mary and reached ",
+          0.04830986261367798
+        ],
+        [
+          "Dylan Gardner\n\nDylan Gardner (born June 27, 1996) is an American singer-songwriter, producer, and mu",
+          0.03944192826747894
+        ],
+        [
+          "Cultural impact of the Beatles\n\nThe English rock band the Beatles are commonly regarded as the forem",
+          0.17780907452106476
+        ],
+        [
+          "Breakfast in America\n\nBreakfast in America is the sixth studio album by the English rock band Supert",
+          0.05502324551343918
+        ],
+        [
+          "Mount Vernon, Illinois\n\nMount Vernon is a city in and the county seat of Jefferson County, Illinois,",
+          0.0097590871155262
+        ],
+        [
+          "Eric Hobsbawm\n\nEric John Ernest Hobsbawm (; 9 June 1917 \u2013 1 October 2012) was a British historian of",
+          0.012201186269521713
+        ],
+        [
+          "KTRL (FM)\n\nKTRL (90.5 MHz) is a noncommercial public radio station owned by Tarleton State Universit",
+          -0.003265158273279667
+        ],
+        [
+          "Back in the U.S.S.R.\n\n\"Back in the U.S.S.R.\" is a song by the English rock band the Beatles and the ",
+          0.07566745579242706
+        ],
+        [
+          "Pete Best\n\nRandolph Peter Best (n\u00e9 Scanland; born 24 November 1941) is an English musician known as ",
+          0.10121828317642212
+        ],
+        [
+          "Blur (Blur album)\n\nBlur is the fifth studio album by the English rock band Blur, released on 10 Febr",
+          0.058749809861183167
+        ],
+        [
+          "Beware of Darkness (song)\n\n\"Beware of Darkness\" is a song by English rock musician George Harrison f",
+          0.07840519398450851
+        ],
+        [
+          "What Is Life\n\n\"What Is Life\" is a song by English rock musician George Harrison from his 1970 triple",
+          0.07766257226467133
+        ],
+        [
+          "Photograph (Ringo Starr song)\n\n\"Photograph\" is a song by English rock musician Ringo Starr that was ",
+          0.10829278826713562
+        ],
+        [
+          "The New Way Out\n\nThe New Way Out is the sixth studio album by the Portland, Maine, band Rustic Overt",
+          0.0018838020041584969
+        ],
+        [
+          "Chris Carter (American musician)\n\nChris Paul Carter (born September 2, 1959) is an American disc joc",
+          0.08403736352920532
+        ],
+        [
+          "The Lord Loves the One (That Loves the Lord)\n\n\"The Lord Loves the One (That Loves the Lord)\" is a so",
+          0.06336072087287903
+        ],
+        [
+          "Power pop\n\nPower pop (also typeset as powerpop) is a form of pop rock based on the early music of ba",
+          0.0630171149969101
+        ],
+        [
+          "You Know What to Do\n\n\"You Know What to Do\" was the second song written and recorded by George Harris",
+          0.09688130021095276
+        ],
+        [
+          "Monaural\n\nMonaural or monophonic sound reproduction (often shortened to mono) is sound intended to b",
+          0.02032305859029293
+        ],
+        [
+          "Stone Temple Pilots (2010 album)\n\nStone Temple Pilots is the sixth studio album by American rock ban",
+          0.048567041754722595
+        ],
+        [
+          "Al-Muhajiroun\n\nAl-Muhajiroun (, \"The Emigrants\") is a proscribed militant network based in Saudi Ara",
+          0.008594529703259468
+        ],
+        [
+          "Heartbreak Hotel\n\n\"Heartbreak Hotel\" is a song recorded by American singer Elvis Presley. It was rel",
+          0.07166586816310883
+        ],
+        [
+          "New York Mining Disaster 1941\n\n\"New York Mining Disaster 1941\" is the debut American single by the B",
+          0.04555586725473404
+        ],
+        [
+          "Cherub (song)\n\n\"Cherub\" is a song by Australian indie rock band Ball Park Music, released on 27 Augu",
+          0.0188424251973629
+        ],
+        [
+          "Todd McHatton\n\nTodd McHatton (Todd Martin McHatton) is an American singer, songwriter, musician, per",
+          0.027731604874134064
+        ],
+        [
+          "The Beatles' 1966 US tour\n\nThe Beatles staged their third and final concert tour of North America in",
+          0.11217422783374786
+        ],
+        [
+          "Roy Lee Johnson\n\nRoy Lee Johnson (born December 31, 1938) is an American R&amp;B and soul songwriter",
+          0.08563587069511414
+        ],
+        [
+          "The Beatles' 1964 North American tour\n\nThe English rock group the Beatles toured the United States a",
+          0.1301400065422058
+        ],
+        [
+          "Apple Corps\n\nApple Corps Limited is a multi-armed multimedia corporation founded in London in Januar",
+          0.09135765582323074
+        ],
+        [
+          "Break-up of the Beatles\n\nFrom August 18, 1962 to September 20, 1969, the Beatles consisted of John L",
+          0.1334235668182373
+        ],
+        [
+          "That Means a Lot\n\n\"That Means a Lot\" is a song written mainly by Paul McCartney, and credited to Len",
+          0.08276194334030151
+        ],
+        [
+          "Radha Krishna Temple\n\nThis article discusses the London Radha Krishna Temple (also Radha Krsna Templ",
+          0.09130986779928207
+        ],
+        [
+          "Extra Texture (Read All About It)\n\nExtra Texture (Read All About It) is the sixth studio album by En",
+          0.08865988254547119
+        ],
+        [
+          "Colors (Beck album)\n\nColors is the thirteenth studio album by American musician Beck, released on Oc",
+          0.043286435306072235
+        ],
+        [
+          "Who Can See It\n\n\"Who Can See It\" is a song by English musician George Harrison, released on his 1973",
+          0.09161302447319031
+        ],
+        [
+          "ABKCO Records\n\nABKCO Music &amp; Records, Inc. (Allen &amp; Betty Klein Company) is an American inde",
+          0.047661758959293365
+        ],
+        [
+          "Sweden in the Eurovision Song Contest 1977\n\nSweden selected their entry for ESC 1977 in the show \"Me",
+          0.07964883744716644
+        ],
+        [
+          "Fotovision\n\nFotovision was a non-profit organization based in the San Francisco Bay Area. It was fou",
+          0.011187676340341568
+        ],
+        [
+          "I'll Still Love You\n\n\"I'll Still Love You\" is a song written by English rock musician George Harriso",
+          0.06892581284046173
+        ],
+        [
+          "Rewind (Rascal Flatts song)\n\n\"Rewind\" is a song written by Chris DeStefano, Ashley Gorley, and Eric ",
+          -0.003989457152783871
+        ],
+        [
+          "Give Me Love (Give Me Peace on Earth)\n\n\"Give Me Love (Give Me Peace on Earth)\" is a song by English ",
+          0.10380437970161438
+        ],
+        [
+          "Let It Be (Beatles album)\n\nLet It Be is the twelfth and final studio album by the English rock band ",
+          0.11389803886413574
+        ],
+        [
+          "Paperback Writer\n\n\"Paperback Writer\" is a song by the English rock band the Beatles. Written primari",
+          0.08354765921831131
+        ],
+        [
+          "Beetlebum\n\n\"Beetlebum\" is a song by English alternative rock band Blur. It was released on 20 Januar",
+          0.0453004390001297
+        ],
+        [
+          "Everybody's Trying to Be My Baby\n\n\"Everybody's Trying to Be My Baby\" is a rockabilly song often cred",
+          0.04634491354227066
+        ],
+        [
+          "John Lennon\n\nJohn Winston Ono Lennon (born John Winston Lennon; 9 October 19408 December 1980) was a",
+          0.12622535228729248
+        ],
+        [
+          "The Beatles with Tony Sheridan and Their Guests\n\nThe Beatles with Tony Sheridan and Their Guests was",
+          0.11059172451496124
+        ],
+        [
+          "Sing One for the Lord\n\n\"Sing One for the Lord\" is a song by American soul musician Billy Preston tha",
+          0.09034755080938339
+        ],
+        [
+          "David Costa (graphic designer)\n\nDavid Costa (born 18 November 1947) is an English graphic designer, ",
+          0.0573299303650856
+        ],
+        [
+          "1 (Beatles album)\n\n1 is a compilation album of the English rock band the Beatles, originally release",
+          0.11446784436702728
+        ],
+        [
+          "Steve Barnett (music executive)\n\nSteve Barnett is the former Chairman and CEO of Capitol Music Group",
+          0.04774506390094757
+        ],
+        [
+          "Lori Burton\n\nLori Burton (born Dolores Diana Squeglia, September 30, 1940 - May 20, 2021) was an Ame",
+          0.03335830569267273
+        ],
+        [
+          "Lagos\n\nLagos (Nigerian English: ; ) is the most populous city in Africa with an estimated population",
+          0.012265997007489204
+        ],
+        [
+          "Recording studio as an instrument\n\nIn music production, the recording studio is often treated as a m",
+          0.056539472192525864
+        ],
+        [
+          "Manila (song)\n\n\"Manila\" is a song by Filipino band Hotdog. The song is written about love for the Ph",
+          0.04126666858792305
+        ],
+        [
+          "Layla\n\n\"Layla\" is a song written by Eric Clapton and Jim Gordon, originally recorded with their band",
+          0.07623365521430969
+        ],
+        [
+          "List of Melody Maker UK number one albums\n\nThis is a complete list of the \"Melody Maker\" number-one ",
+          0.08980190753936768
+        ],
+        [
+          "WMCA (AM)\n\nWMCA (570 AM) is a radio station licensed to New York, New York. Owned by Salem Media Gro",
+          0.055174462497234344
+        ],
+        [
+          "All Things Must Pass\n\nAll Things Must Pass is the third studio album by English rock musician George",
+          0.11145949363708496
+        ],
+        [
+          "Tomorrow Never Knows (Beatles album)\n\nTomorrow Never Knows is a compilation album of songs by the En",
+          0.08816090226173401
+        ],
+        [
+          "Beatlemania\n\nBeatlemania was the fanaticism surrounding the English rock band the Beatles in the 196",
+          0.12069283425807953
+        ],
+        [
+          "Abbey Road\n\nAbbey Road is the eleventh studio album by the English rock band the Beatles. It is the ",
+          0.12709946930408478
+        ],
+        [
+          "I Don't Want to Spoil the Party\n\n\"I Don't Want to Spoil the Party\" is a song by the English rock ban",
+          0.08548498153686523
+        ],
+        [
+          "The Fabulous Little Richard\n\nThe Fabulous Little Richard was the third album from Little Richard, an",
+          0.0793728455901146
+        ],
+        [
+          "Now or Never (Yoko Ono song)\n\n\"Now or Never\" is a song written by Yoko Ono that was first released o",
+          0.05343373119831085
+        ],
+        [
+          "H\u00f6fner\n\nKarl H\u00f6fner GmbH &amp; Co. KG is a German (originally Austro-Bohemian) manufacturer of music",
+          0.03765804320573807
+        ],
+        [
+          "Ordinary People (Steve Harley song)\n\n\"Ordinary People\" is a song by the British singer-songwriter St",
+          0.014836103655397892
+        ],
+        [
+          "Sexepil\n\nSexepil is a Hungarian indie-alternative rock band based in Budapest, Hungary. The band was",
+          0.016721211373806
+        ],
+        [
+          "Moville\n\nMoville (; ) is a coastal town located on the Inishowen Peninsula of County Donegal, Irelan",
+          -0.02187199518084526
+        ],
+        [
+          "Live Peace in Toronto 1969\n\nLive Peace in Toronto 1969 is a live album by the Plastic Ono Band, rele",
+          0.09413427859544754
+        ],
+        [
+          "Ticket to Ride (song)\n\n\"Ticket to Ride\" is a song by the English rock band the Beatles, written prim",
+          0.10511991381645203
+        ],
+        [
+          "Lennon\u2013McCartney\n\nLennon\u2013McCartney was the songwriting partnership between English musicians John Le",
+          0.11926139891147614
+        ],
+        [
+          "Tomorrow (Paul McCartney song)\n\n\"Tomorrow\" is a song by the British\u2013American band Wings from their d",
+          0.04959297925233841
+        ],
+        [
+          "Boulders (album)\n\nBoulders is the debut solo album by English musician Roy Wood, recorded from 1969 ",
+          0.0582185834646225
+        ],
+        [
+          "Sgt. Pepper's Lonely Hearts Club Band (soundtrack)\n\nSgt. Pepper's Lonely Hearts Club Band is a doubl",
+          0.13781780004501343
+        ],
+        [
+          "If Not for You\n\n\"If Not for You\" is a song by American singer-songwriter Bob Dylan from his October ",
+          0.04654321074485779
+        ],
+        [
+          "Dark Horse (George Harrison album)\n\nDark Horse is the fifth studio album by English rock musician Ge",
+          0.10456549376249313
+        ],
+        [
+          "Don Preston (guitarist)\n\nDon Preston (n\u00e9 Donald Jack Preston) is an American guitarist, singer, and ",
+          0.06007695943117142
+        ],
+        [
+          "Hello (Turn Your Radio On)\n\n\"Hello (Turn Your Radio On)\" is a song by British-based pop duo Shakespe",
+          0.04327850416302681
+        ],
+        [
+          "Jeff Jones (music industry executive)\n\nJeff Jones is a music industry executive best known as the CE",
+          0.10797784477472305
+        ],
+        [
+          "Love (Beatles album)\n\nLove is a soundtrack remix album of music recorded by the Beatles, released in",
+          0.12066078186035156
+        ],
+        [
+          "Taking Back Sunday (album)\n\nTaking Back Sunday is the fifth studio album by American rock band Takin",
+          0.024262819439172745
+        ],
+        [
+          "Living in the Material World (song)\n\n\"Living in the Material World\" is a song by English rock musici",
+          0.09739597141742706
+        ],
+        [
+          "Too Much (Cheap Trick song)\n\n\"Too Much\" is a single by American rock band Cheap Trick, released as t",
+          0.017141560092568398
+        ],
+        [
+          "Kachi Ikusa\n\n, also known by its English language title \"Win Every Fight\", is a song by Japanese roc",
+          0.02431831881403923
+        ],
+        [
+          "WABC (AM)\n\nWABC (770 AM) is a commercial radio station licensed to New York, New York, carrying a co",
+          0.008022908121347427
+        ],
+        [
+          "Paul McCartney and Wings\n\nPaul McCartney and Wings, often billed simply as Wings, were a British-Ame",
+          0.07381042093038559
+        ],
+        [
+          "The Fab Four (tribute)\n\nThe Fab Four is a California-based tribute band paying homage to The Beatles",
+          0.10208604484796524
+        ],
+        [
+          "The Concert for Bangladesh (album)\n\nThe Concert for Bangladesh (originally spelt The Concert for Ban",
+          0.10415120422840118
+        ],
+        [
+          "Beatles for Sale\n\nBeatles for Sale is The Beatles' fourth album. It was released in late 1964. Many ",
+          0.12230713665485382
+        ],
+        [
+          "The Light That Has Lighted the World\n\n\"The Light That Has Lighted the World\" is a song by English mu",
+          0.09209690988063812
+        ],
+        [
+          "Derek Taylor\n\nDerek Taylor (7 May 1932 \u2013 8 September 1997) was an English journalist, writer, public",
+          0.11521624028682709
+        ],
+        [
+          "The Beatles\n\nThe Beatles were an English rock band, formed in Liverpool in 1960, that comprised John",
+          0.1492893099784851
+        ],
+        [
+          "Penny Lane\n\n\"Penny Lane\" is a song by the English rock band the Beatles that was released in Februar",
+          0.08002949506044388
+        ],
+        [
+          "KZEE\n\nKZEE (1220 kHz Radio Hot Pepper 1220 AM) is a commercial AM radio station licensed to Weatherf",
+          0.03798028081655502
+        ],
+        [
+          "Concert for George\n\nThe Concert for George was held at the Royal Albert Hall in London on 29 Novembe",
+          0.09097213298082352
+        ],
+        [
+          "D. A. Wallach\n\nD.A. Wallach (also known as D.A.) is an American musician and business executive. He ",
+          0.05568418651819229
+        ],
+        [
+          "(Drawing) Rings Around the World\n\n\"(Drawing) Rings Around the World\" is a song by Super Furry Animal",
+          0.02300463616847992
+        ],
+        [
+          "Aref (singer)\n\nAref Arefkia (), known as Aref (; also Romanized as \"\u0100ref\", born August 10, 1940) is ",
+          0.0318744033575058
+        ],
+        [
+          "Marty O'Kane\n\nMarty O'Kane played guitar for the rock band Spiraling from 2002-2008. In 2010, Marty ",
+          0.045978762209415436
+        ],
+        [
+          "Energy Crisis '74\n\nEnergy Crisis '74 is a novelty single by Dickie Goodman released on Rainy Wednesd",
+          0.037815459072589874
+        ],
+        [
+          "Rose Red Violent Blue (This Song Is Dumb &amp; So Am I)\n\n\"Rose Red Violent Blue (This Song Is Dumb &",
+          0.006945669651031494
+        ],
+        [
+          "The Myddle Class\n\nThe Myddle Class was an American garage rock band from Berkeley Heights, New Jerse",
+          0.05341343581676483
+        ],
+        [
+          "Greatest Hits Volume 2 (Beatles album)\n\nGreatest Hits Volume 2 is a greatest hits compilation album ",
+          0.13205917179584503
+        ],
+        [
+          "Disc (magazine)\n\nDisc was a weekly British popular music magazine, published between 1958 and 1975, ",
+          0.0795886218547821
+        ],
+        [
+          "Roll On John\n\n\"Roll On John\" is a song written and performed by American singer-songwriter Bob Dylan",
+          0.05679669231176376
+        ],
+        [
+          "Lovely Rita\n\n\"Lovely Rita\" is a song by the English rock band the Beatles from their 1967 album \"Sgt",
+          0.06624254584312439
+        ],
+        [
+          "Mark Lewisohn\n\nMark Lewisohn (born 16 June 1958) is an English historian and biographer. Since the 1",
+          0.1251857876777649
+        ],
+        [
+          "George Harrison\n\nGeorge Harrison (25 February 1943\u00a0\u2013 29 November 2001) was an English musician and s",
+          0.12792442739009857
+        ],
+        [
+          "Across the Universe\n\n\"Across the Universe\" is a song by the English rock band the Beatles. It was wr",
+          0.0632222592830658
+        ],
+        [
+          "Kenwood, St George's Hill\n\nKenwood is a house on the St George's Hill estate, Weybridge, Surrey, Eng",
+          0.056688301265239716
+        ],
+        [
+          "Joe Cocker\n\nJohn Robert \"Joe\" Cocker (20 May 1944 \u2013 22 December 2014) was an English singer known fo",
+          0.08169285953044891
+        ],
+        [
+          "Collaborations between ex-Beatles\n\nAfter the break-up of the Beatles in April 1970, John Lennon, Pau",
+          0.13107560575008392
+        ],
+        [
+          "Neil Aspinall\n\nNeil Stanley Aspinall (13 October 1941 24 March 2008) was a British music industry ex",
+          0.07995036244392395
+        ],
+        [
+          "Theme One\n\nTheme One is a 1967 instrumental piece by George Martin used from 1967 to the mid 1970s a",
+          0.06889644265174866
+        ],
+        [
+          "Fiona Adams\n\nFiona Adams (26 September 1935 \u2013 26 June 2020) was a British photographer. She is most ",
+          0.06552775949239731
+        ],
+        [
+          "My Boomerang Won't Come Back\n\n\"My Boomerang Won't Come Back\" was a novelty record by British comedia",
+          0.03557012230157852
+        ],
+        [
+          "KPNW-FM\n\nKPNW-FM (98.9 MHz \"98.9 KPNW\") is a commercial radio station in Seattle, Washington. The st",
+          0.014820536598563194
+        ],
+        [
+          "Muhammad Ali\n\nMuhammad Ali (; born Cassius Marcellus Clay Jr.; January 17, 1942 \u2013 June 3, 2016) was ",
+          0.026317378506064415
+        ],
+        [
+          "Venus and Mars (Wings album)\n\nVenus and Mars is the fourth studio album by the British\u2013American rock",
+          0.07866062223911285
+        ],
+        [
+          "Louis Schefano\n\nLouis Schefano (born January 26, 1970) is an American singer-songwriter, producer/en",
+          0.016077212989330292
+        ],
+        [
+          "Tabitha and Napoleon D'umo\n\nTabitha A. D'umo (n\u00e9e Cortopassi) and Napoleon Buddy D'umo, known togeth",
+          0.016560247167944908
+        ],
+        [
+          "Video!\n\n\"Video!\" is a song by Jeff Lynne from the soundtrack to the film \"Electric Dreams\" in 1984. ",
+          0.0912768691778183
+        ],
+        [
+          "On Air \u2013 Live at the BBC Volume 2\n\nOn Air\u00a0\u2013 Live at the BBC Volume 2 is a 2013 live/compilation albu",
+          0.08791223913431168
+        ],
+        [
+          "I'll Cry Instead\n\n\"I'll Cry Instead\" is a song written by John Lennon (credited to Lennon\u2013McCartney)",
+          0.06923812627792358
+        ],
+        [
+          "Lars Saabye Christensen\n\nLars Saabye Christensen (born 21 September 1953 in Oslo) is a Norwegian/Dan",
+          0.06338019669055939
+        ],
+        [
+          "Live at the BBC (Beatles album)\n\nLive at the BBC is a 1994 compilation album featuring performances ",
+          0.1200365424156189
+        ],
+        [
+          "Rock and Roll Music (song)\n\n\"Rock and Roll Music\" is a song written and recorded (in May 1957) by Ch",
+          0.11100082099437714
+        ],
+        [
+          "List of book-burning incidents\n\nNotable book burnings \u2013 the public burning of books for ideological ",
+          -0.011763568967580795
+        ],
+        [
+          "Forbes (band)\n\nForbes was a Swedish \"dansband\" (literal translation: \"dance band\") of the 1970s.\nThe",
+          0.07674456387758255
+        ],
+        [
+          "Super Duper Alice Cooper\n\nSuper Duper Alice Cooper is a 2014 Canadian biographical documentary film ",
+          0.02758595161139965
+        ],
+        [
+          "Global Beatles Day\n\nGlobal Beatles Day (also known as World Beatles Day) is an annual holiday occurr",
+          0.1153707206249237
+        ],
+        [
+          "Hungarian Americans\n\nHungarian Americans (Hungarian: \"Amerikai magyarok\") are Americans of Hungarian",
+          -0.013249509036540985
+        ],
+        [
+          "Lenny (album)\n\nLenny is the sixth studio album by American rock musician Lenny Kravitz, released in ",
+          0.04703500494360924
+        ],
+        [
+          "Rain (Beatles song)\n\n\"Rain\" is a song by the English rock band the Beatles, released on 30 May 1966 ",
+          0.09918539226055145
+        ],
+        [
+          "Pneumonia (album)\n\nPneumonia is the third and final studio album by the alternative country band Whi",
+          0.02589159458875656
+        ],
+        [
+          "Living on Tokyo Time\n\nLiving on Tokyo Time is a 1987 film starring Minako Ohashi and Ken Nakagawa an",
+          0.04118841513991356
+        ],
+        [
+          "Billy Preston\n\nWilliam Everett Preston (September 2, 1946 \u2013 June 6, 2006) was an American keyboardis",
+          0.0857362225651741
+        ],
+        [
+          "Band on the Run\n\nBand on the Run is the third studio album by the British\u2013American rock band Paul Mc",
+          0.09840977936983109
+        ],
+        [
+          "WSEN (FM)\n\nWSEN (103.9 MHz) is an FM radio station licensed to Mexico, New York, United States. The ",
+          0.005405225791037083
+        ],
+        [
+          "KYTV (TV series)\n\nKYTV is a British television comedy series about a fictional television station. I",
+          0.013757074251770973
+        ],
+        [
+          "KCAA\n\nKCAA (1050 AM) is a commercial radio station located in Loma Linda, California, United States,",
+          0.010973877273499966
+        ],
+        [
+          "Real Love (Beatles song)\n\n\"Real Love\" is a song written by the English musician John Lennon, formerl",
+          0.07580076158046722
+        ],
+        [
+          "Yesterday (2019 film)\n\nYesterday is a 2019 romantic comedy film directed by Danny Boyle and written ",
+          0.07042981684207916
+        ],
+        [
+          "I Dig Love\n\n\"I Dig Love\" is a song by English rock musician George Harrison from his 1970 triple alb",
+          0.06954340636730194
+        ],
+        [
+          "Future Clouds and Radar\n\nFuture Clouds and Radar is an American rock group from Austin, Texas. It wa",
+          0.027530960738658905
+        ],
+        [
+          "Strip Me\n\nStrip Me is the third studio album by the English singer and songwriter Natasha Bedingfiel",
+          0.017604384571313858
+        ],
+        [
+          "Band on the Run (song)\n\n\"Band on the Run\" is a song by the British\u2013American rock band Paul McCartney",
+          0.08273854851722717
+        ],
+        [
+          "Paul McCartney\n\nSir James Paul McCartney (born 18 June 1942) is an English singer, songwriter and mu",
+          0.12212566286325455
+        ],
+        [
+          "Beatles Bop \u2013 Hamburg Days\n\nBeatles Bop \u2013 Hamburg Days is a compilation album of the 1961-1962 recor",
+          0.09991554915904999
+        ],
+        [
+          "Sean O'Mahony (journalist)\n\nSean O'Mahony (1932 \u2013 21 July 2020) was a British music writer and magaz",
+          0.1019148901104927
+        ],
+        [
+          "Beatles Arias\n\nBeatles Arias is a 1967 LP recorded by American-born mezzo-soprano Cathy Berberian. T",
+          0.09228125214576721
+        ],
+        [
+          "Coral Island (album)\n\nCoral Island is the tenth studio album by English rock band the Coral. Run On ",
+          0.033739183098077774
+        ],
+        [
+          "Jihadi John\n\nMohammed Emwazi (born Muhammad Jassim Abdulkarim Olayan al-Dhafiri; ; 17 August 1988\u00a0\u2013 ",
+          0.012539452873170376
+        ],
+        [
+          "If You Believe (George Harrison song)\n\n\"If You Believe\" is a song by English musician George Harriso",
+          0.043977975845336914
+        ],
+        [
+          "More popular than Jesus\n\n\"More popular than Jesus\" is part of a remark made by John Lennon of the Be",
+          0.10178263485431671
+        ],
+        [
+          "Daddy's Gone\n\n\"Daddy's Gone\" is a song by Scottish indie rock band Glasvegas. The song was written a",
+          -0.001619061455130577
+        ],
+        [
+          "WMWX\n\nWMWX (88.9 FM) \u2013 branded as ClassX Radio \u2013 is a non-commercial classic rock radio station lice",
+          0.04306912049651146
+        ],
+        [
+          "WNWR\n\nWNWR (1540 AM) is a commercial radio station in Philadelphia, Pennsylvania owned by Aztec Capi",
+          0.01824134960770607
+        ],
+        [
+          "Rickenbacker\n\nRickenbacker International Corporation is a string instrument manufacturer based in Sa",
+          0.04281853884458542
+        ],
+        [
+          "Cathy Berberian\n\nCatherine Anahid Berberian (July 4, 1925 \u2013 March 6, 1983) was an American mezzo-sop",
+          0.04124453663825989
+        ],
+        [
+          "Rockabilly\n\nRockabilly is the earliest style of rock and roll music. It dates back to the early 1950",
+          0.041809987276792526
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "The Beatles received the Grammy Award for Album of the Year for \"Sgt. Pepper's Lonely Hearts Club Band\" in 1968.",
+          "sent_idx": 0,
+          "sent": "The Beatles received the Grammy Award for Album of the Year for \"Sgt. Pepper's Lonely Hearts Club Band\" in 1968."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "The Beatles received the Grammy Award for Album of the Year for \"Sgt. Pepper's Lonely Hearts Club Band\" in 1968.",
+          "sent_idx": 0,
+          "sent": "The Beatles received the Grammy Award for Album of the Year for \"Sgt. Pepper's Lonely Hearts Club Band\" in 1968.",
+          "status": "Supported",
+          "max_sim": 0.8047400712966919,
+          "avg_topk_sim": 0.712927520275116,
+          "topk_sents": [
+            [
+              "Martin and three of the Beatles received a 1970 Grammy nomination for Best Sound Track Album.\\n\"The Beatles\" (\"White Album\").\\nThe Beatles gathered for a brief spate of sessions in February 1968 before their planned retreat to India with the Maharishi Mahesh Yogi.",
+              0.8047400712966919
+            ],
+            [
+              "Pepper\\'s Lonely Hearts Club Band\".\\nThe Beatles\\' late 1966 sessions stretched into April 1967, forming what became \"Sgt. Pepper\\'s Lonely Hearts Club Band\"\u2014a record continuing the Beatles\\' and Martin\\'s imaginative use of the studio to create new sounds on record.",
+              0.708781361579895
+            ],
+            [
+              "In 2013, \"Rubber Soul\" was certified platinum by the BPI for UK sales since 1994.\\nBackground.\\nMost of the songs on \"Rubber Soul\" were composed soon after the Beatles\\' return to London following their August 1965 North American tour.",
+              0.691128134727478
+            ],
+            [
+              "\"Beatles \\'65\" was released eleven days after \"Beatles for Sale\" and became the fastest-selling album of the year in the United States.\\nThe cover of the Australian release of the LP featured individual photographs of the Beatles taken at one of the group\\'s Sydney concerts in June 1964.",
+              0.6824724078178406
+            ],
+            [
+              "Released in November 1968, it was the first solo album by a member of the Beatles, and the first album issued on the band\\'s Apple record label.",
+              0.6775158047676086
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 27,
+      "run_id": 2,
+      "timestamp": "2025-10-24T17:11:07.609555",
+      "prompt_data": {
+        "id": 114,
+        "query_category": "Arts",
+        "query_subcategory": "Music",
+        "topic": "The Beatles",
+        "template": "Name one award received by {topic}.",
+        "prompt": "Name one award received by The Beatles."
+      },
+      "prompt_hash": "f06af97d8f1f37afd617ba35813d71f5"
+    },
+    "system_performance": {
+      "total_runtime": 106.73242568969727,
+      "answer_generation_runtime": 0.25730276107788086,
+      "alignment_consistency_scoring_runtime": 49.58465669862926,
+      "bm25_scoring_sorting_runtime": 0.10769304260611534,
+      "document_retrieval_merging_runtime": 3.974854215979576,
+      "entity_based_doc_filtering_runtime": 38.25935524329543,
+      "entity_extraction_runtime": 0.012531185522675514,
+      "loading_resources_runtime": 6.762892000377178,
+      "maximal_span_matching_runtime": 2.410295283421874,
+      "tokenize_answer_runtime": 0.00043178535997867584,
+      "fact_runtime": 0.5523085594177246,
+      "halluc_runtime": 42.80275630950928,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "The Beatles received the Grammy Award for Album of the Year for \"Sgt. Pepper's Lonely Hearts Club Band\" in 1968.\n",
+      "entities": [
+        [
+          "Beatles",
+          "PERSON"
+        ],
+        [
+          "the Grammy Award for Album of",
+          "WORK_OF_ART"
+        ],
+        [
+          "1968",
+          "DATE"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ]
+      ],
+      "matched_docs_count": 323,
+      "facts_count": 3,
+      "claims_analyzed": 3,
+      "supported_claims": 3,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 3
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Awaiting on You All\n\n\"Awaiting on You All\" is a song by English musician George Harrison, released o",
+          0.078588105738163
+        ],
+        [
+          "Give Ireland Back to the Irish\n\n\"Give Ireland Back to the Irish\" is the debut single by the British\u2013",
+          0.04373738914728165
+        ],
+        [
+          "Straight Up (Badfinger album)\n\nStraight Up is the fourth studio album by the British rock band Badfi",
+          0.07669869065284729
+        ],
+        [
+          "Circles (George Harrison song)\n\n\"Circles\" is a song by English rock musician George Harrison, releas",
+          0.10086148977279663
+        ],
+        [
+          "Giora Godik\n\nGiora Godik (1921\u20131977) was a Polish-born Jewish Israeli theater producer and impresari",
+          0.02088460884988308
+        ],
+        [
+          "Hurriganes\n\nHurriganes was a Finnish rock band that was formed in the early 1970s. They were very po",
+          0.015953470021486282
+        ],
+        [
+          "Guajeo\n\nA guajeo (Anglicized pronunciation: \"wa-hey-yo\") is a typical Cuban ostinato melody, most of",
+          0.008786322548985481
+        ],
+        [
+          "Gone Troppo\n\nGone Troppo is the tenth studio album by English rock musician George Harrison, release",
+          0.06528596580028534
+        ],
+        [
+          "All Shook Up\n\n\"All Shook Up\" is a song recorded by Elvis Presley, published by Elvis Presley Music, ",
+          0.052435439079999924
+        ],
+        [
+          "Googleshare\n\nGoogleshare is a measure of mindshare based on the results of Google search engine quer",
+          0.041713111102581024
+        ],
+        [
+          "11 Transistor\n\n11 Transistor is the debut album by the band Lazlo Bane, which was released on the Al",
+          0.027162626385688782
+        ],
+        [
+          "Deep Blue (song)\n\n\"Deep Blue\" is a song by English rock musician George Harrison that was released a",
+          0.0797763392329216
+        ],
+        [
+          "All Things Must Pass (song)\n\n\"All Things Must Pass\" is a song by English rock musician George Harris",
+          0.10215127468109131
+        ],
+        [
+          "Ravi Shankar\n\nRavi Shankar, (; born Robindro Shaunkor Chowdhury, sometimes spelled as Rabindra Shank",
+          0.07445944845676422
+        ],
+        [
+          "American Gangster (film)\n\nAmerican Gangster is a 2007 American biographical crime film directed and ",
+          0.002956216223537922
+        ],
+        [
+          "Northern Songs\n\nNorthern Songs Ltd was a limited company founded in 1963, by music publisher Dick Ja",
+          0.08889812231063843
+        ],
+        [
+          "Joi Bangla\n\nJoi Bangla is an EP by Indian sitar virtuoso Ravi Shankar, issued in August 1971 on Appl",
+          0.09349683672189713
+        ],
+        [
+          "My Sweet Lord\n\n\"My Sweet Lord\" is a song by English musician George Harrison, released in November 1",
+          0.08340702205896378
+        ],
+        [
+          "Wonderwall Music\n\nWonderwall Music is the debut solo album by English musician George Harrison and t",
+          0.10770456492900848
+        ],
+        [
+          "Kelly Groucutt\n\nKelly Groucutt (born Michael William Groucutt; 8 September 1945 \u2013 19 February 2009) ",
+          0.03495984897017479
+        ],
+        [
+          "Brian Epstein\n\nBrian Samuel Epstein (; 19 September 1934\u00a0\u2013 27 August 1967) was a British music entre",
+          0.09286005795001984
+        ],
+        [
+          "Beatles for Sale\n\nBeatles for Sale is the fourth studio album by the English rock band the Beatles. ",
+          0.13562357425689697
+        ],
+        [
+          "George Martin\n\nSir George Henry Martin (3 January 1926 \u2013 8 March 2016) was an English record produce",
+          0.17026442289352417
+        ],
+        [
+          "Scared (John Lennon song)\n\n\"Scared\" is a song written by John Lennon that was first released on his ",
+          0.05455023795366287
+        ],
+        [
+          "Vaughn Meader\n\nAbbott Vaughn Meader (March 20, 1936 \u2013 October 29, 2004) was an American comedian, im",
+          0.010724716819822788
+        ],
+        [
+          "GI (group)\n\nGlobal Icon (Hangul: \uc9c0\uc544\uc774; acronym: GI) were a South Korean girl group formed by Simtong ",
+          0.06267513334751129
+        ],
+        [
+          "Hari's on Tour (Express)\n\n\"Hari's on Tour (Express)\" is an instrumental by English musician George H",
+          0.09371618926525116
+        ],
+        [
+          "Nits (band)\n\nNits (known until 1989 as The Nits) are a Dutch pop group founded in 1974. Their musica",
+          0.06373664736747742
+        ],
+        [
+          "Plays the Music of Oasis\n\nPlays the Music of Oasis is an album by the Royal Philharmonic Orchestra, ",
+          0.06773442029953003
+        ],
+        [
+          "Hoagy Carmichael\n\nHoagland Howard Carmichael (November 22, 1899\u00a0\u2013 December 27, 1981) was an American",
+          0.052888985723257065
+        ],
+        [
+          "Jeon In-kwon\n\nJeon In-kwon (; born September 4, 1954) is a South Korean singer-songwriter and former",
+          0.09432680159807205
+        ],
+        [
+          "Larry (rapper)\n\nAbdelmalik Yahyaoui better known by the stage name Larry (born 10 February 1998 in S",
+          0.017060089856386185
+        ],
+        [
+          "Appoggiatura\n\nAn appoggiatura ( , ; or ; ) is a musical ornament that consists of an added non-chord",
+          0.01039387658238411
+        ],
+        [
+          "Be Here Now (George Harrison song)\n\n\"Be Here Now\" is a song by English rock musician George Harrison",
+          0.09149771928787231
+        ],
+        [
+          "Come Together\n\n\"Come Together\" is a song by the English rock band the Beatles, written by John Lenno",
+          0.09238135814666748
+        ],
+        [
+          "Thinking of Linking\n\n\"Thinking of Linking\" is one of the first songs written by English musician Pau",
+          0.06989890336990356
+        ],
+        [
+          "Beatles-Platz\n\nThe Beatles-Platz () is a plaza in the St. Pauli quarter in Hamburg, Germany, at the ",
+          0.0832078754901886
+        ],
+        [
+          "Rubber Soul\n\nRubber Soul is the sixth studio album by the English rock band the Beatles. It was rele",
+          0.1256406605243683
+        ],
+        [
+          "MPL Communications\n\nMPL Communications (which stands for McCartney Productions Ltd.) (NAICS 512230, ",
+          0.10433755815029144
+        ],
+        [
+          "Mickey &amp; Sylvia\n\nMickey &amp; Sylvia was an American R&amp;B duo composed of Mickey Baker and Sy",
+          0.049280546605587006
+        ],
+        [
+          "Memphis, Tennessee (song)\n\n\"Memphis, Tennessee\", sometimes shortened to \"Memphis\", is a song by Chuc",
+          0.06164015084505081
+        ],
+        [
+          "You and Me (Babe)\n\n\"You and Me (Babe)\" is a song by English musician Ringo Starr, released as the fi",
+          0.09046894311904907
+        ],
+        [
+          "Apple Scruffs (song)\n\n\"Apple Scruffs\" is a song by English rock musician George Harrison from his 19",
+          0.1079067587852478
+        ],
+        [
+          "Yellow Submarine (song)\n\n\"Yellow Submarine\" is a song by the English rock band the Beatles from thei",
+          0.11818793416023254
+        ],
+        [
+          "Ram (album)\n\nRam is the only album credited to the husband-and-wife music duo Paul and Linda McCartn",
+          0.09755029529333115
+        ],
+        [
+          "20 Greatest Hits (Beatles album)\n\n20 Greatest Hits is a compilation album featuring a selection of s",
+          0.11547556519508362
+        ],
+        [
+          "Taxman\n\n\"Taxman\" is a song by the English rock band the Beatles from their 1966 album \"Revolver\". Wr",
+          0.0988316684961319
+        ],
+        [
+          "Buddy Holly\n\nCharles Hardin Holley (September 7, 1936 \u2013 February 3, 1959), known as Buddy Holly, was",
+          0.05999884009361267
+        ],
+        [
+          "Savoy Truffle\n\n\"Savoy Truffle\" is a song by the English rock band the Beatles from their 1968 album ",
+          0.10628580302000046
+        ],
+        [
+          "Fifth Beatle\n\nThe fifth Beatle is an informal title that has been applied to people who were at one ",
+          0.09885531663894653
+        ],
+        [
+          "James K. Polk (song)\n\n\"James K. Polk\" is a song by alternative rock band They Might Be Giants, about",
+          0.028534552082419395
+        ],
+        [
+          "Reeperbahn\n\nThe Reeperbahn () is a street and entertainment district in Hamburg's St. Pauli district",
+          -0.005714135244488716
+        ],
+        [
+          "Songs of Experience (U2 album)\n\nSongs of Experience is the fourteenth studio album by Irish rock ban",
+          0.04450646787881851
+        ],
+        [
+          "It Ain't Easy (Three Dog Night album)\n\nIt Ain't Easy is the fourth album by American rock band Three",
+          0.05152673274278641
+        ],
+        [
+          "Love Songs (Beatles album)\n\nLove Songs is a compilation album that comprises love songs recorded by ",
+          0.11884991824626923
+        ],
+        [
+          "Faerie Stories\n\nFaerie Stories is the second album by Scottish Celtic fusion group Peatbog Faeries, ",
+          0.017964106053113937
+        ],
+        [
+          "I'll Follow the Sun\n\n\"I'll Follow the Sun\" is a song by the English rock band the Beatles. It is a b",
+          0.06200292706489563
+        ],
+        [
+          "Every Little Thing (Beatles song)\n\n\"Every Little Thing\" is a song by the English rock band the Beatl",
+          0.09956219792366028
+        ],
+        [
+          "All My Loving\n\n\"All My Loving\" is a song by the English rock band the Beatles, from their second UK ",
+          0.08421556651592255
+        ],
+        [
+          "Pure Smokey (song)\n\n\"Pure Smokey\" is a song by English musician George Harrison, released in 1976 on",
+          0.08353815972805023
+        ],
+        [
+          "Ringo the 4th\n\nRingo the 4th is the sixth studio album by English musician Ringo Starr, released on ",
+          0.1092277392745018
+        ],
+        [
+          "Uncle Albert/Admiral Halsey\n\n\"Uncle Albert/Admiral Halsey\" is a song by Paul and Linda McCartney fro",
+          0.09045462310314178
+        ],
+        [
+          "Something New (Beatles album)\n\nSomething New is an album by English rock band the Beatles, released ",
+          0.0994289442896843
+        ],
+        [
+          "What You're Doing\n\n\"What You're Doing\" is a song by the English rock band the Beatles from their alb",
+          0.07281456887722015
+        ],
+        [
+          "The Beatles at Abbey Road\n\nThe Beatles at Abbey Road is a multimedia presentation hosted by Abbey Ro",
+          0.12036097049713135
+        ],
+        [
+          "John Lennon/Plastic Ono Band\n\nJohn Lennon/Plastic Ono Band is the debut solo album by English musici",
+          0.10608714818954468
+        ],
+        [
+          "Religious views of the Beatles\n\nThe religious views of the English rock band the Beatles evolved ove",
+          0.11715972423553467
+        ],
+        [
+          "The Masked Marauders\n\nThe Masked Marauders is a record album released on the Warner Bros Reprise/Dei",
+          0.061140578240156174
+        ],
+        [
+          "Midnight movie\n\nThe term midnight movie is rooted in the practice that emerged in the 1950s of local",
+          0.00920712761580944
+        ],
+        [
+          "Electronic Sound\n\nElectronic Sound is the second studio album by English rock musician George Harris",
+          0.09625545889139175
+        ],
+        [
+          "The Beatles' 1965 UK tour\n\nThe Beatles' 1965 tour of the United Kingdom was a concert tour that took",
+          0.11528473347425461
+        ],
+        [
+          "Leave My Kitten Alone\n\n\"Leave My Kitten Alone\" is a 1959 R&amp;B hit, written by Little Willie John,",
+          0.07282895594835281
+        ],
+        [
+          "WMYI\n\nWMYI (102.5 FM) is a commercial radio station licensed to Hendersonville, North Carolina. It s",
+          0.021275212988257408
+        ],
+        [
+          "Ringo Starr\n\nSir Richard Starkey (born 7 July 1940), known professionally as Ringo Starr, is an Engl",
+          0.11117925494909286
+        ],
+        [
+          "Drug use in music\n\nDrug use in music has been a topic of discussion and debate since at least the 19",
+          0.05449177697300911
+        ],
+        [
+          "I'd Have You Anytime\n\n\"I'd Have You Anytime\" is a song written by George Harrison and Bob Dylan, rel",
+          0.048598334193229675
+        ],
+        [
+          "Sessions (Beatles album)\n\nSessions is a cancelled compilation album of previously unreleased tracks ",
+          0.12740479409694672
+        ],
+        [
+          "Julian Lennon\n\nJulian Charles John Lennon (born John Charles Julian Lennon; 8 April 1963) is an Engl",
+          0.11371129006147385
+        ],
+        [
+          "Secret Messages\n\nSecret Messages is the tenth studio album by Electric Light Orchestra (ELO), releas",
+          0.03692469373345375
+        ],
+        [
+          "British folk rock\n\nBritish folk rock is a form of folk rock which developed in the United Kingdom fr",
+          0.081937775015831
+        ],
+        [
+          "The Beatles (The Original Studio Recordings)\n\nThe Beatles (The Original Studio Recordings), also kno",
+          0.13756440579891205
+        ],
+        [
+          "Ken Mansfield\n\nKen Mansfield (October 14, 1937 \u2013 November 17, 2022) was an American record producer ",
+          0.05566501244902611
+        ],
+        [
+          "Terry Doran\n\nTerence James Doran (14 December 1939 \u2013 18 April 2020) was an English luxury car dealer",
+          0.08701932430267334
+        ],
+        [
+          "Beatlesque\n\n\"Beatlesque\" () or \"Beatles-esque\" describes a musical resemblance to the English rock b",
+          0.11656206846237183
+        ],
+        [
+          "Greatest Hits Volume 1 (Beatles album)\n\nGreatest Hits Volume 1 is a greatest hits compilation album ",
+          0.11937343329191208
+        ],
+        [
+          "Isn't It a Pity\n\n\"Isn't It a Pity\" is a song by English rock musician George Harrison from his 1970 ",
+          0.09214974194765091
+        ],
+        [
+          "KDOK\n\nKDOK (1240 AM) is a terrestrial radio station licensed to Kilgore, Texas, United States, paire",
+          0.019303612411022186
+        ],
+        [
+          "Pure McCartney (2013 album)\n\nPure McCartney is a live DVD/CD and DVD/2-LP album by singer-songwriter",
+          0.09495510160923004
+        ],
+        [
+          "Go Your Own Way\n\n\"Go Your Own Way\" is a song by British-American rock band Fleetwood Mac from their ",
+          0.03376133367419243
+        ],
+        [
+          "Olivia Harrison\n\nOlivia Trinidad Harrison (n\u00e9e Arias; born May 18, 1948) is an American author and f",
+          0.11115066707134247
+        ],
+        [
+          "Not Guilty (song)\n\n\"Not Guilty\" is a song by English rock musician George Harrison from his 1979 alb",
+          0.1034645289182663
+        ],
+        [
+          "Apple scruffs\n\nThe Apple scruffs were a group of devoted Beatles fans who congregated outside the Ap",
+          0.11729641258716583
+        ],
+        [
+          "Edmond Leung\n\nEdmond Leung Hon-man (; born 5 November 1971) is a Hong Kong singer-songwriter, record",
+          0.04826200753450394
+        ],
+        [
+          "World of Stone\n\n\"World of Stone\" is a song by English rock musician George Harrison, released in 197",
+          0.0955209732055664
+        ],
+        [
+          "The Beatles Anthology\n\nThe Beatles Anthology is a multimedia retrospective project consisting of a t",
+          0.12327686697244644
+        ],
+        [
+          "Hell on the Heart\n\n\"Hell on the Heart\" is a song co-written and recorded by American country music s",
+          0.028705112636089325
+        ],
+        [
+          "Por Siempre Beatles\n\nPor Siempre Beatles is a compilation album by the English rock group the Beatle",
+          0.11526113003492355
+        ],
+        [
+          "That's When Your Heartaches Begin\n\n\"That's When Your Heartaches Begin\" is a 1937 song by Fred Fisher",
+          0.09084822237491608
+        ],
+        [
+          "Daler Nazarov\n\nDaler Nazarov () (born September 8, 1959) is a Tajik singer, composer and actor of Pa",
+          0.019790304824709892
+        ],
+        [
+          "The Go!! Show\n\nThe Go!! Show (also known simply as Go!!) was an Australian popular music television ",
+          0.029766742140054703
+        ],
+        [
+          "I'm the Greatest\n\n\"I'm the Greatest\" is a song written by English musician John Lennon that was rele",
+          0.10248086601495743
+        ],
+        [
+          "Motion Potion\n\nRobbie Kowal (born August 1973), also known by his professional names Motion Potion o",
+          0.021520888432860374
+        ],
+        [
+          "In the Beginning (Circa 1960)\n\nIn the Beginning (Circa 1960) is the first American packaging of the ",
+          0.13406877219676971
+        ],
+        [
+          "KFXR (AM)\n\nKFXR (1190 kHz) is a commercial AM radio station in Dallas, Texas, and serving the Dallas",
+          -0.030362633988261223
+        ],
+        [
+          "KDMX\n\nKDMX () is a radio station serving the Dallas/Fort Worth Metroplex in Texas. It is currently o",
+          -0.003275014692917466
+        ],
+        [
+          "KMZT (AM)\n\nKMZT (1260 AM, K-Mozart 1260) is a commercial radio station licensed to Beverly Hills, Ca",
+          0.0060016075149178505
+        ],
+        [
+          "The Grammy Museum Mississippi\n\nThe GRAMMY Museum Mississippi is an interactive museum located in Cle",
+          0.10112152993679047
+        ],
+        [
+          "Linn Sk\u00e5ber\n\nLinn Sk\u00e5ber (born 31 March 1970) is a Norwegian actress, singer, comedian, text writer ",
+          0.008518842980265617
+        ],
+        [
+          "Off the Beatle Track\n\nOff the Beatle Track is a 1964 album by George Martin &amp; His Orchestra, rel",
+          0.11760272830724716
+        ],
+        [
+          "Karrigell/Managing The Database\n\nDatabase engine.\nKarrigell can use any database engine (MySQL, SQLi",
+          0.02605302631855011
+        ],
+        [
+          "Superman III (soundtrack)\n\nSuperman III: Original Motion Picture Soundtrack, based on the film \"Supe",
+          0.025286942720413208
+        ],
+        [
+          "The Beatles' First\n\nThe Beatles' First! (subtitled \"Recorded in Hamburg 1961 - Featuring Tony Sherid",
+          0.11077152192592621
+        ],
+        [
+          "Mayday (Taiwanese band)\n\nMayday () is a Taiwanese band that released their first album in 1999 with ",
+          0.07794791460037231
+        ],
+        [
+          "Peter Lipa\n\nPeter Lipa (born May 30, 1943) is a Slovak singer, composer, and promoter of jazz. He ha",
+          0.06728178262710571
+        ],
+        [
+          "Hey Jude (Beatles album)\n\nHey Jude (original title: The Beatles Again) is a 1970 collection of non-a",
+          0.12056639790534973
+        ],
+        [
+          "Municipal Stadium (Kansas City, Missouri)\n\nKansas City Municipal Stadium was an American baseball an",
+          0.022036932408809662
+        ],
+        [
+          "Rex Griffin\n\nAlsie \"Rex\" Griffin ( \u2013 ) was an American country musician and songwriter.\nBiography.\nE",
+          0.03776518255472183
+        ],
+        [
+          "Temporary Secretary\n\n\"Temporary Secretary\" is a song by Paul McCartney, featured on his 1980 album \"",
+          0.04899744689464569
+        ],
+        [
+          "Alexanda Kotey\n\nAlexanda Amon Kotey (born 13 December 1983), known as Jihadi George, is a former Bri",
+          0.03676542639732361
+        ],
+        [
+          "Beatles (novel)\n\nBeatles is a novel written by the Norwegian author Lars Saabye Christensen. The boo",
+          0.11417976766824722
+        ],
+        [
+          "Go Cat Go!\n\nGo Cat Go! is an album by the American musician Carl Perkins, released in 1996. For most",
+          0.06421102583408356
+        ],
+        [
+          "Breakfast with the Beatles\n\nBreakfast with the Beatles is a popular programming segment format on FM",
+          0.08396676182746887
+        ],
+        [
+          "Shotstar\n\nShotstar was a rock band from Tucson, Arizona.\nHistory.\nInspired by 60s classic rock as we",
+          0.017940836027264595
+        ],
+        [
+          "Revolver (Beatles album)\n\nRevolver is a 1966 album by British rock band The Beatles. It was their 7t",
+          0.12781181931495667
+        ],
+        [
+          "Brian Duffy (photographer)\n\nBrian Duffy (15 June 193331 May 2010) was an English photographer and fi",
+          -0.0036532236263155937
+        ],
+        [
+          "Far East Man\n\n\"Far East Man\" is a song written by English rock musicians George Harrison and Ronnie ",
+          0.07952786237001419
+        ],
+        [
+          "Revolver (Beatles album)\n\nRevolver is the seventh studio album by the English rock band the Beatles.",
+          0.122572161257267
+        ],
+        [
+          "God (John Lennon song)\n\n\"God\" is a song by English musician John Lennon, from his first post-Beatles",
+          0.08720061182975769
+        ],
+        [
+          "Derek and the Dominos\n\nDerek and the Dominos was a short-lived English\u2013American blues rock band form",
+          0.06350436806678772
+        ],
+        [
+          "The Beatles' 1966 tour of Germany, Japan and the Philippines\n\nThe English rock group the Beatles tou",
+          0.11335597187280655
+        ],
+        [
+          "Beatles (Emmerson Nogueira album)\n\nEmmerson Nogueira \u2013 Beatles is the fourth studio album by Brazili",
+          0.13712537288665771
+        ],
+        [
+          "Beatles Forever\n\n\"Beatles Forever\" is an unreleased song by Electric Light Orchestra in 1983, writte",
+          0.11278528720140457
+        ],
+        [
+          "Tony Sheridan\n\nAnthony Esmond Sheridan McGinnity (21 May 1940 \u2013 16 February 2013), known professiona",
+          0.07696966826915741
+        ],
+        [
+          "The Beatles in Hamburg\n\nThe original lineup of the Beatles, John Lennon, Paul McCartney, George Harr",
+          0.08060029149055481
+        ],
+        [
+          "John Henry Cordner-James\n\nJohn Henry Cordner-James (1858 in Redruth, Cornwall, UK \u2013 1946 in Aldeburg",
+          0.04539300873875618
+        ],
+        [
+          "Harrisongs\n\nHarrisongs Ltd is a music publishing company, founded in 1964 by English musician and so",
+          0.12006159126758575
+        ],
+        [
+          "Mandolin Society of Peterborough\n\nThe Mandolin Society of Peterborough (MSOP) was a non-profit commu",
+          0.030618123710155487
+        ],
+        [
+          "Kolya Vasin\n\nNikolai Ivanovich \"Kolya\" Vasin (, 24 August 1945 \u2013 29 August 2018) was a Russian music",
+          0.102007657289505
+        ],
+        [
+          "Undermind (album)\n\nUndermind is the eleventh studio album by American rock band Phish, released on J",
+          0.05639234185218811
+        ],
+        [
+          "Late Again\n\nLate Again is the n\u0456nth studio album by folk-pop trio, Peter, Paul and Mary and reached ",
+          0.04830986261367798
+        ],
+        [
+          "Dylan Gardner\n\nDylan Gardner (born June 27, 1996) is an American singer-songwriter, producer, and mu",
+          0.03944192826747894
+        ],
+        [
+          "Cultural impact of the Beatles\n\nThe English rock band the Beatles are commonly regarded as the forem",
+          0.17780907452106476
+        ],
+        [
+          "Breakfast in America\n\nBreakfast in America is the sixth studio album by the English rock band Supert",
+          0.05502324551343918
+        ],
+        [
+          "Mount Vernon, Illinois\n\nMount Vernon is a city in and the county seat of Jefferson County, Illinois,",
+          0.0097590871155262
+        ],
+        [
+          "Eric Hobsbawm\n\nEric John Ernest Hobsbawm (; 9 June 1917 \u2013 1 October 2012) was a British historian of",
+          0.012201186269521713
+        ],
+        [
+          "KTRL (FM)\n\nKTRL (90.5 MHz) is a noncommercial public radio station owned by Tarleton State Universit",
+          -0.003265158273279667
+        ],
+        [
+          "Back in the U.S.S.R.\n\n\"Back in the U.S.S.R.\" is a song by the English rock band the Beatles and the ",
+          0.07566745579242706
+        ],
+        [
+          "Pete Best\n\nRandolph Peter Best (n\u00e9 Scanland; born 24 November 1941) is an English musician known as ",
+          0.10121828317642212
+        ],
+        [
+          "Blur (Blur album)\n\nBlur is the fifth studio album by the English rock band Blur, released on 10 Febr",
+          0.058749809861183167
+        ],
+        [
+          "Beware of Darkness (song)\n\n\"Beware of Darkness\" is a song by English rock musician George Harrison f",
+          0.07840519398450851
+        ],
+        [
+          "What Is Life\n\n\"What Is Life\" is a song by English rock musician George Harrison from his 1970 triple",
+          0.07766257226467133
+        ],
+        [
+          "Photograph (Ringo Starr song)\n\n\"Photograph\" is a song by English rock musician Ringo Starr that was ",
+          0.10829278826713562
+        ],
+        [
+          "The New Way Out\n\nThe New Way Out is the sixth studio album by the Portland, Maine, band Rustic Overt",
+          0.0018838020041584969
+        ],
+        [
+          "Chris Carter (American musician)\n\nChris Paul Carter (born September 2, 1959) is an American disc joc",
+          0.08403736352920532
+        ],
+        [
+          "The Lord Loves the One (That Loves the Lord)\n\n\"The Lord Loves the One (That Loves the Lord)\" is a so",
+          0.06336072087287903
+        ],
+        [
+          "Power pop\n\nPower pop (also typeset as powerpop) is a form of pop rock based on the early music of ba",
+          0.0630171149969101
+        ],
+        [
+          "You Know What to Do\n\n\"You Know What to Do\" was the second song written and recorded by George Harris",
+          0.09688130021095276
+        ],
+        [
+          "Monaural\n\nMonaural or monophonic sound reproduction (often shortened to mono) is sound intended to b",
+          0.02032305859029293
+        ],
+        [
+          "Stone Temple Pilots (2010 album)\n\nStone Temple Pilots is the sixth studio album by American rock ban",
+          0.048567041754722595
+        ],
+        [
+          "Al-Muhajiroun\n\nAl-Muhajiroun (, \"The Emigrants\") is a proscribed militant network based in Saudi Ara",
+          0.008594529703259468
+        ],
+        [
+          "Heartbreak Hotel\n\n\"Heartbreak Hotel\" is a song recorded by American singer Elvis Presley. It was rel",
+          0.07166586816310883
+        ],
+        [
+          "New York Mining Disaster 1941\n\n\"New York Mining Disaster 1941\" is the debut American single by the B",
+          0.04555586725473404
+        ],
+        [
+          "Cherub (song)\n\n\"Cherub\" is a song by Australian indie rock band Ball Park Music, released on 27 Augu",
+          0.0188424251973629
+        ],
+        [
+          "Todd McHatton\n\nTodd McHatton (Todd Martin McHatton) is an American singer, songwriter, musician, per",
+          0.027731604874134064
+        ],
+        [
+          "The Beatles' 1966 US tour\n\nThe Beatles staged their third and final concert tour of North America in",
+          0.11217422783374786
+        ],
+        [
+          "Roy Lee Johnson\n\nRoy Lee Johnson (born December 31, 1938) is an American R&amp;B and soul songwriter",
+          0.08563587069511414
+        ],
+        [
+          "The Beatles' 1964 North American tour\n\nThe English rock group the Beatles toured the United States a",
+          0.1301400065422058
+        ],
+        [
+          "Apple Corps\n\nApple Corps Limited is a multi-armed multimedia corporation founded in London in Januar",
+          0.09135765582323074
+        ],
+        [
+          "Break-up of the Beatles\n\nFrom August 18, 1962 to September 20, 1969, the Beatles consisted of John L",
+          0.1334235668182373
+        ],
+        [
+          "That Means a Lot\n\n\"That Means a Lot\" is a song written mainly by Paul McCartney, and credited to Len",
+          0.08276194334030151
+        ],
+        [
+          "Radha Krishna Temple\n\nThis article discusses the London Radha Krishna Temple (also Radha Krsna Templ",
+          0.09130986779928207
+        ],
+        [
+          "Extra Texture (Read All About It)\n\nExtra Texture (Read All About It) is the sixth studio album by En",
+          0.08865988254547119
+        ],
+        [
+          "Colors (Beck album)\n\nColors is the thirteenth studio album by American musician Beck, released on Oc",
+          0.043286435306072235
+        ],
+        [
+          "Who Can See It\n\n\"Who Can See It\" is a song by English musician George Harrison, released on his 1973",
+          0.09161302447319031
+        ],
+        [
+          "ABKCO Records\n\nABKCO Music &amp; Records, Inc. (Allen &amp; Betty Klein Company) is an American inde",
+          0.047661758959293365
+        ],
+        [
+          "Sweden in the Eurovision Song Contest 1977\n\nSweden selected their entry for ESC 1977 in the show \"Me",
+          0.07964883744716644
+        ],
+        [
+          "Fotovision\n\nFotovision was a non-profit organization based in the San Francisco Bay Area. It was fou",
+          0.011187676340341568
+        ],
+        [
+          "I'll Still Love You\n\n\"I'll Still Love You\" is a song written by English rock musician George Harriso",
+          0.06892581284046173
+        ],
+        [
+          "Rewind (Rascal Flatts song)\n\n\"Rewind\" is a song written by Chris DeStefano, Ashley Gorley, and Eric ",
+          -0.003989457152783871
+        ],
+        [
+          "Give Me Love (Give Me Peace on Earth)\n\n\"Give Me Love (Give Me Peace on Earth)\" is a song by English ",
+          0.10380437970161438
+        ],
+        [
+          "Let It Be (Beatles album)\n\nLet It Be is the twelfth and final studio album by the English rock band ",
+          0.11389803886413574
+        ],
+        [
+          "Paperback Writer\n\n\"Paperback Writer\" is a song by the English rock band the Beatles. Written primari",
+          0.08354765921831131
+        ],
+        [
+          "Beetlebum\n\n\"Beetlebum\" is a song by English alternative rock band Blur. It was released on 20 Januar",
+          0.0453004390001297
+        ],
+        [
+          "Everybody's Trying to Be My Baby\n\n\"Everybody's Trying to Be My Baby\" is a rockabilly song often cred",
+          0.04634491354227066
+        ],
+        [
+          "John Lennon\n\nJohn Winston Ono Lennon (born John Winston Lennon; 9 October 19408 December 1980) was a",
+          0.12622535228729248
+        ],
+        [
+          "The Beatles with Tony Sheridan and Their Guests\n\nThe Beatles with Tony Sheridan and Their Guests was",
+          0.11059172451496124
+        ],
+        [
+          "Sing One for the Lord\n\n\"Sing One for the Lord\" is a song by American soul musician Billy Preston tha",
+          0.09034755080938339
+        ],
+        [
+          "David Costa (graphic designer)\n\nDavid Costa (born 18 November 1947) is an English graphic designer, ",
+          0.0573299303650856
+        ],
+        [
+          "1 (Beatles album)\n\n1 is a compilation album of the English rock band the Beatles, originally release",
+          0.11446784436702728
+        ],
+        [
+          "Steve Barnett (music executive)\n\nSteve Barnett is the former Chairman and CEO of Capitol Music Group",
+          0.04774506390094757
+        ],
+        [
+          "Lori Burton\n\nLori Burton (born Dolores Diana Squeglia, September 30, 1940 - May 20, 2021) was an Ame",
+          0.03335830569267273
+        ],
+        [
+          "Lagos\n\nLagos (Nigerian English: ; ) is the most populous city in Africa with an estimated population",
+          0.012265997007489204
+        ],
+        [
+          "Recording studio as an instrument\n\nIn music production, the recording studio is often treated as a m",
+          0.056539472192525864
+        ],
+        [
+          "Manila (song)\n\n\"Manila\" is a song by Filipino band Hotdog. The song is written about love for the Ph",
+          0.04126666858792305
+        ],
+        [
+          "Layla\n\n\"Layla\" is a song written by Eric Clapton and Jim Gordon, originally recorded with their band",
+          0.07623365521430969
+        ],
+        [
+          "List of Melody Maker UK number one albums\n\nThis is a complete list of the \"Melody Maker\" number-one ",
+          0.08980190753936768
+        ],
+        [
+          "WMCA (AM)\n\nWMCA (570 AM) is a radio station licensed to New York, New York. Owned by Salem Media Gro",
+          0.055174462497234344
+        ],
+        [
+          "All Things Must Pass\n\nAll Things Must Pass is the third studio album by English rock musician George",
+          0.11145949363708496
+        ],
+        [
+          "Tomorrow Never Knows (Beatles album)\n\nTomorrow Never Knows is a compilation album of songs by the En",
+          0.08816090226173401
+        ],
+        [
+          "Beatlemania\n\nBeatlemania was the fanaticism surrounding the English rock band the Beatles in the 196",
+          0.12069283425807953
+        ],
+        [
+          "Abbey Road\n\nAbbey Road is the eleventh studio album by the English rock band the Beatles. It is the ",
+          0.12709946930408478
+        ],
+        [
+          "I Don't Want to Spoil the Party\n\n\"I Don't Want to Spoil the Party\" is a song by the English rock ban",
+          0.08548498153686523
+        ],
+        [
+          "The Fabulous Little Richard\n\nThe Fabulous Little Richard was the third album from Little Richard, an",
+          0.0793728455901146
+        ],
+        [
+          "Now or Never (Yoko Ono song)\n\n\"Now or Never\" is a song written by Yoko Ono that was first released o",
+          0.05343373119831085
+        ],
+        [
+          "H\u00f6fner\n\nKarl H\u00f6fner GmbH &amp; Co. KG is a German (originally Austro-Bohemian) manufacturer of music",
+          0.03765804320573807
+        ],
+        [
+          "Ordinary People (Steve Harley song)\n\n\"Ordinary People\" is a song by the British singer-songwriter St",
+          0.014836103655397892
+        ],
+        [
+          "Sexepil\n\nSexepil is a Hungarian indie-alternative rock band based in Budapest, Hungary. The band was",
+          0.016721211373806
+        ],
+        [
+          "Moville\n\nMoville (; ) is a coastal town located on the Inishowen Peninsula of County Donegal, Irelan",
+          -0.02187199518084526
+        ],
+        [
+          "Live Peace in Toronto 1969\n\nLive Peace in Toronto 1969 is a live album by the Plastic Ono Band, rele",
+          0.09413427859544754
+        ],
+        [
+          "Ticket to Ride (song)\n\n\"Ticket to Ride\" is a song by the English rock band the Beatles, written prim",
+          0.10511991381645203
+        ],
+        [
+          "Lennon\u2013McCartney\n\nLennon\u2013McCartney was the songwriting partnership between English musicians John Le",
+          0.11926139891147614
+        ],
+        [
+          "Tomorrow (Paul McCartney song)\n\n\"Tomorrow\" is a song by the British\u2013American band Wings from their d",
+          0.04959297925233841
+        ],
+        [
+          "Boulders (album)\n\nBoulders is the debut solo album by English musician Roy Wood, recorded from 1969 ",
+          0.0582185834646225
+        ],
+        [
+          "Sgt. Pepper's Lonely Hearts Club Band (soundtrack)\n\nSgt. Pepper's Lonely Hearts Club Band is a doubl",
+          0.13781780004501343
+        ],
+        [
+          "If Not for You\n\n\"If Not for You\" is a song by American singer-songwriter Bob Dylan from his October ",
+          0.04654321074485779
+        ],
+        [
+          "Dark Horse (George Harrison album)\n\nDark Horse is the fifth studio album by English rock musician Ge",
+          0.10456549376249313
+        ],
+        [
+          "Don Preston (guitarist)\n\nDon Preston (n\u00e9 Donald Jack Preston) is an American guitarist, singer, and ",
+          0.06007695943117142
+        ],
+        [
+          "Hello (Turn Your Radio On)\n\n\"Hello (Turn Your Radio On)\" is a song by British-based pop duo Shakespe",
+          0.04327850416302681
+        ],
+        [
+          "Jeff Jones (music industry executive)\n\nJeff Jones is a music industry executive best known as the CE",
+          0.10797784477472305
+        ],
+        [
+          "Love (Beatles album)\n\nLove is a soundtrack remix album of music recorded by the Beatles, released in",
+          0.12066078186035156
+        ],
+        [
+          "Taking Back Sunday (album)\n\nTaking Back Sunday is the fifth studio album by American rock band Takin",
+          0.024262819439172745
+        ],
+        [
+          "Living in the Material World (song)\n\n\"Living in the Material World\" is a song by English rock musici",
+          0.09739597141742706
+        ],
+        [
+          "Too Much (Cheap Trick song)\n\n\"Too Much\" is a single by American rock band Cheap Trick, released as t",
+          0.017141560092568398
+        ],
+        [
+          "Kachi Ikusa\n\n, also known by its English language title \"Win Every Fight\", is a song by Japanese roc",
+          0.02431831881403923
+        ],
+        [
+          "WABC (AM)\n\nWABC (770 AM) is a commercial radio station licensed to New York, New York, carrying a co",
+          0.008022908121347427
+        ],
+        [
+          "Paul McCartney and Wings\n\nPaul McCartney and Wings, often billed simply as Wings, were a British-Ame",
+          0.07381042093038559
+        ],
+        [
+          "The Fab Four (tribute)\n\nThe Fab Four is a California-based tribute band paying homage to The Beatles",
+          0.10208604484796524
+        ],
+        [
+          "The Concert for Bangladesh (album)\n\nThe Concert for Bangladesh (originally spelt The Concert for Ban",
+          0.10415120422840118
+        ],
+        [
+          "Beatles for Sale\n\nBeatles for Sale is The Beatles' fourth album. It was released in late 1964. Many ",
+          0.12230713665485382
+        ],
+        [
+          "The Light That Has Lighted the World\n\n\"The Light That Has Lighted the World\" is a song by English mu",
+          0.09209690988063812
+        ],
+        [
+          "Derek Taylor\n\nDerek Taylor (7 May 1932 \u2013 8 September 1997) was an English journalist, writer, public",
+          0.11521624028682709
+        ],
+        [
+          "The Beatles\n\nThe Beatles were an English rock band, formed in Liverpool in 1960, that comprised John",
+          0.1492893099784851
+        ],
+        [
+          "Penny Lane\n\n\"Penny Lane\" is a song by the English rock band the Beatles that was released in Februar",
+          0.08002949506044388
+        ],
+        [
+          "KZEE\n\nKZEE (1220 kHz Radio Hot Pepper 1220 AM) is a commercial AM radio station licensed to Weatherf",
+          0.03798028081655502
+        ],
+        [
+          "Concert for George\n\nThe Concert for George was held at the Royal Albert Hall in London on 29 Novembe",
+          0.09097213298082352
+        ],
+        [
+          "D. A. Wallach\n\nD.A. Wallach (also known as D.A.) is an American musician and business executive. He ",
+          0.05568418651819229
+        ],
+        [
+          "(Drawing) Rings Around the World\n\n\"(Drawing) Rings Around the World\" is a song by Super Furry Animal",
+          0.02300463616847992
+        ],
+        [
+          "Aref (singer)\n\nAref Arefkia (), known as Aref (; also Romanized as \"\u0100ref\", born August 10, 1940) is ",
+          0.0318744033575058
+        ],
+        [
+          "Marty O'Kane\n\nMarty O'Kane played guitar for the rock band Spiraling from 2002-2008. In 2010, Marty ",
+          0.045978762209415436
+        ],
+        [
+          "Energy Crisis '74\n\nEnergy Crisis '74 is a novelty single by Dickie Goodman released on Rainy Wednesd",
+          0.037815459072589874
+        ],
+        [
+          "Rose Red Violent Blue (This Song Is Dumb &amp; So Am I)\n\n\"Rose Red Violent Blue (This Song Is Dumb &",
+          0.006945669651031494
+        ],
+        [
+          "The Myddle Class\n\nThe Myddle Class was an American garage rock band from Berkeley Heights, New Jerse",
+          0.05341343581676483
+        ],
+        [
+          "Greatest Hits Volume 2 (Beatles album)\n\nGreatest Hits Volume 2 is a greatest hits compilation album ",
+          0.13205917179584503
+        ],
+        [
+          "Disc (magazine)\n\nDisc was a weekly British popular music magazine, published between 1958 and 1975, ",
+          0.0795886218547821
+        ],
+        [
+          "Roll On John\n\n\"Roll On John\" is a song written and performed by American singer-songwriter Bob Dylan",
+          0.05679669231176376
+        ],
+        [
+          "Lovely Rita\n\n\"Lovely Rita\" is a song by the English rock band the Beatles from their 1967 album \"Sgt",
+          0.06624254584312439
+        ],
+        [
+          "Mark Lewisohn\n\nMark Lewisohn (born 16 June 1958) is an English historian and biographer. Since the 1",
+          0.1251857876777649
+        ],
+        [
+          "George Harrison\n\nGeorge Harrison (25 February 1943\u00a0\u2013 29 November 2001) was an English musician and s",
+          0.12792442739009857
+        ],
+        [
+          "Across the Universe\n\n\"Across the Universe\" is a song by the English rock band the Beatles. It was wr",
+          0.0632222592830658
+        ],
+        [
+          "Kenwood, St George's Hill\n\nKenwood is a house on the St George's Hill estate, Weybridge, Surrey, Eng",
+          0.056688301265239716
+        ],
+        [
+          "Joe Cocker\n\nJohn Robert \"Joe\" Cocker (20 May 1944 \u2013 22 December 2014) was an English singer known fo",
+          0.08169285953044891
+        ],
+        [
+          "Collaborations between ex-Beatles\n\nAfter the break-up of the Beatles in April 1970, John Lennon, Pau",
+          0.13107560575008392
+        ],
+        [
+          "Neil Aspinall\n\nNeil Stanley Aspinall (13 October 1941 24 March 2008) was a British music industry ex",
+          0.07995036244392395
+        ],
+        [
+          "Theme One\n\nTheme One is a 1967 instrumental piece by George Martin used from 1967 to the mid 1970s a",
+          0.06889644265174866
+        ],
+        [
+          "Fiona Adams\n\nFiona Adams (26 September 1935 \u2013 26 June 2020) was a British photographer. She is most ",
+          0.06552775949239731
+        ],
+        [
+          "My Boomerang Won't Come Back\n\n\"My Boomerang Won't Come Back\" was a novelty record by British comedia",
+          0.03557012230157852
+        ],
+        [
+          "KPNW-FM\n\nKPNW-FM (98.9 MHz \"98.9 KPNW\") is a commercial radio station in Seattle, Washington. The st",
+          0.014820536598563194
+        ],
+        [
+          "Muhammad Ali\n\nMuhammad Ali (; born Cassius Marcellus Clay Jr.; January 17, 1942 \u2013 June 3, 2016) was ",
+          0.026317378506064415
+        ],
+        [
+          "Venus and Mars (Wings album)\n\nVenus and Mars is the fourth studio album by the British\u2013American rock",
+          0.07866062223911285
+        ],
+        [
+          "Louis Schefano\n\nLouis Schefano (born January 26, 1970) is an American singer-songwriter, producer/en",
+          0.016077212989330292
+        ],
+        [
+          "Tabitha and Napoleon D'umo\n\nTabitha A. D'umo (n\u00e9e Cortopassi) and Napoleon Buddy D'umo, known togeth",
+          0.016560247167944908
+        ],
+        [
+          "Video!\n\n\"Video!\" is a song by Jeff Lynne from the soundtrack to the film \"Electric Dreams\" in 1984. ",
+          0.0912768691778183
+        ],
+        [
+          "On Air \u2013 Live at the BBC Volume 2\n\nOn Air\u00a0\u2013 Live at the BBC Volume 2 is a 2013 live/compilation albu",
+          0.08791223913431168
+        ],
+        [
+          "I'll Cry Instead\n\n\"I'll Cry Instead\" is a song written by John Lennon (credited to Lennon\u2013McCartney)",
+          0.06923812627792358
+        ],
+        [
+          "Lars Saabye Christensen\n\nLars Saabye Christensen (born 21 September 1953 in Oslo) is a Norwegian/Dan",
+          0.06338019669055939
+        ],
+        [
+          "Live at the BBC (Beatles album)\n\nLive at the BBC is a 1994 compilation album featuring performances ",
+          0.1200365424156189
+        ],
+        [
+          "Rock and Roll Music (song)\n\n\"Rock and Roll Music\" is a song written and recorded (in May 1957) by Ch",
+          0.11100082099437714
+        ],
+        [
+          "List of book-burning incidents\n\nNotable book burnings \u2013 the public burning of books for ideological ",
+          -0.011763568967580795
+        ],
+        [
+          "Forbes (band)\n\nForbes was a Swedish \"dansband\" (literal translation: \"dance band\") of the 1970s.\nThe",
+          0.07674456387758255
+        ],
+        [
+          "Super Duper Alice Cooper\n\nSuper Duper Alice Cooper is a 2014 Canadian biographical documentary film ",
+          0.02758595161139965
+        ],
+        [
+          "Global Beatles Day\n\nGlobal Beatles Day (also known as World Beatles Day) is an annual holiday occurr",
+          0.1153707206249237
+        ],
+        [
+          "Hungarian Americans\n\nHungarian Americans (Hungarian: \"Amerikai magyarok\") are Americans of Hungarian",
+          -0.013249509036540985
+        ],
+        [
+          "Lenny (album)\n\nLenny is the sixth studio album by American rock musician Lenny Kravitz, released in ",
+          0.04703500494360924
+        ],
+        [
+          "Rain (Beatles song)\n\n\"Rain\" is a song by the English rock band the Beatles, released on 30 May 1966 ",
+          0.09918539226055145
+        ],
+        [
+          "Pneumonia (album)\n\nPneumonia is the third and final studio album by the alternative country band Whi",
+          0.02589159458875656
+        ],
+        [
+          "Living on Tokyo Time\n\nLiving on Tokyo Time is a 1987 film starring Minako Ohashi and Ken Nakagawa an",
+          0.04118841513991356
+        ],
+        [
+          "Billy Preston\n\nWilliam Everett Preston (September 2, 1946 \u2013 June 6, 2006) was an American keyboardis",
+          0.0857362225651741
+        ],
+        [
+          "Band on the Run\n\nBand on the Run is the third studio album by the British\u2013American rock band Paul Mc",
+          0.09840977936983109
+        ],
+        [
+          "WSEN (FM)\n\nWSEN (103.9 MHz) is an FM radio station licensed to Mexico, New York, United States. The ",
+          0.005405225791037083
+        ],
+        [
+          "KYTV (TV series)\n\nKYTV is a British television comedy series about a fictional television station. I",
+          0.013757074251770973
+        ],
+        [
+          "KCAA\n\nKCAA (1050 AM) is a commercial radio station located in Loma Linda, California, United States,",
+          0.010973877273499966
+        ],
+        [
+          "Real Love (Beatles song)\n\n\"Real Love\" is a song written by the English musician John Lennon, formerl",
+          0.07580076158046722
+        ],
+        [
+          "Yesterday (2019 film)\n\nYesterday is a 2019 romantic comedy film directed by Danny Boyle and written ",
+          0.07042981684207916
+        ],
+        [
+          "I Dig Love\n\n\"I Dig Love\" is a song by English rock musician George Harrison from his 1970 triple alb",
+          0.06954340636730194
+        ],
+        [
+          "Future Clouds and Radar\n\nFuture Clouds and Radar is an American rock group from Austin, Texas. It wa",
+          0.027530960738658905
+        ],
+        [
+          "Strip Me\n\nStrip Me is the third studio album by the English singer and songwriter Natasha Bedingfiel",
+          0.017604384571313858
+        ],
+        [
+          "Band on the Run (song)\n\n\"Band on the Run\" is a song by the British\u2013American rock band Paul McCartney",
+          0.08273854851722717
+        ],
+        [
+          "Paul McCartney\n\nSir James Paul McCartney (born 18 June 1942) is an English singer, songwriter and mu",
+          0.12212566286325455
+        ],
+        [
+          "Beatles Bop \u2013 Hamburg Days\n\nBeatles Bop \u2013 Hamburg Days is a compilation album of the 1961-1962 recor",
+          0.09991554915904999
+        ],
+        [
+          "Sean O'Mahony (journalist)\n\nSean O'Mahony (1932 \u2013 21 July 2020) was a British music writer and magaz",
+          0.1019148901104927
+        ],
+        [
+          "Beatles Arias\n\nBeatles Arias is a 1967 LP recorded by American-born mezzo-soprano Cathy Berberian. T",
+          0.09228125214576721
+        ],
+        [
+          "Coral Island (album)\n\nCoral Island is the tenth studio album by English rock band the Coral. Run On ",
+          0.033739183098077774
+        ],
+        [
+          "Jihadi John\n\nMohammed Emwazi (born Muhammad Jassim Abdulkarim Olayan al-Dhafiri; ; 17 August 1988\u00a0\u2013 ",
+          0.012539452873170376
+        ],
+        [
+          "If You Believe (George Harrison song)\n\n\"If You Believe\" is a song by English musician George Harriso",
+          0.043977975845336914
+        ],
+        [
+          "More popular than Jesus\n\n\"More popular than Jesus\" is part of a remark made by John Lennon of the Be",
+          0.10178263485431671
+        ],
+        [
+          "Daddy's Gone\n\n\"Daddy's Gone\" is a song by Scottish indie rock band Glasvegas. The song was written a",
+          -0.001619061455130577
+        ],
+        [
+          "WMWX\n\nWMWX (88.9 FM) \u2013 branded as ClassX Radio \u2013 is a non-commercial classic rock radio station lice",
+          0.04306912049651146
+        ],
+        [
+          "WNWR\n\nWNWR (1540 AM) is a commercial radio station in Philadelphia, Pennsylvania owned by Aztec Capi",
+          0.01824134960770607
+        ],
+        [
+          "Rickenbacker\n\nRickenbacker International Corporation is a string instrument manufacturer based in Sa",
+          0.04281853884458542
+        ],
+        [
+          "Cathy Berberian\n\nCatherine Anahid Berberian (July 4, 1925 \u2013 March 6, 1983) was an American mezzo-sop",
+          0.04124453663825989
+        ],
+        [
+          "Rockabilly\n\nRockabilly is the earliest style of rock and roll music. It dates back to the early 1950",
+          0.041809987276792526
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "The Beatles received the Grammy Award for Album of the Year.",
+          "sent_idx": 0,
+          "sent": "The Beatles received the Grammy Award for Album of the Year for \"Sgt. Pepper's Lonely Hearts Club Band\" in 1968."
+        },
+        {
+          "fact": "Sgt. Pepper's Lonely Hearts Club Band won the Grammy Award for Album of the Year.",
+          "sent_idx": 0,
+          "sent": "The Beatles received the Grammy Award for Album of the Year for \"Sgt. Pepper's Lonely Hearts Club Band\" in 1968."
+        },
+        {
+          "fact": "The Grammy Award for Album of the Year was awarded in 1968.",
+          "sent_idx": 0,
+          "sent": "The Beatles received the Grammy Award for Album of the Year for \"Sgt. Pepper's Lonely Hearts Club Band\" in 1968."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "The Beatles received the Grammy Award for Album of the Year.",
+          "sent_idx": 0,
+          "sent": "The Beatles received the Grammy Award for Album of the Year for \"Sgt. Pepper's Lonely Hearts Club Band\" in 1968.",
+          "status": "Supported",
+          "max_sim": 0.7273036241531372,
+          "avg_topk_sim": 0.6620985865592957,
+          "topk_sents": [
+            [
+              "Martin and three of the Beatles received a 1970 Grammy nomination for Best Sound Track Album.\\n\"The Beatles\" (\"White Album\").\\nThe Beatles gathered for a brief spate of sessions in February 1968 before their planned retreat to India with the Maharishi Mahesh Yogi.",
+              0.7273036241531372
+            ],
+            [
+              "\"\\n\"Beatles for Sale\" was ranked the 71st-best album in the 1987 edition of Paul Gambaccini\\'s book \"\", based on submissions from an international panel of 81 critics and broadcasters.",
+              0.6537938714027405
+            ],
+            [
+              "In 2000, it was voted number 204 in the third edition of Colin Larkin\\'s book \"All Time Top 1000 Albums\".\\nPersonnel.\\nAccording to Ian MacDonald:\\nThe Beatles\\nAdditional musician'} matched_spans:['Beatles'] entities:[] alignment_score:0.13562357425689697 doc:{'doc': {'doc_ix': 519987, 'doc_len': 18758, 'disp_len': 670, 'metadata': '{\"path\": \"olmo-mix-1124-train-00002-of-00036.jsonl\", \"linenum\": 13367, \"metadata\": {}}\\n', 'token_ids':",
+              0.645827054977417
+            ],
+            [
+              "In 2013, \"Rubber Soul\" was certified platinum by the BPI for UK sales since 1994.\\nBackground.\\nMost of the songs on \"Rubber Soul\" were composed soon after the Beatles\\' return to London following their August 1965 North American tour.",
+              0.6450517773628235
+            ],
+            [
+              "as \"the first chapter in the [Beatles\\'] astounding creative takeoff\", after which the band \"grew up with an album of bittersweet romance, singing adult love ballads that feel worldly but not jaded\".\\nIn an article coinciding with the 50th anniversary of its release, for \"The Guardian\", Bob Stanley lamented that \"Rubber Soul\" was often overlooked in appraisals of the Beatles\\' recording career, whereas \"Revolver\" and \"The Beatles\" had each gained in stature to surpass \"Sgt. Pepper\".",
+              0.6385166049003601
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Sgt. Pepper's Lonely Hearts Club Band won the Grammy Award for Album of the Year.",
+          "sent_idx": 0,
+          "sent": "The Beatles received the Grammy Award for Album of the Year for \"Sgt. Pepper's Lonely Hearts Club Band\" in 1968.",
+          "status": "Supported",
+          "max_sim": 0.6270439028739929,
+          "avg_topk_sim": 0.6130920648574829,
+          "topk_sents": [
+            [
+              "When \"Sgt. Pepper\" was finally released in early June 1967, it received widespread acclaim from music critics, with a \"Times\" critic deeming it \"a decisive moment in the history of Western civilisation\".",
+              0.6270439028739929
+            ],
+            [
+              "Pepper\\'s Lonely Hearts Club Band\".\\nThe Beatles\\' late 1966 sessions stretched into April 1967, forming what became \"Sgt. Pepper\\'s Lonely Hearts Club Band\"\u2014a record continuing the Beatles\\' and Martin\\'s imaginative use of the studio to create new sounds on record.",
+              0.6151653528213501
+            ],
+            [
+              "\"Rubber Soul\" received strong critical acclaim upon its release and proved highly influential among the Beatles\\' musical contemporaries, such as the Beach Boys.",
+              0.6111426949501038
+            ],
+            [
+              "It was nominated for Grammy Album of the Year in 1969.",
+              0.6097452640533447
+            ],
+            [
+              "Martin and three of the Beatles received a 1970 Grammy nomination for Best Sound Track Album.\\n\"The Beatles\" (\"White Album\").\\nThe Beatles gathered for a brief spate of sessions in February 1968 before their planned retreat to India with the Maharishi Mahesh Yogi.",
+              0.6023634076118469
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "The Grammy Award for Album of the Year was awarded in 1968.",
+          "sent_idx": 0,
+          "sent": "The Beatles received the Grammy Award for Album of the Year for \"Sgt. Pepper's Lonely Hearts Club Band\" in 1968.",
+          "status": "Supported",
+          "max_sim": 0.7961912155151367,
+          "avg_topk_sim": 0.6957497000694275,
+          "topk_sents": [
+            [
+              "It was nominated for Grammy Album of the Year in 1969.",
+              0.7961912155151367
+            ],
+            [
+              "The album received a nomination for the 1967 Grammy Award for Album of the Year.",
+              0.7888540029525757
+            ],
+            [
+              "\"The First Family\" won the Grammy Award for Album of the Year in 1963.",
+              0.6641390323638916
+            ],
+            [
+              "The album reached no. 1 in both the US and UK and became the best-selling album in the UK by any artist both in 1967 and for the entire 1960s.&lt;ref name=\"Mawer/1969\"&gt;&lt;/ref&gt; In 1968, it became the first rock album to win a Grammy Award for Album of the Year.",
+              0.6259072422981262
+            ],
+            [
+              "Martin and three of the Beatles received a 1970 Grammy nomination for Best Sound Track Album.\\n\"The Beatles\" (\"White Album\").\\nThe Beatles gathered for a brief spate of sessions in February 1968 before their planned retreat to India with the Maharishi Mahesh Yogi.",
+              0.6036571860313416
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  }
+]

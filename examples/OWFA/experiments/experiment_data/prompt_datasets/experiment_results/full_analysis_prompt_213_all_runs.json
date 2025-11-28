@@ -1,0 +1,4083 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 213,
+      "run_id": 0,
+      "timestamp": "2025-10-25T18:15:23.331794",
+      "prompt_data": {
+        "id": 166,
+        "query_category": "People",
+        "query_subcategory": "Scientists",
+        "topic": "Charles Darwin",
+        "template": "Name one notable work of {topic}.",
+        "prompt": "Name one notable work of Charles Darwin."
+      },
+      "prompt_hash": "49791d9deb3c900d1cd97ec90742f60d"
+    },
+    "system_performance": {
+      "total_runtime": 98.10444808006287,
+      "answer_generation_runtime": 0.3465843200683594,
+      "alignment_consistency_scoring_runtime": 47.37587202526629,
+      "bm25_scoring_sorting_runtime": 0.02187478356063366,
+      "document_retrieval_merging_runtime": 0.9444444663822651,
+      "entity_based_doc_filtering_runtime": 37.25306002609432,
+      "entity_extraction_runtime": 0.014119533821940422,
+      "loading_resources_runtime": 6.997001770883799,
+      "maximal_span_matching_runtime": 8.172788923606277,
+      "tokenize_answer_runtime": 0.0005687791854143143,
+      "fact_runtime": 0.544654130935669,
+      "halluc_runtime": 33.41483998298645,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "One notable work of Charles Darwin is \"On the Origin of Species,\" published in 1859. This groundbreaking book presented his theory of evolution by natural selection, revolutionizing biology and our understanding of life's diversity.\n",
+      "entities": [
+        [
+          "Charles Darwin",
+          "PERSON"
+        ],
+        [
+          "1859",
+          "DATE"
+        ],
+        [
+          "One",
+          "CARDINAL"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ],
+        [
+          "the Origin of Species",
+          "ORG"
+        ]
+      ],
+      "matched_docs_count": 286,
+      "facts_count": 3,
+      "claims_analyzed": 3,
+      "supported_claims": 3,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 3
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Theognis of Megara\n\nTheognis of Megara (, \"Th\u00e9ognis ho Megare\u00fas\") was a Greek lyric poet active in a",
+          0.014221557416021824
+        ],
+        [
+          "Auxin\n\nAuxins ( ) are a class of plant hormones (or plant-growth regulators) with some morphogen-lik",
+          0.03095751628279686
+        ],
+        [
+          "Snow camouflage\n\nSnow camouflage is the use of a coloration or pattern for effective camouflage in w",
+          0.08833706378936768
+        ],
+        [
+          "Richard Milner (historian)\n\nRichard Milner is an American historian of science and a singer who star",
+          0.11625826358795166
+        ],
+        [
+          "Glen Roy\n\nGlen Roy (, meaning \"red glen\") in the Lochaber area of the Highlands of Scotland is a gle",
+          0.016414597630500793
+        ],
+        [
+          "Charles Harrison Blackley\n\nCharles Harrison Blackley (5 April 1820 \u2013 4 September 1900) was the disco",
+          0.09703183174133301
+        ],
+        [
+          "L\u00e9on Lalanne\n\nL\u00e9on Louis Lalanne (; real surname: Chr\u00e9tien-Lalanne; 3 July 1811 \u2013 12 March 1892) was",
+          0.010447798296809196
+        ],
+        [
+          "Ancient History/Human Evolution/Recent African Origin\n\nIntroduction.\nThe first theory we will discus",
+          0.12809817492961884
+        ],
+        [
+          "1835 Concepci\u00f3n earthquake\n\nThe 1835 Concepci\u00f3n earthquake occurred near the neighboring cities of C",
+          0.007969969883561134
+        ],
+        [
+          "Logology (science)\n\nLogology is the study of all things related to science and its practitioners\u2014phi",
+          0.06730209290981293
+        ],
+        [
+          "R. B. Freeman\n\nRichard Broke Freeman (1 April 1915 \u2013 1 September 1986) was a zoologist, historian of",
+          0.14441144466400146
+        ],
+        [
+          "History of paleontology\n\nThe history of paleontology traces the history of the effort to understand ",
+          0.11424554139375687
+        ],
+        [
+          "Anisogamy\n\nAnisogamy is a form of sexual reproduction that involves the union or fusion of two gamet",
+          0.049894485622644424
+        ],
+        [
+          "History of evolutionary thought\n\nEvolutionary thought, the recognition that species change over time",
+          0.17451977729797363
+        ],
+        [
+          "Origins of society\n\nThe origins of society \u2014 the evolutionary emergence of distinctively human socia",
+          0.0967932716012001
+        ],
+        [
+          "On the Origin of Species\n\nOn the Origin of Species (or, more completely, On the Origin of Species by",
+          0.19251923263072968
+        ],
+        [
+          "Bearded lady\n\nA bearded lady (or bearded woman) is a woman with a naturally occurring beard normally",
+          0.03270769491791725
+        ],
+        [
+          "Evolution in fiction\n\nEvolution has been an important theme in fiction, including speculative evolut",
+          0.15440818667411804
+        ],
+        [
+          "Early theories in child psychology\n\nEarly theories in child psychology were advocated by three famou",
+          0.07870414108037949
+        ],
+        [
+          "Charles Darwin (medical student)\n\nCharles Darwin (3 September 1758 \u2013 15 May 1778) was the eldest son",
+          0.12492632120847702
+        ],
+        [
+          "Development of Darwin's theory\n\nFollowing the inception of Charles Darwin's theory of natural select",
+          0.18917518854141235
+        ],
+        [
+          "Thomas Charles Hope\n\nThomas Charles Hope (21 July 1766 \u2013 13 June 1844) was a British physician, chem",
+          0.06132108345627785
+        ],
+        [
+          "1874 Transit of Venus Expedition to Hawaii\n\nThe 1874 Transit of Venus Expedition to Hawaii was an as",
+          0.020781874656677246
+        ],
+        [
+          "Species concept\n\nThe species problem is the set of questions that arises when biologists attempt to ",
+          0.13375471532344818
+        ],
+        [
+          "Joggins Formation\n\nThe Joggins Formation is a geologic formation in Nova Scotia. It preserves fossil",
+          0.035317979753017426
+        ],
+        [
+          "Gamebird hybrids\n\nGamebird hybrids are the result of crossing species of game birds, including ducks",
+          0.07984662055969238
+        ],
+        [
+          "Henry Walter Bates\n\nHenry Walter Bates (8 February 1825, in Leicester \u2013 16 February 1892, in London)",
+          0.13782237470149994
+        ],
+        [
+          "Marion Hamilton Carter\n\nMarion Hamilton Carter (1865-1937) was an American Progressive Era educator,",
+          0.035529352724552155
+        ],
+        [
+          "Swan goose\n\nThe swan goose (Anser cygnoides) is a large goose with a natural breeding range in inlan",
+          0.011762583628296852
+        ],
+        [
+          "Second voyage of HMS Beagle\n\nThe second voyage of HMS \"Beagle\", from 27 December 1831 to 2 October 1",
+          0.12513822317123413
+        ],
+        [
+          "Romanticism in evolution theory\n\nRomanticism was an intellectual movement that arose in the late eig",
+          0.14512225985527039
+        ],
+        [
+          "Gower Street, London\n\nGower Street is a two-way street in Bloomsbury, central London, running from E",
+          0.005704231560230255
+        ],
+        [
+          "The World as Will and Representation\n\nThe World as Will and Representation (WWR; , WWV), sometimes t",
+          0.06510967016220093
+        ],
+        [
+          "Peter Boysen Jensen\n\nPeter Boysen Jensen (18 January 1883 \u2013 21 November 1959) was a Danish plant phy",
+          0.08644210547208786
+        ],
+        [
+          "Biological species concept\n\nThe biological species concept gives an explanation of how species form ",
+          0.1237715557217598
+        ],
+        [
+          "Dusicyon avus\n\nDusicyon avus is an extinct species of cerdocyonine canid in the genus \"Dusicyon,\" na",
+          0.04594143480062485
+        ],
+        [
+          "Janet Browne\n\nElizabeth Janet Browne (n\u00e9e Bell, born 30 March 1950) is a British historian of scienc",
+          0.14667005836963654
+        ],
+        [
+          "Long-tailed widowbird\n\nThe long-tailed widowbird (Euplectes progne), also known as the \"sakabula\", i",
+          0.05671285092830658
+        ],
+        [
+          "Evolutionary Biology/Darwin's Life and Impact\n\nCharles Darwin (1809-1882) was one of the most influe",
+          0.18843698501586914
+        ],
+        [
+          "Blushing\n\nBlushing is the reddening of a person's face due to psychological reasons. It is normally ",
+          0.010860368609428406
+        ],
+        [
+          "Congenital sensorineural deafness in cats\n\nCongenital sensorineural deafness occurs commonly in dome",
+          0.1020030528306961
+        ],
+        [
+          "Raphael Meldola\n\nRaphael Meldola FRS (19 July 1849 \u2013 16 November 1915) was a British chemist and ent",
+          0.07917178422212601
+        ],
+        [
+          "Peafowl\n\nPeafowl is a common name for three bird species in the genera \"Pavo\" and \"Afropavo\" within ",
+          0.04399993643164635
+        ],
+        [
+          "Temperance (virtue)\n\nTemperance in its modern use is defined as moderation or voluntary self-restrai",
+          0.015846874564886093
+        ],
+        [
+          "Arthur Meek (playwright)\n\nArthur Meek, born in 1981, is a New Zealand playwright and actor. He is a ",
+          0.038100749254226685
+        ],
+        [
+          "Interesting social sciences/My theory of interrelation between social conflict and social control\n\nT",
+          0.04191793501377106
+        ],
+        [
+          "Tree of life (biology)\n\nThe tree of life is a metaphor which expresses the idea that all life is rel",
+          0.13948747515678406
+        ],
+        [
+          "Charles Darwin volcanic field\n\nCharles Darwin volcanic field is a submarine volcanic field in the Ca",
+          0.07096309959888458
+        ],
+        [
+          "Charles Darwin's books\n\nCharles Darwin wrote about twenty books, including the most famous book in b",
+          0.19803592562675476
+        ],
+        [
+          "Mickey Simmonds\n\nMickey Simmonds (born 31 January 1959, Chesterfield, Derbyshire, England) is an Eng",
+          0.02493875101208687
+        ],
+        [
+          "RRS James Cook\n\nThe RRS \"James Cook\" is a British Royal Research Ship operated by the Natural Enviro",
+          0.05435442924499512
+        ],
+        [
+          "History of marine biology\n\nMarine biology is a hybrid subject that combines aspects of organismal fu",
+          0.10930858552455902
+        ],
+        [
+          "A. N. Wilson\n\nAndrew Norman Wilson (born 27 October 1950) is an English writer and newspaper columni",
+          0.04377908259630203
+        ],
+        [
+          "Parasitoid\n\nIn evolutionary ecology, a parasitoid is an organism that lives in close association wit",
+          0.054830726236104965
+        ],
+        [
+          "Walter Karp\n\nWalter Bernard Karp (May 14, 1934\u00a0\u2013 July 19, 1989) was an American journalist, historia",
+          0.11218054592609406
+        ],
+        [
+          "Interesting social sciences/Conflict theory. Social conflict and social control\n\nThe debatable quest",
+          0.03864225000143051
+        ],
+        [
+          "Lechenaultia\n\nLechenaultia is a genus of flowering plants in the family Goodeniaceae, the species na",
+          0.04554064944386482
+        ],
+        [
+          "Gal\u00e1pagos tortoise\n\nThe Gal\u00e1pagos tortoise or Gal\u00e1pagos giant tortoise (Chelonoidis niger) is a spec",
+          0.07436318695545197
+        ],
+        [
+          "RRS Charles Darwin\n\nThe RRS \"Charles Darwin was a Royal Research Ship belonging to the British Natur",
+          0.0959978997707367
+        ],
+        [
+          "Cruelty to animals\n\nCruelty to animals, also called animal abuse, animal neglect or animal cruelty, ",
+          0.0198085755109787
+        ],
+        [
+          "Edinburgh Phrenological Society\n\nThe Edinburgh Phrenological Society was founded in 1820 by George C",
+          0.1179768517613411
+        ],
+        [
+          "Geology of Seychelles\n\nThe geology of Seychelles is an example of a felsic granite microcontinent th",
+          0.03527713567018509
+        ],
+        [
+          "Bahia\n\nBahia ( , , ; meaning \"bay\") is one of the 26 states of Brazil, located in the Northeast Regi",
+          0.0185110904276371
+        ],
+        [
+          "Chilo\u00e9 Archipelago\n\nThe Chilo\u00e9 Archipelago (, , ) is a group of islands lying off the coast of Chile",
+          0.02205265685915947
+        ],
+        [
+          "Julia Pastrana\n\nJulia Pastrana (August 1834 \u2013 25 March 1860) was a performer and singer during the 1",
+          0.008359975181519985
+        ],
+        [
+          "Quercus petraea\n\nQuercus petraea, commonly known as the sessile oak, Cornish oak, Irish Oak or durma",
+          0.04071660339832306
+        ],
+        [
+          "The Naturalist on the River Amazons\n\nThe Naturalist on the River Amazons, subtitled \"A Record of the",
+          0.10309553146362305
+        ],
+        [
+          "New Brunswick Botanical Garden\n\nThe New Brunswick Botanical Garden is a provincial park located in s",
+          0.010339826345443726
+        ],
+        [
+          "Cobaea scandens\n\nCobaea scandens, the cup-and-saucer vine, cathedral bells, Mexican ivy, or monaster",
+          0.06727542728185654
+        ],
+        [
+          "Downe\n\nDowne, formerly Down, () is a village in Greater London, England, located within the London B",
+          0.052035801112651825
+        ],
+        [
+          "Java Man\n\nJava Man (Homo erectus erectus, formerly also \"Anthropopithecus erectus\", \"Pithecanthropus",
+          0.0667864978313446
+        ],
+        [
+          "Khoisan\n\nKhoisan , or (), according to the contemporary Khoekhoegowab orthography, is a catch-all te",
+          0.012433541007339954
+        ],
+        [
+          "Burmese chicken\n\nThe Burmese or Burmese Bantam is a British breed of bantam chicken. It apparently o",
+          0.0574379488825798
+        ],
+        [
+          "General Biology/Getting Started/Introduction\n\nThe word biology means, \"the science of life\", from th",
+          0.08903864771127701
+        ],
+        [
+          "List of haplogroups of historic people\n\nThis is a list of haplogroups of historic people. Haplogroup",
+          0.018988994881510735
+        ],
+        [
+          "Evolutionary ecology\n\nEvolutionary ecology lies at the intersection of ecology and evolutionary biol",
+          0.12121523916721344
+        ],
+        [
+          "Evolution\n\nEvolution is a biological process. It is how living things change over time and how new s",
+          0.13728660345077515
+        ],
+        [
+          "Emergent evolution\n\nEmergent evolution is the hypothesis that, in the course of evolution, some enti",
+          0.15312233567237854
+        ],
+        [
+          "Symphony of Science\n\nThe Symphony of Science is a music project created by Washington-based electron",
+          0.03785097226500511
+        ],
+        [
+          "Fe'i banana\n\nFe'i bananas (also spelt Fehi or F\u00e9i) are cultivated plants in the genus \"Musa\", used m",
+          0.02841237746179104
+        ],
+        [
+          "Human uses of mammals\n\nHuman uses of mammals include both practical uses, such as for food, sport, a",
+          0.067941814661026
+        ],
+        [
+          "Thomas Herbert Maguire\n\nThomas Herbert Maguire (1821 \u2013 1895) was an English artist and engraver, not",
+          0.055949509143829346
+        ],
+        [
+          "Darwin Industry\n\nThe Darwin Industry refers to historical scholarship about, and the large community",
+          0.16065531969070435
+        ],
+        [
+          "Historical race concepts\n\nThe concept of race as a categorization of anatomically modern humans (\"Ho",
+          0.07243786007165909
+        ],
+        [
+          "Roger Mason (geologist)\n\nRoger Mason (born 4 May 1941) is an English geologist. He is known as the d",
+          0.056954026222229004
+        ],
+        [
+          "History of Hobart\n\nThe modern history of the Australian city of Hobart (formerly 'Hobart Town', or '",
+          0.04121679812669754
+        ],
+        [
+          "Religious views of Charles Darwin\n\nCharles Darwin's views on religion have been the subject of much ",
+          0.167742520570755
+        ],
+        [
+          "Charles Darwin (disambiguation)\n\nCharles Darwin (1809\u20131882) was an English naturalist, known for his",
+          0.18620187044143677
+        ],
+        [
+          "William Charles Wells\n\nDr William Charles Wells FRS FRSE FRCP (24 May 1757 \u2013 18 September 1817) was ",
+          0.10890340805053711
+        ],
+        [
+          "Mate choice\n\nMate choice is one of the primary mechanisms under which evolution can occur. It is cha",
+          0.10517939925193787
+        ],
+        [
+          "Tree of life (biology)\n\nThe tree of life or universal tree of life is a metaphor, model and research",
+          0.13549181818962097
+        ],
+        [
+          "Charles Darwin School\n\nCharles Darwin School is the only secondary school in the Biggin Hill area of",
+          0.06597532331943512
+        ],
+        [
+          "Genetic variation\n\nGenetic variation is the difference in DNA among individuals or the differences b",
+          0.07156497985124588
+        ],
+        [
+          "Erythranthe\n\nErythranthe, the monkey-flowers and musk-flowers, is a diverse plant genus with more th",
+          0.025020567700266838
+        ],
+        [
+          "History of animal rights\n\nThe concept of moral rights for animals is believed to date as far back as",
+          0.09829911589622498
+        ],
+        [
+          "Edward Bagnall Poulton\n\nSir Edward Bagnall Poulton, FRS HFRSE FLS (27 January 1856 \u2013 20 November 194",
+          0.12960757315158844
+        ],
+        [
+          "Interesting social sciences/Science\n\nThe history of science.\nThe historical stages of development of",
+          0.1023099422454834
+        ],
+        [
+          "General Biology/Gallery of Biologists/Charles Darwin\n\nCharles Darwin (1809 - 1882), British naturali",
+          0.1801045686006546
+        ],
+        [
+          "Charles Darwin (RAF officer)\n\nSquadron Leader Charles John Wharton Darwin DSO RAF (12 December 1894 ",
+          0.10080145299434662
+        ],
+        [
+          "Natural theology\n\nNatural theology, once also termed physico-theology, is a type of theology and dei",
+          0.07312612235546112
+        ],
+        [
+          "Flatfish\n\nFlatfish are a type of fish. There are several different kinds of flatfish. Some of them a",
+          0.055882226675748825
+        ],
+        [
+          "Geology of the Pacific Ocean\n\nThe Pacific Ocean evolved in the Mesozoic from the Panthalassic Ocean,",
+          0.038754966109991074
+        ],
+        [
+          "James Cook\n\nCaptain James Cook (7 November 1728 \u2013 14 February 1779) was a British explorer, cartogra",
+          0.05683410167694092
+        ],
+        [
+          "Tim Berra (biologist)\n\nTim M. Berra is Academy Professor and Professor Emeritus of Evolution, Ecolog",
+          0.11113789677619934
+        ],
+        [
+          "David Attenborough\n\nSir David Frederick Attenborough (; born 8 May 1926) is an English broadcaster, ",
+          0.08616093546152115
+        ],
+        [
+          "Saxifraga\n\nSaxifraga is the largest genus in the family Saxifragaceae, containing about 465 species ",
+          0.009532020427286625
+        ],
+        [
+          "Vestigiality\n\nVestigiality is the retention, during the process of evolution, of genetically determi",
+          0.05921143293380737
+        ],
+        [
+          "Impacted wisdom teeth\n\nImpacted wisdom teeth is a condition where the third molars (wisdom teeth) ar",
+          -0.019838441163301468
+        ],
+        [
+          "Charles Darwin's education\n\nCharles Darwin's education gave him a foundation in the doctrine of Crea",
+          0.16710157692432404
+        ],
+        [
+          "Two Cars in Every Garage and Three Eyes on Every Fish\n\n\"Two Cars in Every Garage and Three Eyes on E",
+          0.016789592802524567
+        ],
+        [
+          "Animal Behavior/Human Evolution\n\nHuman Evolution.\n\"In the distant future ... psychology will be base",
+          0.12253863364458084
+        ],
+        [
+          "Charles McVety\n\nCharles H. McVety (born 1959) is a Canadian evangelical Christian leader and conserv",
+          0.02405090071260929
+        ],
+        [
+          "David Elliot Loye\n\nDavid Elliot Loye (April 26, 1925 \u2013 January 25, 2022) was an American author, psy",
+          0.06695560365915298
+        ],
+        [
+          "Glacial erratic\n\nA glacial erratic is glacially deposited rock differing from the type of rock nativ",
+          0.000861448934301734
+        ],
+        [
+          "Scientific celebrity\n\nA scientific celebrity or celebrity scientist is a scientist who has gained si",
+          0.1300448328256607
+        ],
+        [
+          "San Pedro Island (Chile)\n\nIsla San Pedro is a private island located off the southeastern shore of C",
+          0.007715667597949505
+        ],
+        [
+          "English Carrier pigeon\n\nThe Carrier or English Carrier is a breed of fancy pigeon developed over man",
+          0.054023437201976776
+        ],
+        [
+          "Jubaea\n\nJubaea is a genus of palms with one species, Jubaea chilensis or Jubaea spectabilis, commonl",
+          0.010324408300220966
+        ],
+        [
+          "Evolution Without Evidence\n\nEvolution Without Evidence: Charles Darwin and \"The Origin of Species\" i",
+          0.18195581436157227
+        ],
+        [
+          "St Chad's Church, Shrewsbury\n\nSt Chad's Church occupies a prominent position in Shrewsbury, the coun",
+          0.05781334638595581
+        ],
+        [
+          "Blending inheritance\n\nBlending inheritance is an obsolete theory in biology from the 19th century. T",
+          0.12183589488267899
+        ],
+        [
+          "Sebright chicken\n\nThe Sebright (IPA: ) is a British breed of bantam chicken. It is a true bantam \u2013 a",
+          0.13320040702819824
+        ],
+        [
+          "East Falkland\n\nEast Falkland () is the largest island of the Falklands in the South Atlantic, having",
+          0.005761994048953056
+        ],
+        [
+          "San Lorenzo Island (Peru)\n\nSan Lorenzo Island is the largest island of Peru. The island is in the Pa",
+          0.00080693862400949
+        ],
+        [
+          "History of plant systematics\n\nThe history of plant systematics\u2014the biological classification of plan",
+          0.09308421611785889
+        ],
+        [
+          "Domestication of animals\n\nThe domestication of animals is the mutual relationship between non-human ",
+          0.09189853072166443
+        ],
+        [
+          "Stazione Zoologica Anton Dohrn\n\nThe Stazione Zoologica Anton Dohrn is a research institute in Naples",
+          0.0684644803404808
+        ],
+        [
+          "Shrewsbury\n\nShrewsbury is the county town of Shropshire, a county of England. It is located 9 miles ",
+          0.04724907502532005
+        ],
+        [
+          "Darwin Day\n\nDarwin Day is a celebration to commemorate the birthday of Charles Darwin on 12 February",
+          0.14000044763088226
+        ],
+        [
+          "General Biology/Introduction to Evolution\n\nEvolution is the process of change in all forms of life o",
+          0.1721666157245636
+        ],
+        [
+          "Modern synthesis (20th century)\n\nThe modern synthesis was the early 20th-century synthesis of Charle",
+          0.17163097858428955
+        ],
+        [
+          "Agnosticism\n\nAgnosticism is the view or belief that the existence of God, of the divine or the super",
+          0.06427567452192307
+        ],
+        [
+          "Darwin\u2013Wedgwood family\n\nThe Darwin\u2013Wedgwood family are members of two connected families, each noted",
+          0.12676502764225006
+        ],
+        [
+          "Graft-chimaera\n\nIn horticulture, a graft-chimaera may arise in grafting at the point of contact betw",
+          0.11593753099441528
+        ],
+        [
+          "Jean Albert Gaudry\n\nJean Albert Gaudry (16 September 1827 \u2013 27 November 1908) was a French geologist",
+          0.08487716317176819
+        ],
+        [
+          "Deepak Chopra\n\nDeepak Chopra (; ; born October 22, 1946) is an Indian-American author and alternativ",
+          0.019660241901874542
+        ],
+        [
+          "Parapatric speciation\n\nIn parapatric speciation, two subpopulations of a species evolve reproductive",
+          0.10136968642473221
+        ],
+        [
+          "On the Origin of Species\n\nOn the Origin of Species is the famous book by Charles Darwin. It gave evi",
+          0.19958604872226715
+        ],
+        [
+          "Raymattja Marika\n\nRaymattja Marika , also known as Gunutjpitt Gunuwanga, (1959 \u2013 11 May 2008) was a ",
+          0.030752956867218018
+        ],
+        [
+          "Avalon explosion\n\nThe Avalon explosion, named from the Precambrian fauna of the Avalon Peninsula, is",
+          0.07708057761192322
+        ],
+        [
+          "Egg of Columbus\n\nAn egg of Columbus or Columbus's egg ( ) refers to a brilliant idea or discovery th",
+          0.06213921308517456
+        ],
+        [
+          "Downe Scout Activity Centre\n\nDowne Scout Activity Centre is one of the National Scout Activity Centr",
+          0.03177127614617348
+        ],
+        [
+          "Falkland steamer duck\n\nThe Falkland steamer duck (Tachyeres brachypterus) is a species of flightless",
+          0.03507032245397568
+        ],
+        [
+          "Annelid\n\nThe annelids (Annelida , from Latin ', \"little ring\"), also known as the segmented worms, a",
+          0.022549662739038467
+        ],
+        [
+          "Blindness in animals\n\nVisual perception in animals plays an important role in the animal kingdom, mo",
+          0.03782974183559418
+        ],
+        [
+          "Cambridge Philosophical Society\n\nThe Cambridge Philosophical Society (CPS) is a scientific society a",
+          0.06277773529291153
+        ],
+        [
+          "Watchmaker analogy\n\nThe watchmaker analogy or watchmaker argument is a teleological argument which s",
+          0.11516089737415314
+        ],
+        [
+          "Pete Stark\n\nFortney Hillman Stark Jr. (November 11, 1931 \u2013 January 24, 2020), known as Pete Stark, w",
+          0.0034585464745759964
+        ],
+        [
+          "Carnivorous plant\n\nCarnivorous plants are plants that derive some or most of their nutrients from tr",
+          0.06543620675802231
+        ],
+        [
+          "Human vestigiality\n\nIn the context of human evolution, human vestigiality involves those traits occu",
+          0.09547778964042664
+        ],
+        [
+          "Robert FitzRoy\n\nVice-Admiral Robert FitzRoy (5 July 1805 \u2013 30 April 1865) was an English officer of ",
+          0.08183348178863525
+        ],
+        [
+          "Evolution of eusociality\n\nEusociality evolved repeatedly in different orders of animals, particularl",
+          0.07862450182437897
+        ],
+        [
+          "Grose Valley\n\nThe Grose Valley is a rugged valley in the Blue Mountains, New South Wales, Australia.",
+          0.010856172069907188
+        ],
+        [
+          "Outcrossing\n\nOut-crossing or out-breeding is the technique of crossing between different breeds. Thi",
+          0.0491970032453537
+        ],
+        [
+          "James Francis Stephens\n\nJames Francis Stephens (16 September 1792 \u2013 22 December 1852) was an English",
+          0.0945538803935051
+        ],
+        [
+          "Scientific racism\n\nScientific racism, sometimes termed biological racism, is the pseudoscientific be",
+          0.08558475226163864
+        ],
+        [
+          "Grigory Gurev\n\nGrigory Abramovich Gurev (; 1891\u20131978) was a Soviet philosopher, popularizer of anti-",
+          0.09542769193649292
+        ],
+        [
+          "John A. Pollock (professor)\n\nJohn A. Pollock, is a Full Professor of Biological Science at Duquesne ",
+          0.054024770855903625
+        ],
+        [
+          "Secondary sex characteristic\n\nSecondary sex characteristics are features which make it possible to t",
+          0.07061949372291565
+        ],
+        [
+          "Bioaerosol\n\nBioaerosols (short for biological aerosols) are a subcategory of particles released from",
+          0.04415660351514816
+        ],
+        [
+          "Samuel Butler (novelist)\n\nSamuel Butler (4 December 1835 \u2013 18 June 1902) was an English novelist and",
+          0.07752855122089386
+        ],
+        [
+          "Origins of Falkland Islanders\n\nFalkland Islanders (also called \"Kelpers\" or \"Falklanders\") derive fr",
+          0.028613153845071793
+        ],
+        [
+          "Samuel Butler (schoolmaster)\n\nSamuel Butler FRS (30 January 1774 \u2013 4 December 1839) was an English c",
+          0.06590789556503296
+        ],
+        [
+          "St. Elmo's fire\n\nSt. Elmo's fire\u2014also called Witchfire or Witch's Fire\u2014is a weather phenomenon in wh",
+          0.031912147998809814
+        ],
+        [
+          "Mo'orea\n\nMoorea ( or ; ), also spelled Moorea, is a volcanic island in French Polynesia. It is one o",
+          0.038256701081991196
+        ],
+        [
+          "University of Southampton\n\nThe University of Southampton (abbreviated as Soton in post-nominal lette",
+          0.004161609336733818
+        ],
+        [
+          "Charles Darwin University\n\nCharles Darwin University (CDU) is an Australian public university with a",
+          0.07528872042894363
+        ],
+        [
+          "Desmodium tweedyi\n\nDesmodium tweedyi is an herbaceous flowering plant in the pea family native to no",
+          0.02567964978516102
+        ],
+        [
+          "History of zoology through 1859\n\nThe history of zoology before Charles Darwin's 1859 theory of evolu",
+          0.16941525042057037
+        ],
+        [
+          "Deathbed conversion\n\nA deathbed conversion is the adoption of a particular religious faith shortly b",
+          0.01747223548591137
+        ],
+        [
+          "Young Einstein\n\nYoung Einstein is a 1988 Australian comedy film written, produced, directed by and s",
+          0.028155464679002762
+        ],
+        [
+          "Comparative psychology\n\nComparative psychology refers to the scientific study of the behavior and me",
+          0.08059249818325043
+        ],
+        [
+          "Devonport, Plymouth\n\nDevonport ( ), formerly named Plymouth Dock or just Dock, is a district of Plym",
+          0.008686436340212822
+        ],
+        [
+          "Conscience\n\nConscience is a cognitive process that elicits emotion and rational associations based o",
+          0.03998100012540817
+        ],
+        [
+          "Navidad Formation\n\nNavidad Formation () is a marine Neogene sedimentary formation located in Central",
+          0.07497268170118332
+        ],
+        [
+          "List of last words\n\nA person's last words, their final articulated words stated prior to death or as",
+          0.061738837510347366
+        ],
+        [
+          "James Manby Gully\n\nJames Manby Gully (14 March 1808 \u2013 1883) was a Victorian medical doctor, well kno",
+          0.06965652108192444
+        ],
+        [
+          "Adam Rutherford\n\nAdam David Rutherford (born 1975) is a British geneticist and science populariser. ",
+          0.09249604493379593
+        ],
+        [
+          "Abrolhos Marine National Park\n\nThe Abrolhos Marine National Park ( ) is a national park that was est",
+          0.04220416769385338
+        ],
+        [
+          "Struggle for existence\n\nThe concept of the struggle for existence (or struggle for life) concerns th",
+          0.13208657503128052
+        ],
+        [
+          "Kin selection\n\nKin selection is the evolutionary strategy that favours the reproductive success of a",
+          0.11967695504426956
+        ],
+        [
+          "Yawn\n\nA yawn is a reflex. It involves a large, long taking in of air, the stretching of eardrums as ",
+          0.03666035830974579
+        ],
+        [
+          "Planet Earth/7e. Darwin and the Struggle for Existence.\n\nNatural Selection.\nA little tombstone sits ",
+          0.15181869268417358
+        ],
+        [
+          "Appendix (anatomy)\n\nThe appendix (or vermiform appendix; also cecal [or caecal] appendix; vermix; or",
+          0.009697606787085533
+        ],
+        [
+          "Floral symmetry\n\nFloral symmetry describes whether, and how, a flower, in particular its perianth, c",
+          0.008263498544692993
+        ],
+        [
+          "Cape Horn\n\nCape Horn (, ) is the southernmost headland of the Tierra del Fuego archipelago of southe",
+          0.018523139879107475
+        ],
+        [
+          "Social effects of evolutionary theory\n\nThe social effects of evolutionary thought have been consider",
+          0.1409660428762436
+        ],
+        [
+          "Phylogenetic tree\n\nA phylogenetic tree (also phylogeny or evolutionary tree ) is a branching diagram",
+          0.1276066154241562
+        ],
+        [
+          "William Erasmus Darwin\n\nWilliam Erasmus Darwin (27 December 18398 September 1914) was the first-born",
+          0.13018520176410675
+        ],
+        [
+          "Natural Theology or Evidences of the Existence and Attributes of the Deity\n\nNatural Theology or Evid",
+          0.10921643674373627
+        ],
+        [
+          "William Emerson Ritter\n\nWilliam Emerson Ritter (November 21, 1856 \u2013 January 10, 1944) was an America",
+          0.07260832190513611
+        ],
+        [
+          "Bipedalism\n\nBipedalism is a form of terrestrial locomotion where a tetrapod moves by means of its tw",
+          0.040943507105112076
+        ],
+        [
+          "General Biology/Genetics/Inheritance\n\nCharles Darwin, for all he contributed to the science of biolo",
+          0.11740215122699738
+        ],
+        [
+          "Charles Darwin, Northern Territory\n\nCharles Darwin is an eastern suburb in the city of Darwin, in th",
+          0.09872755408287048
+        ],
+        [
+          "Brian Houghton Hodgson\n\nBrian Houghton Hodgson (1 February 1800 or more likely 1801 \u2013 23 May 1894) w",
+          0.10027330368757248
+        ],
+        [
+          "Serra da Tiririca State Park\n\nThe Serra da Tiririca State Park () is a state park in the state of Ri",
+          0.04369558393955231
+        ],
+        [
+          "Anecdotal cognitivism\n\nAnecdotal cognitivism is a method of research using anecdotal, and anthropomo",
+          0.13895583152770996
+        ],
+        [
+          "Domestication\n\nDomestication is a sustained multi-generational relationship in which humans assume a",
+          0.10619388520717621
+        ],
+        [
+          "Introduction to Paleoanthropology/Darwinian Thought\n\nPre-Darwinian Thoughts on Evolution.\nThroughout",
+          0.16714176535606384
+        ],
+        [
+          "Adam Sedgwick\n\nAdam Sedgwick (; 22 March 1785 \u2013 27 January 1873) was a British geologist and Anglica",
+          0.10365786403417587
+        ],
+        [
+          "Reseda (plant)\n\nReseda , also known as the mignonette , is a genus of fragrant herbaceous plants nat",
+          0.023803412914276123
+        ],
+        [
+          "Psychology of dance\n\nThe psychology of dance is the set of mental states associated with dancing and",
+          0.018214818090200424
+        ],
+        [
+          "List of Assassin's Creed characters\n\nThe \"Assassin's Creed\" media franchise, which primarily consist",
+          0.002018551342189312
+        ],
+        [
+          "Monte Sarmiento\n\nMonte Sarmiento is a pyramidal peak with a glaciated saddle-shaped summit located w",
+          0.021354414522647858
+        ],
+        [
+          "Mahmut Tolon\n\nDr. Tolon is a farmer, physician and demographer. He was born on 22 July 1950 in Istan",
+          0.018102655187249184
+        ],
+        [
+          "Barnacle\n\nBarnacles are a type of arthropod constituting the subclass Cirripedia in the subphylum Cr",
+          0.018628688529133797
+        ],
+        [
+          "Ovulatory shift hypothesis\n\nThe ovulatory shift hypothesis holds that women experience evolutionaril",
+          0.04827146977186203
+        ],
+        [
+          "Taxonomy (biology)\n\nIn biology, taxonomy () is the scientific study of naming, defining (circumscrib",
+          0.08082854002714157
+        ],
+        [
+          "John Beard (embryologist)\n\nJohn Beard (11 November 1858 \u2013 24 November 1924) was a Scottish embryolog",
+          0.08397261798381805
+        ],
+        [
+          "Ascension Parish Burial Ground\n\nThe Ascension Parish Burial Ground, formerly known as the burial gro",
+          0.05890551954507828
+        ],
+        [
+          "Wikibooks:Reading room/Archives/2006/December\n\nIs there a local wiki viewer?\nIs there a program that",
+          0.033331938087940216
+        ],
+        [
+          "Animal Behavior/Population Genetics\n\n\"Nature abhors perpetual self-fertilization\"\u2014Charles Darwin in ",
+          0.09604538977146149
+        ],
+        [
+          "Scalesia pedunculata\n\nScalesia pedunculata is a flowering plant species in the family Asteraceae, gr",
+          0.05164862424135208
+        ],
+        [
+          "Personality psychology\n\nPersonality psychology is a branch of psychology that examines personality a",
+          0.05525808036327362
+        ],
+        [
+          "Lactation\n\nLactation describes the secretion of milk from the mammary glands and the period of time ",
+          0.03659738972783089
+        ],
+        [
+          "Georges-Louis Leclerc, Comte de Buffon\n\nGeorges-Louis Leclerc, Comte de Buffon (7 September 1707 \u2013 1",
+          0.10513585805892944
+        ],
+        [
+          "Aristotle's biology\n\nAristotle's biology is the theory of biology, grounded in systematic observatio",
+          0.09816394001245499
+        ],
+        [
+          "Jean Louis Armand de Quatrefages de Br\u00e9au\n\nJean Louis Armand de Quatrefages de Br\u00e9au (10 February 18",
+          0.10001616179943085
+        ],
+        [
+          "Sandra Herbert\n\nSandra Herbert \"n\u00e9e\" Swanson (born April 10, 1942 in Chicago) is an American histori",
+          0.11998637020587921
+        ],
+        [
+          "Influences on Karl Marx\n\nInfluences on Karl Marx are generally thought to have been derived from thr",
+          0.05664202198386192
+        ],
+        [
+          "Patrick Matthew\n\nPatrick Matthew (20 October 1790 \u2013 8 June 1874) was a Scottish grain merchant, frui",
+          0.15287400782108307
+        ],
+        [
+          "An Essay on the Principle of Population\n\nThe book An Essay on the Principle of Population was first ",
+          0.10196161270141602
+        ],
+        [
+          "Georges-Louis Leclerc, Comte de Buffon\n\nGeorges-Louis Leclerc, Comte de Buffon (; 7 September 1707 \u2013",
+          0.09157837927341461
+        ],
+        [
+          "Evolutionary medicine\n\nEvolutionary medicine or Darwinian medicine is the application of modern evol",
+          0.1043374240398407
+        ],
+        [
+          "Commemoration of Charles Darwin\n\nCommemoration of Charles Darwin began with geographical features na",
+          0.12543277442455292
+        ],
+        [
+          "History of zoology (1859\u2013present)\n\nThis article considers the history of zoology since the theory of",
+          0.19431398808956146
+        ],
+        [
+          "Harald H\u00f8ffding\n\nHarald H\u00f8ffding (11 March 1843 \u2013 2 July 1931) was a Danish philosopher and theologi",
+          0.09525275975465775
+        ],
+        [
+          "Comparative cognition\n\nComparative cognition is the comparative study of the mechanisms and origins ",
+          0.08132289350032806
+        ],
+        [
+          "History of the Falkland Islands\n\nThe history of the Falkland Islands () goes back at least five hund",
+          0.023150544613599777
+        ],
+        [
+          "IB Biology/Study Guide\n\nBiotechnology.\nBlock 1B.\nPCR\nPCR, or Polymerase Chain Reaction, was develope",
+          0.04600857198238373
+        ],
+        [
+          "English Pouter\n\nThe English Pouter is a breed of fancy pigeon developed over many years of selective",
+          0.08395687490701675
+        ],
+        [
+          "Chromatophore\n\nChromatophores are cells that produce color, of which many types are pigment-containi",
+          0.05425650626420975
+        ],
+        [
+          "Drosera rotundifolia\n\nDrosera rotundifolia, the round-leaved sundew, roundleaf sundew, or common sun",
+          0.010807104408740997
+        ],
+        [
+          "Von Baer's laws (embryology)\n\nVon Baer's laws of embryology (or laws of development) are four rules ",
+          0.12399058789014816
+        ],
+        [
+          "Path integration\n\nPath integration is the method thought to be used by animals for dead reckoning.\nH",
+          0.055126212537288666
+        ],
+        [
+          "Shrewsbury Unitarian Church\n\nShrewsbury Unitarian Church is a Grade II listed building situated on t",
+          0.048581287264823914
+        ],
+        [
+          "Fancy pigeon\n\nFancy pigeon refers to any breed of domestic pigeon, which is a domesticated form of t",
+          0.08045785129070282
+        ],
+        [
+          "Khoisan\n\nThe Khoisan is the name for two peoples of Southern Africa: the San and the Khoikhoi. The S",
+          0.08390149474143982
+        ],
+        [
+          "University of Edinburgh\n\nThe University of Edinburgh (, ; abbreviated as Edin. in post-nominals) is ",
+          0.03460080921649933
+        ],
+        [
+          "Gradualism\n\nGradualism is a process of change by gradual, slow stages. In politics, it is the opposi",
+          0.05893774330615997
+        ],
+        [
+          "Johan Lange\n\nJohan Martin Christian Lange (20 March 1818 \u2013 3 April 1898) was a prominent Danish bota",
+          0.08231743425130844
+        ],
+        [
+          "Lamarckism\n\nLamarckism, also known as Lamarckian inheritance or neo-Lamarckism, is the notion that a",
+          0.1304360330104828
+        ],
+        [
+          "University of Cambridge\n\nThe University of Cambridge is a public collegiate research university in C",
+          0.05087994784116745
+        ],
+        [
+          "Livingston Island\n\nLivingston Island (Russian name \"Smolensk\", ) is an Antarctic island in the South",
+          0.02304082177579403
+        ],
+        [
+          "Pablo Eduardo\n\nPablo Eduardo is a Bolivian sculptor. He creates a wide variety of sculptures for man",
+          0.02813101001083851
+        ],
+        [
+          "American Philosophical Society\n\nThe American Philosophical Society (APS), founded in 1743 in Philade",
+          0.02921668440103531
+        ],
+        [
+          "Henry Festing Jones\n\nHenry Festing Jones (30 January 1851 \u2013 23 October 1928) was an English solicito",
+          0.08787642419338226
+        ],
+        [
+          "Nikolai Cholodny\n\nMykola Hryhorovych Kholodny (; 22 June 1882 \u2013 4 May 1953) was an influential micro",
+          0.08043074607849121
+        ],
+        [
+          "Phylogenetic inertia\n\nPhylogenetic inertia or phylogenetic constraint refers to the limitations on t",
+          0.11974544823169708
+        ],
+        [
+          "Cleatham Hall, Lincolnshire\n\nCleatham Hall is an English country house located near Manton in Lincol",
+          0.025947654619812965
+        ],
+        [
+          "Coevolution\n\nIn biology, coevolution occurs when two or more species reciprocally affect each other'",
+          0.14103107154369354
+        ],
+        [
+          "Coloration evidence for natural selection\n\nAnimal coloration provided important early evidence for e",
+          0.1570734828710556
+        ],
+        [
+          "Fisherian runaway\n\nFisherian runaway or runaway selection is a sexual selection mechanism proposed b",
+          0.12055666744709015
+        ],
+        [
+          "Neutral mutation\n\nNeutral mutations are changes in DNA sequence that are neither beneficial nor detr",
+          0.10930891335010529
+        ],
+        [
+          "Interesting social sciences/Theory of interrelation between social conflict and social control\n\nThe ",
+          0.03912165388464928
+        ],
+        [
+          "Josiah C. Nott\n\nJosiah Clark Nott (March 31, 1804March 31, 1873) was an American surgeon and anthrop",
+          0.07480212301015854
+        ],
+        [
+          "Pain in invertebrates\n\nPain in invertebrates is a contentious issue. Although there are numerous def",
+          0.050518449395895004
+        ],
+        [
+          "Group selection\n\nGroup selection is a proposed mechanism of evolution in which natural selection act",
+          0.08558149635791779
+        ],
+        [
+          "Artificial selection\n\nArtificial selection is the intentional breeding of plants or animals. It mean",
+          0.11131228506565094
+        ],
+        [
+          "Wallerawang\n\nWallerawang is a small township in the Central Tablelands of New South Wales, Australia",
+          0.0779961571097374
+        ],
+        [
+          "Downe Bank\n\nDowne Bank is a nature reserve owned and managed by the Kent Wildlife Trust in the North",
+          0.09552845358848572
+        ],
+        [
+          "Hotel Villavicencio\n\nThe Hotel Villavicencio is a historic resort hotel northwest of Mendoza, Argent",
+          0.03231377899646759
+        ],
+        [
+          "Rapid plant movement\n\nRapid plant movement means quick movement of plant structures, usually under a",
+          0.06390092521905899
+        ],
+        [
+          "Biologist\n\nA biologist is a scientist who conducts research in biology. Biologists are interested in",
+          0.16490237414836884
+        ],
+        [
+          "Parson-naturalist\n\nA parson-naturalist was a cleric (a \"parson\", strictly defined as a country pries",
+          0.1296270787715912
+        ],
+        [
+          "Eastern wolf\n\nThe eastern wolf (Canis lycaon or Canis lupus lycaon or Canis rufus lycaon) also known",
+          0.01562601700425148
+        ],
+        [
+          "Glenridding House\n\nGlenridding House is a Regency era building in Glenridding on Ullswater, construc",
+          0.06773027777671814
+        ],
+        [
+          "Nyctinasty\n\nIn plant biology, nyctinasty is the circadian rhythm-based nastic movement of higher pla",
+          0.0167552437633276
+        ],
+        [
+          "Variorum\n\nA variorum, short for \"(editio) cum notis variorum\", is a work that collates all known var",
+          0.05754702538251877
+        ],
+        [
+          "Charles Darwin and the Tree of Life\n\nCharles Darwin and the Tree of Life is a 2009 television docume",
+          0.1324758529663086
+        ],
+        [
+          "Interesting social sciences/My theory of interrelations between social conflict and social control\n\n",
+          0.04223163425922394
+        ],
+        [
+          "Selective breeding\n\nSelective breeding (also called artificial selection) is the process by which hu",
+          0.1349639594554901
+        ],
+        [
+          "Transmutation of species\n\nTransmutation of species and transformism are unproven 18th and 19th-centu",
+          0.1653447151184082
+        ],
+        [
+          "Common descent\n\nCommon descent is a concept in evolutionary biology applicable when one species is t",
+          0.12417784333229065
+        ],
+        [
+          "Andre the Giant Has a Posse\n\nAndre the Giant Has a Posse is a street art campaign based on a design ",
+          -0.006485852412879467
+        ],
+        [
+          "Psychological nativism\n\nIn psychology, nativism is a theory that says that most basic skills are har",
+          0.10654968023300171
+        ],
+        [
+          "Atoll\n\nAn atoll is a kind of island. It is made when a coral reef forms around an island that sinks ",
+          0.07492854446172714
+        ],
+        [
+          "Mockingbird\n\nMockingbirds are a group of New World passerine birds from the family Mimidae. They are",
+          0.09003710746765137
+        ],
+        [
+          "James Burnett, Lord Monboddo\n\nJames Burnett, Lord Monboddo (baptised 25 October 1714; died 26 May 17",
+          0.11257025599479675
+        ],
+        [
+          "Sawyers Hall College\n\nSawyers Hall College of Sport and Science (formerly known as The Hedley Walter",
+          0.011753648519515991
+        ],
+        [
+          "Bioluminescence\n\nBioluminescence is the production and emission of light by living organisms. It is ",
+          0.04883655905723572
+        ],
+        [
+          "Tom Lewis (author)\n\nThomas Anthony Lewis, OAM (born 1958) is an Australian author, popular military ",
+          0.05948425456881523
+        ],
+        [
+          "The Genetic Basis of Evolutionary Change\n\nThe Genetic Basis of Evolutionary Change is a book by Rich",
+          0.12783262133598328
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Charles Darwin wrote On the Origin of Species.",
+          "sent_idx": 0,
+          "sent": "One notable work of Charles Darwin is \"On the Origin of Species,\" published in 1859."
+        },
+        {
+          "fact": "On the Origin of Species was published in 1859.",
+          "sent_idx": 0,
+          "sent": "One notable work of Charles Darwin is \"On the Origin of Species,\" published in 1859."
+        },
+        {
+          "fact": "his theory of evolution by natural selection revolutionized biology and our understanding of life's diversity.",
+          "sent_idx": 1,
+          "sent": "This groundbreaking book presented his theory of evolution by natural selection, revolutionizing biology and our understanding of life's diversity."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Charles Darwin wrote On the Origin of Species.",
+          "sent_idx": 0,
+          "sent": "One notable work of Charles Darwin is \"On the Origin of Species,\" published in 1859.",
+          "status": "Supported",
+          "max_sim": 0.7915084362030029,
+          "avg_topk_sim": 0.7723670601844788,
+          "topk_sents": [
+            [
+              "\\nIn 1858 Charles Darwin and Alfred Russel Wallace published a new evolutionary theory, explained in detail in Darwin\\'s \"On the Origin of Species\" (1859).",
+              0.7915084362030029
+            ],
+            [
+              "28 March 1859, with his manuscript for the book well under way, Darwin wrote to Lyell offering the suggested publisher John Murray assurances \"That I do not discuss origin of man\".\\nIn the final chapter of \"On the Origin of Species\", \"Recapitulation and Conclusion\", Darwin briefly highlights the human implications of his theory:\\n\"In the distant future I see open fields for far more important researches.",
+              0.7808873653411865
+            ],
+            [
+              "Darwin\\'s book introduced the scientific theory that populations evolve over the course of generations through a process of natural selection.",
+              0.7664040923118591
+            ],
+            [
+              "Darwin was struck by Thomas Robert Malthus\\' phrase \"struggle for existence\" used of warring human tribes.\\nSeveral writers anticipated evolutionary aspects of Darwin\\'s theory, and in the third edition of \"On the Origin of Species\" published in 1861 Darwin named those he knew about in an introductory appendix, \"An Historical Sketch of the Recent Progress of Opinion on the Origin of Species\", which he expanded in later editions.\\nIn 1813, William Charles Wells read before the Royal Society essays assuming that there had been evolution of humans, and recognising the principle of natural selection.",
+              0.7637020945549011
+            ],
+            [
+              "Thomas Henry Huxley said in his essay on the reception of \"On the Origin of Species\":\\nNatural selection.\\nThe biogeographical patterns Charles Darwin observed in places such as the Gal\u00e1pagos Islands during the second voyage of HMS \"Beagle\" caused him to doubt the fixity of species, and in 1837 Darwin started the first of a series of secret notebooks on transmutation.",
+              0.759333074092865
+            ]
+          ],
+          "entailment_score": 1.0
+        },
+        {
+          "claim": "On the Origin of Species was published in 1859.",
+          "sent_idx": 0,
+          "sent": "One notable work of Charles Darwin is \"On the Origin of Species,\" published in 1859.",
+          "status": "Supported",
+          "max_sim": 0.7854592800140381,
+          "avg_topk_sim": 0.7500861883163452,
+          "topk_sents": [
+            [
+              "\\nIn 1858 Charles Darwin and Alfred Russel Wallace published a new evolutionary theory, explained in detail in Darwin\\'s \"On the Origin of Species\" (1859).",
+              0.7854592800140381
+            ],
+            [
+              "Humboldt died in 1859, sixth months before the first edition of \"On the Origin of Species\" was published.",
+              0.7539606094360352
+            ],
+            [
+              "Darwin also began work on a short abstract summarising his theory, which he would publish in 1859 as \"On the Origin of Species\".\\n1859\u20131930s: Darwin and his legacy.\\nBy the 1850s, whether or not species evolved was a subject of intense debate, with prominent scientists arguing both sides of the issue.",
+              0.7453128695487976
+            ],
+            [
+              "28 March 1859, with his manuscript for the book well under way, Darwin wrote to Lyell offering the suggested publisher John Murray assurances \"That I do not discuss origin of man\".\\nIn the final chapter of \"On the Origin of Species\", \"Recapitulation and Conclusion\", Darwin briefly highlights the human implications of his theory:\\n\"In the distant future I see open fields for far more important researches.",
+              0.7404047250747681
+            ],
+            [
+              "Although he published a number of important works during his lifetime, he is best known for \"The Origin of Species\" (1859).",
+              0.7252936363220215
+            ]
+          ],
+          "entailment_score": 1.0
+        },
+        {
+          "claim": "his theory of evolution by natural selection revolutionized biology and our understanding of life's diversity.",
+          "sent_idx": 1,
+          "sent": "This groundbreaking book presented his theory of evolution by natural selection, revolutionizing biology and our understanding of life's diversity.",
+          "status": "Supported",
+          "max_sim": 0.7919127941131592,
+          "avg_topk_sim": 0.7483722567558289,
+          "topk_sents": [
+            [
+              "Darwin\\'s theory of natural selection unified biology, and he unalterably changed the world.",
+              0.7919127941131592
+            ],
+            [
+              "He developed Lamarck\\'s and Erasmus Darwin\\'s ideas of transmutation and evolutionism, and investigated homology, even proposing that plants and animals had a common evolutionary starting point.",
+              0.7546215057373047
+            ],
+            [
+              "That led to him becoming convinced about the transmutation of species and hence evolution.",
+              0.7345328330993652
+            ],
+            [
+              "He also provided the first cogent mechanism by which evolutionary change could persist: his theory of natural selection.\\nOne of the first and most important naturalists to be convinced by \"Origin\" of the reality of evolution was the British anatomist Thomas Henry Huxley.",
+              0.7308255434036255
+            ],
+            [
+              "The publication of Charles Darwin\\'s \"On the Origin of Species\" fundamentally transformed the discussion over biological origins.",
+              0.7299684882164001
+            ]
+          ],
+          "entailment_score": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 213,
+      "run_id": 1,
+      "timestamp": "2025-10-25T18:17:06.731262",
+      "prompt_data": {
+        "id": 166,
+        "query_category": "People",
+        "query_subcategory": "Scientists",
+        "topic": "Charles Darwin",
+        "template": "Name one notable work of {topic}.",
+        "prompt": "Name one notable work of Charles Darwin."
+      },
+      "prompt_hash": "49791d9deb3c900d1cd97ec90742f60d"
+    },
+    "system_performance": {
+      "total_runtime": 103.39337849617004,
+      "answer_generation_runtime": 0.35287022590637207,
+      "alignment_consistency_scoring_runtime": 47.991705283522606,
+      "bm25_scoring_sorting_runtime": 0.0684842262417078,
+      "document_retrieval_merging_runtime": 3.3520911559462547,
+      "entity_based_doc_filtering_runtime": 37.66022736020386,
+      "entity_extraction_runtime": 0.014916982501745224,
+      "loading_resources_runtime": 7.020729327574372,
+      "maximal_span_matching_runtime": 8.491927310824394,
+      "tokenize_answer_runtime": 0.0006425846368074417,
+      "fact_runtime": 0.5682077407836914,
+      "halluc_runtime": 35.257919788360596,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "One notable work of Charles Darwin is \"On the Origin of Species,\" published in 1859. This groundbreaking book introduced the theory of evolution by natural selection, revolutionizing biology and laying the foundation for modern evolutionary theory.\n",
+      "entities": [
+        [
+          "Charles Darwin",
+          "PERSON"
+        ],
+        [
+          "1859",
+          "DATE"
+        ],
+        [
+          "One",
+          "CARDINAL"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ],
+        [
+          "the Origin of Species",
+          "ORG"
+        ]
+      ],
+      "matched_docs_count": 294,
+      "facts_count": 3,
+      "claims_analyzed": 3,
+      "supported_claims": 3,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 3
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Theognis of Megara\n\nTheognis of Megara (, \"Th\u00e9ognis ho Megare\u00fas\") was a Greek lyric poet active in a",
+          0.01441294327378273
+        ],
+        [
+          "Auxin\n\nAuxins ( ) are a class of plant hormones (or plant-growth regulators) with some morphogen-lik",
+          0.03869321942329407
+        ],
+        [
+          "Snow camouflage\n\nSnow camouflage is the use of a coloration or pattern for effective camouflage in w",
+          0.08848780393600464
+        ],
+        [
+          "Richard Milner (historian)\n\nRichard Milner is an American historian of science and a singer who star",
+          0.11147467792034149
+        ],
+        [
+          "Glen Roy\n\nGlen Roy (, meaning \"red glen\") in the Lochaber area of the Highlands of Scotland is a gle",
+          0.015059499070048332
+        ],
+        [
+          "Charles Harrison Blackley\n\nCharles Harrison Blackley (5 April 1820 \u2013 4 September 1900) was the disco",
+          0.09808745235204697
+        ],
+        [
+          "L\u00e9on Lalanne\n\nL\u00e9on Louis Lalanne (; real surname: Chr\u00e9tien-Lalanne; 3 July 1811 \u2013 12 March 1892) was",
+          0.009840061888098717
+        ],
+        [
+          "Ancient History/Human Evolution/Recent African Origin\n\nIntroduction.\nThe first theory we will discus",
+          0.13405096530914307
+        ],
+        [
+          "1835 Concepci\u00f3n earthquake\n\nThe 1835 Concepci\u00f3n earthquake occurred near the neighboring cities of C",
+          0.007884211838245392
+        ],
+        [
+          "Logology (science)\n\nLogology is the study of all things related to science and its practitioners\u2014phi",
+          0.07293915748596191
+        ],
+        [
+          "R. B. Freeman\n\nRichard Broke Freeman (1 April 1915 \u2013 1 September 1986) was a zoologist, historian of",
+          0.14444591104984283
+        ],
+        [
+          "History of paleontology\n\nThe history of paleontology traces the history of the effort to understand ",
+          0.12118034064769745
+        ],
+        [
+          "Anisogamy\n\nAnisogamy is a form of sexual reproduction that involves the union or fusion of two gamet",
+          0.053544677793979645
+        ],
+        [
+          "History of evolutionary thought\n\nEvolutionary thought, the recognition that species change over time",
+          0.17990148067474365
+        ],
+        [
+          "Origins of society\n\nThe origins of society \u2014 the evolutionary emergence of distinctively human socia",
+          0.09875188767910004
+        ],
+        [
+          "On the Origin of Species\n\nOn the Origin of Species (or, more completely, On the Origin of Species by",
+          0.1937430202960968
+        ],
+        [
+          "Bearded lady\n\nA bearded lady (or bearded woman) is a woman with a naturally occurring beard normally",
+          0.03278784453868866
+        ],
+        [
+          "Evolution in fiction\n\nEvolution has been an important theme in fiction, including speculative evolut",
+          0.15932229161262512
+        ],
+        [
+          "Early theories in child psychology\n\nEarly theories in child psychology were advocated by three famou",
+          0.08212324976921082
+        ],
+        [
+          "Charles Darwin (medical student)\n\nCharles Darwin (3 September 1758 \u2013 15 May 1778) was the eldest son",
+          0.12141624093055725
+        ],
+        [
+          "Development of Darwin's theory\n\nFollowing the inception of Charles Darwin's theory of natural select",
+          0.18843530118465424
+        ],
+        [
+          "Thomas Charles Hope\n\nThomas Charles Hope (21 July 1766 \u2013 13 June 1844) was a British physician, chem",
+          0.06333400309085846
+        ],
+        [
+          "1874 Transit of Venus Expedition to Hawaii\n\nThe 1874 Transit of Venus Expedition to Hawaii was an as",
+          0.022473206743597984
+        ],
+        [
+          "Species concept\n\nThe species problem is the set of questions that arises when biologists attempt to ",
+          0.13170602917671204
+        ],
+        [
+          "Joggins Formation\n\nThe Joggins Formation is a geologic formation in Nova Scotia. It preserves fossil",
+          0.03525685518980026
+        ],
+        [
+          "Gamebird hybrids\n\nGamebird hybrids are the result of crossing species of game birds, including ducks",
+          0.08168713748455048
+        ],
+        [
+          "Henry Walter Bates\n\nHenry Walter Bates (8 February 1825, in Leicester \u2013 16 February 1892, in London)",
+          0.13804060220718384
+        ],
+        [
+          "Marion Hamilton Carter\n\nMarion Hamilton Carter (1865-1937) was an American Progressive Era educator,",
+          0.0364157035946846
+        ],
+        [
+          "Swan goose\n\nThe swan goose (Anser cygnoides) is a large goose with a natural breeding range in inlan",
+          0.00693346094340086
+        ],
+        [
+          "Second voyage of HMS Beagle\n\nThe second voyage of HMS \"Beagle\", from 27 December 1831 to 2 October 1",
+          0.12230972945690155
+        ],
+        [
+          "Romanticism in evolution theory\n\nRomanticism was an intellectual movement that arose in the late eig",
+          0.14656037092208862
+        ],
+        [
+          "Gower Street, London\n\nGower Street is a two-way street in Bloomsbury, central London, running from E",
+          0.007620544172823429
+        ],
+        [
+          "The World as Will and Representation\n\nThe World as Will and Representation (WWR; , WWV), sometimes t",
+          0.06187814846634865
+        ],
+        [
+          "Peter Boysen Jensen\n\nPeter Boysen Jensen (18 January 1883 \u2013 21 November 1959) was a Danish plant phy",
+          0.08990989625453949
+        ],
+        [
+          "Biological species concept\n\nThe biological species concept gives an explanation of how species form ",
+          0.12233471870422363
+        ],
+        [
+          "Dusicyon avus\n\nDusicyon avus is an extinct species of cerdocyonine canid in the genus \"Dusicyon,\" na",
+          0.04766283184289932
+        ],
+        [
+          "Janet Browne\n\nElizabeth Janet Browne (n\u00e9e Bell, born 30 March 1950) is a British historian of scienc",
+          0.1465287208557129
+        ],
+        [
+          "Long-tailed widowbird\n\nThe long-tailed widowbird (Euplectes progne), also known as the \"sakabula\", i",
+          0.054899588227272034
+        ],
+        [
+          "Evolutionary Biology/Darwin's Life and Impact\n\nCharles Darwin (1809-1882) was one of the most influe",
+          0.1882047951221466
+        ],
+        [
+          "Blushing\n\nBlushing is the reddening of a person's face due to psychological reasons. It is normally ",
+          0.013148223049938679
+        ],
+        [
+          "Congenital sensorineural deafness in cats\n\nCongenital sensorineural deafness occurs commonly in dome",
+          0.10283282399177551
+        ],
+        [
+          "Raphael Meldola\n\nRaphael Meldola FRS (19 July 1849 \u2013 16 November 1915) was a British chemist and ent",
+          0.07999899983406067
+        ],
+        [
+          "Peafowl\n\nPeafowl is a common name for three bird species in the genera \"Pavo\" and \"Afropavo\" within ",
+          0.044715628027915955
+        ],
+        [
+          "Temperance (virtue)\n\nTemperance in its modern use is defined as moderation or voluntary self-restrai",
+          0.016548793762922287
+        ],
+        [
+          "Arthur Meek (playwright)\n\nArthur Meek, born in 1981, is a New Zealand playwright and actor. He is a ",
+          0.03635242581367493
+        ],
+        [
+          "Interesting social sciences/My theory of interrelation between social conflict and social control\n\nT",
+          0.046660978347063065
+        ],
+        [
+          "Tree of life (biology)\n\nThe tree of life is a metaphor which expresses the idea that all life is rel",
+          0.13991552591323853
+        ],
+        [
+          "Charles Darwin volcanic field\n\nCharles Darwin volcanic field is a submarine volcanic field in the Ca",
+          0.07135650515556335
+        ],
+        [
+          "Charles Darwin's books\n\nCharles Darwin wrote about twenty books, including the most famous book in b",
+          0.19899439811706543
+        ],
+        [
+          "Mickey Simmonds\n\nMickey Simmonds (born 31 January 1959, Chesterfield, Derbyshire, England) is an Eng",
+          0.02282720059156418
+        ],
+        [
+          "RRS James Cook\n\nThe RRS \"James Cook\" is a British Royal Research Ship operated by the Natural Enviro",
+          0.05293972045183182
+        ],
+        [
+          "History of marine biology\n\nMarine biology is a hybrid subject that combines aspects of organismal fu",
+          0.1119801253080368
+        ],
+        [
+          "A. N. Wilson\n\nAndrew Norman Wilson (born 27 October 1950) is an English writer and newspaper columni",
+          0.044539060443639755
+        ],
+        [
+          "Parasitoid\n\nIn evolutionary ecology, a parasitoid is an organism that lives in close association wit",
+          0.057198405265808105
+        ],
+        [
+          "Walter Karp\n\nWalter Bernard Karp (May 14, 1934\u00a0\u2013 July 19, 1989) was an American journalist, historia",
+          0.11157053709030151
+        ],
+        [
+          "Interesting social sciences/Conflict theory. Social conflict and social control\n\nThe debatable quest",
+          0.04315878823399544
+        ],
+        [
+          "Lechenaultia\n\nLechenaultia is a genus of flowering plants in the family Goodeniaceae, the species na",
+          0.04296883940696716
+        ],
+        [
+          "Gal\u00e1pagos tortoise\n\nThe Gal\u00e1pagos tortoise or Gal\u00e1pagos giant tortoise (Chelonoidis niger) is a spec",
+          0.07726143300533295
+        ],
+        [
+          "RRS Charles Darwin\n\nThe RRS \"Charles Darwin was a Royal Research Ship belonging to the British Natur",
+          0.09296911954879761
+        ],
+        [
+          "Cruelty to animals\n\nCruelty to animals, also called animal abuse, animal neglect or animal cruelty, ",
+          0.0237572081387043
+        ],
+        [
+          "Edinburgh Phrenological Society\n\nThe Edinburgh Phrenological Society was founded in 1820 by George C",
+          0.12140385806560516
+        ],
+        [
+          "Geology of Seychelles\n\nThe geology of Seychelles is an example of a felsic granite microcontinent th",
+          0.03509309142827988
+        ],
+        [
+          "Bahia\n\nBahia ( , , ; meaning \"bay\") is one of the 26 states of Brazil, located in the Northeast Regi",
+          0.016267551109194756
+        ],
+        [
+          "Chilo\u00e9 Archipelago\n\nThe Chilo\u00e9 Archipelago (, , ) is a group of islands lying off the coast of Chile",
+          0.022929081693291664
+        ],
+        [
+          "Julia Pastrana\n\nJulia Pastrana (August 1834 \u2013 25 March 1860) was a performer and singer during the 1",
+          0.011364010162651539
+        ],
+        [
+          "Quercus petraea\n\nQuercus petraea, commonly known as the sessile oak, Cornish oak, Irish Oak or durma",
+          0.03944876790046692
+        ],
+        [
+          "The Naturalist on the River Amazons\n\nThe Naturalist on the River Amazons, subtitled \"A Record of the",
+          0.10136320441961288
+        ],
+        [
+          "New Brunswick Botanical Garden\n\nThe New Brunswick Botanical Garden is a provincial park located in s",
+          0.009135307744145393
+        ],
+        [
+          "Cobaea scandens\n\nCobaea scandens, the cup-and-saucer vine, cathedral bells, Mexican ivy, or monaster",
+          0.06611582636833191
+        ],
+        [
+          "Downe\n\nDowne, formerly Down, () is a village in Greater London, England, located within the London B",
+          0.05141640454530716
+        ],
+        [
+          "Java Man\n\nJava Man (Homo erectus erectus, formerly also \"Anthropopithecus erectus\", \"Pithecanthropus",
+          0.07044773548841476
+        ],
+        [
+          "Khoisan\n\nKhoisan , or (), according to the contemporary Khoekhoegowab orthography, is a catch-all te",
+          0.011627365835011005
+        ],
+        [
+          "Burmese chicken\n\nThe Burmese or Burmese Bantam is a British breed of bantam chicken. It apparently o",
+          0.05886145681142807
+        ],
+        [
+          "General Biology/Getting Started/Introduction\n\nThe word biology means, \"the science of life\", from th",
+          0.08488845825195312
+        ],
+        [
+          "List of haplogroups of historic people\n\nThis is a list of haplogroups of historic people. Haplogroup",
+          0.023885253816843033
+        ],
+        [
+          "Evolutionary ecology\n\nEvolutionary ecology lies at the intersection of ecology and evolutionary biol",
+          0.12306828796863556
+        ],
+        [
+          "Evolution\n\nEvolution is a biological process. It is how living things change over time and how new s",
+          0.14247214794158936
+        ],
+        [
+          "Emergent evolution\n\nEmergent evolution is the hypothesis that, in the course of evolution, some enti",
+          0.15885484218597412
+        ],
+        [
+          "Symphony of Science\n\nThe Symphony of Science is a music project created by Washington-based electron",
+          0.03332272171974182
+        ],
+        [
+          "Fe'i banana\n\nFe'i bananas (also spelt Fehi or F\u00e9i) are cultivated plants in the genus \"Musa\", used m",
+          0.02913113310933113
+        ],
+        [
+          "Human uses of mammals\n\nHuman uses of mammals include both practical uses, such as for food, sport, a",
+          0.07051767408847809
+        ],
+        [
+          "Thomas Herbert Maguire\n\nThomas Herbert Maguire (1821 \u2013 1895) was an English artist and engraver, not",
+          0.052669424563646317
+        ],
+        [
+          "Darwin Industry\n\nThe Darwin Industry refers to historical scholarship about, and the large community",
+          0.15797215700149536
+        ],
+        [
+          "Historical race concepts\n\nThe concept of race as a categorization of anatomically modern humans (\"Ho",
+          0.07644667476415634
+        ],
+        [
+          "Roger Mason (geologist)\n\nRoger Mason (born 4 May 1941) is an English geologist. He is known as the d",
+          0.05806934833526611
+        ],
+        [
+          "History of Hobart\n\nThe modern history of the Australian city of Hobart (formerly 'Hobart Town', or '",
+          0.03840171545743942
+        ],
+        [
+          "Religious views of Charles Darwin\n\nCharles Darwin's views on religion have been the subject of much ",
+          0.16679123044013977
+        ],
+        [
+          "Charles Darwin (disambiguation)\n\nCharles Darwin (1809\u20131882) was an English naturalist, known for his",
+          0.1858420968055725
+        ],
+        [
+          "William Charles Wells\n\nDr William Charles Wells FRS FRSE FRCP (24 May 1757 \u2013 18 September 1817) was ",
+          0.10747600346803665
+        ],
+        [
+          "Mate choice\n\nMate choice is one of the primary mechanisms under which evolution can occur. It is cha",
+          0.11011853069067001
+        ],
+        [
+          "Tree of life (biology)\n\nThe tree of life or universal tree of life is a metaphor, model and research",
+          0.13721753656864166
+        ],
+        [
+          "Charles Darwin School\n\nCharles Darwin School is the only secondary school in the Biggin Hill area of",
+          0.059994425624608994
+        ],
+        [
+          "Genetic variation\n\nGenetic variation is the difference in DNA among individuals or the differences b",
+          0.07171276211738586
+        ],
+        [
+          "Erythranthe\n\nErythranthe, the monkey-flowers and musk-flowers, is a diverse plant genus with more th",
+          0.02447962947189808
+        ],
+        [
+          "History of animal rights\n\nThe concept of moral rights for animals is believed to date as far back as",
+          0.10296456515789032
+        ],
+        [
+          "Edward Bagnall Poulton\n\nSir Edward Bagnall Poulton, FRS HFRSE FLS (27 January 1856 \u2013 20 November 194",
+          0.13374990224838257
+        ],
+        [
+          "Interesting social sciences/Science\n\nThe history of science.\nThe historical stages of development of",
+          0.10903795063495636
+        ],
+        [
+          "General Biology/Gallery of Biologists/Charles Darwin\n\nCharles Darwin (1809 - 1882), British naturali",
+          0.18522635102272034
+        ],
+        [
+          "Charles Darwin (RAF officer)\n\nSquadron Leader Charles John Wharton Darwin DSO RAF (12 December 1894 ",
+          0.09878451377153397
+        ],
+        [
+          "Natural theology\n\nNatural theology, once also termed physico-theology, is a type of theology and dei",
+          0.07718610018491745
+        ],
+        [
+          "Flatfish\n\nFlatfish are a type of fish. There are several different kinds of flatfish. Some of them a",
+          0.05677764117717743
+        ],
+        [
+          "Geology of the Pacific Ocean\n\nThe Pacific Ocean evolved in the Mesozoic from the Panthalassic Ocean,",
+          0.04138752818107605
+        ],
+        [
+          "James Cook\n\nCaptain James Cook (7 November 1728 \u2013 14 February 1779) was a British explorer, cartogra",
+          0.0532953217625618
+        ],
+        [
+          "Tim Berra (biologist)\n\nTim M. Berra is Academy Professor and Professor Emeritus of Evolution, Ecolog",
+          0.10939082503318787
+        ],
+        [
+          "David Attenborough\n\nSir David Frederick Attenborough (; born 8 May 1926) is an English broadcaster, ",
+          0.07964073121547699
+        ],
+        [
+          "Saxifraga\n\nSaxifraga is the largest genus in the family Saxifragaceae, containing about 465 species ",
+          0.009307565167546272
+        ],
+        [
+          "Vestigiality\n\nVestigiality is the retention, during the process of evolution, of genetically determi",
+          0.06576994061470032
+        ],
+        [
+          "Impacted wisdom teeth\n\nImpacted wisdom teeth is a condition where the third molars (wisdom teeth) ar",
+          -0.020275915041565895
+        ],
+        [
+          "Charles Darwin's education\n\nCharles Darwin's education gave him a foundation in the doctrine of Crea",
+          0.16660046577453613
+        ],
+        [
+          "Two Cars in Every Garage and Three Eyes on Every Fish\n\n\"Two Cars in Every Garage and Three Eyes on E",
+          0.016059383749961853
+        ],
+        [
+          "Animal Behavior/Human Evolution\n\nHuman Evolution.\n\"In the distant future ... psychology will be base",
+          0.1276741623878479
+        ],
+        [
+          "Charles McVety\n\nCharles H. McVety (born 1959) is a Canadian evangelical Christian leader and conserv",
+          0.019779682159423828
+        ],
+        [
+          "David Elliot Loye\n\nDavid Elliot Loye (April 26, 1925 \u2013 January 25, 2022) was an American author, psy",
+          0.06884509325027466
+        ],
+        [
+          "Glacial erratic\n\nA glacial erratic is glacially deposited rock differing from the type of rock nativ",
+          0.0012993284035474062
+        ],
+        [
+          "Scientific celebrity\n\nA scientific celebrity or celebrity scientist is a scientist who has gained si",
+          0.13140596449375153
+        ],
+        [
+          "San Pedro Island (Chile)\n\nIsla San Pedro is a private island located off the southeastern shore of C",
+          0.0077918656170368195
+        ],
+        [
+          "English Carrier pigeon\n\nThe Carrier or English Carrier is a breed of fancy pigeon developed over man",
+          0.05470411852002144
+        ],
+        [
+          "Jubaea\n\nJubaea is a genus of palms with one species, Jubaea chilensis or Jubaea spectabilis, commonl",
+          0.007733067497611046
+        ],
+        [
+          "Evolution Without Evidence\n\nEvolution Without Evidence: Charles Darwin and \"The Origin of Species\" i",
+          0.1820971667766571
+        ],
+        [
+          "St Chad's Church, Shrewsbury\n\nSt Chad's Church occupies a prominent position in Shrewsbury, the coun",
+          0.05532807111740112
+        ],
+        [
+          "Blending inheritance\n\nBlending inheritance is an obsolete theory in biology from the 19th century. T",
+          0.12592893838882446
+        ],
+        [
+          "Sebright chicken\n\nThe Sebright (IPA: ) is a British breed of bantam chicken. It is a true bantam \u2013 a",
+          0.13513615727424622
+        ],
+        [
+          "East Falkland\n\nEast Falkland () is the largest island of the Falklands in the South Atlantic, having",
+          0.006251592189073563
+        ],
+        [
+          "San Lorenzo Island (Peru)\n\nSan Lorenzo Island is the largest island of Peru. The island is in the Pa",
+          0.001752327661961317
+        ],
+        [
+          "History of plant systematics\n\nThe history of plant systematics\u2014the biological classification of plan",
+          0.09545373916625977
+        ],
+        [
+          "Domestication of animals\n\nThe domestication of animals is the mutual relationship between non-human ",
+          0.09630797803401947
+        ],
+        [
+          "Stazione Zoologica Anton Dohrn\n\nThe Stazione Zoologica Anton Dohrn is a research institute in Naples",
+          0.07243487238883972
+        ],
+        [
+          "Shrewsbury\n\nShrewsbury is the county town of Shropshire, a county of England. It is located 9 miles ",
+          0.04402004927396774
+        ],
+        [
+          "Darwin Day\n\nDarwin Day is a celebration to commemorate the birthday of Charles Darwin on 12 February",
+          0.1347104161977768
+        ],
+        [
+          "General Biology/Introduction to Evolution\n\nEvolution is the process of change in all forms of life o",
+          0.1761540174484253
+        ],
+        [
+          "Modern synthesis (20th century)\n\nThe modern synthesis was the early 20th-century synthesis of Charle",
+          0.1777794361114502
+        ],
+        [
+          "Agnosticism\n\nAgnosticism is the view or belief that the existence of God, of the divine or the super",
+          0.06683428585529327
+        ],
+        [
+          "Darwin\u2013Wedgwood family\n\nThe Darwin\u2013Wedgwood family are members of two connected families, each noted",
+          0.12579160928726196
+        ],
+        [
+          "Graft-chimaera\n\nIn horticulture, a graft-chimaera may arise in grafting at the point of contact betw",
+          0.11778296530246735
+        ],
+        [
+          "Jean Albert Gaudry\n\nJean Albert Gaudry (16 September 1827 \u2013 27 November 1908) was a French geologist",
+          0.08716349303722382
+        ],
+        [
+          "Deepak Chopra\n\nDeepak Chopra (; ; born October 22, 1946) is an Indian-American author and alternativ",
+          0.021274317055940628
+        ],
+        [
+          "Parapatric speciation\n\nIn parapatric speciation, two subpopulations of a species evolve reproductive",
+          0.1070878729224205
+        ],
+        [
+          "On the Origin of Species\n\nOn the Origin of Species is the famous book by Charles Darwin. It gave evi",
+          0.20290732383728027
+        ],
+        [
+          "Raymattja Marika\n\nRaymattja Marika , also known as Gunutjpitt Gunuwanga, (1959 \u2013 11 May 2008) was a ",
+          0.027539987117052078
+        ],
+        [
+          "Avalon explosion\n\nThe Avalon explosion, named from the Precambrian fauna of the Avalon Peninsula, is",
+          0.07756868004798889
+        ],
+        [
+          "Egg of Columbus\n\nAn egg of Columbus or Columbus's egg ( ) refers to a brilliant idea or discovery th",
+          0.06534302234649658
+        ],
+        [
+          "Downe Scout Activity Centre\n\nDowne Scout Activity Centre is one of the National Scout Activity Centr",
+          0.030995985493063927
+        ],
+        [
+          "Falkland steamer duck\n\nThe Falkland steamer duck (Tachyeres brachypterus) is a species of flightless",
+          0.037777144461870193
+        ],
+        [
+          "Annelid\n\nThe annelids (Annelida , from Latin ', \"little ring\"), also known as the segmented worms, a",
+          0.02307087928056717
+        ],
+        [
+          "Blindness in animals\n\nVisual perception in animals plays an important role in the animal kingdom, mo",
+          0.040028154850006104
+        ],
+        [
+          "Cambridge Philosophical Society\n\nThe Cambridge Philosophical Society (CPS) is a scientific society a",
+          0.0639752596616745
+        ],
+        [
+          "Watchmaker analogy\n\nThe watchmaker analogy or watchmaker argument is a teleological argument which s",
+          0.11845745891332626
+        ],
+        [
+          "Pete Stark\n\nFortney Hillman Stark Jr. (November 11, 1931 \u2013 January 24, 2020), known as Pete Stark, w",
+          0.005740771070122719
+        ],
+        [
+          "Carnivorous plant\n\nCarnivorous plants are plants that derive some or most of their nutrients from tr",
+          0.06659269332885742
+        ],
+        [
+          "Human vestigiality\n\nIn the context of human evolution, human vestigiality involves those traits occu",
+          0.10025447607040405
+        ],
+        [
+          "Robert FitzRoy\n\nVice-Admiral Robert FitzRoy (5 July 1805 \u2013 30 April 1865) was an English officer of ",
+          0.07878601551055908
+        ],
+        [
+          "Evolution of eusociality\n\nEusociality evolved repeatedly in different orders of animals, particularl",
+          0.08103491365909576
+        ],
+        [
+          "Grose Valley\n\nThe Grose Valley is a rugged valley in the Blue Mountains, New South Wales, Australia.",
+          0.006258054636418819
+        ],
+        [
+          "Outcrossing\n\nOut-crossing or out-breeding is the technique of crossing between different breeds. Thi",
+          0.05135880038142204
+        ],
+        [
+          "James Francis Stephens\n\nJames Francis Stephens (16 September 1792 \u2013 22 December 1852) was an English",
+          0.09175783395767212
+        ],
+        [
+          "Scientific racism\n\nScientific racism, sometimes termed biological racism, is the pseudoscientific be",
+          0.08751577883958817
+        ],
+        [
+          "Grigory Gurev\n\nGrigory Abramovich Gurev (; 1891\u20131978) was a Soviet philosopher, popularizer of anti-",
+          0.09407573938369751
+        ],
+        [
+          "John A. Pollock (professor)\n\nJohn A. Pollock, is a Full Professor of Biological Science at Duquesne ",
+          0.05846972018480301
+        ],
+        [
+          "Secondary sex characteristic\n\nSecondary sex characteristics are features which make it possible to t",
+          0.07203800976276398
+        ],
+        [
+          "Bioaerosol\n\nBioaerosols (short for biological aerosols) are a subcategory of particles released from",
+          0.04565008729696274
+        ],
+        [
+          "Samuel Butler (novelist)\n\nSamuel Butler (4 December 1835 \u2013 18 June 1902) was an English novelist and",
+          0.07925218343734741
+        ],
+        [
+          "Origins of Falkland Islanders\n\nFalkland Islanders (also called \"Kelpers\" or \"Falklanders\") derive fr",
+          0.029471175745129585
+        ],
+        [
+          "Samuel Butler (schoolmaster)\n\nSamuel Butler FRS (30 January 1774 \u2013 4 December 1839) was an English c",
+          0.06763465702533722
+        ],
+        [
+          "St. Elmo's fire\n\nSt. Elmo's fire\u2014also called Witchfire or Witch's Fire\u2014is a weather phenomenon in wh",
+          0.033079594373703
+        ],
+        [
+          "Mo'orea\n\nMoorea ( or ; ), also spelled Moorea, is a volcanic island in French Polynesia. It is one o",
+          0.041354961693286896
+        ],
+        [
+          "University of Southampton\n\nThe University of Southampton (abbreviated as Soton in post-nominal lette",
+          0.0027927467599511147
+        ],
+        [
+          "Charles Darwin University\n\nCharles Darwin University (CDU) is an Australian public university with a",
+          0.07103542983531952
+        ],
+        [
+          "Desmodium tweedyi\n\nDesmodium tweedyi is an herbaceous flowering plant in the pea family native to no",
+          0.02326294034719467
+        ],
+        [
+          "History of zoology through 1859\n\nThe history of zoology before Charles Darwin's 1859 theory of evolu",
+          0.17353469133377075
+        ],
+        [
+          "Deathbed conversion\n\nA deathbed conversion is the adoption of a particular religious faith shortly b",
+          0.020100558176636696
+        ],
+        [
+          "Young Einstein\n\nYoung Einstein is a 1988 Australian comedy film written, produced, directed by and s",
+          0.025379883125424385
+        ],
+        [
+          "Comparative psychology\n\nComparative psychology refers to the scientific study of the behavior and me",
+          0.08399708569049835
+        ],
+        [
+          "Devonport, Plymouth\n\nDevonport ( ), formerly named Plymouth Dock or just Dock, is a district of Plym",
+          0.006650353781878948
+        ],
+        [
+          "Conscience\n\nConscience is a cognitive process that elicits emotion and rational associations based o",
+          0.04223195090889931
+        ],
+        [
+          "Navidad Formation\n\nNavidad Formation () is a marine Neogene sedimentary formation located in Central",
+          0.07466302812099457
+        ],
+        [
+          "List of last words\n\nA person's last words, their final articulated words stated prior to death or as",
+          0.061711858958005905
+        ],
+        [
+          "James Manby Gully\n\nJames Manby Gully (14 March 1808 \u2013 1883) was a Victorian medical doctor, well kno",
+          0.07146580517292023
+        ],
+        [
+          "Adam Rutherford\n\nAdam David Rutherford (born 1975) is a British geneticist and science populariser. ",
+          0.09324503690004349
+        ],
+        [
+          "Abrolhos Marine National Park\n\nThe Abrolhos Marine National Park ( ) is a national park that was est",
+          0.04265792667865753
+        ],
+        [
+          "Struggle for existence\n\nThe concept of the struggle for existence (or struggle for life) concerns th",
+          0.13324563205242157
+        ],
+        [
+          "Kin selection\n\nKin selection is the evolutionary strategy that favours the reproductive success of a",
+          0.12260891497135162
+        ],
+        [
+          "Yawn\n\nA yawn is a reflex. It involves a large, long taking in of air, the stretching of eardrums as ",
+          0.0424867644906044
+        ],
+        [
+          "Planet Earth/7e. Darwin and the Struggle for Existence.\n\nNatural Selection.\nA little tombstone sits ",
+          0.15035855770111084
+        ],
+        [
+          "Appendix (anatomy)\n\nThe appendix (or vermiform appendix; also cecal [or caecal] appendix; vermix; or",
+          0.010601040907204151
+        ],
+        [
+          "Floral symmetry\n\nFloral symmetry describes whether, and how, a flower, in particular its perianth, c",
+          0.008768407627940178
+        ],
+        [
+          "Cape Horn\n\nCape Horn (, ) is the southernmost headland of the Tierra del Fuego archipelago of southe",
+          0.01856284774839878
+        ],
+        [
+          "Social effects of evolutionary theory\n\nThe social effects of evolutionary thought have been consider",
+          0.14700603485107422
+        ],
+        [
+          "Phylogenetic tree\n\nA phylogenetic tree (also phylogeny or evolutionary tree ) is a branching diagram",
+          0.13029275834560394
+        ],
+        [
+          "William Erasmus Darwin\n\nWilliam Erasmus Darwin (27 December 18398 September 1914) was the first-born",
+          0.13070768117904663
+        ],
+        [
+          "Natural Theology or Evidences of the Existence and Attributes of the Deity\n\nNatural Theology or Evid",
+          0.11072057485580444
+        ],
+        [
+          "William Emerson Ritter\n\nWilliam Emerson Ritter (November 21, 1856 \u2013 January 10, 1944) was an America",
+          0.07553030550479889
+        ],
+        [
+          "Bipedalism\n\nBipedalism is a form of terrestrial locomotion where a tetrapod moves by means of its tw",
+          0.04389307275414467
+        ],
+        [
+          "General Biology/Genetics/Inheritance\n\nCharles Darwin, for all he contributed to the science of biolo",
+          0.11970558017492294
+        ],
+        [
+          "Charles Darwin, Northern Territory\n\nCharles Darwin is an eastern suburb in the city of Darwin, in th",
+          0.09345217049121857
+        ],
+        [
+          "Brian Houghton Hodgson\n\nBrian Houghton Hodgson (1 February 1800 or more likely 1801 \u2013 23 May 1894) w",
+          0.10160362720489502
+        ],
+        [
+          "Serra da Tiririca State Park\n\nThe Serra da Tiririca State Park () is a state park in the state of Ri",
+          0.041914232075214386
+        ],
+        [
+          "Anecdotal cognitivism\n\nAnecdotal cognitivism is a method of research using anecdotal, and anthropomo",
+          0.14240606129169464
+        ],
+        [
+          "Domestication\n\nDomestication is a sustained multi-generational relationship in which humans assume a",
+          0.11130782216787338
+        ],
+        [
+          "Introduction to Paleoanthropology/Darwinian Thought\n\nPre-Darwinian Thoughts on Evolution.\nThroughout",
+          0.16705556213855743
+        ],
+        [
+          "Adam Sedgwick\n\nAdam Sedgwick (; 22 March 1785 \u2013 27 January 1873) was a British geologist and Anglica",
+          0.10504759848117828
+        ],
+        [
+          "Reseda (plant)\n\nReseda , also known as the mignonette , is a genus of fragrant herbaceous plants nat",
+          0.024730050936341286
+        ],
+        [
+          "Psychology of dance\n\nThe psychology of dance is the set of mental states associated with dancing and",
+          0.02028559520840645
+        ],
+        [
+          "List of Assassin's Creed characters\n\nThe \"Assassin's Creed\" media franchise, which primarily consist",
+          0.004764402750879526
+        ],
+        [
+          "Monte Sarmiento\n\nMonte Sarmiento is a pyramidal peak with a glaciated saddle-shaped summit located w",
+          0.025290774181485176
+        ],
+        [
+          "Mahmut Tolon\n\nDr. Tolon is a farmer, physician and demographer. He was born on 22 July 1950 in Istan",
+          0.020235713571310043
+        ],
+        [
+          "Barnacle\n\nBarnacles are a type of arthropod constituting the subclass Cirripedia in the subphylum Cr",
+          0.020786242559552193
+        ],
+        [
+          "Ovulatory shift hypothesis\n\nThe ovulatory shift hypothesis holds that women experience evolutionaril",
+          0.05100470036268234
+        ],
+        [
+          "Taxonomy (biology)\n\nIn biology, taxonomy () is the scientific study of naming, defining (circumscrib",
+          0.08318189531564713
+        ],
+        [
+          "John Beard (embryologist)\n\nJohn Beard (11 November 1858 \u2013 24 November 1924) was a Scottish embryolog",
+          0.08718365430831909
+        ],
+        [
+          "Ascension Parish Burial Ground\n\nThe Ascension Parish Burial Ground, formerly known as the burial gro",
+          0.060152582824230194
+        ],
+        [
+          "Wikibooks:Reading room/Archives/2006/December\n\nIs there a local wiki viewer?\nIs there a program that",
+          0.03115549124777317
+        ],
+        [
+          "Animal Behavior/Population Genetics\n\n\"Nature abhors perpetual self-fertilization\"\u2014Charles Darwin in ",
+          0.09612806141376495
+        ],
+        [
+          "Scalesia pedunculata\n\nScalesia pedunculata is a flowering plant species in the family Asteraceae, gr",
+          0.05177272483706474
+        ],
+        [
+          "Personality psychology\n\nPersonality psychology is a branch of psychology that examines personality a",
+          0.059841446578502655
+        ],
+        [
+          "Lactation\n\nLactation describes the secretion of milk from the mammary glands and the period of time ",
+          0.03778533637523651
+        ],
+        [
+          "Georges-Louis Leclerc, Comte de Buffon\n\nGeorges-Louis Leclerc, Comte de Buffon (7 September 1707 \u2013 1",
+          0.1044311374425888
+        ],
+        [
+          "Aristotle's biology\n\nAristotle's biology is the theory of biology, grounded in systematic observatio",
+          0.10132650285959244
+        ],
+        [
+          "Jean Louis Armand de Quatrefages de Br\u00e9au\n\nJean Louis Armand de Quatrefages de Br\u00e9au (10 February 18",
+          0.09797430038452148
+        ],
+        [
+          "Sandra Herbert\n\nSandra Herbert \"n\u00e9e\" Swanson (born April 10, 1942 in Chicago) is an American histori",
+          0.12111814320087433
+        ],
+        [
+          "Influences on Karl Marx\n\nInfluences on Karl Marx are generally thought to have been derived from thr",
+          0.05882260948419571
+        ],
+        [
+          "Patrick Matthew\n\nPatrick Matthew (20 October 1790 \u2013 8 June 1874) was a Scottish grain merchant, frui",
+          0.15553653240203857
+        ],
+        [
+          "An Essay on the Principle of Population\n\nThe book An Essay on the Principle of Population was first ",
+          0.10151569545269012
+        ],
+        [
+          "Georges-Louis Leclerc, Comte de Buffon\n\nGeorges-Louis Leclerc, Comte de Buffon (; 7 September 1707 \u2013",
+          0.09246525913476944
+        ],
+        [
+          "Evolutionary medicine\n\nEvolutionary medicine or Darwinian medicine is the application of modern evol",
+          0.11016759276390076
+        ],
+        [
+          "Commemoration of Charles Darwin\n\nCommemoration of Charles Darwin began with geographical features na",
+          0.12201573699712753
+        ],
+        [
+          "History of zoology (1859\u2013present)\n\nThis article considers the history of zoology since the theory of",
+          0.19942207634449005
+        ],
+        [
+          "Harald H\u00f8ffding\n\nHarald H\u00f8ffding (11 March 1843 \u2013 2 July 1931) was a Danish philosopher and theologi",
+          0.09847541153430939
+        ],
+        [
+          "Comparative cognition\n\nComparative cognition is the comparative study of the mechanisms and origins ",
+          0.08528238534927368
+        ],
+        [
+          "History of the Falkland Islands\n\nThe history of the Falkland Islands () goes back at least five hund",
+          0.02839956432580948
+        ],
+        [
+          "IB Biology/Study Guide\n\nBiotechnology.\nBlock 1B.\nPCR\nPCR, or Polymerase Chain Reaction, was develope",
+          0.048637136816978455
+        ],
+        [
+          "English Pouter\n\nThe English Pouter is a breed of fancy pigeon developed over many years of selective",
+          0.08641491830348969
+        ],
+        [
+          "Chromatophore\n\nChromatophores are cells that produce color, of which many types are pigment-containi",
+          0.05636397376656532
+        ],
+        [
+          "Drosera rotundifolia\n\nDrosera rotundifolia, the round-leaved sundew, roundleaf sundew, or common sun",
+          0.007710468955338001
+        ],
+        [
+          "Von Baer's laws (embryology)\n\nVon Baer's laws of embryology (or laws of development) are four rules ",
+          0.12945324182510376
+        ],
+        [
+          "Path integration\n\nPath integration is the method thought to be used by animals for dead reckoning.\nH",
+          0.06275846809148788
+        ],
+        [
+          "Shrewsbury Unitarian Church\n\nShrewsbury Unitarian Church is a Grade II listed building situated on t",
+          0.04329041391611099
+        ],
+        [
+          "Fancy pigeon\n\nFancy pigeon refers to any breed of domestic pigeon, which is a domesticated form of t",
+          0.08113149553537369
+        ],
+        [
+          "Khoisan\n\nThe Khoisan is the name for two peoples of Southern Africa: the San and the Khoikhoi. The S",
+          0.08364007622003555
+        ],
+        [
+          "University of Edinburgh\n\nThe University of Edinburgh (, ; abbreviated as Edin. in post-nominals) is ",
+          0.03626442700624466
+        ],
+        [
+          "Gradualism\n\nGradualism is a process of change by gradual, slow stages. In politics, it is the opposi",
+          0.05828603729605675
+        ],
+        [
+          "Johan Lange\n\nJohan Martin Christian Lange (20 March 1818 \u2013 3 April 1898) was a prominent Danish bota",
+          0.08200454711914062
+        ],
+        [
+          "Lamarckism\n\nLamarckism, also known as Lamarckian inheritance or neo-Lamarckism, is the notion that a",
+          0.13475093245506287
+        ],
+        [
+          "University of Cambridge\n\nThe University of Cambridge is a public collegiate research university in C",
+          0.05191049352288246
+        ],
+        [
+          "Livingston Island\n\nLivingston Island (Russian name \"Smolensk\", ) is an Antarctic island in the South",
+          0.02114623785018921
+        ],
+        [
+          "Pablo Eduardo\n\nPablo Eduardo is a Bolivian sculptor. He creates a wide variety of sculptures for man",
+          0.03009714186191559
+        ],
+        [
+          "American Philosophical Society\n\nThe American Philosophical Society (APS), founded in 1743 in Philade",
+          0.03314996138215065
+        ],
+        [
+          "Henry Festing Jones\n\nHenry Festing Jones (30 January 1851 \u2013 23 October 1928) was an English solicito",
+          0.08525193482637405
+        ],
+        [
+          "Nikolai Cholodny\n\nMykola Hryhorovych Kholodny (; 22 June 1882 \u2013 4 May 1953) was an influential micro",
+          0.08560699224472046
+        ],
+        [
+          "Phylogenetic inertia\n\nPhylogenetic inertia or phylogenetic constraint refers to the limitations on t",
+          0.1270664632320404
+        ],
+        [
+          "Cleatham Hall, Lincolnshire\n\nCleatham Hall is an English country house located near Manton in Lincol",
+          0.023569820448756218
+        ],
+        [
+          "Coevolution\n\nIn biology, coevolution occurs when two or more species reciprocally affect each other'",
+          0.14482882618904114
+        ],
+        [
+          "Coloration evidence for natural selection\n\nAnimal coloration provided important early evidence for e",
+          0.15951350331306458
+        ],
+        [
+          "Fisherian runaway\n\nFisherian runaway or runaway selection is a sexual selection mechanism proposed b",
+          0.1272488534450531
+        ],
+        [
+          "Neutral mutation\n\nNeutral mutations are changes in DNA sequence that are neither beneficial nor detr",
+          0.11158071458339691
+        ],
+        [
+          "Interesting social sciences/Theory of interrelation between social conflict and social control\n\nThe ",
+          0.044008851051330566
+        ],
+        [
+          "Josiah C. Nott\n\nJosiah Clark Nott (March 31, 1804March 31, 1873) was an American surgeon and anthrop",
+          0.07836076617240906
+        ],
+        [
+          "Pain in invertebrates\n\nPain in invertebrates is a contentious issue. Although there are numerous def",
+          0.052202120423316956
+        ],
+        [
+          "Group selection\n\nGroup selection is a proposed mechanism of evolution in which natural selection act",
+          0.08890999108552933
+        ],
+        [
+          "Artificial selection\n\nArtificial selection is the intentional breeding of plants or animals. It mean",
+          0.11727465689182281
+        ],
+        [
+          "Wallerawang\n\nWallerawang is a small township in the Central Tablelands of New South Wales, Australia",
+          0.07416340708732605
+        ],
+        [
+          "Downe Bank\n\nDowne Bank is a nature reserve owned and managed by the Kent Wildlife Trust in the North",
+          0.09344643354415894
+        ],
+        [
+          "Hotel Villavicencio\n\nThe Hotel Villavicencio is a historic resort hotel northwest of Mendoza, Argent",
+          0.033113881945610046
+        ],
+        [
+          "Rapid plant movement\n\nRapid plant movement means quick movement of plant structures, usually under a",
+          0.06466718018054962
+        ],
+        [
+          "Biologist\n\nA biologist is a scientist who conducts research in biology. Biologists are interested in",
+          0.1701948046684265
+        ],
+        [
+          "Parson-naturalist\n\nA parson-naturalist was a cleric (a \"parson\", strictly defined as a country pries",
+          0.12927180528640747
+        ],
+        [
+          "Eastern wolf\n\nThe eastern wolf (Canis lycaon or Canis lupus lycaon or Canis rufus lycaon) also known",
+          0.014832540415227413
+        ],
+        [
+          "Glenridding House\n\nGlenridding House is a Regency era building in Glenridding on Ullswater, construc",
+          0.06298944354057312
+        ],
+        [
+          "Nyctinasty\n\nIn plant biology, nyctinasty is the circadian rhythm-based nastic movement of higher pla",
+          0.019146936014294624
+        ],
+        [
+          "Variorum\n\nA variorum, short for \"(editio) cum notis variorum\", is a work that collates all known var",
+          0.0570024736225605
+        ],
+        [
+          "Charles Darwin and the Tree of Life\n\nCharles Darwin and the Tree of Life is a 2009 television docume",
+          0.12557066977024078
+        ],
+        [
+          "Interesting social sciences/My theory of interrelations between social conflict and social control\n\n",
+          0.046616330742836
+        ],
+        [
+          "Selective breeding\n\nSelective breeding (also called artificial selection) is the process by which hu",
+          0.13838127255439758
+        ],
+        [
+          "Transmutation of species\n\nTransmutation of species and transformism are unproven 18th and 19th-centu",
+          0.17100703716278076
+        ],
+        [
+          "Common descent\n\nCommon descent is a concept in evolutionary biology applicable when one species is t",
+          0.12455442547798157
+        ],
+        [
+          "Andre the Giant Has a Posse\n\nAndre the Giant Has a Posse is a street art campaign based on a design ",
+          -0.009353933855891228
+        ],
+        [
+          "Psychological nativism\n\nIn psychology, nativism is a theory that says that most basic skills are har",
+          0.11183283478021622
+        ],
+        [
+          "Atoll\n\nAn atoll is a kind of island. It is made when a coral reef forms around an island that sinks ",
+          0.07625219225883484
+        ],
+        [
+          "Mockingbird\n\nMockingbirds are a group of New World passerine birds from the family Mimidae. They are",
+          0.08867736160755157
+        ],
+        [
+          "James Burnett, Lord Monboddo\n\nJames Burnett, Lord Monboddo (baptised 25 October 1714; died 26 May 17",
+          0.1163744181394577
+        ],
+        [
+          "Sawyers Hall College\n\nSawyers Hall College of Sport and Science (formerly known as The Hedley Walter",
+          0.013879358768463135
+        ],
+        [
+          "Bioluminescence\n\nBioluminescence is the production and emission of light by living organisms. It is ",
+          0.04850316047668457
+        ],
+        [
+          "Tom Lewis (author)\n\nThomas Anthony Lewis, OAM (born 1958) is an Australian author, popular military ",
+          0.058470677584409714
+        ],
+        [
+          "The Genetic Basis of Evolutionary Change\n\nThe Genetic Basis of Evolutionary Change is a book by Rich",
+          0.1344202756881714
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Charles Darwin wrote On the Origin of Species.",
+          "sent_idx": 0,
+          "sent": "One notable work of Charles Darwin is \"On the Origin of Species,\" published in 1859."
+        },
+        {
+          "fact": "On the Origin of Species was published in 1859.",
+          "sent_idx": 0,
+          "sent": "One notable work of Charles Darwin is \"On the Origin of Species,\" published in 1859."
+        },
+        {
+          "fact": "The theory of evolution by natural selection revolutionized biology. The theory of evolution by natural selection laid the foundation for modern evolutionary theory.",
+          "sent_idx": 1,
+          "sent": "This groundbreaking book introduced the theory of evolution by natural selection, revolutionizing biology and laying the foundation for modern evolutionary theory."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Charles Darwin wrote On the Origin of Species.",
+          "sent_idx": 0,
+          "sent": "One notable work of Charles Darwin is \"On the Origin of Species,\" published in 1859.",
+          "status": "Supported",
+          "max_sim": 0.7915084362030029,
+          "avg_topk_sim": 0.7723670601844788,
+          "topk_sents": [
+            [
+              "\\nIn 1858 Charles Darwin and Alfred Russel Wallace published a new evolutionary theory, explained in detail in Darwin\\'s \"On the Origin of Species\" (1859).",
+              0.7915084362030029
+            ],
+            [
+              "28 March 1859, with his manuscript for the book well under way, Darwin wrote to Lyell offering the suggested publisher John Murray assurances \"That I do not discuss origin of man\".\\nIn the final chapter of \"On the Origin of Species\", \"Recapitulation and Conclusion\", Darwin briefly highlights the human implications of his theory:\\n\"In the distant future I see open fields for far more important researches.",
+              0.7808873057365417
+            ],
+            [
+              "Darwin\\'s book introduced the scientific theory that populations evolve over the course of generations through a process of natural selection.",
+              0.7664040327072144
+            ],
+            [
+              "Darwin was struck by Thomas Robert Malthus\\' phrase \"struggle for existence\" used of warring human tribes.\\nSeveral writers anticipated evolutionary aspects of Darwin\\'s theory, and in the third edition of \"On the Origin of Species\" published in 1861 Darwin named those he knew about in an introductory appendix, \"An Historical Sketch of the Recent Progress of Opinion on the Origin of Species\", which he expanded in later editions.\\nIn 1813, William Charles Wells read before the Royal Society essays assuming that there had been evolution of humans, and recognising the principle of natural selection.",
+              0.7637020945549011
+            ],
+            [
+              "Thomas Henry Huxley said in his essay on the reception of \"On the Origin of Species\":\\nNatural selection.\\nThe biogeographical patterns Charles Darwin observed in places such as the Gal\u00e1pagos Islands during the second voyage of HMS \"Beagle\" caused him to doubt the fixity of species, and in 1837 Darwin started the first of a series of secret notebooks on transmutation.",
+              0.7593331933021545
+            ]
+          ],
+          "entailment_score": 1.0
+        },
+        {
+          "claim": "On the Origin of Species was published in 1859.",
+          "sent_idx": 0,
+          "sent": "One notable work of Charles Darwin is \"On the Origin of Species,\" published in 1859.",
+          "status": "Supported",
+          "max_sim": 0.7854593992233276,
+          "avg_topk_sim": 0.7500863075256348,
+          "topk_sents": [
+            [
+              "\\nIn 1858 Charles Darwin and Alfred Russel Wallace published a new evolutionary theory, explained in detail in Darwin\\'s \"On the Origin of Species\" (1859).",
+              0.7854593992233276
+            ],
+            [
+              "Humboldt died in 1859, sixth months before the first edition of \"On the Origin of Species\" was published.",
+              0.7539606690406799
+            ],
+            [
+              "Darwin also began work on a short abstract summarising his theory, which he would publish in 1859 as \"On the Origin of Species\".\\n1859\u20131930s: Darwin and his legacy.\\nBy the 1850s, whether or not species evolved was a subject of intense debate, with prominent scientists arguing both sides of the issue.",
+              0.7453129291534424
+            ],
+            [
+              "28 March 1859, with his manuscript for the book well under way, Darwin wrote to Lyell offering the suggested publisher John Murray assurances \"That I do not discuss origin of man\".\\nIn the final chapter of \"On the Origin of Species\", \"Recapitulation and Conclusion\", Darwin briefly highlights the human implications of his theory:\\n\"In the distant future I see open fields for far more important researches.",
+              0.7404047846794128
+            ],
+            [
+              "Although he published a number of important works during his lifetime, he is best known for \"The Origin of Species\" (1859).",
+              0.7252936959266663
+            ]
+          ],
+          "entailment_score": 1.0
+        },
+        {
+          "claim": "The theory of evolution by natural selection revolutionized biology. The theory of evolution by natural selection laid the foundation for modern evolutionary theory.",
+          "sent_idx": 1,
+          "sent": "This groundbreaking book introduced the theory of evolution by natural selection, revolutionizing biology and laying the foundation for modern evolutionary theory.",
+          "status": "Supported",
+          "max_sim": 0.7527929544448853,
+          "avg_topk_sim": 0.7358536720275879,
+          "topk_sents": [
+            [
+              "With the development of the modern evolutionary synthesis in the 1930s and 1940s, Darwin\\'s concept of evolutionary adaptation through natural selection became central to modern evolutionary theory, and it has now become the unifying concept of the life sciences.\\nSummary of Darwin\\'s theory.\\nDarwin\\'s theory of evolution is based on key facts and the inferences drawn from them, which biologist Ernst Mayr summarised as follows:\\nBackground.\\nDevelopments before Darwin\\'s theory.\\nIn later editions of the book, Darwin traced evolutionary ideas as far back as Aristotle; the text he cites is a summary by Aristotle of the ideas of the earlier Greek philosopher Empedocles.",
+              0.7527929544448853
+            ],
+            [
+              "During the 1930s and 1940s population genetics became integrated with other biological fields, resulting in a widely applicable theory of evolution that encompassed much of biology\u2014the modern synthesis.\\nFollowing the establishment of evolutionary biology, studies of mutation and genetic diversity in natural populations, combined with biogeography and systematics, led to sophisticated mathematical and causal models of evolution.",
+              0.7437140345573425
+            ],
+            [
+              "Debate over Darwin\\'s work led to the rapid acceptance of the general concept of evolution, but the specific mechanism he proposed, natural selection, was not widely accepted until it was revived by developments in biology that occurred during the 1920s through the 1940s.",
+              0.7366106510162354
+            ],
+            [
+              "The gene-centred view of evolution rose to prominence in the 1960s, followed by the neutral theory of molecular evolution, sparking debates over adaptationism, the unit of selection, and the relative importance of genetic drift versus natural selection as causes of evolution.",
+              0.7280706167221069
+            ],
+            [
+              "Text: Development of Darwin\\'s theory\\n\\nFollowing the inception of Charles Darwin\\'s theory of natural selection in 1838",
+              0.7180799841880798
+            ]
+          ],
+          "entailment_score": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 213,
+      "run_id": 2,
+      "timestamp": "2025-10-25T18:18:51.954755",
+      "prompt_data": {
+        "id": 166,
+        "query_category": "People",
+        "query_subcategory": "Scientists",
+        "topic": "Charles Darwin",
+        "template": "Name one notable work of {topic}.",
+        "prompt": "Name one notable work of Charles Darwin."
+      },
+      "prompt_hash": "49791d9deb3c900d1cd97ec90742f60d"
+    },
+    "system_performance": {
+      "total_runtime": 105.21703433990479,
+      "answer_generation_runtime": 0.3657388687133789,
+      "alignment_consistency_scoring_runtime": 47.67779898829758,
+      "bm25_scoring_sorting_runtime": 0.06886828504502773,
+      "document_retrieval_merging_runtime": 3.343624882400036,
+      "entity_based_doc_filtering_runtime": 37.682550460100174,
+      "entity_extraction_runtime": 0.014938103035092354,
+      "loading_resources_runtime": 7.022475369274616,
+      "maximal_span_matching_runtime": 9.73719259724021,
+      "tokenize_answer_runtime": 0.0006368458271026611,
+      "fact_runtime": 0.6451265811920166,
+      "halluc_runtime": 36.05625796318054,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "One notable work of Charles Darwin is \"On the Origin of Species,\" published in 1859. This groundbreaking book introduced the theory of evolution by natural selection, revolutionizing the field of biology and laying the foundation for modern evolutionary theory.\n",
+      "entities": [
+        [
+          "Charles Darwin",
+          "PERSON"
+        ],
+        [
+          "1859",
+          "DATE"
+        ],
+        [
+          "One",
+          "CARDINAL"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ],
+        [
+          "the Origin of Species",
+          "ORG"
+        ]
+      ],
+      "matched_docs_count": 294,
+      "facts_count": 4,
+      "claims_analyzed": 4,
+      "supported_claims": 4,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 4
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Theognis of Megara\n\nTheognis of Megara (, \"Th\u00e9ognis ho Megare\u00fas\") was a Greek lyric poet active in a",
+          0.013978412374854088
+        ],
+        [
+          "Auxin\n\nAuxins ( ) are a class of plant hormones (or plant-growth regulators) with some morphogen-lik",
+          0.03840682655572891
+        ],
+        [
+          "Snow camouflage\n\nSnow camouflage is the use of a coloration or pattern for effective camouflage in w",
+          0.08930505812168121
+        ],
+        [
+          "Richard Milner (historian)\n\nRichard Milner is an American historian of science and a singer who star",
+          0.11090505123138428
+        ],
+        [
+          "Glen Roy\n\nGlen Roy (, meaning \"red glen\") in the Lochaber area of the Highlands of Scotland is a gle",
+          0.014845244586467743
+        ],
+        [
+          "Charles Harrison Blackley\n\nCharles Harrison Blackley (5 April 1820 \u2013 4 September 1900) was the disco",
+          0.09808767586946487
+        ],
+        [
+          "L\u00e9on Lalanne\n\nL\u00e9on Louis Lalanne (; real surname: Chr\u00e9tien-Lalanne; 3 July 1811 \u2013 12 March 1892) was",
+          0.009468792006373405
+        ],
+        [
+          "Ancient History/Human Evolution/Recent African Origin\n\nIntroduction.\nThe first theory we will discus",
+          0.13491931557655334
+        ],
+        [
+          "1835 Concepci\u00f3n earthquake\n\nThe 1835 Concepci\u00f3n earthquake occurred near the neighboring cities of C",
+          0.00783693790435791
+        ],
+        [
+          "Logology (science)\n\nLogology is the study of all things related to science and its practitioners\u2014phi",
+          0.07304029166698456
+        ],
+        [
+          "R. B. Freeman\n\nRichard Broke Freeman (1 April 1915 \u2013 1 September 1986) was a zoologist, historian of",
+          0.14434516429901123
+        ],
+        [
+          "History of paleontology\n\nThe history of paleontology traces the history of the effort to understand ",
+          0.12094579637050629
+        ],
+        [
+          "Anisogamy\n\nAnisogamy is a form of sexual reproduction that involves the union or fusion of two gamet",
+          0.05460492521524429
+        ],
+        [
+          "History of evolutionary thought\n\nEvolutionary thought, the recognition that species change over time",
+          0.18105655908584595
+        ],
+        [
+          "Origins of society\n\nThe origins of society \u2014 the evolutionary emergence of distinctively human socia",
+          0.10006891191005707
+        ],
+        [
+          "On the Origin of Species\n\nOn the Origin of Species (or, more completely, On the Origin of Species by",
+          0.19519856572151184
+        ],
+        [
+          "Bearded lady\n\nA bearded lady (or bearded woman) is a woman with a naturally occurring beard normally",
+          0.033586643636226654
+        ],
+        [
+          "Evolution in fiction\n\nEvolution has been an important theme in fiction, including speculative evolut",
+          0.16060760617256165
+        ],
+        [
+          "Early theories in child psychology\n\nEarly theories in child psychology were advocated by three famou",
+          0.08223216235637665
+        ],
+        [
+          "Charles Darwin (medical student)\n\nCharles Darwin (3 September 1758 \u2013 15 May 1778) was the eldest son",
+          0.12049616873264313
+        ],
+        [
+          "Development of Darwin's theory\n\nFollowing the inception of Charles Darwin's theory of natural select",
+          0.18870855867862701
+        ],
+        [
+          "Thomas Charles Hope\n\nThomas Charles Hope (21 July 1766 \u2013 13 June 1844) was a British physician, chem",
+          0.06281913071870804
+        ],
+        [
+          "1874 Transit of Venus Expedition to Hawaii\n\nThe 1874 Transit of Venus Expedition to Hawaii was an as",
+          0.022067412734031677
+        ],
+        [
+          "Species concept\n\nThe species problem is the set of questions that arises when biologists attempt to ",
+          0.1324956715106964
+        ],
+        [
+          "Joggins Formation\n\nThe Joggins Formation is a geologic formation in Nova Scotia. It preserves fossil",
+          0.03542938828468323
+        ],
+        [
+          "Gamebird hybrids\n\nGamebird hybrids are the result of crossing species of game birds, including ducks",
+          0.0822470635175705
+        ],
+        [
+          "Henry Walter Bates\n\nHenry Walter Bates (8 February 1825, in Leicester \u2013 16 February 1892, in London)",
+          0.13733965158462524
+        ],
+        [
+          "Marion Hamilton Carter\n\nMarion Hamilton Carter (1865-1937) was an American Progressive Era educator,",
+          0.0360134094953537
+        ],
+        [
+          "Swan goose\n\nThe swan goose (Anser cygnoides) is a large goose with a natural breeding range in inlan",
+          0.007103149313479662
+        ],
+        [
+          "Second voyage of HMS Beagle\n\nThe second voyage of HMS \"Beagle\", from 27 December 1831 to 2 October 1",
+          0.12164711952209473
+        ],
+        [
+          "Romanticism in evolution theory\n\nRomanticism was an intellectual movement that arose in the late eig",
+          0.14655594527721405
+        ],
+        [
+          "Gower Street, London\n\nGower Street is a two-way street in Bloomsbury, central London, running from E",
+          0.007474719546735287
+        ],
+        [
+          "The World as Will and Representation\n\nThe World as Will and Representation (WWR; , WWV), sometimes t",
+          0.061664238572120667
+        ],
+        [
+          "Peter Boysen Jensen\n\nPeter Boysen Jensen (18 January 1883 \u2013 21 November 1959) was a Danish plant phy",
+          0.08961133658885956
+        ],
+        [
+          "Biological species concept\n\nThe biological species concept gives an explanation of how species form ",
+          0.12283133715391159
+        ],
+        [
+          "Dusicyon avus\n\nDusicyon avus is an extinct species of cerdocyonine canid in the genus \"Dusicyon,\" na",
+          0.048201799392700195
+        ],
+        [
+          "Janet Browne\n\nElizabeth Janet Browne (n\u00e9e Bell, born 30 March 1950) is a British historian of scienc",
+          0.1461980938911438
+        ],
+        [
+          "Long-tailed widowbird\n\nThe long-tailed widowbird (Euplectes progne), also known as the \"sakabula\", i",
+          0.05540061742067337
+        ],
+        [
+          "Evolutionary Biology/Darwin's Life and Impact\n\nCharles Darwin (1809-1882) was one of the most influe",
+          0.18811482191085815
+        ],
+        [
+          "Blushing\n\nBlushing is the reddening of a person's face due to psychological reasons. It is normally ",
+          0.013290470466017723
+        ],
+        [
+          "Congenital sensorineural deafness in cats\n\nCongenital sensorineural deafness occurs commonly in dome",
+          0.10369648039340973
+        ],
+        [
+          "Raphael Meldola\n\nRaphael Meldola FRS (19 July 1849 \u2013 16 November 1915) was a British chemist and ent",
+          0.07955858111381531
+        ],
+        [
+          "Peafowl\n\nPeafowl is a common name for three bird species in the genera \"Pavo\" and \"Afropavo\" within ",
+          0.04553767293691635
+        ],
+        [
+          "Temperance (virtue)\n\nTemperance in its modern use is defined as moderation or voluntary self-restrai",
+          0.017021147534251213
+        ],
+        [
+          "Arthur Meek (playwright)\n\nArthur Meek, born in 1981, is a New Zealand playwright and actor. He is a ",
+          0.035711947828531265
+        ],
+        [
+          "Interesting social sciences/My theory of interrelation between social conflict and social control\n\nT",
+          0.04824326932430267
+        ],
+        [
+          "Tree of life (biology)\n\nThe tree of life is a metaphor which expresses the idea that all life is rel",
+          0.13968026638031006
+        ],
+        [
+          "Charles Darwin volcanic field\n\nCharles Darwin volcanic field is a submarine volcanic field in the Ca",
+          0.07136821746826172
+        ],
+        [
+          "Charles Darwin's books\n\nCharles Darwin wrote about twenty books, including the most famous book in b",
+          0.1980319619178772
+        ],
+        [
+          "Mickey Simmonds\n\nMickey Simmonds (born 31 January 1959, Chesterfield, Derbyshire, England) is an Eng",
+          0.022364269942045212
+        ],
+        [
+          "RRS James Cook\n\nThe RRS \"James Cook\" is a British Royal Research Ship operated by the Natural Enviro",
+          0.052510619163513184
+        ],
+        [
+          "History of marine biology\n\nMarine biology is a hybrid subject that combines aspects of organismal fu",
+          0.11148135364055634
+        ],
+        [
+          "A. N. Wilson\n\nAndrew Norman Wilson (born 27 October 1950) is an English writer and newspaper columni",
+          0.044251855462789536
+        ],
+        [
+          "Parasitoid\n\nIn evolutionary ecology, a parasitoid is an organism that lives in close association wit",
+          0.05760461091995239
+        ],
+        [
+          "Walter Karp\n\nWalter Bernard Karp (May 14, 1934\u00a0\u2013 July 19, 1989) was an American journalist, historia",
+          0.11138462275266647
+        ],
+        [
+          "Interesting social sciences/Conflict theory. Social conflict and social control\n\nThe debatable quest",
+          0.04462078586220741
+        ],
+        [
+          "Lechenaultia\n\nLechenaultia is a genus of flowering plants in the family Goodeniaceae, the species na",
+          0.04237636923789978
+        ],
+        [
+          "Gal\u00e1pagos tortoise\n\nThe Gal\u00e1pagos tortoise or Gal\u00e1pagos giant tortoise (Chelonoidis niger) is a spec",
+          0.07772533595561981
+        ],
+        [
+          "RRS Charles Darwin\n\nThe RRS \"Charles Darwin was a Royal Research Ship belonging to the British Natur",
+          0.09210153669118881
+        ],
+        [
+          "Cruelty to animals\n\nCruelty to animals, also called animal abuse, animal neglect or animal cruelty, ",
+          0.024239715188741684
+        ],
+        [
+          "Edinburgh Phrenological Society\n\nThe Edinburgh Phrenological Society was founded in 1820 by George C",
+          0.12176690995693207
+        ],
+        [
+          "Geology of Seychelles\n\nThe geology of Seychelles is an example of a felsic granite microcontinent th",
+          0.03454599529504776
+        ],
+        [
+          "Bahia\n\nBahia ( , , ; meaning \"bay\") is one of the 26 states of Brazil, located in the Northeast Regi",
+          0.016073614358901978
+        ],
+        [
+          "Chilo\u00e9 Archipelago\n\nThe Chilo\u00e9 Archipelago (, , ) is a group of islands lying off the coast of Chile",
+          0.023026317358016968
+        ],
+        [
+          "Julia Pastrana\n\nJulia Pastrana (August 1834 \u2013 25 March 1860) was a performer and singer during the 1",
+          0.011405288241803646
+        ],
+        [
+          "Quercus petraea\n\nQuercus petraea, commonly known as the sessile oak, Cornish oak, Irish Oak or durma",
+          0.039791129529476166
+        ],
+        [
+          "The Naturalist on the River Amazons\n\nThe Naturalist on the River Amazons, subtitled \"A Record of the",
+          0.10083974897861481
+        ],
+        [
+          "New Brunswick Botanical Garden\n\nThe New Brunswick Botanical Garden is a provincial park located in s",
+          0.008944143541157246
+        ],
+        [
+          "Cobaea scandens\n\nCobaea scandens, the cup-and-saucer vine, cathedral bells, Mexican ivy, or monaster",
+          0.06604240834712982
+        ],
+        [
+          "Downe\n\nDowne, formerly Down, () is a village in Greater London, England, located within the London B",
+          0.05128069967031479
+        ],
+        [
+          "Java Man\n\nJava Man (Homo erectus erectus, formerly also \"Anthropopithecus erectus\", \"Pithecanthropus",
+          0.07072141021490097
+        ],
+        [
+          "Khoisan\n\nKhoisan , or (), according to the contemporary Khoekhoegowab orthography, is a catch-all te",
+          0.012217603623867035
+        ],
+        [
+          "Burmese chicken\n\nThe Burmese or Burmese Bantam is a British breed of bantam chicken. It apparently o",
+          0.05914217606186867
+        ],
+        [
+          "General Biology/Getting Started/Introduction\n\nThe word biology means, \"the science of life\", from th",
+          0.08453647792339325
+        ],
+        [
+          "List of haplogroups of historic people\n\nThis is a list of haplogroups of historic people. Haplogroup",
+          0.024281028658151627
+        ],
+        [
+          "Evolutionary ecology\n\nEvolutionary ecology lies at the intersection of ecology and evolutionary biol",
+          0.12428119033575058
+        ],
+        [
+          "Evolution\n\nEvolution is a biological process. It is how living things change over time and how new s",
+          0.14364907145500183
+        ],
+        [
+          "Emergent evolution\n\nEmergent evolution is the hypothesis that, in the course of evolution, some enti",
+          0.16032129526138306
+        ],
+        [
+          "Symphony of Science\n\nThe Symphony of Science is a music project created by Washington-based electron",
+          0.033068060874938965
+        ],
+        [
+          "Fe'i banana\n\nFe'i bananas (also spelt Fehi or F\u00e9i) are cultivated plants in the genus \"Musa\", used m",
+          0.029589414596557617
+        ],
+        [
+          "Human uses of mammals\n\nHuman uses of mammals include both practical uses, such as for food, sport, a",
+          0.0708518922328949
+        ],
+        [
+          "Thomas Herbert Maguire\n\nThomas Herbert Maguire (1821 \u2013 1895) was an English artist and engraver, not",
+          0.05188677832484245
+        ],
+        [
+          "Darwin Industry\n\nThe Darwin Industry refers to historical scholarship about, and the large community",
+          0.15694540739059448
+        ],
+        [
+          "Historical race concepts\n\nThe concept of race as a categorization of anatomically modern humans (\"Ho",
+          0.07823340594768524
+        ],
+        [
+          "Roger Mason (geologist)\n\nRoger Mason (born 4 May 1941) is an English geologist. He is known as the d",
+          0.05752277746796608
+        ],
+        [
+          "History of Hobart\n\nThe modern history of the Australian city of Hobart (formerly 'Hobart Town', or '",
+          0.03853103518486023
+        ],
+        [
+          "Religious views of Charles Darwin\n\nCharles Darwin's views on religion have been the subject of much ",
+          0.1674588918685913
+        ],
+        [
+          "Charles Darwin (disambiguation)\n\nCharles Darwin (1809\u20131882) was an English naturalist, known for his",
+          0.18557697534561157
+        ],
+        [
+          "William Charles Wells\n\nDr William Charles Wells FRS FRSE FRCP (24 May 1757 \u2013 18 September 1817) was ",
+          0.10742391645908356
+        ],
+        [
+          "Mate choice\n\nMate choice is one of the primary mechanisms under which evolution can occur. It is cha",
+          0.11206644773483276
+        ],
+        [
+          "Tree of life (biology)\n\nThe tree of life or universal tree of life is a metaphor, model and research",
+          0.13733156025409698
+        ],
+        [
+          "Charles Darwin School\n\nCharles Darwin School is the only secondary school in the Biggin Hill area of",
+          0.059579018503427505
+        ],
+        [
+          "Genetic variation\n\nGenetic variation is the difference in DNA among individuals or the differences b",
+          0.07240529358386993
+        ],
+        [
+          "Erythranthe\n\nErythranthe, the monkey-flowers and musk-flowers, is a diverse plant genus with more th",
+          0.024938907474279404
+        ],
+        [
+          "History of animal rights\n\nThe concept of moral rights for animals is believed to date as far back as",
+          0.10341285169124603
+        ],
+        [
+          "Edward Bagnall Poulton\n\nSir Edward Bagnall Poulton, FRS HFRSE FLS (27 January 1856 \u2013 20 November 194",
+          0.13462480902671814
+        ],
+        [
+          "Interesting social sciences/Science\n\nThe history of science.\nThe historical stages of development of",
+          0.10959787666797638
+        ],
+        [
+          "General Biology/Gallery of Biologists/Charles Darwin\n\nCharles Darwin (1809 - 1882), British naturali",
+          0.18671755492687225
+        ],
+        [
+          "Charles Darwin (RAF officer)\n\nSquadron Leader Charles John Wharton Darwin DSO RAF (12 December 1894 ",
+          0.09852822870016098
+        ],
+        [
+          "Natural theology\n\nNatural theology, once also termed physico-theology, is a type of theology and dei",
+          0.07741481065750122
+        ],
+        [
+          "Flatfish\n\nFlatfish are a type of fish. There are several different kinds of flatfish. Some of them a",
+          0.05650881677865982
+        ],
+        [
+          "Geology of the Pacific Ocean\n\nThe Pacific Ocean evolved in the Mesozoic from the Panthalassic Ocean,",
+          0.041770461946725845
+        ],
+        [
+          "James Cook\n\nCaptain James Cook (7 November 1728 \u2013 14 February 1779) was a British explorer, cartogra",
+          0.05294216424226761
+        ],
+        [
+          "Tim Berra (biologist)\n\nTim M. Berra is Academy Professor and Professor Emeritus of Evolution, Ecolog",
+          0.10896393656730652
+        ],
+        [
+          "David Attenborough\n\nSir David Frederick Attenborough (; born 8 May 1926) is an English broadcaster, ",
+          0.07906331866979599
+        ],
+        [
+          "Saxifraga\n\nSaxifraga is the largest genus in the family Saxifragaceae, containing about 465 species ",
+          0.009082026779651642
+        ],
+        [
+          "Vestigiality\n\nVestigiality is the retention, during the process of evolution, of genetically determi",
+          0.0661969929933548
+        ],
+        [
+          "Impacted wisdom teeth\n\nImpacted wisdom teeth is a condition where the third molars (wisdom teeth) ar",
+          -0.020288411527872086
+        ],
+        [
+          "Charles Darwin's education\n\nCharles Darwin's education gave him a foundation in the doctrine of Crea",
+          0.16664113104343414
+        ],
+        [
+          "Two Cars in Every Garage and Three Eyes on Every Fish\n\n\"Two Cars in Every Garage and Three Eyes on E",
+          0.01638707146048546
+        ],
+        [
+          "Animal Behavior/Human Evolution\n\nHuman Evolution.\n\"In the distant future ... psychology will be base",
+          0.12908092141151428
+        ],
+        [
+          "Charles McVety\n\nCharles H. McVety (born 1959) is a Canadian evangelical Christian leader and conserv",
+          0.019784539937973022
+        ],
+        [
+          "David Elliot Loye\n\nDavid Elliot Loye (April 26, 1925 \u2013 January 25, 2022) was an American author, psy",
+          0.06938492506742477
+        ],
+        [
+          "Glacial erratic\n\nA glacial erratic is glacially deposited rock differing from the type of rock nativ",
+          0.0014277722220867872
+        ],
+        [
+          "Scientific celebrity\n\nA scientific celebrity or celebrity scientist is a scientist who has gained si",
+          0.13076871633529663
+        ],
+        [
+          "San Pedro Island (Chile)\n\nIsla San Pedro is a private island located off the southeastern shore of C",
+          0.007883933372795582
+        ],
+        [
+          "English Carrier pigeon\n\nThe Carrier or English Carrier is a breed of fancy pigeon developed over man",
+          0.05488397926092148
+        ],
+        [
+          "Jubaea\n\nJubaea is a genus of palms with one species, Jubaea chilensis or Jubaea spectabilis, commonl",
+          0.007555739022791386
+        ],
+        [
+          "Evolution Without Evidence\n\nEvolution Without Evidence: Charles Darwin and \"The Origin of Species\" i",
+          0.1837254762649536
+        ],
+        [
+          "St Chad's Church, Shrewsbury\n\nSt Chad's Church occupies a prominent position in Shrewsbury, the coun",
+          0.05537368357181549
+        ],
+        [
+          "Blending inheritance\n\nBlending inheritance is an obsolete theory in biology from the 19th century. T",
+          0.1271565556526184
+        ],
+        [
+          "Sebright chicken\n\nThe Sebright (IPA: ) is a British breed of bantam chicken. It is a true bantam \u2013 a",
+          0.13556361198425293
+        ],
+        [
+          "East Falkland\n\nEast Falkland () is the largest island of the Falklands in the South Atlantic, having",
+          0.006299202796071768
+        ],
+        [
+          "San Lorenzo Island (Peru)\n\nSan Lorenzo Island is the largest island of Peru. The island is in the Pa",
+          0.0023250984959304333
+        ],
+        [
+          "History of plant systematics\n\nThe history of plant systematics\u2014the biological classification of plan",
+          0.09478339552879333
+        ],
+        [
+          "Domestication of animals\n\nThe domestication of animals is the mutual relationship between non-human ",
+          0.0978575348854065
+        ],
+        [
+          "Stazione Zoologica Anton Dohrn\n\nThe Stazione Zoologica Anton Dohrn is a research institute in Naples",
+          0.07253243029117584
+        ],
+        [
+          "Shrewsbury\n\nShrewsbury is the county town of Shropshire, a county of England. It is located 9 miles ",
+          0.043330542743206024
+        ],
+        [
+          "Darwin Day\n\nDarwin Day is a celebration to commemorate the birthday of Charles Darwin on 12 February",
+          0.13407137989997864
+        ],
+        [
+          "General Biology/Introduction to Evolution\n\nEvolution is the process of change in all forms of life o",
+          0.1780344694852829
+        ],
+        [
+          "Modern synthesis (20th century)\n\nThe modern synthesis was the early 20th-century synthesis of Charle",
+          0.1789940595626831
+        ],
+        [
+          "Agnosticism\n\nAgnosticism is the view or belief that the existence of God, of the divine or the super",
+          0.0678769201040268
+        ],
+        [
+          "Darwin\u2013Wedgwood family\n\nThe Darwin\u2013Wedgwood family are members of two connected families, each noted",
+          0.12504354119300842
+        ],
+        [
+          "Graft-chimaera\n\nIn horticulture, a graft-chimaera may arise in grafting at the point of contact betw",
+          0.11784645915031433
+        ],
+        [
+          "Jean Albert Gaudry\n\nJean Albert Gaudry (16 September 1827 \u2013 27 November 1908) was a French geologist",
+          0.0869811549782753
+        ],
+        [
+          "Deepak Chopra\n\nDeepak Chopra (; ; born October 22, 1946) is an Indian-American author and alternativ",
+          0.020955104380846024
+        ],
+        [
+          "Parapatric speciation\n\nIn parapatric speciation, two subpopulations of a species evolve reproductive",
+          0.10856133699417114
+        ],
+        [
+          "On the Origin of Species\n\nOn the Origin of Species is the famous book by Charles Darwin. It gave evi",
+          0.20397193729877472
+        ],
+        [
+          "Raymattja Marika\n\nRaymattja Marika , also known as Gunutjpitt Gunuwanga, (1959 \u2013 11 May 2008) was a ",
+          0.027039365842938423
+        ],
+        [
+          "Avalon explosion\n\nThe Avalon explosion, named from the Precambrian fauna of the Avalon Peninsula, is",
+          0.0779956579208374
+        ],
+        [
+          "Egg of Columbus\n\nAn egg of Columbus or Columbus's egg ( ) refers to a brilliant idea or discovery th",
+          0.06507883220911026
+        ],
+        [
+          "Downe Scout Activity Centre\n\nDowne Scout Activity Centre is one of the National Scout Activity Centr",
+          0.031038418412208557
+        ],
+        [
+          "Falkland steamer duck\n\nThe Falkland steamer duck (Tachyeres brachypterus) is a species of flightless",
+          0.0381789393723011
+        ],
+        [
+          "Annelid\n\nThe annelids (Annelida , from Latin ', \"little ring\"), also known as the segmented worms, a",
+          0.02279064618051052
+        ],
+        [
+          "Blindness in animals\n\nVisual perception in animals plays an important role in the animal kingdom, mo",
+          0.04080091416835785
+        ],
+        [
+          "Cambridge Philosophical Society\n\nThe Cambridge Philosophical Society (CPS) is a scientific society a",
+          0.06370150297880173
+        ],
+        [
+          "Watchmaker analogy\n\nThe watchmaker analogy or watchmaker argument is a teleological argument which s",
+          0.11957642436027527
+        ],
+        [
+          "Pete Stark\n\nFortney Hillman Stark Jr. (November 11, 1931 \u2013 January 24, 2020), known as Pete Stark, w",
+          0.0060273692943155766
+        ],
+        [
+          "Carnivorous plant\n\nCarnivorous plants are plants that derive some or most of their nutrients from tr",
+          0.06706610321998596
+        ],
+        [
+          "Human vestigiality\n\nIn the context of human evolution, human vestigiality involves those traits occu",
+          0.10033601522445679
+        ],
+        [
+          "Robert FitzRoy\n\nVice-Admiral Robert FitzRoy (5 July 1805 \u2013 30 April 1865) was an English officer of ",
+          0.07823240011930466
+        ],
+        [
+          "Evolution of eusociality\n\nEusociality evolved repeatedly in different orders of animals, particularl",
+          0.08254870027303696
+        ],
+        [
+          "Grose Valley\n\nThe Grose Valley is a rugged valley in the Blue Mountains, New South Wales, Australia.",
+          0.0062634688802063465
+        ],
+        [
+          "Outcrossing\n\nOut-crossing or out-breeding is the technique of crossing between different breeds. Thi",
+          0.05219263583421707
+        ],
+        [
+          "James Francis Stephens\n\nJames Francis Stephens (16 September 1792 \u2013 22 December 1852) was an English",
+          0.09122921526432037
+        ],
+        [
+          "Scientific racism\n\nScientific racism, sometimes termed biological racism, is the pseudoscientific be",
+          0.08916676789522171
+        ],
+        [
+          "Grigory Gurev\n\nGrigory Abramovich Gurev (; 1891\u20131978) was a Soviet philosopher, popularizer of anti-",
+          0.09409001469612122
+        ],
+        [
+          "John A. Pollock (professor)\n\nJohn A. Pollock, is a Full Professor of Biological Science at Duquesne ",
+          0.05849398672580719
+        ],
+        [
+          "Secondary sex characteristic\n\nSecondary sex characteristics are features which make it possible to t",
+          0.0725732296705246
+        ],
+        [
+          "Bioaerosol\n\nBioaerosols (short for biological aerosols) are a subcategory of particles released from",
+          0.045586515218019485
+        ],
+        [
+          "Samuel Butler (novelist)\n\nSamuel Butler (4 December 1835 \u2013 18 June 1902) was an English novelist and",
+          0.07871872931718826
+        ],
+        [
+          "Origins of Falkland Islanders\n\nFalkland Islanders (also called \"Kelpers\" or \"Falklanders\") derive fr",
+          0.029843054711818695
+        ],
+        [
+          "Samuel Butler (schoolmaster)\n\nSamuel Butler FRS (30 January 1774 \u2013 4 December 1839) was an English c",
+          0.0670923963189125
+        ],
+        [
+          "St. Elmo's fire\n\nSt. Elmo's fire\u2014also called Witchfire or Witch's Fire\u2014is a weather phenomenon in wh",
+          0.03333064913749695
+        ],
+        [
+          "Mo'orea\n\nMoorea ( or ; ), also spelled Moorea, is a volcanic island in French Polynesia. It is one o",
+          0.04188220202922821
+        ],
+        [
+          "University of Southampton\n\nThe University of Southampton (abbreviated as Soton in post-nominal lette",
+          0.0020638362038880587
+        ],
+        [
+          "Charles Darwin University\n\nCharles Darwin University (CDU) is an Australian public university with a",
+          0.07061777263879776
+        ],
+        [
+          "Desmodium tweedyi\n\nDesmodium tweedyi is an herbaceous flowering plant in the pea family native to no",
+          0.023122580721974373
+        ],
+        [
+          "History of zoology through 1859\n\nThe history of zoology before Charles Darwin's 1859 theory of evolu",
+          0.17388497292995453
+        ],
+        [
+          "Deathbed conversion\n\nA deathbed conversion is the adoption of a particular religious faith shortly b",
+          0.01973562501370907
+        ],
+        [
+          "Young Einstein\n\nYoung Einstein is a 1988 Australian comedy film written, produced, directed by and s",
+          0.02481989376246929
+        ],
+        [
+          "Comparative psychology\n\nComparative psychology refers to the scientific study of the behavior and me",
+          0.08501604944467545
+        ],
+        [
+          "Devonport, Plymouth\n\nDevonport ( ), formerly named Plymouth Dock or just Dock, is a district of Plym",
+          0.006417938508093357
+        ],
+        [
+          "Conscience\n\nConscience is a cognitive process that elicits emotion and rational associations based o",
+          0.04259181767702103
+        ],
+        [
+          "Navidad Formation\n\nNavidad Formation () is a marine Neogene sedimentary formation located in Central",
+          0.07434198260307312
+        ],
+        [
+          "List of last words\n\nA person's last words, their final articulated words stated prior to death or as",
+          0.06140027567744255
+        ],
+        [
+          "James Manby Gully\n\nJames Manby Gully (14 March 1808 \u2013 1883) was a Victorian medical doctor, well kno",
+          0.07068748772144318
+        ],
+        [
+          "Adam Rutherford\n\nAdam David Rutherford (born 1975) is a British geneticist and science populariser. ",
+          0.09347690641880035
+        ],
+        [
+          "Abrolhos Marine National Park\n\nThe Abrolhos Marine National Park ( ) is a national park that was est",
+          0.042376477271318436
+        ],
+        [
+          "Struggle for existence\n\nThe concept of the struggle for existence (or struggle for life) concerns th",
+          0.13492153584957123
+        ],
+        [
+          "Kin selection\n\nKin selection is the evolutionary strategy that favours the reproductive success of a",
+          0.12423181533813477
+        ],
+        [
+          "Yawn\n\nA yawn is a reflex. It involves a large, long taking in of air, the stretching of eardrums as ",
+          0.04268353804945946
+        ],
+        [
+          "Planet Earth/7e. Darwin and the Struggle for Existence.\n\nNatural Selection.\nA little tombstone sits ",
+          0.15114107728004456
+        ],
+        [
+          "Appendix (anatomy)\n\nThe appendix (or vermiform appendix; also cecal [or caecal] appendix; vermix; or",
+          0.010616350919008255
+        ],
+        [
+          "Floral symmetry\n\nFloral symmetry describes whether, and how, a flower, in particular its perianth, c",
+          0.008582847192883492
+        ],
+        [
+          "Cape Horn\n\nCape Horn (, ) is the southernmost headland of the Tierra del Fuego archipelago of southe",
+          0.017853952944278717
+        ],
+        [
+          "Social effects of evolutionary theory\n\nThe social effects of evolutionary thought have been consider",
+          0.14902660250663757
+        ],
+        [
+          "Phylogenetic tree\n\nA phylogenetic tree (also phylogeny or evolutionary tree ) is a branching diagram",
+          0.13058874011039734
+        ],
+        [
+          "William Erasmus Darwin\n\nWilliam Erasmus Darwin (27 December 18398 September 1914) was the first-born",
+          0.1303701251745224
+        ],
+        [
+          "Natural Theology or Evidences of the Existence and Attributes of the Deity\n\nNatural Theology or Evid",
+          0.11136399954557419
+        ],
+        [
+          "William Emerson Ritter\n\nWilliam Emerson Ritter (November 21, 1856 \u2013 January 10, 1944) was an America",
+          0.07522006332874298
+        ],
+        [
+          "Bipedalism\n\nBipedalism is a form of terrestrial locomotion where a tetrapod moves by means of its tw",
+          0.04402748495340347
+        ],
+        [
+          "General Biology/Genetics/Inheritance\n\nCharles Darwin, for all he contributed to the science of biolo",
+          0.12075208127498627
+        ],
+        [
+          "Charles Darwin, Northern Territory\n\nCharles Darwin is an eastern suburb in the city of Darwin, in th",
+          0.09311278909444809
+        ],
+        [
+          "Brian Houghton Hodgson\n\nBrian Houghton Hodgson (1 February 1800 or more likely 1801 \u2013 23 May 1894) w",
+          0.1012059897184372
+        ],
+        [
+          "Serra da Tiririca State Park\n\nThe Serra da Tiririca State Park () is a state park in the state of Ri",
+          0.042581476271152496
+        ],
+        [
+          "Anecdotal cognitivism\n\nAnecdotal cognitivism is a method of research using anecdotal, and anthropomo",
+          0.1431872546672821
+        ],
+        [
+          "Domestication\n\nDomestication is a sustained multi-generational relationship in which humans assume a",
+          0.11300846934318542
+        ],
+        [
+          "Introduction to Paleoanthropology/Darwinian Thought\n\nPre-Darwinian Thoughts on Evolution.\nThroughout",
+          0.16768206655979156
+        ],
+        [
+          "Adam Sedgwick\n\nAdam Sedgwick (; 22 March 1785 \u2013 27 January 1873) was a British geologist and Anglica",
+          0.10548833012580872
+        ],
+        [
+          "Reseda (plant)\n\nReseda , also known as the mignonette , is a genus of fragrant herbaceous plants nat",
+          0.024639450013637543
+        ],
+        [
+          "Psychology of dance\n\nThe psychology of dance is the set of mental states associated with dancing and",
+          0.0205221064388752
+        ],
+        [
+          "List of Assassin's Creed characters\n\nThe \"Assassin's Creed\" media franchise, which primarily consist",
+          0.004620379768311977
+        ],
+        [
+          "Monte Sarmiento\n\nMonte Sarmiento is a pyramidal peak with a glaciated saddle-shaped summit located w",
+          0.025176383554935455
+        ],
+        [
+          "Mahmut Tolon\n\nDr. Tolon is a farmer, physician and demographer. He was born on 22 July 1950 in Istan",
+          0.019646812230348587
+        ],
+        [
+          "Barnacle\n\nBarnacles are a type of arthropod constituting the subclass Cirripedia in the subphylum Cr",
+          0.02038932591676712
+        ],
+        [
+          "Ovulatory shift hypothesis\n\nThe ovulatory shift hypothesis holds that women experience evolutionaril",
+          0.05247822403907776
+        ],
+        [
+          "Taxonomy (biology)\n\nIn biology, taxonomy () is the scientific study of naming, defining (circumscrib",
+          0.08309082686901093
+        ],
+        [
+          "John Beard (embryologist)\n\nJohn Beard (11 November 1858 \u2013 24 November 1924) was a Scottish embryolog",
+          0.0874333381652832
+        ],
+        [
+          "Ascension Parish Burial Ground\n\nThe Ascension Parish Burial Ground, formerly known as the burial gro",
+          0.05962430685758591
+        ],
+        [
+          "Wikibooks:Reading room/Archives/2006/December\n\nIs there a local wiki viewer?\nIs there a program that",
+          0.032079555094242096
+        ],
+        [
+          "Animal Behavior/Population Genetics\n\n\"Nature abhors perpetual self-fertilization\"\u2014Charles Darwin in ",
+          0.09758153557777405
+        ],
+        [
+          "Scalesia pedunculata\n\nScalesia pedunculata is a flowering plant species in the family Asteraceae, gr",
+          0.051652975380420685
+        ],
+        [
+          "Personality psychology\n\nPersonality psychology is a branch of psychology that examines personality a",
+          0.06043774262070656
+        ],
+        [
+          "Lactation\n\nLactation describes the secretion of milk from the mammary glands and the period of time ",
+          0.03804495930671692
+        ],
+        [
+          "Georges-Louis Leclerc, Comte de Buffon\n\nGeorges-Louis Leclerc, Comte de Buffon (7 September 1707 \u2013 1",
+          0.1043260246515274
+        ],
+        [
+          "Aristotle's biology\n\nAristotle's biology is the theory of biology, grounded in systematic observatio",
+          0.10069134831428528
+        ],
+        [
+          "Jean Louis Armand de Quatrefages de Br\u00e9au\n\nJean Louis Armand de Quatrefages de Br\u00e9au (10 February 18",
+          0.0972367599606514
+        ],
+        [
+          "Sandra Herbert\n\nSandra Herbert \"n\u00e9e\" Swanson (born April 10, 1942 in Chicago) is an American histori",
+          0.12062926590442657
+        ],
+        [
+          "Influences on Karl Marx\n\nInfluences on Karl Marx are generally thought to have been derived from thr",
+          0.05880074203014374
+        ],
+        [
+          "Patrick Matthew\n\nPatrick Matthew (20 October 1790 \u2013 8 June 1874) was a Scottish grain merchant, frui",
+          0.15658241510391235
+        ],
+        [
+          "An Essay on the Principle of Population\n\nThe book An Essay on the Principle of Population was first ",
+          0.10268405079841614
+        ],
+        [
+          "Georges-Louis Leclerc, Comte de Buffon\n\nGeorges-Louis Leclerc, Comte de Buffon (; 7 September 1707 \u2013",
+          0.09268420189619064
+        ],
+        [
+          "Evolutionary medicine\n\nEvolutionary medicine or Darwinian medicine is the application of modern evol",
+          0.11181912571191788
+        ],
+        [
+          "Commemoration of Charles Darwin\n\nCommemoration of Charles Darwin began with geographical features na",
+          0.1212686076760292
+        ],
+        [
+          "History of zoology (1859\u2013present)\n\nThis article considers the history of zoology since the theory of",
+          0.20060518383979797
+        ],
+        [
+          "Harald H\u00f8ffding\n\nHarald H\u00f8ffding (11 March 1843 \u2013 2 July 1931) was a Danish philosopher and theologi",
+          0.0981348305940628
+        ],
+        [
+          "Comparative cognition\n\nComparative cognition is the comparative study of the mechanisms and origins ",
+          0.08658280223608017
+        ],
+        [
+          "History of the Falkland Islands\n\nThe history of the Falkland Islands () goes back at least five hund",
+          0.028710322454571724
+        ],
+        [
+          "IB Biology/Study Guide\n\nBiotechnology.\nBlock 1B.\nPCR\nPCR, or Polymerase Chain Reaction, was develope",
+          0.04796475172042847
+        ],
+        [
+          "English Pouter\n\nThe English Pouter is a breed of fancy pigeon developed over many years of selective",
+          0.0870283991098404
+        ],
+        [
+          "Chromatophore\n\nChromatophores are cells that produce color, of which many types are pigment-containi",
+          0.05610213056206703
+        ],
+        [
+          "Drosera rotundifolia\n\nDrosera rotundifolia, the round-leaved sundew, roundleaf sundew, or common sun",
+          0.008021768182516098
+        ],
+        [
+          "Von Baer's laws (embryology)\n\nVon Baer's laws of embryology (or laws of development) are four rules ",
+          0.12987209856510162
+        ],
+        [
+          "Path integration\n\nPath integration is the method thought to be used by animals for dead reckoning.\nH",
+          0.06320111453533173
+        ],
+        [
+          "Shrewsbury Unitarian Church\n\nShrewsbury Unitarian Church is a Grade II listed building situated on t",
+          0.04311651736497879
+        ],
+        [
+          "Fancy pigeon\n\nFancy pigeon refers to any breed of domestic pigeon, which is a domesticated form of t",
+          0.08126156032085419
+        ],
+        [
+          "Khoisan\n\nThe Khoisan is the name for two peoples of Southern Africa: the San and the Khoikhoi. The S",
+          0.08465845882892609
+        ],
+        [
+          "University of Edinburgh\n\nThe University of Edinburgh (, ; abbreviated as Edin. in post-nominals) is ",
+          0.03582898527383804
+        ],
+        [
+          "Gradualism\n\nGradualism is a process of change by gradual, slow stages. In politics, it is the opposi",
+          0.05898071080446243
+        ],
+        [
+          "Johan Lange\n\nJohan Martin Christian Lange (20 March 1818 \u2013 3 April 1898) was a prominent Danish bota",
+          0.08130267262458801
+        ],
+        [
+          "Lamarckism\n\nLamarckism, also known as Lamarckian inheritance or neo-Lamarckism, is the notion that a",
+          0.13576330244541168
+        ],
+        [
+          "University of Cambridge\n\nThe University of Cambridge is a public collegiate research university in C",
+          0.05125770717859268
+        ],
+        [
+          "Livingston Island\n\nLivingston Island (Russian name \"Smolensk\", ) is an Antarctic island in the South",
+          0.02049499750137329
+        ],
+        [
+          "Pablo Eduardo\n\nPablo Eduardo is a Bolivian sculptor. He creates a wide variety of sculptures for man",
+          0.029510177671909332
+        ],
+        [
+          "American Philosophical Society\n\nThe American Philosophical Society (APS), founded in 1743 in Philade",
+          0.03264644369482994
+        ],
+        [
+          "Henry Festing Jones\n\nHenry Festing Jones (30 January 1851 \u2013 23 October 1928) was an English solicito",
+          0.08457526564598083
+        ],
+        [
+          "Nikolai Cholodny\n\nMykola Hryhorovych Kholodny (; 22 June 1882 \u2013 4 May 1953) was an influential micro",
+          0.08574613928794861
+        ],
+        [
+          "Phylogenetic inertia\n\nPhylogenetic inertia or phylogenetic constraint refers to the limitations on t",
+          0.12780357897281647
+        ],
+        [
+          "Cleatham Hall, Lincolnshire\n\nCleatham Hall is an English country house located near Manton in Lincol",
+          0.023192401975393295
+        ],
+        [
+          "Coevolution\n\nIn biology, coevolution occurs when two or more species reciprocally affect each other'",
+          0.14616665244102478
+        ],
+        [
+          "Coloration evidence for natural selection\n\nAnimal coloration provided important early evidence for e",
+          0.1607210636138916
+        ],
+        [
+          "Fisherian runaway\n\nFisherian runaway or runaway selection is a sexual selection mechanism proposed b",
+          0.12887471914291382
+        ],
+        [
+          "Neutral mutation\n\nNeutral mutations are changes in DNA sequence that are neither beneficial nor detr",
+          0.113739013671875
+        ],
+        [
+          "Interesting social sciences/Theory of interrelation between social conflict and social control\n\nThe ",
+          0.04546940326690674
+        ],
+        [
+          "Josiah C. Nott\n\nJosiah Clark Nott (March 31, 1804March 31, 1873) was an American surgeon and anthrop",
+          0.07880814373493195
+        ],
+        [
+          "Pain in invertebrates\n\nPain in invertebrates is a contentious issue. Although there are numerous def",
+          0.05286657065153122
+        ],
+        [
+          "Group selection\n\nGroup selection is a proposed mechanism of evolution in which natural selection act",
+          0.09082357585430145
+        ],
+        [
+          "Artificial selection\n\nArtificial selection is the intentional breeding of plants or animals. It mean",
+          0.11908256262540817
+        ],
+        [
+          "Wallerawang\n\nWallerawang is a small township in the Central Tablelands of New South Wales, Australia",
+          0.0733589231967926
+        ],
+        [
+          "Downe Bank\n\nDowne Bank is a nature reserve owned and managed by the Kent Wildlife Trust in the North",
+          0.09336528182029724
+        ],
+        [
+          "Hotel Villavicencio\n\nThe Hotel Villavicencio is a historic resort hotel northwest of Mendoza, Argent",
+          0.032430343329906464
+        ],
+        [
+          "Rapid plant movement\n\nRapid plant movement means quick movement of plant structures, usually under a",
+          0.06437717378139496
+        ],
+        [
+          "Biologist\n\nA biologist is a scientist who conducts research in biology. Biologists are interested in",
+          0.17018209397792816
+        ],
+        [
+          "Parson-naturalist\n\nA parson-naturalist was a cleric (a \"parson\", strictly defined as a country pries",
+          0.12956467270851135
+        ],
+        [
+          "Eastern wolf\n\nThe eastern wolf (Canis lycaon or Canis lupus lycaon or Canis rufus lycaon) also known",
+          0.015080797486007214
+        ],
+        [
+          "Glenridding House\n\nGlenridding House is a Regency era building in Glenridding on Ullswater, construc",
+          0.062174320220947266
+        ],
+        [
+          "Nyctinasty\n\nIn plant biology, nyctinasty is the circadian rhythm-based nastic movement of higher pla",
+          0.019322872161865234
+        ],
+        [
+          "Variorum\n\nA variorum, short for \"(editio) cum notis variorum\", is a work that collates all known var",
+          0.05698000639677048
+        ],
+        [
+          "Charles Darwin and the Tree of Life\n\nCharles Darwin and the Tree of Life is a 2009 television docume",
+          0.12608614563941956
+        ],
+        [
+          "Interesting social sciences/My theory of interrelations between social conflict and social control\n\n",
+          0.04820947349071503
+        ],
+        [
+          "Selective breeding\n\nSelective breeding (also called artificial selection) is the process by which hu",
+          0.13982293009757996
+        ],
+        [
+          "Transmutation of species\n\nTransmutation of species and transformism are unproven 18th and 19th-centu",
+          0.17160630226135254
+        ],
+        [
+          "Common descent\n\nCommon descent is a concept in evolutionary biology applicable when one species is t",
+          0.12481530010700226
+        ],
+        [
+          "Andre the Giant Has a Posse\n\nAndre the Giant Has a Posse is a street art campaign based on a design ",
+          -0.009772397577762604
+        ],
+        [
+          "Psychological nativism\n\nIn psychology, nativism is a theory that says that most basic skills are har",
+          0.112925685942173
+        ],
+        [
+          "Atoll\n\nAn atoll is a kind of island. It is made when a coral reef forms around an island that sinks ",
+          0.07638400793075562
+        ],
+        [
+          "Mockingbird\n\nMockingbirds are a group of New World passerine birds from the family Mimidae. They are",
+          0.088642418384552
+        ],
+        [
+          "James Burnett, Lord Monboddo\n\nJames Burnett, Lord Monboddo (baptised 25 October 1714; died 26 May 17",
+          0.11658403277397156
+        ],
+        [
+          "Sawyers Hall College\n\nSawyers Hall College of Sport and Science (formerly known as The Hedley Walter",
+          0.013734030537307262
+        ],
+        [
+          "Bioluminescence\n\nBioluminescence is the production and emission of light by living organisms. It is ",
+          0.047749411314725876
+        ],
+        [
+          "Tom Lewis (author)\n\nThomas Anthony Lewis, OAM (born 1958) is an Australian author, popular military ",
+          0.057951271533966064
+        ],
+        [
+          "The Genetic Basis of Evolutionary Change\n\nThe Genetic Basis of Evolutionary Change is a book by Rich",
+          0.1361062228679657
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Charles Darwin wrote On the Origin of Species.",
+          "sent_idx": 0,
+          "sent": "One notable work of Charles Darwin is \"On the Origin of Species,\" published in 1859."
+        },
+        {
+          "fact": "On the Origin of Species was published in 1859.",
+          "sent_idx": 0,
+          "sent": "One notable work of Charles Darwin is \"On the Origin of Species,\" published in 1859."
+        },
+        {
+          "fact": "The theory of evolution by natural selection revolutionized the field of biology.",
+          "sent_idx": 1,
+          "sent": "This groundbreaking book introduced the theory of evolution by natural selection, revolutionizing the field of biology and laying the foundation for modern evolutionary theory."
+        },
+        {
+          "fact": "Modern evolutionary theory was laid by the theory of evolution by natural selection.",
+          "sent_idx": 1,
+          "sent": "This groundbreaking book introduced the theory of evolution by natural selection, revolutionizing the field of biology and laying the foundation for modern evolutionary theory."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Charles Darwin wrote On the Origin of Species.",
+          "sent_idx": 0,
+          "sent": "One notable work of Charles Darwin is \"On the Origin of Species,\" published in 1859.",
+          "status": "Supported",
+          "max_sim": 0.7915084362030029,
+          "avg_topk_sim": 0.7723670601844788,
+          "topk_sents": [
+            [
+              "\\nIn 1858 Charles Darwin and Alfred Russel Wallace published a new evolutionary theory, explained in detail in Darwin\\'s \"On the Origin of Species\" (1859).",
+              0.7915084362030029
+            ],
+            [
+              "28 March 1859, with his manuscript for the book well under way, Darwin wrote to Lyell offering the suggested publisher John Murray assurances \"That I do not discuss origin of man\".\\nIn the final chapter of \"On the Origin of Species\", \"Recapitulation and Conclusion\", Darwin briefly highlights the human implications of his theory:\\n\"In the distant future I see open fields for far more important researches.",
+              0.7808873653411865
+            ],
+            [
+              "Darwin\\'s book introduced the scientific theory that populations evolve over the course of generations through a process of natural selection.",
+              0.7664040327072144
+            ],
+            [
+              "Darwin was struck by Thomas Robert Malthus\\' phrase \"struggle for existence\" used of warring human tribes.\\nSeveral writers anticipated evolutionary aspects of Darwin\\'s theory, and in the third edition of \"On the Origin of Species\" published in 1861 Darwin named those he knew about in an introductory appendix, \"An Historical Sketch of the Recent Progress of Opinion on the Origin of Species\", which he expanded in later editions.\\nIn 1813, William Charles Wells read before the Royal Society essays assuming that there had been evolution of humans, and recognising the principle of natural selection.",
+              0.7637020945549011
+            ],
+            [
+              "Thomas Henry Huxley said in his essay on the reception of \"On the Origin of Species\":\\nNatural selection.\\nThe biogeographical patterns Charles Darwin observed in places such as the Gal\u00e1pagos Islands during the second voyage of HMS \"Beagle\" caused him to doubt the fixity of species, and in 1837 Darwin started the first of a series of secret notebooks on transmutation.",
+              0.759333074092865
+            ]
+          ],
+          "entailment_score": 1.0
+        },
+        {
+          "claim": "On the Origin of Species was published in 1859.",
+          "sent_idx": 0,
+          "sent": "One notable work of Charles Darwin is \"On the Origin of Species,\" published in 1859.",
+          "status": "Supported",
+          "max_sim": 0.7854592800140381,
+          "avg_topk_sim": 0.7500861883163452,
+          "topk_sents": [
+            [
+              "\\nIn 1858 Charles Darwin and Alfred Russel Wallace published a new evolutionary theory, explained in detail in Darwin\\'s \"On the Origin of Species\" (1859).",
+              0.7854592800140381
+            ],
+            [
+              "Humboldt died in 1859, sixth months before the first edition of \"On the Origin of Species\" was published.",
+              0.7539606094360352
+            ],
+            [
+              "Darwin also began work on a short abstract summarising his theory, which he would publish in 1859 as \"On the Origin of Species\".\\n1859\u20131930s: Darwin and his legacy.\\nBy the 1850s, whether or not species evolved was a subject of intense debate, with prominent scientists arguing both sides of the issue.",
+              0.7453128695487976
+            ],
+            [
+              "28 March 1859, with his manuscript for the book well under way, Darwin wrote to Lyell offering the suggested publisher John Murray assurances \"That I do not discuss origin of man\".\\nIn the final chapter of \"On the Origin of Species\", \"Recapitulation and Conclusion\", Darwin briefly highlights the human implications of his theory:\\n\"In the distant future I see open fields for far more important researches.",
+              0.7404047250747681
+            ],
+            [
+              "Although he published a number of important works during his lifetime, he is best known for \"The Origin of Species\" (1859).",
+              0.7252936363220215
+            ]
+          ],
+          "entailment_score": 1.0
+        },
+        {
+          "claim": "The theory of evolution by natural selection revolutionized the field of biology.",
+          "sent_idx": 1,
+          "sent": "This groundbreaking book introduced the theory of evolution by natural selection, revolutionizing the field of biology and laying the foundation for modern evolutionary theory.",
+          "status": "Supported",
+          "max_sim": 0.771190345287323,
+          "avg_topk_sim": 0.7369604706764221,
+          "topk_sents": [
+            [
+              "During the 1930s and 1940s population genetics became integrated with other biological fields, resulting in a widely applicable theory of evolution that encompassed much of biology\u2014the modern synthesis.\\nFollowing the establishment of evolutionary biology, studies of mutation and genetic diversity in natural populations, combined with biogeography and systematics, led to sophisticated mathematical and causal models of evolution.",
+              0.771190345287323
+            ],
+            [
+              "The \"Theory of Evolution\" had profound effect on all other branches of science as well.",
+              0.739144504070282
+            ],
+            [
+              "The publication of Charles Darwin\\'s \"On the Origin of Species\" fundamentally transformed the discussion over biological origins.",
+              0.7337841987609863
+            ],
+            [
+              "Darwin\\'s theory of natural selection unified biology, and he unalterably changed the world.",
+              0.7266097664833069
+            ],
+            [
+              "Debate over Darwin\\'s work led to the rapid acceptance of the general concept of evolution, but the specific mechanism he proposed, natural selection, was not widely accepted until it was revived by developments in biology that occurred during the 1920s through the 1940s.",
+              0.7140734195709229
+            ]
+          ],
+          "entailment_score": 1.0
+        },
+        {
+          "claim": "Modern evolutionary theory was laid by the theory of evolution by natural selection.",
+          "sent_idx": 1,
+          "sent": "This groundbreaking book introduced the theory of evolution by natural selection, revolutionizing the field of biology and laying the foundation for modern evolutionary theory.",
+          "status": "Supported",
+          "max_sim": 0.7668157815933228,
+          "avg_topk_sim": 0.7390016317367554,
+          "topk_sents": [
+            [
+              "With the development of the modern evolutionary synthesis in the 1930s and 1940s, Darwin\\'s concept of evolutionary adaptation through natural selection became central to modern evolutionary theory, and it has now become the unifying concept of the life sciences.\\nSummary of Darwin\\'s theory.\\nDarwin\\'s theory of evolution is based on key facts and the inferences drawn from them, which biologist Ernst Mayr summarised as follows:\\nBackground.\\nDevelopments before Darwin\\'s theory.\\nIn later editions of the book, Darwin traced evolutionary ideas as far back as Aristotle; the text he cites is a summary by Aristotle of the ideas of the earlier Greek philosopher Empedocles.",
+              0.7668157815933228
+            ],
+            [
+              "Darwin\\'s theory of evolution by natural selection, with its tree-like model of branching common descent, has become the unifying theory of the life sciences.",
+              0.739220380783081
+            ],
+            [
+              "Text: Development of Darwin\\'s theory\\n\\nFollowing the inception of Charles Darwin\\'s theory of natural selection in 1838",
+              0.7321867942810059
+            ],
+            [
+              "Text: History of evolutionary thought\\n\\nEvolutionary thought",
+              0.730088472366333
+            ],
+            [
+              "\\nIn 1858 Charles Darwin and Alfred Russel Wallace published a new evolutionary theory, explained in detail in Darwin\\'s \"On the Origin of Species\" (1859).",
+              0.7266966700553894
+            ]
+          ],
+          "entailment_score": 1.0
+        }
+      ]
+    }
+  }
+]

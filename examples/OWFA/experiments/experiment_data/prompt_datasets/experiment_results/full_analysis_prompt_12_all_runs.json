@@ -1,0 +1,3635 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 12,
+      "run_id": 0,
+      "timestamp": "2025-10-24T14:39:16.809173",
+      "prompt_data": {
+        "id": 86,
+        "query_category": "Arts",
+        "query_subcategory": "Literature",
+        "topic": "Harry Potter",
+        "template": "In what year was {topic} first released or published?",
+        "prompt": "In what year was Harry Potter first released or published?"
+      },
+      "prompt_hash": "9ef12dc1f3aab18d23c7fc66d8bd3720"
+    },
+    "system_performance": {
+      "total_runtime": 87.94999051094055,
+      "answer_generation_runtime": 0.14662814140319824,
+      "alignment_consistency_scoring_runtime": 48.67181686684489,
+      "bm25_scoring_sorting_runtime": 0.010844822973012924,
+      "document_retrieval_merging_runtime": 0.31985937245190144,
+      "entity_based_doc_filtering_runtime": 38.645186468958855,
+      "entity_extraction_runtime": 0.010820990428328514,
+      "loading_resources_runtime": 6.897635539993644,
+      "maximal_span_matching_runtime": 0.24671916291117668,
+      "tokenize_answer_runtime": 0.0003431122750043869,
+      "fact_runtime": 0.2064516544342041,
+      "halluc_runtime": 31.215843677520752,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Harry Potter was first published in 1997.\n",
+      "entities": [
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "Harry Potter",
+          "PERSON"
+        ],
+        [
+          "first",
+          "ORDINAL"
+        ],
+        [
+          "1997",
+          "DATE"
+        ]
+      ],
+      "matched_docs_count": 276,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 1,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Lord Voldemort\n\nLord Voldemort ( , in the films) is a sobriquet for Tom Marvolo Riddle, a character ",
+          0.11391431093215942
+        ],
+        [
+          "Harry Potter and the Goblet of Fire\n\nHarry Potter and the Goblet of Fire is a fantasy novel written ",
+          0.1257895827293396
+        ],
+        [
+          "A Very Potter Sequel\n\nA Very Potter Sequel (often shortened to AVPS) is a musical with music and lyr",
+          0.10076968371868134
+        ],
+        [
+          "Cliff Wright (illustrator)\n\nCliff Wright (Newhaven, 24 October 1963) is an artist, book illustrator ",
+          0.11127946525812149
+        ],
+        [
+          "Richard Strange\n\nRichard \"Kid\" Strange (born January 1951) is an English writer, actor, musician, an",
+          0.00874782633036375
+        ],
+        [
+          "Cher Winters\n\nCher McQueen (also Winters) is a fictional character from the Channel 4 soap opera \"Ho",
+          -0.014938976615667343
+        ],
+        [
+          "Alfred Enoch\n\nAlfred Lewis Enoch (born 2 December 1988) is a British-Brazilian actor. He is best kno",
+          0.04955963417887688
+        ],
+        [
+          "Children of Blood and Bone\n\nChildren of Blood and Bone is a 2018 young adult fantasy novel by Nigeri",
+          0.052440498024225235
+        ],
+        [
+          "The Big Bang Theory\n\nThe Big Bang Theory is an American television sitcom created by Chuck Lorre and",
+          -0.00274153845384717
+        ],
+        [
+          "Richard Hurst\n\nRichard Hurst is a British writer and director of comedy, theatre and television.\nBio",
+          0.06364527344703674
+        ],
+        [
+          "Julie Christie\n\nJulie Frances Christie (born 14 April 1940) is a British actress. An icon of the Swi",
+          0.06117333099246025
+        ],
+        [
+          "Harry Potter and the Deathly Hallows \u2013 Part 1\n\nHarry Potter and the Deathly Hallows \u2013 Part 1 is a 20",
+          0.08863960206508636
+        ],
+        [
+          "Chaim Topol\n\nChaim Topol (; September 9, 1935 \u2013 March 8, 2023), also spelled Haym Topol, mononymousl",
+          0.024469178169965744
+        ],
+        [
+          "Gerhard Maria Wagner\n\nGerhard Maria Wagner (born 17 July 1954, Wartberg ob der Aist, Austria) is an ",
+          -0.02405056729912758
+        ],
+        [
+          "Clachaig Inn\n\nThe Clachaig Inn is a hotel and pub in Glen Coe, Lochaber, Highland, Scotland. It is p",
+          0.031536415219306946
+        ],
+        [
+          "Harry Potter and the Half-Blood Prince (film)\n\nHarry Potter and the Half-Blood Prince is a 2009 fant",
+          0.09103162586688995
+        ],
+        [
+          "Philip Treacy\n\nPhilip Anthony Treacy (born 26 May 1967) is an Irish haute couture milliner, or hat d",
+          0.040808312594890594
+        ],
+        [
+          "Attack on Titan (film)\n\nis a 2015 Japanese post-apocalyptic action film based on the manga of the sa",
+          0.00855056382715702
+        ],
+        [
+          "Equus (play)\n\nEquus is a play by Peter Shaffer written in 1973, telling the story of a psychiatrist ",
+          0.0032960306853055954
+        ],
+        [
+          "Frank W. Ockenfels III\n\nFrank W. Ockenfels III (referred to professionally as Frank Ockenfels 3) is ",
+          0.044057149440050125
+        ],
+        [
+          "Wizarding World\n\nThe Wizarding World (previously known as J. K. Rowling's Wizarding World) is a fant",
+          0.11440098285675049
+        ],
+        [
+          "38th Saturn Awards\n\nThe 38th Saturn Awards, honoring the best in science fiction, fantasy and horror",
+          0.055681318044662476
+        ],
+        [
+          "Eddie Redmayne\n\nEdward John David Redmayne (; born 6 January 1982) is an English actor. Known primar",
+          0.049878060817718506
+        ],
+        [
+          "Black Park\n\nBlack Park is a country park in Wexham, Buckinghamshire, England to the north of the A41",
+          0.026486102491617203
+        ],
+        [
+          "Bonnie Wright\n\nBonnie Francesca Wright (born 17 February 1991) is an English actress, filmmaker, and",
+          0.08925989270210266
+        ],
+        [
+          "Canadian Journey\n\nCanadian Journey is the sixth series of banknotes of the Canadian dollar designed ",
+          0.021506018936634064
+        ],
+        [
+          "Jim Broadbent\n\nJames Broadbent (born 24 May 1949) is an English actor. A graduate of the London Acad",
+          0.05661068856716156
+        ],
+        [
+          "List of Harry Potter cast members\n\nThis is a list of \"Harry Potter\" cast members who portrayed or vo",
+          0.08230066299438477
+        ],
+        [
+          "Harry Potter and the Philosopher's Stone (soundtrack)\n\nThe soundtrack to Harry Potter and the Philos",
+          0.10013947635889053
+        ],
+        [
+          "Evanna Lynch\n\nEvanna Patricia Lynch (born 16 August 1991) is an Irish actress and activist. She is b",
+          0.06112693250179291
+        ],
+        [
+          "Daniel Radcliffe\n\nDaniel Jacob Radcliffe (born 23 July 1989) is an English actor. He rose to fame at",
+          0.09217030555009842
+        ],
+        [
+          "Glen Coe\n\nGlen Coe ( ) is a glen of volcanic origins, in the Highlands of Scotland. It lies in the n",
+          -0.0297064408659935
+        ],
+        [
+          "Harry Potter and the Goblet of Fire (film)\n\nHarry Potter and the Goblet of Fire is a 2005 fantasy fi",
+          0.10382290184497833
+        ],
+        [
+          "Beauty and the Beast (2017 film)\n\nBeauty and the Beast is a 2017 American musical romantic fantasy f",
+          0.03942479193210602
+        ],
+        [
+          "The Bone Season\n\nThe Bone Season is a supernatural dystopian novel by British writer Samantha Shanno",
+          0.04405178874731064
+        ],
+        [
+          "Shipping (fandom)\n\nShipping (derived from the word \"relationship\") is the desire by followers of a f",
+          0.012540260329842567
+        ],
+        [
+          "Fox Theater, Westwood Village\n\nThe Fox Theatre, Westwood Village, also known as the Fox Village Thea",
+          -0.007706751581281424
+        ],
+        [
+          "Terry Gilliam's unrealized projects\n\nDuring his long career, American-born British film director Ter",
+          0.05330287665128708
+        ],
+        [
+          "Mike Newell (director)\n\nMichael Cormac Newell (born 28 March 1942) is an English film and television",
+          0.07066680490970612
+        ],
+        [
+          "List of former Universal's Islands of Adventure attractions\n\nThis is a list of former attractions at",
+          0.04796091467142105
+        ],
+        [
+          "James Phelps (actor)\n\nJames Andrew Eric Phelps (born 25 February 1986) is an English actor. He is kn",
+          0.07770343124866486
+        ],
+        [
+          "Ministry of Magic\n\nThe Ministry of Magic is the government of the Magical community of Britain in J.",
+          0.08888247609138489
+        ],
+        [
+          "The Secret Garden (1949 film)\n\nThe Secret Garden is a 1949 American drama film. It is the second scr",
+          0.0373552106320858
+        ],
+        [
+          "Alex the Astronaut\n\nAlexandra Lynn (born 3 March 1995), known professionally as Alex the Astronaut, ",
+          0.011203048750758171
+        ],
+        [
+          "A Series of Unfortunate Events (TV series)\n\nA Series of Unfortunate Events is an American black come",
+          0.038114678114652634
+        ],
+        [
+          "Fantasy literature\n\nFantasy literature is literature set in an imaginary universe, often but not alw",
+          0.07804840058088303
+        ],
+        [
+          "Grey School of Wizardry\n\nThe Grey School of Wizardry is a school of occult magic that draws heavily ",
+          0.07974319159984589
+        ],
+        [
+          "Tom Ackerley\n\nThomas Ackerley (born 1 January 1990) is a British film producer, actor, and former as",
+          0.06998303532600403
+        ],
+        [
+          "Nigel Kneale\n\nThomas Nigel Kneale (28 April 1922\u00a0\u2013 29 October 2006) was a Manx screenwriter who wrot",
+          0.06246590614318848
+        ],
+        [
+          "Robbie Coltrane\n\nAnthony Robert McMillan (30 March 195014 October 2022), known professionally as Rob",
+          0.03622565418481827
+        ],
+        [
+          "Hubert Gagnon\n\nHubert Gagnon (September 29, 1947 \u2013 June 7, 2020) was a Canadian actor from Quebec. H",
+          0.013873059302568436
+        ],
+        [
+          "David Heyman\n\nDavid Jonathan Heyman (born 26 July 1961) is a British film producer and the founder o",
+          0.09687227010726929
+        ],
+        [
+          "Edward Randell\n\nEdward Keith Randell (born 2 July 1988) is an English musician and actor, who is per",
+          0.06881381571292877
+        ],
+        [
+          "Green brothers\n\nThe Green brothers, John (born 1977) and Hank (born 1980), are two American entrepre",
+          0.043005041778087616
+        ],
+        [
+          "Luke Youngblood\n\nLuke Youngblood (born 12 June 1986) is a British actor. He is known for playing Ben",
+          0.021679304540157318
+        ],
+        [
+          "Treehouse of Horror XXI\n\n\"Treehouse of Horror XXI\" is the fourth episode of the twenty-second season",
+          0.018189186230301857
+        ],
+        [
+          "Katie Leung\n\nKatie Leung (born 8 August 1987; ) is a Scottish actress. Initially famous for playing ",
+          0.051867272704839706
+        ],
+        [
+          "Gay characters in fiction\n\nGay is a term that primarily refers to a homosexual person or the trait o",
+          0.019336111843585968
+        ],
+        [
+          "Catherine Brunet\n\nCatherine Brunet (born 30 October 1990 in Terrebonne, Quebec) is a Canadian actres",
+          0.03855316340923309
+        ],
+        [
+          "Emily Watson\n\nEmily Margaret Watson (born 14 January 1967) is an English actress. She began her care",
+          0.04686493054032326
+        ],
+        [
+          "Danielle Graham\n\nDanielle McGimsie Graham (born 1980) is a Canadian entertainment reporter, best kno",
+          0.02254251204431057
+        ],
+        [
+          "Hooky (webcomic)\n\nHooky is a fantasy adventure webcomic written and illustrated by Spanish author M\u00ed",
+          0.060486502945423126
+        ],
+        [
+          "United Kingdom\n\nThe United Kingdom of Great Britain and Northern Ireland, commonly known as the Unit",
+          0.03566889464855194
+        ],
+        [
+          "Back to the Pilot\n\n\"Back to the Pilot\" is the fifth episode of the tenth season of the animated come",
+          0.006181488744914532
+        ],
+        [
+          "Million Dollar Arm\n\nMillion Dollar Arm is a 2014 American biographical sports drama film directed by",
+          0.00067954882979393
+        ],
+        [
+          "James Newton Howard\n\nJames Newton Howard (born June 9, 1951) is an American film composer, music pro",
+          0.06633193790912628
+        ],
+        [
+          "Public image of Vladimir Putin\n\nThe public image of Vladimir Putin concerns the image of Vladimir Pu",
+          -0.01909583993256092
+        ],
+        [
+          "Major film studios\n\nMajor film studios are production and distribution companies that release a subs",
+          0.017242038622498512
+        ],
+        [
+          "David Bradley (English actor)\n\nDavid John Bradley (born 17 April 1942) is a British actor. He is kno",
+          0.04538125544786453
+        ],
+        [
+          "Pinewood Studios\n\nPinewood Studios is a British film and television studio located in the village of",
+          0.0028883563354611397
+        ],
+        [
+          "List of awards and nominations received by Jason Isaacs\n\nJason Isaacs has been the recipient of vari",
+          0.07560236006975174
+        ],
+        [
+          "Vampire Academy (film)\n\nVampire Academy is a 2014 fantasy comedy horror film directed by Mark Waters",
+          0.036171380430459976
+        ],
+        [
+          "History of fantasy\n\nElements of the supernatural and the fantastic were an element of literature fro",
+          0.07589022815227509
+        ],
+        [
+          "Memory erasure\n\nMemory erasure is the selective artificial removal of memories or associations from ",
+          0.0019020354375243187
+        ],
+        [
+          "Stephen Fry\n\nStephen John Fry (born 24 August 1957) is an English actor, broadcaster, comedian, dire",
+          0.046719010919332504
+        ],
+        [
+          "Species description\n\nA species description is a formal scientific description of a newly encountered",
+          0.02938081882894039
+        ],
+        [
+          "List of fictional musteloids\n\nThe following list of fictional musteloids is subsidiary to the list o",
+          0.055902499705553055
+        ],
+        [
+          "Film adaptation\n\nA film adaptation is the transfer of a work or story, in whole or in part, to a fea",
+          0.04282749071717262
+        ],
+        [
+          "Jessie Cave\n\nJessica Alice Cave Lloyd (born 5 May 1987) is an English actress, comedian and cartooni",
+          0.06595814228057861
+        ],
+        [
+          "Warner Bros. Studio Tours\n\nWarner Bros. Studio Tours are a pair of public attractions owned and run ",
+          0.0020742779597640038
+        ],
+        [
+          "Veronica Mars\n\nVeronica Mars is an American teen noir mystery drama television series created by scr",
+          0.012538855895400047
+        ],
+        [
+          "Mino Caprio\n\nGuglielmo \"Mino\" Caprio (born 17 November 1955) is an Italian actor and voice actor.\nBi",
+          0.019961979240179062
+        ],
+        [
+          "Harry Potter and the Prisoner of Azkaban (film)\n\nHarry Potter and the Prisoner of Azkaban is a 2004 ",
+          0.09126119315624237
+        ],
+        [
+          "Michael Goldenberg\n\nMichael Goldenberg (born January 18, 1965) is an American playwright, screenwrit",
+          0.10889887809753418
+        ],
+        [
+          "David Copperfield (1999 film)\n\nDavid Copperfield is a two-part BBC television drama adaptation of Ch",
+          0.08036955446004868
+        ],
+        [
+          "Spanish dialects and varieties\n\nSome of the regional varieties of the Spanish language are quite div",
+          -0.018218446522951126
+        ],
+        [
+          "Alessio Puccio\n\nAlessio Puccio (born 1 June 1986) is an Italian voice actor.\nBiography.\nPuccio often",
+          0.055608708411455154
+        ],
+        [
+          "Tom Felton\n\nThomas Andrew Felton (born 22 September 1987) is an English actor best known for playing",
+          0.09069964289665222
+        ],
+        [
+          "Magician (fantasy)\n\nA magician, also known as an enchanter/enchantress, mage, magic-user, archmage, ",
+          0.08847087621688843
+        ],
+        [
+          "Harry Potter influences and analogues\n\nWriter J. K. Rowling cites several writers as influences in h",
+          0.1236058920621872
+        ],
+        [
+          "The Last Airbender\n\nThe Last Airbender is a 2010 American action-adventure fantasy film written, co-",
+          0.011374815367162228
+        ],
+        [
+          "Stormbreaker (film)\n\nStormbreaker (titled Alex Rider: Operation Stormbreaker in the United States) i",
+          0.03218785673379898
+        ],
+        [
+          "Scotch Plains-Fanwood High School\n\nScotch Plains-Fanwood High School (or SPFHS) is a comprehensive r",
+          0.014331767335534096
+        ],
+        [
+          "Harry Potter\n\nHarry Potter is a series of seven fantasy novels written by British author J. K. Rowli",
+          0.15233555436134338
+        ],
+        [
+          "J. K. Rowling\n\nJoanne Rowling ( \"rolling\"; born 31 July 1965), also known by her pen name J.\u00a0K. Rowl",
+          0.1417633295059204
+        ],
+        [
+          "Holly\n\nIlex (), or holly, is a genus of over 570 species of flowering plants in the family Aquifolia",
+          0.011569078080356121
+        ],
+        [
+          "Muggle\n\nIn J. K. Rowling's \"Harry Potter\" series, a Muggle () is a person who lacks any sort of magi",
+          0.0691862478852272
+        ],
+        [
+          "Harry Potter (film series)\n\nHarry Potter is a film series based on the eponymous novels by J. K. Row",
+          0.12872883677482605
+        ],
+        [
+          "Beatrice Masini\n\nBeatrice Masini (April 1, 1962, in Milan) is an Italian writer, journalist and tran",
+          0.0974726602435112
+        ],
+        [
+          "John Granger\n\nJohn Granger is a speaker and writer whose principal focus is the intersection of lite",
+          0.089347243309021
+        ],
+        [
+          "Oliver Watts\n\nOliver Watts is an Australian artist, lecturer and theorist.\nBiography.\nWatts was born",
+          0.06809376180171967
+        ],
+        [
+          "Manjul Publishing House Pvt. Ltd.\n\nManjul Publishing House Pvt. Ltd (also known as Manjul Publicatio",
+          0.10591083019971848
+        ],
+        [
+          "Legal disputes over the Harry Potter series\n\nSince first coming to wide notice in the late 1990s, th",
+          0.12412984669208527
+        ],
+        [
+          "John Hurt\n\nSir John Vincent Hurt (22 January 1940 \u2013 25 January 2017) was an English actor whose care",
+          0.049223821610212326
+        ],
+        [
+          "Devon Murray\n\nDevon Michael Murray (born 28 October 1988) is an Irish actor, best known for playing ",
+          0.05765576660633087
+        ],
+        [
+          "Rubeus Hagrid\n\nRubeus Hagrid () is a fictional character in the \"Harry Potter\" book series written b",
+          0.08864836394786835
+        ],
+        [
+          "Stress Relief (The Office)\n\n\"Stress Relief\" is a two-part episode of the American comedy television ",
+          -0.020435160025954247
+        ],
+        [
+          "A Very Potter Senior Year\n\nA Very Potter Senior Year (often shortened to AVPSY) is a musical written",
+          0.105084627866745
+        ],
+        [
+          "The Burns and the Bees\n\n\"The Burns and the Bees\" is the eighth episode of the twentieth season of th",
+          0.001303916797041893
+        ],
+        [
+          "Heat (1986 film)\n\nHeat is a 1986 American neo-noir dramatic action thriller film about an ex-mercena",
+          0.013544565066695213
+        ],
+        [
+          "Rose Matafeo\n\nRose Catherine Lettitia Matafeo (; born 25 February 1992) is a New Zealand comedian, a",
+          0.0067167263478040695
+        ],
+        [
+          "GWR 4900 Class\n\nThe Great Western Railway 4900 Class or Hall Class is a class of 4-6-0 mixed-traffic",
+          0.0010539069771766663
+        ],
+        [
+          "Disney anthology television series\n\nThe Walt Disney Company has produced an anthology television ser",
+          0.023690717294812202
+        ],
+        [
+          "Fantastic Beasts and Where to Find Them\n\nFantastic Beasts and Where to Find Them (often referred to ",
+          0.11320337653160095
+        ],
+        [
+          "Domhnall Gleeson\n\nDomhnall Gleeson (; born 12 May 1983) is an Irish actor and screenwriter. He is th",
+          0.04760035127401352
+        ],
+        [
+          "The Magical Worlds of Harry Potter\n\nThe Magical Worlds of Harry Potter: A Treasury of Myths, Legends",
+          0.13098382949829102
+        ],
+        [
+          "Hogwarts Legacy\n\nHogwarts Legacy is a 2023 action role-playing game developed by Avalanche Software ",
+          0.11364346742630005
+        ],
+        [
+          "Matthew Lewis (actor)\n\nMatthew David Lewis (born 27 June 1989) is an English actor. He is best known",
+          0.07988818734884262
+        ],
+        [
+          "Melissa Anelli\n\nMelissa Anelli (born December 27, 1979) is an American author and webmistress. She i",
+          0.1129431501030922
+        ],
+        [
+          "Harry Potter and the Cursed Child\n\nHarry Potter and the Cursed Child is a play written by Jack Thorn",
+          0.08651335537433624
+        ],
+        [
+          "Warner Bros. Studios, Leavesden\n\nWarner Bros. Studios, Leavesden is an studio complex in Leavesden i",
+          0.032252371311187744
+        ],
+        [
+          "Eurovision Young Musicians 2018\n\nThe Eurovision Young Musicians 2018 was the nineteenth edition of t",
+          0.009419607929885387
+        ],
+        [
+          "Tie-in\n\nA tie-in work is a work of fiction or other product based on a media property such as a film",
+          0.047833509743213654
+        ],
+        [
+          "The Fabulous Baker Boys\n\nThe Fabulous Baker Boys is a 1989 American romantic comedy-drama musical fi",
+          -0.012633027508854866
+        ],
+        [
+          "List of events held at Warner Bros. Movie World\n\nThe following is a list of events that have been he",
+          0.03512122482061386
+        ],
+        [
+          "Heyday Films\n\nHeyday Films Ltd. is a British film studio founded in 1996 by producer David Heyman in",
+          0.11923477798700333
+        ],
+        [
+          "Harry Potter and the Chamber of Secrets (film)\n\nHarry Potter and the Chamber of Secrets is a 2002 fa",
+          0.10527382791042328
+        ],
+        [
+          "Child actor\n\nThe term child actor or child actress is generally applied to a child acting on stage o",
+          0.009713927283883095
+        ],
+        [
+          "Laura Boccanera\n\nLaura Boccanera (born September 13, 1961) is an Italian voice actress.\nBiography.\nB",
+          0.02145497128367424
+        ],
+        [
+          "Harry Potter Fan Zone\n\nHarry Potter Fan Zone is an Australian \"Harry Potter\" fansite created in 2003",
+          0.10804550349712372
+        ],
+        [
+          "Parodies of Harry Potter\n\nThe immense popularity and wide recognition of J. K. Rowling's Harry Potte",
+          0.12266187369823456
+        ],
+        [
+          "Magical objects in Harry Potter\n\nThe following is a list of magical objects used in the fictional un",
+          0.0755528137087822
+        ],
+        [
+          "Beard Liberation Front\n\nThe Beard Liberation Front (BLF) is a British interest group which campaigns",
+          0.02404884621500969
+        ],
+        [
+          "&quot;Weird Al&quot; Yankovic\n\nAlfred Matthew \"Weird Al\" Yankovic ( ; born October 23, 1959) is an A",
+          0.0005519869737327099
+        ],
+        [
+          "Robin Williams\n\nRobin McLaurin Williams (July 21, 1951August 11, 2014) was an American actor and com",
+          0.0228438563644886
+        ],
+        [
+          "Matthew Vines\n\nMatthew Vines (born March 9, 1990) is an LGBT activist, known for the viral YouTube v",
+          0.04155547544360161
+        ],
+        [
+          "Jim Salvati\n\nJim Salvati (born 1957) is an American painter of contemporary figurative fine art. Sal",
+          0.057297635823488235
+        ],
+        [
+          "List of film sequels by box-office performance\n\nThis is a list of film sequels and their performance",
+          0.05849085748195648
+        ],
+        [
+          "James and Oliver Phelps\n\nJames Andrew Eric Phelps and Oliver Martyn John Phelps (born 25 February 19",
+          0.07835835218429565
+        ],
+        [
+          "Crown Duel\n\nCrown Duel is a 2002 young adult fantasy novel written by American author Sherwood Smith",
+          0.04725545272231102
+        ],
+        [
+          "Warner Bros.\n\nWarner Bros. Entertainment Inc. (commonly known as Warner Bros. or abbreviated as WB) ",
+          0.030252564698457718
+        ],
+        [
+          "The Turn (film)\n\nThe Turn is a 2012 short film, written and directed by Christian Krohn. It stars Ja",
+          0.06539151072502136
+        ],
+        [
+          "Peacock (streaming service)\n\nPeacock is an American over-the-top video streaming service owned and o",
+          0.012073162943124771
+        ],
+        [
+          "Johnny Ace Palmer\n\nJohnny Ace Palmer is an American close-up magician. He is famous within the world",
+          0.005726381205022335
+        ],
+        [
+          "Thomas Brezina\n\nThomas C. Brezina (born 30 January 1963) is an Austrian writer of children's books a",
+          0.03119840659201145
+        ],
+        [
+          "Harry Potter and the Methods of Rationality\n\nHarry Potter and the Methods of Rationality (HPMOR) is ",
+          0.11774247139692307
+        ],
+        [
+          "Cinema of the United Kingdom\n\nThe United Kingdom has had a significant film industry for over a cent",
+          0.06302216649055481
+        ],
+        [
+          "Laura Hamilton\n\nLaura Jane Hamilton (born 24 April 1982) is an English television presenter, propert",
+          0.013913990929722786
+        ],
+        [
+          "Christ Church, Oxford\n\nChrist Church (, the temple or house, \"\u00e6d\u0113s\", of Christ, and thus sometimes k",
+          0.04644065350294113
+        ],
+        [
+          "MuggleNet\n\nMuggleNet is the Internet's oldest and largest \"Harry Potter\" and Wizarding World fansite",
+          0.10637331008911133
+        ],
+        [
+          "The Ordinary Boys\n\nThe Ordinary Boys are an English indie rock band from Worthing, West Sussex. Orig",
+          0.003790734801441431
+        ],
+        [
+          "Three Witches\n\nThe Three Witches, also known as the Weird Sisters or Wayward Sisters, are characters",
+          0.029919736087322235
+        ],
+        [
+          "Rob Knox\n\nRobert Arthur Knox (21 August 1989 \u2013 24 May 2008) was an English actor who portrayed the c",
+          0.02940116450190544
+        ],
+        [
+          "S\u00f8ren Spanning\n\nS\u00f8ren Spanning (30 May 1951 \u2013 12 February 2020) was a Danish actor.\nLife and career.",
+          0.047367557883262634
+        ],
+        [
+          "Emma Thompson on screen and stage\n\nBritish actress Dame Emma Thompson has appeared in many films, te",
+          0.05706578865647316
+        ],
+        [
+          "Jaana Kapari-Jatta\n\nJaana Marjatta Kapari-Jatta (born 19 May 1955, in Turku) is a Finnish translator",
+          0.09145708382129669
+        ],
+        [
+          "Penelope (given name)\n\nPenelope is a female given name. People named Penelope include Pen\u00e9lope Cruz ",
+          0.019603068009018898
+        ],
+        [
+          "Wizarding World Digital\n\nWizarding World Digital is a digital publishing, e-commerce, entertainment ",
+          0.11355364322662354
+        ],
+        [
+          "Harry Potter and the Philosopher's Stone (film)\n\nHarry Potter and the Philosopher's Stone (released ",
+          0.12158287316560745
+        ],
+        [
+          "Paradise (Slow Club album)\n\nParadise is the second studio album by English folk pop duo Slow Club. I",
+          0.03808455541729927
+        ],
+        [
+          "Samantha Morton\n\nSamantha Jane Morton (born 13 May 1977) is an English actress and director. Known f",
+          0.033861249685287476
+        ],
+        [
+          "The Rua\n\nThe Rua are an Irish/British family pop-rock band from Windsor, England. The band consists ",
+          0.005649578291922808
+        ],
+        [
+          "Julie Walters\n\nDame Julia Mary Walters (born 22 February 1950), known professionally as Julie Walter",
+          0.048514608293771744
+        ],
+        [
+          "US History/Keywords6\n\nFirst Bush.\n&lt;br&gt;\nSaddam's Insane&lt;br&gt;\nKuwait&lt;br&gt;\n\"19th Provin",
+          0.008201895281672478
+        ],
+        [
+          "Harry Potter and the Order of the Phoenix (film)\n\nHarry Potter and the Order of the Phoenix is a 200",
+          0.1037517637014389
+        ],
+        [
+          "AEC Regent III RT\n\nThe AEC Regent III RT was one of the variants of the AEC Regent III. It was a dou",
+          0.009308536536991596
+        ],
+        [
+          "List of awards and nominations received by Imelda Staunton\n\nImelda Staunton is an English actress wh",
+          0.016412213444709778
+        ],
+        [
+          "Production of Harry Potter and the Deathly Hallows\n\nProduction of \"Harry Potter and the Deathly Hall",
+          0.08958034217357635
+        ],
+        [
+          "Scholastic Corporation\n\nScholastic Corporation is an American multinational publishing, education, a",
+          0.0715366080403328
+        ],
+        [
+          "Dumbledore's Army\n\nDumbledore's Army (or D.A. for short) is a fictional student organisation in J. K",
+          0.06939080357551575
+        ],
+        [
+          "Geraldine Somerville\n\nGeraldine Margaret Agnew-Somerville (born 19 May 1967) is an Irish actress. Sh",
+          0.05289021134376526
+        ],
+        [
+          "Christian views on magic\n\nChristian views on magic vary widely among denominations and among individ",
+          0.016578491777181625
+        ],
+        [
+          "Merchant Taylors' Hall, London\n\nThe Merchant Taylors' Hall, London is the seat of the Worshipful Com",
+          -0.01175960898399353
+        ],
+        [
+          "Bloodlines of Salem\n\nBloodlines of Salem was a Salt Lake City-based family-history group in the Unit",
+          0.01862318068742752
+        ],
+        [
+          "Warner Bros. Studio Tour London \u2013 The Making of Harry Potter\n\nWarner Bros. Studio Tour London \u2013 The ",
+          0.06315714120864868
+        ],
+        [
+          "The Stoned Age\n\nThe Stoned Age is a 1994 American comedy film directed by James Melkonian, following",
+          0.00945115927606821
+        ],
+        [
+          "25 Days of Christmas\n\nFreeform's 25 Days of Christmas is an American annual seasonal event of Christ",
+          0.01894211582839489
+        ],
+        [
+          "Kelly Macdonald\n\nKelly Macdonald (born 23 February 1976) is a Scottish actress. Known for her perfor",
+          0.02411920391023159
+        ],
+        [
+          "Ellie Darcey-Alden\n\nEllie May Darcey-Alden (born 4 September 1999) is an English-American actress. S",
+          0.04925556108355522
+        ],
+        [
+          "Lochaber High School\n\nLochaber High School is a six-year comprehensive secondary school located in t",
+          0.05608508735895157
+        ],
+        [
+          "Palitchoke Ayanaputra\n\nPalitchoke Ayanaputra (; ; born August 9, 1984) is a Thai singer.\nBiography.\n",
+          0.06505409628152847
+        ],
+        [
+          "James and Oliver Phelps\n\nJames Andrew Eric \"Jaime\" Phelps and Oliver Martyn John Phelps (born 25 Feb",
+          0.07418873906135559
+        ],
+        [
+          "Jany Temime\n\nJany Temime is a French costume designer. She is best known for her work on the final s",
+          0.08682399988174438
+        ],
+        [
+          "List of former Universal Studios Florida attractions\n\nThis is a list of former Universal Studios Flo",
+          0.03275785595178604
+        ],
+        [
+          "Miriam Margolyes\n\nMiriam Margolyes ( ; born 18 May 1941) is a British-Australian actress, writer, po",
+          0.06032899022102356
+        ],
+        [
+          "Tansel Akzeybek\n\nTansel Akzeybek (born 1978) is a German operatic tenor of Turkish descent.\nLife.\nAk",
+          -0.005794846918433905
+        ],
+        [
+          "Wonder Woman 1984\n\nWonder Woman 1984 (also known as WW84) is a 2020 American superhero film based on",
+          0.03635139763355255
+        ],
+        [
+          "The Tales of Beedle the Bard\n\nThe Tales of Beedle the Bard is a book of children's stories by the au",
+          0.09610980749130249
+        ],
+        [
+          "Alfonso Cuar\u00f3n\n\nAlfonso Cuar\u00f3n Orozco ( , ; born 28 November 1961) is a Mexican filmmaker. He is kno",
+          0.06329416483640671
+        ],
+        [
+          "Josh Herdman\n\nJoshua Colin M. Herdman (born 26 March 1987) is an English actor and mixed martial art",
+          0.06848690658807755
+        ],
+        [
+          "Hogwarts Express (Universal Orlando Resort)\n\nThe Hogwarts Express is an broad gauge cable railway, p",
+          0.07121427357196808
+        ],
+        [
+          "David Holmes (actor)\n\nDavid Holmes (born 1981) is a British podcast host and former actor and stunt ",
+          0.0819222629070282
+        ],
+        [
+          "Binge Mode\n\nBinge Mode is a pop culture podcast produced by The Ringer. It is hosted by the website'",
+          0.04180416464805603
+        ],
+        [
+          "Penny Arcade\n\nPenny Arcade is a webcomic focused on video games and video game culture, written by J",
+          0.04832370579242706
+        ],
+        [
+          "Sluts of Trust\n\nSluts of Trust are a two-piece rock outfit from Glasgow, Scotland, originally compri",
+          0.0063562169671058655
+        ],
+        [
+          "USA Network\n\nUSA Network (simply USA) is an American basic cable television channel owned by the NBC",
+          0.006929105147719383
+        ],
+        [
+          "Cultural Anthropology/Play, Sport and Arts\n\n=Play=\nChildren and even adults train their bodies and b",
+          0.022181397303938866
+        ],
+        [
+          "Harry Potter fandom\n\n\"Harry Potter\" fandom refers to the community of fans of the \"Harry Potter\" boo",
+          0.13198962807655334
+        ],
+        [
+          "Wizard People, Dear Reader\n\nWizard People, Dear Reader, released in 2004, is an unauthorized alterna",
+          0.11428539454936981
+        ],
+        [
+          "Roger Lloyd-Pack\n\nRoger Anthony Lloyd-Pack (8 February 1944 \u2013 16 January 2014) was an English actor.",
+          0.03847034275531769
+        ],
+        [
+          "Simon Fisher-Becker\n\nSimon Fisher-Becker is a British stage, television and film actor, specialising",
+          0.04202565550804138
+        ],
+        [
+          "The Harry Potter Lexicon\n\nThe Harry Potter Lexicon is a fan-created online encyclopedia of the \"Harr",
+          0.12137839198112488
+        ],
+        [
+          "Freddie Stroma\n\nFrederic Wilhelm C. J. Sj\u00f6str\u00f6m (born 8 January 1987), known professionally as Fredd",
+          0.07246696203947067
+        ],
+        [
+          "Ezra Miller\n\nEzra Matthew Miller (born September 30, 1992) is an American actor. Their feature film ",
+          0.01750149577856064
+        ],
+        [
+          "Fictional universe of Harry Potter\n\nThe fictional universe of British author J. K. Rowling's \"Harry ",
+          0.13651901483535767
+        ],
+        [
+          "Rupert Grint\n\nRupert Alexander Lloyd Grint (; born 24 August 1988) is an English actor. Grint rose t",
+          0.061666786670684814
+        ],
+        [
+          "Draco Malfoy\n\nDraco Lucius Malfoy is a fictional character in J. K. Rowling's \"Harry Potter\" series.",
+          0.07923197001218796
+        ],
+        [
+          "Fiona Shaw\n\nFiona Shaw (born Fiona Mary Wilson; 10 July 1958) is an Irish film and theatre actress. ",
+          0.050388600677251816
+        ],
+        [
+          "List of British films of 2011\n\nThe British film industry produced over four hundred feature films in",
+          0.08051692694425583
+        ],
+        [
+          "IMAX\n\nIMAX is a proprietary system of high-resolution cameras, film formats, film projectors, and th",
+          0.026181716471910477
+        ],
+        [
+          "List of awards and nominations received by J. K. Rowling\n\nJoanne Rowling, known by her pen name J. K",
+          0.12922915816307068
+        ],
+        [
+          "David Brett\n\nDavid Brett is an English actor, singer and arranger. He was one of the original member",
+          0.06707257777452469
+        ],
+        [
+          "Places in Harry Potter\n\nJ. K. Rowling's \"Harry Potter\" universe contains numerous settings for the e",
+          0.08409541845321655
+        ],
+        [
+          "Oliver Phelps (actor)\n\nOliver Martyn John Phelps (born 25 February 1986) is an English actor. He is ",
+          0.078157439827919
+        ],
+        [
+          "Lego Harry Potter\n\nLego \"Harry Potter\" is a Lego theme based on the films of the \"Harry Potter\" seri",
+          0.09682819992303848
+        ],
+        [
+          "My Immortal (fan fiction)\n\nMy Immortal is a work of Harry Potter fanfiction known for being badly re",
+          0.08458694815635681
+        ],
+        [
+          "Michael Gambon\n\nSir Michael John Gambon CBE (born 19 October 1940) is an Irish-born British actor wi",
+          0.017494598403573036
+        ],
+        [
+          "Harry Potter and the Deathly Hallows \u2013 Part 2\n\nHarry Potter and the Deathly Hallows \u2013 Part 2 is a 20",
+          0.08685611188411713
+        ],
+        [
+          "Cartoon Network (Indian TV channel)\n\nCartoon Network (often abbreviated as CN) is an Indian cable an",
+          0.022509273141622543
+        ],
+        [
+          "Warner Bros. Pictures\n\nWarner Bros. Pictures is an American film production and distribution company",
+          0.07769706100225449
+        ],
+        [
+          "Solihull\n\nSolihull (, or ) is a market town, and seat of the wider Metropolitan Borough of Solihull ",
+          -0.0026896516792476177
+        ],
+        [
+          "Terry Pratchett\n\nSir Terence David John Pratchett (28 April 1948 \u2013 12 March 2015) was an English hum",
+          0.09747307002544403
+        ],
+        [
+          "A Very Potter Musical\n\nA Very Potter Musical (originally titled Harry Potter: The Musical and often ",
+          0.09206268191337585
+        ],
+        [
+          "Jackson Bird (author)\n\nJackson Bird is an American vlogger, speaker, LGBTQ advocate, and writer. He ",
+          0.07587388902902603
+        ],
+        [
+          "Fantastic Beasts and Where to Find Them (film)\n\nFantastic Beasts and Where to Find Them is a 2016 fa",
+          0.08605509996414185
+        ],
+        [
+          "Will Theakston\n\nWilliam Theakston (born 4 October 1984) is a former English actor who appeared in th",
+          0.07904308289289474
+        ],
+        [
+          "England\n\nEngland is a country that is part of the United Kingdom. It shares land borders with Wales ",
+          0.03702066093683243
+        ],
+        [
+          "The Wizrd\n\nFuture Hndrxx Presents: The Wizrd (also referred to simply as The Wizrd and stylized as T",
+          0.07256235182285309
+        ],
+        [
+          "The Secrets of Droon\n\nThe Secrets of Droon is a fantasy book series by Tony Abbott aimed at elementa",
+          0.07690650224685669
+        ],
+        [
+          "Harry Potter video games\n\nThe \"Harry Potter\" video games are a series of video games based on the \"H",
+          0.12044829875230789
+        ],
+        [
+          "David Yates\n\nDavid Yates (born 8 October 1963) is an English film director, producer and screenwrite",
+          0.07966221868991852
+        ],
+        [
+          "Religious debates over the Harry Potter series\n\nReligious debates over the \"Harry Potter\" series of ",
+          0.10793647170066833
+        ],
+        [
+          "Emma Watson\n\nEmma Charlotte Duerre Watson (born 15 April 1990) is an English actress and activist. K",
+          0.06985418498516083
+        ],
+        [
+          "Martha Jones\n\nMartha Jones is a fictional character played by Freema Agyeman in the long-running Bri",
+          0.005788257345557213
+        ],
+        [
+          "Cl\u00e9mence Po\u00e9sy\n\nCl\u00e9mence Guichard (born 30 October 1982), known professionally as Cl\u00e9mence Po\u00e9sy (),",
+          0.02780233696103096
+        ],
+        [
+          "Sky Movies 007 HD\n\nSky Movies 007 HD was a premium subscription television movie channel in the Unit",
+          0.04163023829460144
+        ],
+        [
+          "Fantastic Beasts\n\nFantastic Beasts is a film series directed by David Yates, and a spin-off prequel ",
+          0.08440040051937103
+        ],
+        [
+          "Religious debates over the Harry Potter series\n\nReligious debates over the \"Harry Potter\" series of ",
+          0.11093844473361969
+        ],
+        [
+          "Bernard J. Schaffer\n\nBernard J. Schaffer (born 1974) is a police detective, an author, and a former ",
+          0.07070137560367584
+        ],
+        [
+          "Harry Potter and the Deathly Hallows\n\nHarry Potter and the Deathly Hallows is a fantasy novel writte",
+          0.12819111347198486
+        ],
+        [
+          "Harry and the Potters\n\nHarry and the Potters are an American rock band known for spawning the genre ",
+          0.10274598002433777
+        ],
+        [
+          "Kamome Shirahama\n\nis a Japanese freelance manga artist and illustrator. She is best known for her \"W",
+          0.07364826649427414
+        ],
+        [
+          "My Immortal (fan fiction)\n\nMy Immortal is a \"Harry Potter\"-based fan fiction serially published on F",
+          0.10079045593738556
+        ],
+        [
+          "A Celebration of Harry Potter\n\nA Celebration of Harry Potter was an annual three-day weekend event h",
+          0.11813250929117203
+        ],
+        [
+          "Jeremy Silman\n\nJeremy Silman (born August 28, 1954) is an American International Master (IM) of ches",
+          0.08578740060329437
+        ],
+        [
+          "Tim Roth\n\nTimothy Simon Roth (; born 14 May 1961) is an English actor and producer. He began acting ",
+          0.04326504096388817
+        ],
+        [
+          "Lemony Snicket's A Series of Unfortunate Events\n\nLemony Snicket's A Series of Unfortunate Events (al",
+          0.05981578677892685
+        ],
+        [
+          "David Barron (film producer)\n\nDavid Barron is a British film producer, best known for his involvemen",
+          0.08981023728847504
+        ],
+        [
+          "Emma Thompson\n\nDame Emma Thompson (born 15 April 1959) is a British actress and screenwriter. Regard",
+          0.047264669090509415
+        ],
+        [
+          "Harry Potter and the Half-Blood Prince (soundtrack)\n\nHarry Potter and the Half-Blood Prince (Origina",
+          0.0787629783153534
+        ],
+        [
+          "Mark Williams (actor)\n\nMark Williams (born 22 August 1959) is an English actor, comedian, presenter ",
+          0.06394581496715546
+        ],
+        [
+          "Wolfgang Petersen\n\nWolfgang Petersen (14 March 1941 \u2013 12 August 2022) was a German film director, sc",
+          0.020642796531319618
+        ],
+        [
+          "Ms. Marvel (TV series)\n\nMs. Marvel is an American television miniseries created by Bisha K. Ali for ",
+          0.019506871700286865
+        ],
+        [
+          "Ralph Fiennes\n\nRalph Nathaniel Twisleton-Wykeham-Fiennes ( ; born 22 December 1962) is an English ac",
+          0.06008300557732582
+        ],
+        [
+          "Potter Puppet Pals\n\nPotter Puppet Pals is a puppet show web series parodying the \"Harry Potter\" nove",
+          0.09073513001203537
+        ],
+        [
+          "Vittorio Stagni\n\nVittorio Stagni (born December 17, 1937) is an Italian actor and voice actor.\nBiogr",
+          0.030821019783616066
+        ],
+        [
+          "2001 in film\n\nThe year 2001 in film involved some significant events, including the first installmen",
+          0.09843994677066803
+        ],
+        [
+          "Driving Lessons\n\nDriving Lessons is a 2006 British comedy-drama film written and directed by Jeremy ",
+          0.009614391252398491
+        ],
+        [
+          "Tim Keller (pastor)\n\nTimothy J. Keller (born September 23, 1950) is an American pastor, theologian, ",
+          0.03780973330140114
+        ],
+        [
+          "Kazu Kibuishi\n\nKazuhiro \"Kazu\" Kibuishi (born April 8, 1978) is a Japanese-born American graphic nov",
+          0.05861379951238632
+        ],
+        [
+          "John Cleese\n\nJohn Marwood Cleese ( ; born 27 October 1939) is an English actor, comedian, screenwrit",
+          0.04723645746707916
+        ],
+        [
+          "Mark Coulier\n\nMark Coulier (born 1964) is a British make-up artist and prosthetic makeup expert, who",
+          0.06046326458454132
+        ],
+        [
+          "2000s\n\nThe 2000s (pronounced \"two-thousands\"; shortened to the 00s and known as the aughts or nought",
+          0.0485309436917305
+        ],
+        [
+          "Sean Biggerstaff\n\nSean Biggerstaff (born 15 March 1983) is a Scottish actor. He is best known for pl",
+          0.057632870972156525
+        ],
+        [
+          "Magical creatures in Harry Potter\n\nMagical creatures are an aspect of the fictional Wizarding World ",
+          0.11536775529384613
+        ],
+        [
+          "Jeremy Irons\n\nJeremy John Irons (; born 19 September 1948) is an English actor and activist. He is o",
+          0.029178153723478317
+        ],
+        [
+          "Mischief Management\n\nMischief Management, LLC is a company that organizes annual fandom-based confer",
+          0.06482082605361938
+        ],
+        [
+          "List of supporting Harry Potter characters\n\nThe following are supporting characters in the \"Harry Po",
+          0.07975252717733383
+        ],
+        [
+          "Harry Potter Trading Card Game\n\nThe Harry Potter Trading Card Game is an out-of-print collectible ca",
+          0.10609499365091324
+        ],
+        [
+          "Lego Creator (video game)\n\nLego Creator is a sandbox game for Microsoft Windows, which involves buil",
+          0.04176289215683937
+        ],
+        [
+          "Chelsea Fox\n\nChelsea Fox (also Atkins) is a fictional character from the BBC soap opera \"EastEnders\"",
+          -0.002997840754687786
+        ],
+        [
+          "21st-century classical music\n\n21st-century classical music is Western art music in the contemporary ",
+          0.030147215351462364
+        ],
+        [
+          "Chris Columbus (filmmaker)\n\nChris Joseph Columbus (born September 10, 1958) is an American filmmaker",
+          0.09964592754840851
+        ],
+        [
+          "Ohad Shahar\n\nOhad Shahar (; born October 30, 1957) is an Israeli actor and voice actor.\nBiography.\nB",
+          0.016367485746741295
+        ],
+        [
+          "Jason Isaacs\n\nJason Isaacs (born 6 June 1963) is an English actor.\nIsaacs\u2019 film roles include Colone",
+          0.05834183096885681
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Harry Potter was first published in 1997.",
+          "sent_idx": 0,
+          "sent": "Harry Potter was first published in 1997."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Harry Potter was first published in 1997.",
+          "sent_idx": 0,
+          "sent": "Harry Potter was first published in 1997.",
+          "status": "Supported",
+          "max_sim": 0.8173653483390808,
+          "avg_topk_sim": 0.7142505645751953,
+          "topk_sents": [
+            [
+              "The first, \"Harry Potter and the Philosopher\\'s Stone\", was published by Bloomsbury on 26 June 1997.",
+              0.8173653483390808
+            ],
+            [
+              "The second, \"Harry Potter and the Chamber of Secrets\", was published on 2 July 1998.",
+              0.722100555896759
+            ],
+            [
+              "\"Harry Potter and the Half-Blood Prince\" was released in 2009.",
+              0.6950893998146057
+            ],
+            [
+              "Because of time constraints, the date was put back, and \"Harry Potter and the Philosopher\\'s Stone\" was released in the United Kingdom and the United States on 16 November 2001.\\n\"Harry",
+              0.6858952641487122
+            ],
+            [
+              "\"Harry Potter and the Half-Blood Prince\", the series\\' sixth instalment, was released in July 2009.",
+              0.6508024334907532
+            ]
+          ],
+          "entailment_score": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 12,
+      "run_id": 1,
+      "timestamp": "2025-10-24T14:40:44.610439",
+      "prompt_data": {
+        "id": 86,
+        "query_category": "Arts",
+        "query_subcategory": "Literature",
+        "topic": "Harry Potter",
+        "template": "In what year was {topic} first released or published?",
+        "prompt": "In what year was Harry Potter first released or published?"
+      },
+      "prompt_hash": "9ef12dc1f3aab18d23c7fc66d8bd3720"
+    },
+    "system_performance": {
+      "total_runtime": 87.79685091972351,
+      "answer_generation_runtime": 0.13081741333007812,
+      "alignment_consistency_scoring_runtime": 48.16357623785734,
+      "bm25_scoring_sorting_runtime": 0.010909335687756538,
+      "document_retrieval_merging_runtime": 0.3129530046135187,
+      "entity_based_doc_filtering_runtime": 37.8491522166878,
+      "entity_extraction_runtime": 0.010616682469844818,
+      "loading_resources_runtime": 6.9750515799969435,
+      "maximal_span_matching_runtime": 0.23431474529206753,
+      "tokenize_answer_runtime": 0.00041607022285461426,
+      "fact_runtime": 0.19246649742126465,
+      "halluc_runtime": 31.59118366241455,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Harry Potter was first published in 1997.\n",
+      "entities": [
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "Harry Potter",
+          "PERSON"
+        ],
+        [
+          "first",
+          "ORDINAL"
+        ],
+        [
+          "1997",
+          "DATE"
+        ]
+      ],
+      "matched_docs_count": 276,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 1,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Lord Voldemort\n\nLord Voldemort ( , in the films) is a sobriquet for Tom Marvolo Riddle, a character ",
+          0.11391431093215942
+        ],
+        [
+          "Harry Potter and the Goblet of Fire\n\nHarry Potter and the Goblet of Fire is a fantasy novel written ",
+          0.1257895827293396
+        ],
+        [
+          "A Very Potter Sequel\n\nA Very Potter Sequel (often shortened to AVPS) is a musical with music and lyr",
+          0.10076968371868134
+        ],
+        [
+          "Cliff Wright (illustrator)\n\nCliff Wright (Newhaven, 24 October 1963) is an artist, book illustrator ",
+          0.11127946525812149
+        ],
+        [
+          "Richard Strange\n\nRichard \"Kid\" Strange (born January 1951) is an English writer, actor, musician, an",
+          0.00874782633036375
+        ],
+        [
+          "Cher Winters\n\nCher McQueen (also Winters) is a fictional character from the Channel 4 soap opera \"Ho",
+          -0.014938976615667343
+        ],
+        [
+          "Alfred Enoch\n\nAlfred Lewis Enoch (born 2 December 1988) is a British-Brazilian actor. He is best kno",
+          0.04955963417887688
+        ],
+        [
+          "Children of Blood and Bone\n\nChildren of Blood and Bone is a 2018 young adult fantasy novel by Nigeri",
+          0.052440498024225235
+        ],
+        [
+          "The Big Bang Theory\n\nThe Big Bang Theory is an American television sitcom created by Chuck Lorre and",
+          -0.00274153845384717
+        ],
+        [
+          "Richard Hurst\n\nRichard Hurst is a British writer and director of comedy, theatre and television.\nBio",
+          0.06364527344703674
+        ],
+        [
+          "Julie Christie\n\nJulie Frances Christie (born 14 April 1940) is a British actress. An icon of the Swi",
+          0.06117333099246025
+        ],
+        [
+          "Harry Potter and the Deathly Hallows \u2013 Part 1\n\nHarry Potter and the Deathly Hallows \u2013 Part 1 is a 20",
+          0.08863960206508636
+        ],
+        [
+          "Chaim Topol\n\nChaim Topol (; September 9, 1935 \u2013 March 8, 2023), also spelled Haym Topol, mononymousl",
+          0.024469178169965744
+        ],
+        [
+          "Gerhard Maria Wagner\n\nGerhard Maria Wagner (born 17 July 1954, Wartberg ob der Aist, Austria) is an ",
+          -0.02405056729912758
+        ],
+        [
+          "Clachaig Inn\n\nThe Clachaig Inn is a hotel and pub in Glen Coe, Lochaber, Highland, Scotland. It is p",
+          0.031536415219306946
+        ],
+        [
+          "Harry Potter and the Half-Blood Prince (film)\n\nHarry Potter and the Half-Blood Prince is a 2009 fant",
+          0.09103162586688995
+        ],
+        [
+          "Philip Treacy\n\nPhilip Anthony Treacy (born 26 May 1967) is an Irish haute couture milliner, or hat d",
+          0.040808312594890594
+        ],
+        [
+          "Attack on Titan (film)\n\nis a 2015 Japanese post-apocalyptic action film based on the manga of the sa",
+          0.00855056382715702
+        ],
+        [
+          "Equus (play)\n\nEquus is a play by Peter Shaffer written in 1973, telling the story of a psychiatrist ",
+          0.0032960306853055954
+        ],
+        [
+          "Frank W. Ockenfels III\n\nFrank W. Ockenfels III (referred to professionally as Frank Ockenfels 3) is ",
+          0.044057149440050125
+        ],
+        [
+          "Wizarding World\n\nThe Wizarding World (previously known as J. K. Rowling's Wizarding World) is a fant",
+          0.11440098285675049
+        ],
+        [
+          "38th Saturn Awards\n\nThe 38th Saturn Awards, honoring the best in science fiction, fantasy and horror",
+          0.055681318044662476
+        ],
+        [
+          "Eddie Redmayne\n\nEdward John David Redmayne (; born 6 January 1982) is an English actor. Known primar",
+          0.049878060817718506
+        ],
+        [
+          "Black Park\n\nBlack Park is a country park in Wexham, Buckinghamshire, England to the north of the A41",
+          0.026486102491617203
+        ],
+        [
+          "Bonnie Wright\n\nBonnie Francesca Wright (born 17 February 1991) is an English actress, filmmaker, and",
+          0.08925989270210266
+        ],
+        [
+          "Canadian Journey\n\nCanadian Journey is the sixth series of banknotes of the Canadian dollar designed ",
+          0.021506018936634064
+        ],
+        [
+          "Jim Broadbent\n\nJames Broadbent (born 24 May 1949) is an English actor. A graduate of the London Acad",
+          0.05661068856716156
+        ],
+        [
+          "List of Harry Potter cast members\n\nThis is a list of \"Harry Potter\" cast members who portrayed or vo",
+          0.08230066299438477
+        ],
+        [
+          "Harry Potter and the Philosopher's Stone (soundtrack)\n\nThe soundtrack to Harry Potter and the Philos",
+          0.10013947635889053
+        ],
+        [
+          "Evanna Lynch\n\nEvanna Patricia Lynch (born 16 August 1991) is an Irish actress and activist. She is b",
+          0.06112693250179291
+        ],
+        [
+          "Daniel Radcliffe\n\nDaniel Jacob Radcliffe (born 23 July 1989) is an English actor. He rose to fame at",
+          0.09217030555009842
+        ],
+        [
+          "Glen Coe\n\nGlen Coe ( ) is a glen of volcanic origins, in the Highlands of Scotland. It lies in the n",
+          -0.0297064408659935
+        ],
+        [
+          "Harry Potter and the Goblet of Fire (film)\n\nHarry Potter and the Goblet of Fire is a 2005 fantasy fi",
+          0.10382290184497833
+        ],
+        [
+          "Beauty and the Beast (2017 film)\n\nBeauty and the Beast is a 2017 American musical romantic fantasy f",
+          0.03942479193210602
+        ],
+        [
+          "The Bone Season\n\nThe Bone Season is a supernatural dystopian novel by British writer Samantha Shanno",
+          0.04405178874731064
+        ],
+        [
+          "Shipping (fandom)\n\nShipping (derived from the word \"relationship\") is the desire by followers of a f",
+          0.012540260329842567
+        ],
+        [
+          "Fox Theater, Westwood Village\n\nThe Fox Theatre, Westwood Village, also known as the Fox Village Thea",
+          -0.007706751581281424
+        ],
+        [
+          "Terry Gilliam's unrealized projects\n\nDuring his long career, American-born British film director Ter",
+          0.05330287665128708
+        ],
+        [
+          "Mike Newell (director)\n\nMichael Cormac Newell (born 28 March 1942) is an English film and television",
+          0.07066680490970612
+        ],
+        [
+          "List of former Universal's Islands of Adventure attractions\n\nThis is a list of former attractions at",
+          0.04796091467142105
+        ],
+        [
+          "James Phelps (actor)\n\nJames Andrew Eric Phelps (born 25 February 1986) is an English actor. He is kn",
+          0.07770343124866486
+        ],
+        [
+          "Ministry of Magic\n\nThe Ministry of Magic is the government of the Magical community of Britain in J.",
+          0.08888247609138489
+        ],
+        [
+          "The Secret Garden (1949 film)\n\nThe Secret Garden is a 1949 American drama film. It is the second scr",
+          0.0373552106320858
+        ],
+        [
+          "Alex the Astronaut\n\nAlexandra Lynn (born 3 March 1995), known professionally as Alex the Astronaut, ",
+          0.011203048750758171
+        ],
+        [
+          "A Series of Unfortunate Events (TV series)\n\nA Series of Unfortunate Events is an American black come",
+          0.038114678114652634
+        ],
+        [
+          "Fantasy literature\n\nFantasy literature is literature set in an imaginary universe, often but not alw",
+          0.07804840058088303
+        ],
+        [
+          "Grey School of Wizardry\n\nThe Grey School of Wizardry is a school of occult magic that draws heavily ",
+          0.07974319159984589
+        ],
+        [
+          "Tom Ackerley\n\nThomas Ackerley (born 1 January 1990) is a British film producer, actor, and former as",
+          0.06998303532600403
+        ],
+        [
+          "Nigel Kneale\n\nThomas Nigel Kneale (28 April 1922\u00a0\u2013 29 October 2006) was a Manx screenwriter who wrot",
+          0.06246590614318848
+        ],
+        [
+          "Robbie Coltrane\n\nAnthony Robert McMillan (30 March 195014 October 2022), known professionally as Rob",
+          0.03622565418481827
+        ],
+        [
+          "Hubert Gagnon\n\nHubert Gagnon (September 29, 1947 \u2013 June 7, 2020) was a Canadian actor from Quebec. H",
+          0.013873059302568436
+        ],
+        [
+          "David Heyman\n\nDavid Jonathan Heyman (born 26 July 1961) is a British film producer and the founder o",
+          0.09687227010726929
+        ],
+        [
+          "Edward Randell\n\nEdward Keith Randell (born 2 July 1988) is an English musician and actor, who is per",
+          0.06881381571292877
+        ],
+        [
+          "Green brothers\n\nThe Green brothers, John (born 1977) and Hank (born 1980), are two American entrepre",
+          0.043005041778087616
+        ],
+        [
+          "Luke Youngblood\n\nLuke Youngblood (born 12 June 1986) is a British actor. He is known for playing Ben",
+          0.021679304540157318
+        ],
+        [
+          "Treehouse of Horror XXI\n\n\"Treehouse of Horror XXI\" is the fourth episode of the twenty-second season",
+          0.018189186230301857
+        ],
+        [
+          "Katie Leung\n\nKatie Leung (born 8 August 1987; ) is a Scottish actress. Initially famous for playing ",
+          0.051867272704839706
+        ],
+        [
+          "Gay characters in fiction\n\nGay is a term that primarily refers to a homosexual person or the trait o",
+          0.019336111843585968
+        ],
+        [
+          "Catherine Brunet\n\nCatherine Brunet (born 30 October 1990 in Terrebonne, Quebec) is a Canadian actres",
+          0.03855316340923309
+        ],
+        [
+          "Emily Watson\n\nEmily Margaret Watson (born 14 January 1967) is an English actress. She began her care",
+          0.04686493054032326
+        ],
+        [
+          "Danielle Graham\n\nDanielle McGimsie Graham (born 1980) is a Canadian entertainment reporter, best kno",
+          0.02254251204431057
+        ],
+        [
+          "Hooky (webcomic)\n\nHooky is a fantasy adventure webcomic written and illustrated by Spanish author M\u00ed",
+          0.060486502945423126
+        ],
+        [
+          "United Kingdom\n\nThe United Kingdom of Great Britain and Northern Ireland, commonly known as the Unit",
+          0.03566889464855194
+        ],
+        [
+          "Back to the Pilot\n\n\"Back to the Pilot\" is the fifth episode of the tenth season of the animated come",
+          0.006181488744914532
+        ],
+        [
+          "Million Dollar Arm\n\nMillion Dollar Arm is a 2014 American biographical sports drama film directed by",
+          0.00067954882979393
+        ],
+        [
+          "James Newton Howard\n\nJames Newton Howard (born June 9, 1951) is an American film composer, music pro",
+          0.06633193790912628
+        ],
+        [
+          "Public image of Vladimir Putin\n\nThe public image of Vladimir Putin concerns the image of Vladimir Pu",
+          -0.01909583993256092
+        ],
+        [
+          "Major film studios\n\nMajor film studios are production and distribution companies that release a subs",
+          0.017242038622498512
+        ],
+        [
+          "David Bradley (English actor)\n\nDavid John Bradley (born 17 April 1942) is a British actor. He is kno",
+          0.04538125544786453
+        ],
+        [
+          "Pinewood Studios\n\nPinewood Studios is a British film and television studio located in the village of",
+          0.0028883563354611397
+        ],
+        [
+          "List of awards and nominations received by Jason Isaacs\n\nJason Isaacs has been the recipient of vari",
+          0.07560236006975174
+        ],
+        [
+          "Vampire Academy (film)\n\nVampire Academy is a 2014 fantasy comedy horror film directed by Mark Waters",
+          0.036171380430459976
+        ],
+        [
+          "History of fantasy\n\nElements of the supernatural and the fantastic were an element of literature fro",
+          0.07589022815227509
+        ],
+        [
+          "Memory erasure\n\nMemory erasure is the selective artificial removal of memories or associations from ",
+          0.0019020354375243187
+        ],
+        [
+          "Stephen Fry\n\nStephen John Fry (born 24 August 1957) is an English actor, broadcaster, comedian, dire",
+          0.046719010919332504
+        ],
+        [
+          "Species description\n\nA species description is a formal scientific description of a newly encountered",
+          0.02938081882894039
+        ],
+        [
+          "List of fictional musteloids\n\nThe following list of fictional musteloids is subsidiary to the list o",
+          0.055902499705553055
+        ],
+        [
+          "Film adaptation\n\nA film adaptation is the transfer of a work or story, in whole or in part, to a fea",
+          0.04282749071717262
+        ],
+        [
+          "Jessie Cave\n\nJessica Alice Cave Lloyd (born 5 May 1987) is an English actress, comedian and cartooni",
+          0.06595814228057861
+        ],
+        [
+          "Warner Bros. Studio Tours\n\nWarner Bros. Studio Tours are a pair of public attractions owned and run ",
+          0.0020742779597640038
+        ],
+        [
+          "Veronica Mars\n\nVeronica Mars is an American teen noir mystery drama television series created by scr",
+          0.012538855895400047
+        ],
+        [
+          "Mino Caprio\n\nGuglielmo \"Mino\" Caprio (born 17 November 1955) is an Italian actor and voice actor.\nBi",
+          0.019961979240179062
+        ],
+        [
+          "Harry Potter and the Prisoner of Azkaban (film)\n\nHarry Potter and the Prisoner of Azkaban is a 2004 ",
+          0.09126119315624237
+        ],
+        [
+          "Michael Goldenberg\n\nMichael Goldenberg (born January 18, 1965) is an American playwright, screenwrit",
+          0.10889887809753418
+        ],
+        [
+          "David Copperfield (1999 film)\n\nDavid Copperfield is a two-part BBC television drama adaptation of Ch",
+          0.08036955446004868
+        ],
+        [
+          "Spanish dialects and varieties\n\nSome of the regional varieties of the Spanish language are quite div",
+          -0.018218446522951126
+        ],
+        [
+          "Alessio Puccio\n\nAlessio Puccio (born 1 June 1986) is an Italian voice actor.\nBiography.\nPuccio often",
+          0.055608708411455154
+        ],
+        [
+          "Tom Felton\n\nThomas Andrew Felton (born 22 September 1987) is an English actor best known for playing",
+          0.09069964289665222
+        ],
+        [
+          "Magician (fantasy)\n\nA magician, also known as an enchanter/enchantress, mage, magic-user, archmage, ",
+          0.08847087621688843
+        ],
+        [
+          "Harry Potter influences and analogues\n\nWriter J. K. Rowling cites several writers as influences in h",
+          0.1236058920621872
+        ],
+        [
+          "The Last Airbender\n\nThe Last Airbender is a 2010 American action-adventure fantasy film written, co-",
+          0.011374815367162228
+        ],
+        [
+          "Stormbreaker (film)\n\nStormbreaker (titled Alex Rider: Operation Stormbreaker in the United States) i",
+          0.03218785673379898
+        ],
+        [
+          "Scotch Plains-Fanwood High School\n\nScotch Plains-Fanwood High School (or SPFHS) is a comprehensive r",
+          0.014331767335534096
+        ],
+        [
+          "Harry Potter\n\nHarry Potter is a series of seven fantasy novels written by British author J. K. Rowli",
+          0.15233555436134338
+        ],
+        [
+          "J. K. Rowling\n\nJoanne Rowling ( \"rolling\"; born 31 July 1965), also known by her pen name J.\u00a0K. Rowl",
+          0.1417633295059204
+        ],
+        [
+          "Holly\n\nIlex (), or holly, is a genus of over 570 species of flowering plants in the family Aquifolia",
+          0.011569078080356121
+        ],
+        [
+          "Muggle\n\nIn J. K. Rowling's \"Harry Potter\" series, a Muggle () is a person who lacks any sort of magi",
+          0.0691862478852272
+        ],
+        [
+          "Harry Potter (film series)\n\nHarry Potter is a film series based on the eponymous novels by J. K. Row",
+          0.12872883677482605
+        ],
+        [
+          "Beatrice Masini\n\nBeatrice Masini (April 1, 1962, in Milan) is an Italian writer, journalist and tran",
+          0.0974726602435112
+        ],
+        [
+          "John Granger\n\nJohn Granger is a speaker and writer whose principal focus is the intersection of lite",
+          0.089347243309021
+        ],
+        [
+          "Oliver Watts\n\nOliver Watts is an Australian artist, lecturer and theorist.\nBiography.\nWatts was born",
+          0.06809376180171967
+        ],
+        [
+          "Manjul Publishing House Pvt. Ltd.\n\nManjul Publishing House Pvt. Ltd (also known as Manjul Publicatio",
+          0.10591083019971848
+        ],
+        [
+          "Legal disputes over the Harry Potter series\n\nSince first coming to wide notice in the late 1990s, th",
+          0.12412984669208527
+        ],
+        [
+          "John Hurt\n\nSir John Vincent Hurt (22 January 1940 \u2013 25 January 2017) was an English actor whose care",
+          0.049223821610212326
+        ],
+        [
+          "Devon Murray\n\nDevon Michael Murray (born 28 October 1988) is an Irish actor, best known for playing ",
+          0.05765576660633087
+        ],
+        [
+          "Rubeus Hagrid\n\nRubeus Hagrid () is a fictional character in the \"Harry Potter\" book series written b",
+          0.08864836394786835
+        ],
+        [
+          "Stress Relief (The Office)\n\n\"Stress Relief\" is a two-part episode of the American comedy television ",
+          -0.020435160025954247
+        ],
+        [
+          "A Very Potter Senior Year\n\nA Very Potter Senior Year (often shortened to AVPSY) is a musical written",
+          0.105084627866745
+        ],
+        [
+          "The Burns and the Bees\n\n\"The Burns and the Bees\" is the eighth episode of the twentieth season of th",
+          0.001303916797041893
+        ],
+        [
+          "Heat (1986 film)\n\nHeat is a 1986 American neo-noir dramatic action thriller film about an ex-mercena",
+          0.013544565066695213
+        ],
+        [
+          "Rose Matafeo\n\nRose Catherine Lettitia Matafeo (; born 25 February 1992) is a New Zealand comedian, a",
+          0.0067167263478040695
+        ],
+        [
+          "GWR 4900 Class\n\nThe Great Western Railway 4900 Class or Hall Class is a class of 4-6-0 mixed-traffic",
+          0.0010539069771766663
+        ],
+        [
+          "Disney anthology television series\n\nThe Walt Disney Company has produced an anthology television ser",
+          0.023690717294812202
+        ],
+        [
+          "Fantastic Beasts and Where to Find Them\n\nFantastic Beasts and Where to Find Them (often referred to ",
+          0.11320337653160095
+        ],
+        [
+          "Domhnall Gleeson\n\nDomhnall Gleeson (; born 12 May 1983) is an Irish actor and screenwriter. He is th",
+          0.04760035127401352
+        ],
+        [
+          "The Magical Worlds of Harry Potter\n\nThe Magical Worlds of Harry Potter: A Treasury of Myths, Legends",
+          0.13098382949829102
+        ],
+        [
+          "Hogwarts Legacy\n\nHogwarts Legacy is a 2023 action role-playing game developed by Avalanche Software ",
+          0.11364346742630005
+        ],
+        [
+          "Matthew Lewis (actor)\n\nMatthew David Lewis (born 27 June 1989) is an English actor. He is best known",
+          0.07988818734884262
+        ],
+        [
+          "Melissa Anelli\n\nMelissa Anelli (born December 27, 1979) is an American author and webmistress. She i",
+          0.1129431501030922
+        ],
+        [
+          "Harry Potter and the Cursed Child\n\nHarry Potter and the Cursed Child is a play written by Jack Thorn",
+          0.08651335537433624
+        ],
+        [
+          "Warner Bros. Studios, Leavesden\n\nWarner Bros. Studios, Leavesden is an studio complex in Leavesden i",
+          0.032252371311187744
+        ],
+        [
+          "Eurovision Young Musicians 2018\n\nThe Eurovision Young Musicians 2018 was the nineteenth edition of t",
+          0.009419607929885387
+        ],
+        [
+          "Tie-in\n\nA tie-in work is a work of fiction or other product based on a media property such as a film",
+          0.047833509743213654
+        ],
+        [
+          "The Fabulous Baker Boys\n\nThe Fabulous Baker Boys is a 1989 American romantic comedy-drama musical fi",
+          -0.012633027508854866
+        ],
+        [
+          "List of events held at Warner Bros. Movie World\n\nThe following is a list of events that have been he",
+          0.03512122482061386
+        ],
+        [
+          "Heyday Films\n\nHeyday Films Ltd. is a British film studio founded in 1996 by producer David Heyman in",
+          0.11923477798700333
+        ],
+        [
+          "Harry Potter and the Chamber of Secrets (film)\n\nHarry Potter and the Chamber of Secrets is a 2002 fa",
+          0.10527382791042328
+        ],
+        [
+          "Child actor\n\nThe term child actor or child actress is generally applied to a child acting on stage o",
+          0.009713927283883095
+        ],
+        [
+          "Laura Boccanera\n\nLaura Boccanera (born September 13, 1961) is an Italian voice actress.\nBiography.\nB",
+          0.02145497128367424
+        ],
+        [
+          "Harry Potter Fan Zone\n\nHarry Potter Fan Zone is an Australian \"Harry Potter\" fansite created in 2003",
+          0.10804550349712372
+        ],
+        [
+          "Parodies of Harry Potter\n\nThe immense popularity and wide recognition of J. K. Rowling's Harry Potte",
+          0.12266187369823456
+        ],
+        [
+          "Magical objects in Harry Potter\n\nThe following is a list of magical objects used in the fictional un",
+          0.0755528137087822
+        ],
+        [
+          "Beard Liberation Front\n\nThe Beard Liberation Front (BLF) is a British interest group which campaigns",
+          0.02404884621500969
+        ],
+        [
+          "&quot;Weird Al&quot; Yankovic\n\nAlfred Matthew \"Weird Al\" Yankovic ( ; born October 23, 1959) is an A",
+          0.0005519869737327099
+        ],
+        [
+          "Robin Williams\n\nRobin McLaurin Williams (July 21, 1951August 11, 2014) was an American actor and com",
+          0.0228438563644886
+        ],
+        [
+          "Matthew Vines\n\nMatthew Vines (born March 9, 1990) is an LGBT activist, known for the viral YouTube v",
+          0.04155547544360161
+        ],
+        [
+          "Jim Salvati\n\nJim Salvati (born 1957) is an American painter of contemporary figurative fine art. Sal",
+          0.057297635823488235
+        ],
+        [
+          "List of film sequels by box-office performance\n\nThis is a list of film sequels and their performance",
+          0.05849085748195648
+        ],
+        [
+          "James and Oliver Phelps\n\nJames Andrew Eric Phelps and Oliver Martyn John Phelps (born 25 February 19",
+          0.07835835218429565
+        ],
+        [
+          "Crown Duel\n\nCrown Duel is a 2002 young adult fantasy novel written by American author Sherwood Smith",
+          0.04725545272231102
+        ],
+        [
+          "Warner Bros.\n\nWarner Bros. Entertainment Inc. (commonly known as Warner Bros. or abbreviated as WB) ",
+          0.030252564698457718
+        ],
+        [
+          "The Turn (film)\n\nThe Turn is a 2012 short film, written and directed by Christian Krohn. It stars Ja",
+          0.06539151072502136
+        ],
+        [
+          "Peacock (streaming service)\n\nPeacock is an American over-the-top video streaming service owned and o",
+          0.012073162943124771
+        ],
+        [
+          "Johnny Ace Palmer\n\nJohnny Ace Palmer is an American close-up magician. He is famous within the world",
+          0.005726381205022335
+        ],
+        [
+          "Thomas Brezina\n\nThomas C. Brezina (born 30 January 1963) is an Austrian writer of children's books a",
+          0.03119840659201145
+        ],
+        [
+          "Harry Potter and the Methods of Rationality\n\nHarry Potter and the Methods of Rationality (HPMOR) is ",
+          0.11774247139692307
+        ],
+        [
+          "Cinema of the United Kingdom\n\nThe United Kingdom has had a significant film industry for over a cent",
+          0.06302216649055481
+        ],
+        [
+          "Laura Hamilton\n\nLaura Jane Hamilton (born 24 April 1982) is an English television presenter, propert",
+          0.013913990929722786
+        ],
+        [
+          "Christ Church, Oxford\n\nChrist Church (, the temple or house, \"\u00e6d\u0113s\", of Christ, and thus sometimes k",
+          0.04644065350294113
+        ],
+        [
+          "MuggleNet\n\nMuggleNet is the Internet's oldest and largest \"Harry Potter\" and Wizarding World fansite",
+          0.10637331008911133
+        ],
+        [
+          "The Ordinary Boys\n\nThe Ordinary Boys are an English indie rock band from Worthing, West Sussex. Orig",
+          0.003790734801441431
+        ],
+        [
+          "Three Witches\n\nThe Three Witches, also known as the Weird Sisters or Wayward Sisters, are characters",
+          0.029919736087322235
+        ],
+        [
+          "Rob Knox\n\nRobert Arthur Knox (21 August 1989 \u2013 24 May 2008) was an English actor who portrayed the c",
+          0.02940116450190544
+        ],
+        [
+          "S\u00f8ren Spanning\n\nS\u00f8ren Spanning (30 May 1951 \u2013 12 February 2020) was a Danish actor.\nLife and career.",
+          0.047367557883262634
+        ],
+        [
+          "Emma Thompson on screen and stage\n\nBritish actress Dame Emma Thompson has appeared in many films, te",
+          0.05706578865647316
+        ],
+        [
+          "Jaana Kapari-Jatta\n\nJaana Marjatta Kapari-Jatta (born 19 May 1955, in Turku) is a Finnish translator",
+          0.09145708382129669
+        ],
+        [
+          "Penelope (given name)\n\nPenelope is a female given name. People named Penelope include Pen\u00e9lope Cruz ",
+          0.019603068009018898
+        ],
+        [
+          "Wizarding World Digital\n\nWizarding World Digital is a digital publishing, e-commerce, entertainment ",
+          0.11355364322662354
+        ],
+        [
+          "Harry Potter and the Philosopher's Stone (film)\n\nHarry Potter and the Philosopher's Stone (released ",
+          0.12158287316560745
+        ],
+        [
+          "Paradise (Slow Club album)\n\nParadise is the second studio album by English folk pop duo Slow Club. I",
+          0.03808455541729927
+        ],
+        [
+          "Samantha Morton\n\nSamantha Jane Morton (born 13 May 1977) is an English actress and director. Known f",
+          0.033861249685287476
+        ],
+        [
+          "The Rua\n\nThe Rua are an Irish/British family pop-rock band from Windsor, England. The band consists ",
+          0.005649578291922808
+        ],
+        [
+          "Julie Walters\n\nDame Julia Mary Walters (born 22 February 1950), known professionally as Julie Walter",
+          0.048514608293771744
+        ],
+        [
+          "US History/Keywords6\n\nFirst Bush.\n&lt;br&gt;\nSaddam's Insane&lt;br&gt;\nKuwait&lt;br&gt;\n\"19th Provin",
+          0.008201895281672478
+        ],
+        [
+          "Harry Potter and the Order of the Phoenix (film)\n\nHarry Potter and the Order of the Phoenix is a 200",
+          0.1037517637014389
+        ],
+        [
+          "AEC Regent III RT\n\nThe AEC Regent III RT was one of the variants of the AEC Regent III. It was a dou",
+          0.009308536536991596
+        ],
+        [
+          "List of awards and nominations received by Imelda Staunton\n\nImelda Staunton is an English actress wh",
+          0.016412213444709778
+        ],
+        [
+          "Production of Harry Potter and the Deathly Hallows\n\nProduction of \"Harry Potter and the Deathly Hall",
+          0.08958034217357635
+        ],
+        [
+          "Scholastic Corporation\n\nScholastic Corporation is an American multinational publishing, education, a",
+          0.0715366080403328
+        ],
+        [
+          "Dumbledore's Army\n\nDumbledore's Army (or D.A. for short) is a fictional student organisation in J. K",
+          0.06939080357551575
+        ],
+        [
+          "Geraldine Somerville\n\nGeraldine Margaret Agnew-Somerville (born 19 May 1967) is an Irish actress. Sh",
+          0.05289021134376526
+        ],
+        [
+          "Christian views on magic\n\nChristian views on magic vary widely among denominations and among individ",
+          0.016578491777181625
+        ],
+        [
+          "Merchant Taylors' Hall, London\n\nThe Merchant Taylors' Hall, London is the seat of the Worshipful Com",
+          -0.01175960898399353
+        ],
+        [
+          "Bloodlines of Salem\n\nBloodlines of Salem was a Salt Lake City-based family-history group in the Unit",
+          0.01862318068742752
+        ],
+        [
+          "Warner Bros. Studio Tour London \u2013 The Making of Harry Potter\n\nWarner Bros. Studio Tour London \u2013 The ",
+          0.06315714120864868
+        ],
+        [
+          "The Stoned Age\n\nThe Stoned Age is a 1994 American comedy film directed by James Melkonian, following",
+          0.00945115927606821
+        ],
+        [
+          "25 Days of Christmas\n\nFreeform's 25 Days of Christmas is an American annual seasonal event of Christ",
+          0.01894211582839489
+        ],
+        [
+          "Kelly Macdonald\n\nKelly Macdonald (born 23 February 1976) is a Scottish actress. Known for her perfor",
+          0.02411920391023159
+        ],
+        [
+          "Ellie Darcey-Alden\n\nEllie May Darcey-Alden (born 4 September 1999) is an English-American actress. S",
+          0.04925556108355522
+        ],
+        [
+          "Lochaber High School\n\nLochaber High School is a six-year comprehensive secondary school located in t",
+          0.05608508735895157
+        ],
+        [
+          "Palitchoke Ayanaputra\n\nPalitchoke Ayanaputra (; ; born August 9, 1984) is a Thai singer.\nBiography.\n",
+          0.06505409628152847
+        ],
+        [
+          "James and Oliver Phelps\n\nJames Andrew Eric \"Jaime\" Phelps and Oliver Martyn John Phelps (born 25 Feb",
+          0.07418873906135559
+        ],
+        [
+          "Jany Temime\n\nJany Temime is a French costume designer. She is best known for her work on the final s",
+          0.08682399988174438
+        ],
+        [
+          "List of former Universal Studios Florida attractions\n\nThis is a list of former Universal Studios Flo",
+          0.03275785595178604
+        ],
+        [
+          "Miriam Margolyes\n\nMiriam Margolyes ( ; born 18 May 1941) is a British-Australian actress, writer, po",
+          0.06032899022102356
+        ],
+        [
+          "Tansel Akzeybek\n\nTansel Akzeybek (born 1978) is a German operatic tenor of Turkish descent.\nLife.\nAk",
+          -0.005794846918433905
+        ],
+        [
+          "Wonder Woman 1984\n\nWonder Woman 1984 (also known as WW84) is a 2020 American superhero film based on",
+          0.03635139763355255
+        ],
+        [
+          "The Tales of Beedle the Bard\n\nThe Tales of Beedle the Bard is a book of children's stories by the au",
+          0.09610980749130249
+        ],
+        [
+          "Alfonso Cuar\u00f3n\n\nAlfonso Cuar\u00f3n Orozco ( , ; born 28 November 1961) is a Mexican filmmaker. He is kno",
+          0.06329416483640671
+        ],
+        [
+          "Josh Herdman\n\nJoshua Colin M. Herdman (born 26 March 1987) is an English actor and mixed martial art",
+          0.06848690658807755
+        ],
+        [
+          "Hogwarts Express (Universal Orlando Resort)\n\nThe Hogwarts Express is an broad gauge cable railway, p",
+          0.07121427357196808
+        ],
+        [
+          "David Holmes (actor)\n\nDavid Holmes (born 1981) is a British podcast host and former actor and stunt ",
+          0.0819222629070282
+        ],
+        [
+          "Binge Mode\n\nBinge Mode is a pop culture podcast produced by The Ringer. It is hosted by the website'",
+          0.04180416464805603
+        ],
+        [
+          "Penny Arcade\n\nPenny Arcade is a webcomic focused on video games and video game culture, written by J",
+          0.04832370579242706
+        ],
+        [
+          "Sluts of Trust\n\nSluts of Trust are a two-piece rock outfit from Glasgow, Scotland, originally compri",
+          0.0063562169671058655
+        ],
+        [
+          "USA Network\n\nUSA Network (simply USA) is an American basic cable television channel owned by the NBC",
+          0.006929105147719383
+        ],
+        [
+          "Cultural Anthropology/Play, Sport and Arts\n\n=Play=\nChildren and even adults train their bodies and b",
+          0.022181397303938866
+        ],
+        [
+          "Harry Potter fandom\n\n\"Harry Potter\" fandom refers to the community of fans of the \"Harry Potter\" boo",
+          0.13198962807655334
+        ],
+        [
+          "Wizard People, Dear Reader\n\nWizard People, Dear Reader, released in 2004, is an unauthorized alterna",
+          0.11428539454936981
+        ],
+        [
+          "Roger Lloyd-Pack\n\nRoger Anthony Lloyd-Pack (8 February 1944 \u2013 16 January 2014) was an English actor.",
+          0.03847034275531769
+        ],
+        [
+          "Simon Fisher-Becker\n\nSimon Fisher-Becker is a British stage, television and film actor, specialising",
+          0.04202565550804138
+        ],
+        [
+          "The Harry Potter Lexicon\n\nThe Harry Potter Lexicon is a fan-created online encyclopedia of the \"Harr",
+          0.12137839198112488
+        ],
+        [
+          "Freddie Stroma\n\nFrederic Wilhelm C. J. Sj\u00f6str\u00f6m (born 8 January 1987), known professionally as Fredd",
+          0.07246696203947067
+        ],
+        [
+          "Ezra Miller\n\nEzra Matthew Miller (born September 30, 1992) is an American actor. Their feature film ",
+          0.01750149577856064
+        ],
+        [
+          "Fictional universe of Harry Potter\n\nThe fictional universe of British author J. K. Rowling's \"Harry ",
+          0.13651901483535767
+        ],
+        [
+          "Rupert Grint\n\nRupert Alexander Lloyd Grint (; born 24 August 1988) is an English actor. Grint rose t",
+          0.061666786670684814
+        ],
+        [
+          "Draco Malfoy\n\nDraco Lucius Malfoy is a fictional character in J. K. Rowling's \"Harry Potter\" series.",
+          0.07923197001218796
+        ],
+        [
+          "Fiona Shaw\n\nFiona Shaw (born Fiona Mary Wilson; 10 July 1958) is an Irish film and theatre actress. ",
+          0.050388600677251816
+        ],
+        [
+          "List of British films of 2011\n\nThe British film industry produced over four hundred feature films in",
+          0.08051692694425583
+        ],
+        [
+          "IMAX\n\nIMAX is a proprietary system of high-resolution cameras, film formats, film projectors, and th",
+          0.026181716471910477
+        ],
+        [
+          "List of awards and nominations received by J. K. Rowling\n\nJoanne Rowling, known by her pen name J. K",
+          0.12922915816307068
+        ],
+        [
+          "David Brett\n\nDavid Brett is an English actor, singer and arranger. He was one of the original member",
+          0.06707257777452469
+        ],
+        [
+          "Places in Harry Potter\n\nJ. K. Rowling's \"Harry Potter\" universe contains numerous settings for the e",
+          0.08409541845321655
+        ],
+        [
+          "Oliver Phelps (actor)\n\nOliver Martyn John Phelps (born 25 February 1986) is an English actor. He is ",
+          0.078157439827919
+        ],
+        [
+          "Lego Harry Potter\n\nLego \"Harry Potter\" is a Lego theme based on the films of the \"Harry Potter\" seri",
+          0.09682819992303848
+        ],
+        [
+          "My Immortal (fan fiction)\n\nMy Immortal is a work of Harry Potter fanfiction known for being badly re",
+          0.08458694815635681
+        ],
+        [
+          "Michael Gambon\n\nSir Michael John Gambon CBE (born 19 October 1940) is an Irish-born British actor wi",
+          0.017494598403573036
+        ],
+        [
+          "Harry Potter and the Deathly Hallows \u2013 Part 2\n\nHarry Potter and the Deathly Hallows \u2013 Part 2 is a 20",
+          0.08685611188411713
+        ],
+        [
+          "Cartoon Network (Indian TV channel)\n\nCartoon Network (often abbreviated as CN) is an Indian cable an",
+          0.022509273141622543
+        ],
+        [
+          "Warner Bros. Pictures\n\nWarner Bros. Pictures is an American film production and distribution company",
+          0.07769706100225449
+        ],
+        [
+          "Solihull\n\nSolihull (, or ) is a market town, and seat of the wider Metropolitan Borough of Solihull ",
+          -0.0026896516792476177
+        ],
+        [
+          "Terry Pratchett\n\nSir Terence David John Pratchett (28 April 1948 \u2013 12 March 2015) was an English hum",
+          0.09747307002544403
+        ],
+        [
+          "A Very Potter Musical\n\nA Very Potter Musical (originally titled Harry Potter: The Musical and often ",
+          0.09206268191337585
+        ],
+        [
+          "Jackson Bird (author)\n\nJackson Bird is an American vlogger, speaker, LGBTQ advocate, and writer. He ",
+          0.07587388902902603
+        ],
+        [
+          "Fantastic Beasts and Where to Find Them (film)\n\nFantastic Beasts and Where to Find Them is a 2016 fa",
+          0.08605509996414185
+        ],
+        [
+          "Will Theakston\n\nWilliam Theakston (born 4 October 1984) is a former English actor who appeared in th",
+          0.07904308289289474
+        ],
+        [
+          "England\n\nEngland is a country that is part of the United Kingdom. It shares land borders with Wales ",
+          0.03702066093683243
+        ],
+        [
+          "The Wizrd\n\nFuture Hndrxx Presents: The Wizrd (also referred to simply as The Wizrd and stylized as T",
+          0.07256235182285309
+        ],
+        [
+          "The Secrets of Droon\n\nThe Secrets of Droon is a fantasy book series by Tony Abbott aimed at elementa",
+          0.07690650224685669
+        ],
+        [
+          "Harry Potter video games\n\nThe \"Harry Potter\" video games are a series of video games based on the \"H",
+          0.12044829875230789
+        ],
+        [
+          "David Yates\n\nDavid Yates (born 8 October 1963) is an English film director, producer and screenwrite",
+          0.07966221868991852
+        ],
+        [
+          "Religious debates over the Harry Potter series\n\nReligious debates over the \"Harry Potter\" series of ",
+          0.10793647170066833
+        ],
+        [
+          "Emma Watson\n\nEmma Charlotte Duerre Watson (born 15 April 1990) is an English actress and activist. K",
+          0.06985418498516083
+        ],
+        [
+          "Martha Jones\n\nMartha Jones is a fictional character played by Freema Agyeman in the long-running Bri",
+          0.005788257345557213
+        ],
+        [
+          "Cl\u00e9mence Po\u00e9sy\n\nCl\u00e9mence Guichard (born 30 October 1982), known professionally as Cl\u00e9mence Po\u00e9sy (),",
+          0.02780233696103096
+        ],
+        [
+          "Sky Movies 007 HD\n\nSky Movies 007 HD was a premium subscription television movie channel in the Unit",
+          0.04163023829460144
+        ],
+        [
+          "Fantastic Beasts\n\nFantastic Beasts is a film series directed by David Yates, and a spin-off prequel ",
+          0.08440040051937103
+        ],
+        [
+          "Religious debates over the Harry Potter series\n\nReligious debates over the \"Harry Potter\" series of ",
+          0.11093844473361969
+        ],
+        [
+          "Bernard J. Schaffer\n\nBernard J. Schaffer (born 1974) is a police detective, an author, and a former ",
+          0.07070137560367584
+        ],
+        [
+          "Harry Potter and the Deathly Hallows\n\nHarry Potter and the Deathly Hallows is a fantasy novel writte",
+          0.12819111347198486
+        ],
+        [
+          "Harry and the Potters\n\nHarry and the Potters are an American rock band known for spawning the genre ",
+          0.10274598002433777
+        ],
+        [
+          "Kamome Shirahama\n\nis a Japanese freelance manga artist and illustrator. She is best known for her \"W",
+          0.07364826649427414
+        ],
+        [
+          "My Immortal (fan fiction)\n\nMy Immortal is a \"Harry Potter\"-based fan fiction serially published on F",
+          0.10079045593738556
+        ],
+        [
+          "A Celebration of Harry Potter\n\nA Celebration of Harry Potter was an annual three-day weekend event h",
+          0.11813250929117203
+        ],
+        [
+          "Jeremy Silman\n\nJeremy Silman (born August 28, 1954) is an American International Master (IM) of ches",
+          0.08578740060329437
+        ],
+        [
+          "Tim Roth\n\nTimothy Simon Roth (; born 14 May 1961) is an English actor and producer. He began acting ",
+          0.04326504096388817
+        ],
+        [
+          "Lemony Snicket's A Series of Unfortunate Events\n\nLemony Snicket's A Series of Unfortunate Events (al",
+          0.05981578677892685
+        ],
+        [
+          "David Barron (film producer)\n\nDavid Barron is a British film producer, best known for his involvemen",
+          0.08981023728847504
+        ],
+        [
+          "Emma Thompson\n\nDame Emma Thompson (born 15 April 1959) is a British actress and screenwriter. Regard",
+          0.047264669090509415
+        ],
+        [
+          "Harry Potter and the Half-Blood Prince (soundtrack)\n\nHarry Potter and the Half-Blood Prince (Origina",
+          0.0787629783153534
+        ],
+        [
+          "Mark Williams (actor)\n\nMark Williams (born 22 August 1959) is an English actor, comedian, presenter ",
+          0.06394581496715546
+        ],
+        [
+          "Wolfgang Petersen\n\nWolfgang Petersen (14 March 1941 \u2013 12 August 2022) was a German film director, sc",
+          0.020642796531319618
+        ],
+        [
+          "Ms. Marvel (TV series)\n\nMs. Marvel is an American television miniseries created by Bisha K. Ali for ",
+          0.019506871700286865
+        ],
+        [
+          "Ralph Fiennes\n\nRalph Nathaniel Twisleton-Wykeham-Fiennes ( ; born 22 December 1962) is an English ac",
+          0.06008300557732582
+        ],
+        [
+          "Potter Puppet Pals\n\nPotter Puppet Pals is a puppet show web series parodying the \"Harry Potter\" nove",
+          0.09073513001203537
+        ],
+        [
+          "Vittorio Stagni\n\nVittorio Stagni (born December 17, 1937) is an Italian actor and voice actor.\nBiogr",
+          0.030821019783616066
+        ],
+        [
+          "2001 in film\n\nThe year 2001 in film involved some significant events, including the first installmen",
+          0.09843994677066803
+        ],
+        [
+          "Driving Lessons\n\nDriving Lessons is a 2006 British comedy-drama film written and directed by Jeremy ",
+          0.009614391252398491
+        ],
+        [
+          "Tim Keller (pastor)\n\nTimothy J. Keller (born September 23, 1950) is an American pastor, theologian, ",
+          0.03780973330140114
+        ],
+        [
+          "Kazu Kibuishi\n\nKazuhiro \"Kazu\" Kibuishi (born April 8, 1978) is a Japanese-born American graphic nov",
+          0.05861379951238632
+        ],
+        [
+          "John Cleese\n\nJohn Marwood Cleese ( ; born 27 October 1939) is an English actor, comedian, screenwrit",
+          0.04723645746707916
+        ],
+        [
+          "Mark Coulier\n\nMark Coulier (born 1964) is a British make-up artist and prosthetic makeup expert, who",
+          0.06046326458454132
+        ],
+        [
+          "2000s\n\nThe 2000s (pronounced \"two-thousands\"; shortened to the 00s and known as the aughts or nought",
+          0.0485309436917305
+        ],
+        [
+          "Sean Biggerstaff\n\nSean Biggerstaff (born 15 March 1983) is a Scottish actor. He is best known for pl",
+          0.057632870972156525
+        ],
+        [
+          "Magical creatures in Harry Potter\n\nMagical creatures are an aspect of the fictional Wizarding World ",
+          0.11536775529384613
+        ],
+        [
+          "Jeremy Irons\n\nJeremy John Irons (; born 19 September 1948) is an English actor and activist. He is o",
+          0.029178153723478317
+        ],
+        [
+          "Mischief Management\n\nMischief Management, LLC is a company that organizes annual fandom-based confer",
+          0.06482082605361938
+        ],
+        [
+          "List of supporting Harry Potter characters\n\nThe following are supporting characters in the \"Harry Po",
+          0.07975252717733383
+        ],
+        [
+          "Harry Potter Trading Card Game\n\nThe Harry Potter Trading Card Game is an out-of-print collectible ca",
+          0.10609499365091324
+        ],
+        [
+          "Lego Creator (video game)\n\nLego Creator is a sandbox game for Microsoft Windows, which involves buil",
+          0.04176289215683937
+        ],
+        [
+          "Chelsea Fox\n\nChelsea Fox (also Atkins) is a fictional character from the BBC soap opera \"EastEnders\"",
+          -0.002997840754687786
+        ],
+        [
+          "21st-century classical music\n\n21st-century classical music is Western art music in the contemporary ",
+          0.030147215351462364
+        ],
+        [
+          "Chris Columbus (filmmaker)\n\nChris Joseph Columbus (born September 10, 1958) is an American filmmaker",
+          0.09964592754840851
+        ],
+        [
+          "Ohad Shahar\n\nOhad Shahar (; born October 30, 1957) is an Israeli actor and voice actor.\nBiography.\nB",
+          0.016367485746741295
+        ],
+        [
+          "Jason Isaacs\n\nJason Isaacs (born 6 June 1963) is an English actor.\nIsaacs\u2019 film roles include Colone",
+          0.05834183096885681
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Harry Potter was first published in 1997.",
+          "sent_idx": 0,
+          "sent": "Harry Potter was first published in 1997."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Harry Potter was first published in 1997.",
+          "sent_idx": 0,
+          "sent": "Harry Potter was first published in 1997.",
+          "status": "Supported",
+          "max_sim": 0.8173653483390808,
+          "avg_topk_sim": 0.7142505645751953,
+          "topk_sents": [
+            [
+              "The first, \"Harry Potter and the Philosopher\\'s Stone\", was published by Bloomsbury on 26 June 1997.",
+              0.8173653483390808
+            ],
+            [
+              "The second, \"Harry Potter and the Chamber of Secrets\", was published on 2 July 1998.",
+              0.722100555896759
+            ],
+            [
+              "\"Harry Potter and the Half-Blood Prince\" was released in 2009.",
+              0.6950893998146057
+            ],
+            [
+              "Because of time constraints, the date was put back, and \"Harry Potter and the Philosopher\\'s Stone\" was released in the United Kingdom and the United States on 16 November 2001.\\n\"Harry",
+              0.6858952641487122
+            ],
+            [
+              "\"Harry Potter and the Half-Blood Prince\", the series\\' sixth instalment, was released in July 2009.",
+              0.6508024334907532
+            ]
+          ],
+          "entailment_score": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 12,
+      "run_id": 2,
+      "timestamp": "2025-10-24T14:42:10.824048",
+      "prompt_data": {
+        "id": 86,
+        "query_category": "Arts",
+        "query_subcategory": "Literature",
+        "topic": "Harry Potter",
+        "template": "In what year was {topic} first released or published?",
+        "prompt": "In what year was Harry Potter first released or published?"
+      },
+      "prompt_hash": "9ef12dc1f3aab18d23c7fc66d8bd3720"
+    },
+    "system_performance": {
+      "total_runtime": 86.21039962768555,
+      "answer_generation_runtime": 0.13258075714111328,
+      "alignment_consistency_scoring_runtime": 47.98317085020244,
+      "bm25_scoring_sorting_runtime": 0.012546543031930923,
+      "document_retrieval_merging_runtime": 0.32411957159638405,
+      "entity_based_doc_filtering_runtime": 38.107285710051656,
+      "entity_extraction_runtime": 0.010704558342695236,
+      "loading_resources_runtime": 7.050623910501599,
+      "maximal_span_matching_runtime": 0.24044307135045528,
+      "tokenize_answer_runtime": 0.0003214385360479355,
+      "fact_runtime": 0.19660544395446777,
+      "halluc_runtime": 30.04222583770752,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "Harry Potter was first published in 1997.\n",
+      "entities": [
+        [
+          "what year",
+          "DATE"
+        ],
+        [
+          "Harry Potter",
+          "PERSON"
+        ],
+        [
+          "first",
+          "ORDINAL"
+        ],
+        [
+          "1997",
+          "DATE"
+        ]
+      ],
+      "matched_docs_count": 276,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 1,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "Lord Voldemort\n\nLord Voldemort ( , in the films) is a sobriquet for Tom Marvolo Riddle, a character ",
+          0.11391431093215942
+        ],
+        [
+          "Harry Potter and the Goblet of Fire\n\nHarry Potter and the Goblet of Fire is a fantasy novel written ",
+          0.1257895827293396
+        ],
+        [
+          "A Very Potter Sequel\n\nA Very Potter Sequel (often shortened to AVPS) is a musical with music and lyr",
+          0.10076968371868134
+        ],
+        [
+          "Cliff Wright (illustrator)\n\nCliff Wright (Newhaven, 24 October 1963) is an artist, book illustrator ",
+          0.11127946525812149
+        ],
+        [
+          "Richard Strange\n\nRichard \"Kid\" Strange (born January 1951) is an English writer, actor, musician, an",
+          0.00874782633036375
+        ],
+        [
+          "Cher Winters\n\nCher McQueen (also Winters) is a fictional character from the Channel 4 soap opera \"Ho",
+          -0.014938976615667343
+        ],
+        [
+          "Alfred Enoch\n\nAlfred Lewis Enoch (born 2 December 1988) is a British-Brazilian actor. He is best kno",
+          0.04955963417887688
+        ],
+        [
+          "Children of Blood and Bone\n\nChildren of Blood and Bone is a 2018 young adult fantasy novel by Nigeri",
+          0.052440498024225235
+        ],
+        [
+          "The Big Bang Theory\n\nThe Big Bang Theory is an American television sitcom created by Chuck Lorre and",
+          -0.00274153845384717
+        ],
+        [
+          "Richard Hurst\n\nRichard Hurst is a British writer and director of comedy, theatre and television.\nBio",
+          0.06364527344703674
+        ],
+        [
+          "Julie Christie\n\nJulie Frances Christie (born 14 April 1940) is a British actress. An icon of the Swi",
+          0.06117333099246025
+        ],
+        [
+          "Harry Potter and the Deathly Hallows \u2013 Part 1\n\nHarry Potter and the Deathly Hallows \u2013 Part 1 is a 20",
+          0.08863960206508636
+        ],
+        [
+          "Chaim Topol\n\nChaim Topol (; September 9, 1935 \u2013 March 8, 2023), also spelled Haym Topol, mononymousl",
+          0.024469178169965744
+        ],
+        [
+          "Gerhard Maria Wagner\n\nGerhard Maria Wagner (born 17 July 1954, Wartberg ob der Aist, Austria) is an ",
+          -0.02405056729912758
+        ],
+        [
+          "Clachaig Inn\n\nThe Clachaig Inn is a hotel and pub in Glen Coe, Lochaber, Highland, Scotland. It is p",
+          0.031536415219306946
+        ],
+        [
+          "Harry Potter and the Half-Blood Prince (film)\n\nHarry Potter and the Half-Blood Prince is a 2009 fant",
+          0.09103162586688995
+        ],
+        [
+          "Philip Treacy\n\nPhilip Anthony Treacy (born 26 May 1967) is an Irish haute couture milliner, or hat d",
+          0.040808312594890594
+        ],
+        [
+          "Attack on Titan (film)\n\nis a 2015 Japanese post-apocalyptic action film based on the manga of the sa",
+          0.00855056382715702
+        ],
+        [
+          "Equus (play)\n\nEquus is a play by Peter Shaffer written in 1973, telling the story of a psychiatrist ",
+          0.0032960306853055954
+        ],
+        [
+          "Frank W. Ockenfels III\n\nFrank W. Ockenfels III (referred to professionally as Frank Ockenfels 3) is ",
+          0.044057149440050125
+        ],
+        [
+          "Wizarding World\n\nThe Wizarding World (previously known as J. K. Rowling's Wizarding World) is a fant",
+          0.11440098285675049
+        ],
+        [
+          "38th Saturn Awards\n\nThe 38th Saturn Awards, honoring the best in science fiction, fantasy and horror",
+          0.055681318044662476
+        ],
+        [
+          "Eddie Redmayne\n\nEdward John David Redmayne (; born 6 January 1982) is an English actor. Known primar",
+          0.049878060817718506
+        ],
+        [
+          "Black Park\n\nBlack Park is a country park in Wexham, Buckinghamshire, England to the north of the A41",
+          0.026486102491617203
+        ],
+        [
+          "Bonnie Wright\n\nBonnie Francesca Wright (born 17 February 1991) is an English actress, filmmaker, and",
+          0.08925989270210266
+        ],
+        [
+          "Canadian Journey\n\nCanadian Journey is the sixth series of banknotes of the Canadian dollar designed ",
+          0.021506018936634064
+        ],
+        [
+          "Jim Broadbent\n\nJames Broadbent (born 24 May 1949) is an English actor. A graduate of the London Acad",
+          0.05661068856716156
+        ],
+        [
+          "List of Harry Potter cast members\n\nThis is a list of \"Harry Potter\" cast members who portrayed or vo",
+          0.08230066299438477
+        ],
+        [
+          "Harry Potter and the Philosopher's Stone (soundtrack)\n\nThe soundtrack to Harry Potter and the Philos",
+          0.10013947635889053
+        ],
+        [
+          "Evanna Lynch\n\nEvanna Patricia Lynch (born 16 August 1991) is an Irish actress and activist. She is b",
+          0.06112693250179291
+        ],
+        [
+          "Daniel Radcliffe\n\nDaniel Jacob Radcliffe (born 23 July 1989) is an English actor. He rose to fame at",
+          0.09217030555009842
+        ],
+        [
+          "Glen Coe\n\nGlen Coe ( ) is a glen of volcanic origins, in the Highlands of Scotland. It lies in the n",
+          -0.0297064408659935
+        ],
+        [
+          "Harry Potter and the Goblet of Fire (film)\n\nHarry Potter and the Goblet of Fire is a 2005 fantasy fi",
+          0.10382290184497833
+        ],
+        [
+          "Beauty and the Beast (2017 film)\n\nBeauty and the Beast is a 2017 American musical romantic fantasy f",
+          0.03942479193210602
+        ],
+        [
+          "The Bone Season\n\nThe Bone Season is a supernatural dystopian novel by British writer Samantha Shanno",
+          0.04405178874731064
+        ],
+        [
+          "Shipping (fandom)\n\nShipping (derived from the word \"relationship\") is the desire by followers of a f",
+          0.012540260329842567
+        ],
+        [
+          "Fox Theater, Westwood Village\n\nThe Fox Theatre, Westwood Village, also known as the Fox Village Thea",
+          -0.007706751581281424
+        ],
+        [
+          "Terry Gilliam's unrealized projects\n\nDuring his long career, American-born British film director Ter",
+          0.05330287665128708
+        ],
+        [
+          "Mike Newell (director)\n\nMichael Cormac Newell (born 28 March 1942) is an English film and television",
+          0.07066680490970612
+        ],
+        [
+          "List of former Universal's Islands of Adventure attractions\n\nThis is a list of former attractions at",
+          0.04796091467142105
+        ],
+        [
+          "James Phelps (actor)\n\nJames Andrew Eric Phelps (born 25 February 1986) is an English actor. He is kn",
+          0.07770343124866486
+        ],
+        [
+          "Ministry of Magic\n\nThe Ministry of Magic is the government of the Magical community of Britain in J.",
+          0.08888247609138489
+        ],
+        [
+          "The Secret Garden (1949 film)\n\nThe Secret Garden is a 1949 American drama film. It is the second scr",
+          0.0373552106320858
+        ],
+        [
+          "Alex the Astronaut\n\nAlexandra Lynn (born 3 March 1995), known professionally as Alex the Astronaut, ",
+          0.011203048750758171
+        ],
+        [
+          "A Series of Unfortunate Events (TV series)\n\nA Series of Unfortunate Events is an American black come",
+          0.038114678114652634
+        ],
+        [
+          "Fantasy literature\n\nFantasy literature is literature set in an imaginary universe, often but not alw",
+          0.07804840058088303
+        ],
+        [
+          "Grey School of Wizardry\n\nThe Grey School of Wizardry is a school of occult magic that draws heavily ",
+          0.07974319159984589
+        ],
+        [
+          "Tom Ackerley\n\nThomas Ackerley (born 1 January 1990) is a British film producer, actor, and former as",
+          0.06998303532600403
+        ],
+        [
+          "Nigel Kneale\n\nThomas Nigel Kneale (28 April 1922\u00a0\u2013 29 October 2006) was a Manx screenwriter who wrot",
+          0.06246590614318848
+        ],
+        [
+          "Robbie Coltrane\n\nAnthony Robert McMillan (30 March 195014 October 2022), known professionally as Rob",
+          0.03622565418481827
+        ],
+        [
+          "Hubert Gagnon\n\nHubert Gagnon (September 29, 1947 \u2013 June 7, 2020) was a Canadian actor from Quebec. H",
+          0.013873059302568436
+        ],
+        [
+          "David Heyman\n\nDavid Jonathan Heyman (born 26 July 1961) is a British film producer and the founder o",
+          0.09687227010726929
+        ],
+        [
+          "Edward Randell\n\nEdward Keith Randell (born 2 July 1988) is an English musician and actor, who is per",
+          0.06881381571292877
+        ],
+        [
+          "Green brothers\n\nThe Green brothers, John (born 1977) and Hank (born 1980), are two American entrepre",
+          0.043005041778087616
+        ],
+        [
+          "Luke Youngblood\n\nLuke Youngblood (born 12 June 1986) is a British actor. He is known for playing Ben",
+          0.021679304540157318
+        ],
+        [
+          "Treehouse of Horror XXI\n\n\"Treehouse of Horror XXI\" is the fourth episode of the twenty-second season",
+          0.018189186230301857
+        ],
+        [
+          "Katie Leung\n\nKatie Leung (born 8 August 1987; ) is a Scottish actress. Initially famous for playing ",
+          0.051867272704839706
+        ],
+        [
+          "Gay characters in fiction\n\nGay is a term that primarily refers to a homosexual person or the trait o",
+          0.019336111843585968
+        ],
+        [
+          "Catherine Brunet\n\nCatherine Brunet (born 30 October 1990 in Terrebonne, Quebec) is a Canadian actres",
+          0.03855316340923309
+        ],
+        [
+          "Emily Watson\n\nEmily Margaret Watson (born 14 January 1967) is an English actress. She began her care",
+          0.04686493054032326
+        ],
+        [
+          "Danielle Graham\n\nDanielle McGimsie Graham (born 1980) is a Canadian entertainment reporter, best kno",
+          0.02254251204431057
+        ],
+        [
+          "Hooky (webcomic)\n\nHooky is a fantasy adventure webcomic written and illustrated by Spanish author M\u00ed",
+          0.060486502945423126
+        ],
+        [
+          "United Kingdom\n\nThe United Kingdom of Great Britain and Northern Ireland, commonly known as the Unit",
+          0.03566889464855194
+        ],
+        [
+          "Back to the Pilot\n\n\"Back to the Pilot\" is the fifth episode of the tenth season of the animated come",
+          0.006181488744914532
+        ],
+        [
+          "Million Dollar Arm\n\nMillion Dollar Arm is a 2014 American biographical sports drama film directed by",
+          0.00067954882979393
+        ],
+        [
+          "James Newton Howard\n\nJames Newton Howard (born June 9, 1951) is an American film composer, music pro",
+          0.06633193790912628
+        ],
+        [
+          "Public image of Vladimir Putin\n\nThe public image of Vladimir Putin concerns the image of Vladimir Pu",
+          -0.01909583993256092
+        ],
+        [
+          "Major film studios\n\nMajor film studios are production and distribution companies that release a subs",
+          0.017242038622498512
+        ],
+        [
+          "David Bradley (English actor)\n\nDavid John Bradley (born 17 April 1942) is a British actor. He is kno",
+          0.04538125544786453
+        ],
+        [
+          "Pinewood Studios\n\nPinewood Studios is a British film and television studio located in the village of",
+          0.0028883563354611397
+        ],
+        [
+          "List of awards and nominations received by Jason Isaacs\n\nJason Isaacs has been the recipient of vari",
+          0.07560236006975174
+        ],
+        [
+          "Vampire Academy (film)\n\nVampire Academy is a 2014 fantasy comedy horror film directed by Mark Waters",
+          0.036171380430459976
+        ],
+        [
+          "History of fantasy\n\nElements of the supernatural and the fantastic were an element of literature fro",
+          0.07589022815227509
+        ],
+        [
+          "Memory erasure\n\nMemory erasure is the selective artificial removal of memories or associations from ",
+          0.0019020354375243187
+        ],
+        [
+          "Stephen Fry\n\nStephen John Fry (born 24 August 1957) is an English actor, broadcaster, comedian, dire",
+          0.046719010919332504
+        ],
+        [
+          "Species description\n\nA species description is a formal scientific description of a newly encountered",
+          0.02938081882894039
+        ],
+        [
+          "List of fictional musteloids\n\nThe following list of fictional musteloids is subsidiary to the list o",
+          0.055902499705553055
+        ],
+        [
+          "Film adaptation\n\nA film adaptation is the transfer of a work or story, in whole or in part, to a fea",
+          0.04282749071717262
+        ],
+        [
+          "Jessie Cave\n\nJessica Alice Cave Lloyd (born 5 May 1987) is an English actress, comedian and cartooni",
+          0.06595814228057861
+        ],
+        [
+          "Warner Bros. Studio Tours\n\nWarner Bros. Studio Tours are a pair of public attractions owned and run ",
+          0.0020742779597640038
+        ],
+        [
+          "Veronica Mars\n\nVeronica Mars is an American teen noir mystery drama television series created by scr",
+          0.012538855895400047
+        ],
+        [
+          "Mino Caprio\n\nGuglielmo \"Mino\" Caprio (born 17 November 1955) is an Italian actor and voice actor.\nBi",
+          0.019961979240179062
+        ],
+        [
+          "Harry Potter and the Prisoner of Azkaban (film)\n\nHarry Potter and the Prisoner of Azkaban is a 2004 ",
+          0.09126119315624237
+        ],
+        [
+          "Michael Goldenberg\n\nMichael Goldenberg (born January 18, 1965) is an American playwright, screenwrit",
+          0.10889887809753418
+        ],
+        [
+          "David Copperfield (1999 film)\n\nDavid Copperfield is a two-part BBC television drama adaptation of Ch",
+          0.08036955446004868
+        ],
+        [
+          "Spanish dialects and varieties\n\nSome of the regional varieties of the Spanish language are quite div",
+          -0.018218446522951126
+        ],
+        [
+          "Alessio Puccio\n\nAlessio Puccio (born 1 June 1986) is an Italian voice actor.\nBiography.\nPuccio often",
+          0.055608708411455154
+        ],
+        [
+          "Tom Felton\n\nThomas Andrew Felton (born 22 September 1987) is an English actor best known for playing",
+          0.09069964289665222
+        ],
+        [
+          "Magician (fantasy)\n\nA magician, also known as an enchanter/enchantress, mage, magic-user, archmage, ",
+          0.08847087621688843
+        ],
+        [
+          "Harry Potter influences and analogues\n\nWriter J. K. Rowling cites several writers as influences in h",
+          0.1236058920621872
+        ],
+        [
+          "The Last Airbender\n\nThe Last Airbender is a 2010 American action-adventure fantasy film written, co-",
+          0.011374815367162228
+        ],
+        [
+          "Stormbreaker (film)\n\nStormbreaker (titled Alex Rider: Operation Stormbreaker in the United States) i",
+          0.03218785673379898
+        ],
+        [
+          "Scotch Plains-Fanwood High School\n\nScotch Plains-Fanwood High School (or SPFHS) is a comprehensive r",
+          0.014331767335534096
+        ],
+        [
+          "Harry Potter\n\nHarry Potter is a series of seven fantasy novels written by British author J. K. Rowli",
+          0.15233555436134338
+        ],
+        [
+          "J. K. Rowling\n\nJoanne Rowling ( \"rolling\"; born 31 July 1965), also known by her pen name J.\u00a0K. Rowl",
+          0.1417633295059204
+        ],
+        [
+          "Holly\n\nIlex (), or holly, is a genus of over 570 species of flowering plants in the family Aquifolia",
+          0.011569078080356121
+        ],
+        [
+          "Muggle\n\nIn J. K. Rowling's \"Harry Potter\" series, a Muggle () is a person who lacks any sort of magi",
+          0.0691862478852272
+        ],
+        [
+          "Harry Potter (film series)\n\nHarry Potter is a film series based on the eponymous novels by J. K. Row",
+          0.12872883677482605
+        ],
+        [
+          "Beatrice Masini\n\nBeatrice Masini (April 1, 1962, in Milan) is an Italian writer, journalist and tran",
+          0.0974726602435112
+        ],
+        [
+          "John Granger\n\nJohn Granger is a speaker and writer whose principal focus is the intersection of lite",
+          0.089347243309021
+        ],
+        [
+          "Oliver Watts\n\nOliver Watts is an Australian artist, lecturer and theorist.\nBiography.\nWatts was born",
+          0.06809376180171967
+        ],
+        [
+          "Manjul Publishing House Pvt. Ltd.\n\nManjul Publishing House Pvt. Ltd (also known as Manjul Publicatio",
+          0.10591083019971848
+        ],
+        [
+          "Legal disputes over the Harry Potter series\n\nSince first coming to wide notice in the late 1990s, th",
+          0.12412984669208527
+        ],
+        [
+          "John Hurt\n\nSir John Vincent Hurt (22 January 1940 \u2013 25 January 2017) was an English actor whose care",
+          0.049223821610212326
+        ],
+        [
+          "Devon Murray\n\nDevon Michael Murray (born 28 October 1988) is an Irish actor, best known for playing ",
+          0.05765576660633087
+        ],
+        [
+          "Rubeus Hagrid\n\nRubeus Hagrid () is a fictional character in the \"Harry Potter\" book series written b",
+          0.08864836394786835
+        ],
+        [
+          "Stress Relief (The Office)\n\n\"Stress Relief\" is a two-part episode of the American comedy television ",
+          -0.020435160025954247
+        ],
+        [
+          "A Very Potter Senior Year\n\nA Very Potter Senior Year (often shortened to AVPSY) is a musical written",
+          0.105084627866745
+        ],
+        [
+          "The Burns and the Bees\n\n\"The Burns and the Bees\" is the eighth episode of the twentieth season of th",
+          0.001303916797041893
+        ],
+        [
+          "Heat (1986 film)\n\nHeat is a 1986 American neo-noir dramatic action thriller film about an ex-mercena",
+          0.013544565066695213
+        ],
+        [
+          "Rose Matafeo\n\nRose Catherine Lettitia Matafeo (; born 25 February 1992) is a New Zealand comedian, a",
+          0.0067167263478040695
+        ],
+        [
+          "GWR 4900 Class\n\nThe Great Western Railway 4900 Class or Hall Class is a class of 4-6-0 mixed-traffic",
+          0.0010539069771766663
+        ],
+        [
+          "Disney anthology television series\n\nThe Walt Disney Company has produced an anthology television ser",
+          0.023690717294812202
+        ],
+        [
+          "Fantastic Beasts and Where to Find Them\n\nFantastic Beasts and Where to Find Them (often referred to ",
+          0.11320337653160095
+        ],
+        [
+          "Domhnall Gleeson\n\nDomhnall Gleeson (; born 12 May 1983) is an Irish actor and screenwriter. He is th",
+          0.04760035127401352
+        ],
+        [
+          "The Magical Worlds of Harry Potter\n\nThe Magical Worlds of Harry Potter: A Treasury of Myths, Legends",
+          0.13098382949829102
+        ],
+        [
+          "Hogwarts Legacy\n\nHogwarts Legacy is a 2023 action role-playing game developed by Avalanche Software ",
+          0.11364346742630005
+        ],
+        [
+          "Matthew Lewis (actor)\n\nMatthew David Lewis (born 27 June 1989) is an English actor. He is best known",
+          0.07988818734884262
+        ],
+        [
+          "Melissa Anelli\n\nMelissa Anelli (born December 27, 1979) is an American author and webmistress. She i",
+          0.1129431501030922
+        ],
+        [
+          "Harry Potter and the Cursed Child\n\nHarry Potter and the Cursed Child is a play written by Jack Thorn",
+          0.08651335537433624
+        ],
+        [
+          "Warner Bros. Studios, Leavesden\n\nWarner Bros. Studios, Leavesden is an studio complex in Leavesden i",
+          0.032252371311187744
+        ],
+        [
+          "Eurovision Young Musicians 2018\n\nThe Eurovision Young Musicians 2018 was the nineteenth edition of t",
+          0.009419607929885387
+        ],
+        [
+          "Tie-in\n\nA tie-in work is a work of fiction or other product based on a media property such as a film",
+          0.047833509743213654
+        ],
+        [
+          "The Fabulous Baker Boys\n\nThe Fabulous Baker Boys is a 1989 American romantic comedy-drama musical fi",
+          -0.012633027508854866
+        ],
+        [
+          "List of events held at Warner Bros. Movie World\n\nThe following is a list of events that have been he",
+          0.03512122482061386
+        ],
+        [
+          "Heyday Films\n\nHeyday Films Ltd. is a British film studio founded in 1996 by producer David Heyman in",
+          0.11923477798700333
+        ],
+        [
+          "Harry Potter and the Chamber of Secrets (film)\n\nHarry Potter and the Chamber of Secrets is a 2002 fa",
+          0.10527382791042328
+        ],
+        [
+          "Child actor\n\nThe term child actor or child actress is generally applied to a child acting on stage o",
+          0.009713927283883095
+        ],
+        [
+          "Laura Boccanera\n\nLaura Boccanera (born September 13, 1961) is an Italian voice actress.\nBiography.\nB",
+          0.02145497128367424
+        ],
+        [
+          "Harry Potter Fan Zone\n\nHarry Potter Fan Zone is an Australian \"Harry Potter\" fansite created in 2003",
+          0.10804550349712372
+        ],
+        [
+          "Parodies of Harry Potter\n\nThe immense popularity and wide recognition of J. K. Rowling's Harry Potte",
+          0.12266187369823456
+        ],
+        [
+          "Magical objects in Harry Potter\n\nThe following is a list of magical objects used in the fictional un",
+          0.0755528137087822
+        ],
+        [
+          "Beard Liberation Front\n\nThe Beard Liberation Front (BLF) is a British interest group which campaigns",
+          0.02404884621500969
+        ],
+        [
+          "&quot;Weird Al&quot; Yankovic\n\nAlfred Matthew \"Weird Al\" Yankovic ( ; born October 23, 1959) is an A",
+          0.0005519869737327099
+        ],
+        [
+          "Robin Williams\n\nRobin McLaurin Williams (July 21, 1951August 11, 2014) was an American actor and com",
+          0.0228438563644886
+        ],
+        [
+          "Matthew Vines\n\nMatthew Vines (born March 9, 1990) is an LGBT activist, known for the viral YouTube v",
+          0.04155547544360161
+        ],
+        [
+          "Jim Salvati\n\nJim Salvati (born 1957) is an American painter of contemporary figurative fine art. Sal",
+          0.057297635823488235
+        ],
+        [
+          "List of film sequels by box-office performance\n\nThis is a list of film sequels and their performance",
+          0.05849085748195648
+        ],
+        [
+          "James and Oliver Phelps\n\nJames Andrew Eric Phelps and Oliver Martyn John Phelps (born 25 February 19",
+          0.07835835218429565
+        ],
+        [
+          "Crown Duel\n\nCrown Duel is a 2002 young adult fantasy novel written by American author Sherwood Smith",
+          0.04725545272231102
+        ],
+        [
+          "Warner Bros.\n\nWarner Bros. Entertainment Inc. (commonly known as Warner Bros. or abbreviated as WB) ",
+          0.030252564698457718
+        ],
+        [
+          "The Turn (film)\n\nThe Turn is a 2012 short film, written and directed by Christian Krohn. It stars Ja",
+          0.06539151072502136
+        ],
+        [
+          "Peacock (streaming service)\n\nPeacock is an American over-the-top video streaming service owned and o",
+          0.012073162943124771
+        ],
+        [
+          "Johnny Ace Palmer\n\nJohnny Ace Palmer is an American close-up magician. He is famous within the world",
+          0.005726381205022335
+        ],
+        [
+          "Thomas Brezina\n\nThomas C. Brezina (born 30 January 1963) is an Austrian writer of children's books a",
+          0.03119840659201145
+        ],
+        [
+          "Harry Potter and the Methods of Rationality\n\nHarry Potter and the Methods of Rationality (HPMOR) is ",
+          0.11774247139692307
+        ],
+        [
+          "Cinema of the United Kingdom\n\nThe United Kingdom has had a significant film industry for over a cent",
+          0.06302216649055481
+        ],
+        [
+          "Laura Hamilton\n\nLaura Jane Hamilton (born 24 April 1982) is an English television presenter, propert",
+          0.013913990929722786
+        ],
+        [
+          "Christ Church, Oxford\n\nChrist Church (, the temple or house, \"\u00e6d\u0113s\", of Christ, and thus sometimes k",
+          0.04644065350294113
+        ],
+        [
+          "MuggleNet\n\nMuggleNet is the Internet's oldest and largest \"Harry Potter\" and Wizarding World fansite",
+          0.10637331008911133
+        ],
+        [
+          "The Ordinary Boys\n\nThe Ordinary Boys are an English indie rock band from Worthing, West Sussex. Orig",
+          0.003790734801441431
+        ],
+        [
+          "Three Witches\n\nThe Three Witches, also known as the Weird Sisters or Wayward Sisters, are characters",
+          0.029919736087322235
+        ],
+        [
+          "Rob Knox\n\nRobert Arthur Knox (21 August 1989 \u2013 24 May 2008) was an English actor who portrayed the c",
+          0.02940116450190544
+        ],
+        [
+          "S\u00f8ren Spanning\n\nS\u00f8ren Spanning (30 May 1951 \u2013 12 February 2020) was a Danish actor.\nLife and career.",
+          0.047367557883262634
+        ],
+        [
+          "Emma Thompson on screen and stage\n\nBritish actress Dame Emma Thompson has appeared in many films, te",
+          0.05706578865647316
+        ],
+        [
+          "Jaana Kapari-Jatta\n\nJaana Marjatta Kapari-Jatta (born 19 May 1955, in Turku) is a Finnish translator",
+          0.09145708382129669
+        ],
+        [
+          "Penelope (given name)\n\nPenelope is a female given name. People named Penelope include Pen\u00e9lope Cruz ",
+          0.019603068009018898
+        ],
+        [
+          "Wizarding World Digital\n\nWizarding World Digital is a digital publishing, e-commerce, entertainment ",
+          0.11355364322662354
+        ],
+        [
+          "Harry Potter and the Philosopher's Stone (film)\n\nHarry Potter and the Philosopher's Stone (released ",
+          0.12158287316560745
+        ],
+        [
+          "Paradise (Slow Club album)\n\nParadise is the second studio album by English folk pop duo Slow Club. I",
+          0.03808455541729927
+        ],
+        [
+          "Samantha Morton\n\nSamantha Jane Morton (born 13 May 1977) is an English actress and director. Known f",
+          0.033861249685287476
+        ],
+        [
+          "The Rua\n\nThe Rua are an Irish/British family pop-rock band from Windsor, England. The band consists ",
+          0.005649578291922808
+        ],
+        [
+          "Julie Walters\n\nDame Julia Mary Walters (born 22 February 1950), known professionally as Julie Walter",
+          0.048514608293771744
+        ],
+        [
+          "US History/Keywords6\n\nFirst Bush.\n&lt;br&gt;\nSaddam's Insane&lt;br&gt;\nKuwait&lt;br&gt;\n\"19th Provin",
+          0.008201895281672478
+        ],
+        [
+          "Harry Potter and the Order of the Phoenix (film)\n\nHarry Potter and the Order of the Phoenix is a 200",
+          0.1037517637014389
+        ],
+        [
+          "AEC Regent III RT\n\nThe AEC Regent III RT was one of the variants of the AEC Regent III. It was a dou",
+          0.009308536536991596
+        ],
+        [
+          "List of awards and nominations received by Imelda Staunton\n\nImelda Staunton is an English actress wh",
+          0.016412213444709778
+        ],
+        [
+          "Production of Harry Potter and the Deathly Hallows\n\nProduction of \"Harry Potter and the Deathly Hall",
+          0.08958034217357635
+        ],
+        [
+          "Scholastic Corporation\n\nScholastic Corporation is an American multinational publishing, education, a",
+          0.0715366080403328
+        ],
+        [
+          "Dumbledore's Army\n\nDumbledore's Army (or D.A. for short) is a fictional student organisation in J. K",
+          0.06939080357551575
+        ],
+        [
+          "Geraldine Somerville\n\nGeraldine Margaret Agnew-Somerville (born 19 May 1967) is an Irish actress. Sh",
+          0.05289021134376526
+        ],
+        [
+          "Christian views on magic\n\nChristian views on magic vary widely among denominations and among individ",
+          0.016578491777181625
+        ],
+        [
+          "Merchant Taylors' Hall, London\n\nThe Merchant Taylors' Hall, London is the seat of the Worshipful Com",
+          -0.01175960898399353
+        ],
+        [
+          "Bloodlines of Salem\n\nBloodlines of Salem was a Salt Lake City-based family-history group in the Unit",
+          0.01862318068742752
+        ],
+        [
+          "Warner Bros. Studio Tour London \u2013 The Making of Harry Potter\n\nWarner Bros. Studio Tour London \u2013 The ",
+          0.06315714120864868
+        ],
+        [
+          "The Stoned Age\n\nThe Stoned Age is a 1994 American comedy film directed by James Melkonian, following",
+          0.00945115927606821
+        ],
+        [
+          "25 Days of Christmas\n\nFreeform's 25 Days of Christmas is an American annual seasonal event of Christ",
+          0.01894211582839489
+        ],
+        [
+          "Kelly Macdonald\n\nKelly Macdonald (born 23 February 1976) is a Scottish actress. Known for her perfor",
+          0.02411920391023159
+        ],
+        [
+          "Ellie Darcey-Alden\n\nEllie May Darcey-Alden (born 4 September 1999) is an English-American actress. S",
+          0.04925556108355522
+        ],
+        [
+          "Lochaber High School\n\nLochaber High School is a six-year comprehensive secondary school located in t",
+          0.05608508735895157
+        ],
+        [
+          "Palitchoke Ayanaputra\n\nPalitchoke Ayanaputra (; ; born August 9, 1984) is a Thai singer.\nBiography.\n",
+          0.06505409628152847
+        ],
+        [
+          "James and Oliver Phelps\n\nJames Andrew Eric \"Jaime\" Phelps and Oliver Martyn John Phelps (born 25 Feb",
+          0.07418873906135559
+        ],
+        [
+          "Jany Temime\n\nJany Temime is a French costume designer. She is best known for her work on the final s",
+          0.08682399988174438
+        ],
+        [
+          "List of former Universal Studios Florida attractions\n\nThis is a list of former Universal Studios Flo",
+          0.03275785595178604
+        ],
+        [
+          "Miriam Margolyes\n\nMiriam Margolyes ( ; born 18 May 1941) is a British-Australian actress, writer, po",
+          0.06032899022102356
+        ],
+        [
+          "Tansel Akzeybek\n\nTansel Akzeybek (born 1978) is a German operatic tenor of Turkish descent.\nLife.\nAk",
+          -0.005794846918433905
+        ],
+        [
+          "Wonder Woman 1984\n\nWonder Woman 1984 (also known as WW84) is a 2020 American superhero film based on",
+          0.03635139763355255
+        ],
+        [
+          "The Tales of Beedle the Bard\n\nThe Tales of Beedle the Bard is a book of children's stories by the au",
+          0.09610980749130249
+        ],
+        [
+          "Alfonso Cuar\u00f3n\n\nAlfonso Cuar\u00f3n Orozco ( , ; born 28 November 1961) is a Mexican filmmaker. He is kno",
+          0.06329416483640671
+        ],
+        [
+          "Josh Herdman\n\nJoshua Colin M. Herdman (born 26 March 1987) is an English actor and mixed martial art",
+          0.06848690658807755
+        ],
+        [
+          "Hogwarts Express (Universal Orlando Resort)\n\nThe Hogwarts Express is an broad gauge cable railway, p",
+          0.07121427357196808
+        ],
+        [
+          "David Holmes (actor)\n\nDavid Holmes (born 1981) is a British podcast host and former actor and stunt ",
+          0.0819222629070282
+        ],
+        [
+          "Binge Mode\n\nBinge Mode is a pop culture podcast produced by The Ringer. It is hosted by the website'",
+          0.04180416464805603
+        ],
+        [
+          "Penny Arcade\n\nPenny Arcade is a webcomic focused on video games and video game culture, written by J",
+          0.04832370579242706
+        ],
+        [
+          "Sluts of Trust\n\nSluts of Trust are a two-piece rock outfit from Glasgow, Scotland, originally compri",
+          0.0063562169671058655
+        ],
+        [
+          "USA Network\n\nUSA Network (simply USA) is an American basic cable television channel owned by the NBC",
+          0.006929105147719383
+        ],
+        [
+          "Cultural Anthropology/Play, Sport and Arts\n\n=Play=\nChildren and even adults train their bodies and b",
+          0.022181397303938866
+        ],
+        [
+          "Harry Potter fandom\n\n\"Harry Potter\" fandom refers to the community of fans of the \"Harry Potter\" boo",
+          0.13198962807655334
+        ],
+        [
+          "Wizard People, Dear Reader\n\nWizard People, Dear Reader, released in 2004, is an unauthorized alterna",
+          0.11428539454936981
+        ],
+        [
+          "Roger Lloyd-Pack\n\nRoger Anthony Lloyd-Pack (8 February 1944 \u2013 16 January 2014) was an English actor.",
+          0.03847034275531769
+        ],
+        [
+          "Simon Fisher-Becker\n\nSimon Fisher-Becker is a British stage, television and film actor, specialising",
+          0.04202565550804138
+        ],
+        [
+          "The Harry Potter Lexicon\n\nThe Harry Potter Lexicon is a fan-created online encyclopedia of the \"Harr",
+          0.12137839198112488
+        ],
+        [
+          "Freddie Stroma\n\nFrederic Wilhelm C. J. Sj\u00f6str\u00f6m (born 8 January 1987), known professionally as Fredd",
+          0.07246696203947067
+        ],
+        [
+          "Ezra Miller\n\nEzra Matthew Miller (born September 30, 1992) is an American actor. Their feature film ",
+          0.01750149577856064
+        ],
+        [
+          "Fictional universe of Harry Potter\n\nThe fictional universe of British author J. K. Rowling's \"Harry ",
+          0.13651901483535767
+        ],
+        [
+          "Rupert Grint\n\nRupert Alexander Lloyd Grint (; born 24 August 1988) is an English actor. Grint rose t",
+          0.061666786670684814
+        ],
+        [
+          "Draco Malfoy\n\nDraco Lucius Malfoy is a fictional character in J. K. Rowling's \"Harry Potter\" series.",
+          0.07923197001218796
+        ],
+        [
+          "Fiona Shaw\n\nFiona Shaw (born Fiona Mary Wilson; 10 July 1958) is an Irish film and theatre actress. ",
+          0.050388600677251816
+        ],
+        [
+          "List of British films of 2011\n\nThe British film industry produced over four hundred feature films in",
+          0.08051692694425583
+        ],
+        [
+          "IMAX\n\nIMAX is a proprietary system of high-resolution cameras, film formats, film projectors, and th",
+          0.026181716471910477
+        ],
+        [
+          "List of awards and nominations received by J. K. Rowling\n\nJoanne Rowling, known by her pen name J. K",
+          0.12922915816307068
+        ],
+        [
+          "David Brett\n\nDavid Brett is an English actor, singer and arranger. He was one of the original member",
+          0.06707257777452469
+        ],
+        [
+          "Places in Harry Potter\n\nJ. K. Rowling's \"Harry Potter\" universe contains numerous settings for the e",
+          0.08409541845321655
+        ],
+        [
+          "Oliver Phelps (actor)\n\nOliver Martyn John Phelps (born 25 February 1986) is an English actor. He is ",
+          0.078157439827919
+        ],
+        [
+          "Lego Harry Potter\n\nLego \"Harry Potter\" is a Lego theme based on the films of the \"Harry Potter\" seri",
+          0.09682819992303848
+        ],
+        [
+          "My Immortal (fan fiction)\n\nMy Immortal is a work of Harry Potter fanfiction known for being badly re",
+          0.08458694815635681
+        ],
+        [
+          "Michael Gambon\n\nSir Michael John Gambon CBE (born 19 October 1940) is an Irish-born British actor wi",
+          0.017494598403573036
+        ],
+        [
+          "Harry Potter and the Deathly Hallows \u2013 Part 2\n\nHarry Potter and the Deathly Hallows \u2013 Part 2 is a 20",
+          0.08685611188411713
+        ],
+        [
+          "Cartoon Network (Indian TV channel)\n\nCartoon Network (often abbreviated as CN) is an Indian cable an",
+          0.022509273141622543
+        ],
+        [
+          "Warner Bros. Pictures\n\nWarner Bros. Pictures is an American film production and distribution company",
+          0.07769706100225449
+        ],
+        [
+          "Solihull\n\nSolihull (, or ) is a market town, and seat of the wider Metropolitan Borough of Solihull ",
+          -0.0026896516792476177
+        ],
+        [
+          "Terry Pratchett\n\nSir Terence David John Pratchett (28 April 1948 \u2013 12 March 2015) was an English hum",
+          0.09747307002544403
+        ],
+        [
+          "A Very Potter Musical\n\nA Very Potter Musical (originally titled Harry Potter: The Musical and often ",
+          0.09206268191337585
+        ],
+        [
+          "Jackson Bird (author)\n\nJackson Bird is an American vlogger, speaker, LGBTQ advocate, and writer. He ",
+          0.07587388902902603
+        ],
+        [
+          "Fantastic Beasts and Where to Find Them (film)\n\nFantastic Beasts and Where to Find Them is a 2016 fa",
+          0.08605509996414185
+        ],
+        [
+          "Will Theakston\n\nWilliam Theakston (born 4 October 1984) is a former English actor who appeared in th",
+          0.07904308289289474
+        ],
+        [
+          "England\n\nEngland is a country that is part of the United Kingdom. It shares land borders with Wales ",
+          0.03702066093683243
+        ],
+        [
+          "The Wizrd\n\nFuture Hndrxx Presents: The Wizrd (also referred to simply as The Wizrd and stylized as T",
+          0.07256235182285309
+        ],
+        [
+          "The Secrets of Droon\n\nThe Secrets of Droon is a fantasy book series by Tony Abbott aimed at elementa",
+          0.07690650224685669
+        ],
+        [
+          "Harry Potter video games\n\nThe \"Harry Potter\" video games are a series of video games based on the \"H",
+          0.12044829875230789
+        ],
+        [
+          "David Yates\n\nDavid Yates (born 8 October 1963) is an English film director, producer and screenwrite",
+          0.07966221868991852
+        ],
+        [
+          "Religious debates over the Harry Potter series\n\nReligious debates over the \"Harry Potter\" series of ",
+          0.10793647170066833
+        ],
+        [
+          "Emma Watson\n\nEmma Charlotte Duerre Watson (born 15 April 1990) is an English actress and activist. K",
+          0.06985418498516083
+        ],
+        [
+          "Martha Jones\n\nMartha Jones is a fictional character played by Freema Agyeman in the long-running Bri",
+          0.005788257345557213
+        ],
+        [
+          "Cl\u00e9mence Po\u00e9sy\n\nCl\u00e9mence Guichard (born 30 October 1982), known professionally as Cl\u00e9mence Po\u00e9sy (),",
+          0.02780233696103096
+        ],
+        [
+          "Sky Movies 007 HD\n\nSky Movies 007 HD was a premium subscription television movie channel in the Unit",
+          0.04163023829460144
+        ],
+        [
+          "Fantastic Beasts\n\nFantastic Beasts is a film series directed by David Yates, and a spin-off prequel ",
+          0.08440040051937103
+        ],
+        [
+          "Religious debates over the Harry Potter series\n\nReligious debates over the \"Harry Potter\" series of ",
+          0.11093844473361969
+        ],
+        [
+          "Bernard J. Schaffer\n\nBernard J. Schaffer (born 1974) is a police detective, an author, and a former ",
+          0.07070137560367584
+        ],
+        [
+          "Harry Potter and the Deathly Hallows\n\nHarry Potter and the Deathly Hallows is a fantasy novel writte",
+          0.12819111347198486
+        ],
+        [
+          "Harry and the Potters\n\nHarry and the Potters are an American rock band known for spawning the genre ",
+          0.10274598002433777
+        ],
+        [
+          "Kamome Shirahama\n\nis a Japanese freelance manga artist and illustrator. She is best known for her \"W",
+          0.07364826649427414
+        ],
+        [
+          "My Immortal (fan fiction)\n\nMy Immortal is a \"Harry Potter\"-based fan fiction serially published on F",
+          0.10079045593738556
+        ],
+        [
+          "A Celebration of Harry Potter\n\nA Celebration of Harry Potter was an annual three-day weekend event h",
+          0.11813250929117203
+        ],
+        [
+          "Jeremy Silman\n\nJeremy Silman (born August 28, 1954) is an American International Master (IM) of ches",
+          0.08578740060329437
+        ],
+        [
+          "Tim Roth\n\nTimothy Simon Roth (; born 14 May 1961) is an English actor and producer. He began acting ",
+          0.04326504096388817
+        ],
+        [
+          "Lemony Snicket's A Series of Unfortunate Events\n\nLemony Snicket's A Series of Unfortunate Events (al",
+          0.05981578677892685
+        ],
+        [
+          "David Barron (film producer)\n\nDavid Barron is a British film producer, best known for his involvemen",
+          0.08981023728847504
+        ],
+        [
+          "Emma Thompson\n\nDame Emma Thompson (born 15 April 1959) is a British actress and screenwriter. Regard",
+          0.047264669090509415
+        ],
+        [
+          "Harry Potter and the Half-Blood Prince (soundtrack)\n\nHarry Potter and the Half-Blood Prince (Origina",
+          0.0787629783153534
+        ],
+        [
+          "Mark Williams (actor)\n\nMark Williams (born 22 August 1959) is an English actor, comedian, presenter ",
+          0.06394581496715546
+        ],
+        [
+          "Wolfgang Petersen\n\nWolfgang Petersen (14 March 1941 \u2013 12 August 2022) was a German film director, sc",
+          0.020642796531319618
+        ],
+        [
+          "Ms. Marvel (TV series)\n\nMs. Marvel is an American television miniseries created by Bisha K. Ali for ",
+          0.019506871700286865
+        ],
+        [
+          "Ralph Fiennes\n\nRalph Nathaniel Twisleton-Wykeham-Fiennes ( ; born 22 December 1962) is an English ac",
+          0.06008300557732582
+        ],
+        [
+          "Potter Puppet Pals\n\nPotter Puppet Pals is a puppet show web series parodying the \"Harry Potter\" nove",
+          0.09073513001203537
+        ],
+        [
+          "Vittorio Stagni\n\nVittorio Stagni (born December 17, 1937) is an Italian actor and voice actor.\nBiogr",
+          0.030821019783616066
+        ],
+        [
+          "2001 in film\n\nThe year 2001 in film involved some significant events, including the first installmen",
+          0.09843994677066803
+        ],
+        [
+          "Driving Lessons\n\nDriving Lessons is a 2006 British comedy-drama film written and directed by Jeremy ",
+          0.009614391252398491
+        ],
+        [
+          "Tim Keller (pastor)\n\nTimothy J. Keller (born September 23, 1950) is an American pastor, theologian, ",
+          0.03780973330140114
+        ],
+        [
+          "Kazu Kibuishi\n\nKazuhiro \"Kazu\" Kibuishi (born April 8, 1978) is a Japanese-born American graphic nov",
+          0.05861379951238632
+        ],
+        [
+          "John Cleese\n\nJohn Marwood Cleese ( ; born 27 October 1939) is an English actor, comedian, screenwrit",
+          0.04723645746707916
+        ],
+        [
+          "Mark Coulier\n\nMark Coulier (born 1964) is a British make-up artist and prosthetic makeup expert, who",
+          0.06046326458454132
+        ],
+        [
+          "2000s\n\nThe 2000s (pronounced \"two-thousands\"; shortened to the 00s and known as the aughts or nought",
+          0.0485309436917305
+        ],
+        [
+          "Sean Biggerstaff\n\nSean Biggerstaff (born 15 March 1983) is a Scottish actor. He is best known for pl",
+          0.057632870972156525
+        ],
+        [
+          "Magical creatures in Harry Potter\n\nMagical creatures are an aspect of the fictional Wizarding World ",
+          0.11536775529384613
+        ],
+        [
+          "Jeremy Irons\n\nJeremy John Irons (; born 19 September 1948) is an English actor and activist. He is o",
+          0.029178153723478317
+        ],
+        [
+          "Mischief Management\n\nMischief Management, LLC is a company that organizes annual fandom-based confer",
+          0.06482082605361938
+        ],
+        [
+          "List of supporting Harry Potter characters\n\nThe following are supporting characters in the \"Harry Po",
+          0.07975252717733383
+        ],
+        [
+          "Harry Potter Trading Card Game\n\nThe Harry Potter Trading Card Game is an out-of-print collectible ca",
+          0.10609499365091324
+        ],
+        [
+          "Lego Creator (video game)\n\nLego Creator is a sandbox game for Microsoft Windows, which involves buil",
+          0.04176289215683937
+        ],
+        [
+          "Chelsea Fox\n\nChelsea Fox (also Atkins) is a fictional character from the BBC soap opera \"EastEnders\"",
+          -0.002997840754687786
+        ],
+        [
+          "21st-century classical music\n\n21st-century classical music is Western art music in the contemporary ",
+          0.030147215351462364
+        ],
+        [
+          "Chris Columbus (filmmaker)\n\nChris Joseph Columbus (born September 10, 1958) is an American filmmaker",
+          0.09964592754840851
+        ],
+        [
+          "Ohad Shahar\n\nOhad Shahar (; born October 30, 1957) is an Israeli actor and voice actor.\nBiography.\nB",
+          0.016367485746741295
+        ],
+        [
+          "Jason Isaacs\n\nJason Isaacs (born 6 June 1963) is an English actor.\nIsaacs\u2019 film roles include Colone",
+          0.05834183096885681
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Harry Potter was first published in 1997.",
+          "sent_idx": 0,
+          "sent": "Harry Potter was first published in 1997."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Harry Potter was first published in 1997.",
+          "sent_idx": 0,
+          "sent": "Harry Potter was first published in 1997.",
+          "status": "Supported",
+          "max_sim": 0.8173653483390808,
+          "avg_topk_sim": 0.7142505645751953,
+          "topk_sents": [
+            [
+              "The first, \"Harry Potter and the Philosopher\\'s Stone\", was published by Bloomsbury on 26 June 1997.",
+              0.8173653483390808
+            ],
+            [
+              "The second, \"Harry Potter and the Chamber of Secrets\", was published on 2 July 1998.",
+              0.722100555896759
+            ],
+            [
+              "\"Harry Potter and the Half-Blood Prince\" was released in 2009.",
+              0.6950893998146057
+            ],
+            [
+              "Because of time constraints, the date was put back, and \"Harry Potter and the Philosopher\\'s Stone\" was released in the United Kingdom and the United States on 16 November 2001.\\n\"Harry",
+              0.6858952641487122
+            ],
+            [
+              "\"Harry Potter and the Half-Blood Prince\", the series\\' sixth instalment, was released in July 2009.",
+              0.6508024334907532
+            ]
+          ],
+          "entailment_score": 1.0
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,523 @@
+[
+  {
+    "experiment_metadata": {
+      "experiment_id": 1,
+      "run_id": 0,
+      "timestamp": "2025-10-24T13:20:15.412146",
+      "prompt_data": {
+        "id": 106,
+        "query_category": "Arts",
+        "query_subcategory": "Music",
+        "topic": "Jazz",
+        "template": "Name one defining characteristic of {topic}.",
+        "prompt": "Name one defining characteristic of Jazz."
+      },
+      "prompt_hash": "09db19eeb0b447b0b27c48b156fe65eb"
+    },
+    "system_performance": {
+      "total_runtime": 16.319546222686768,
+      "answer_generation_runtime": 0.26909542083740234,
+      "alignment_consistency_scoring_runtime": 1.5898411516100168,
+      "bm25_scoring_sorting_runtime": 0.013924205675721169,
+      "document_retrieval_merging_runtime": 0.3504956588149071,
+      "entity_based_doc_filtering_runtime": 0.0006314441561698914,
+      "entity_extraction_runtime": 0.01444634422659874,
+      "loading_resources_runtime": 7.533526694402099,
+      "maximal_span_matching_runtime": 5.0239020977169275,
+      "tokenize_answer_runtime": 0.0005626082420349121,
+      "fact_runtime": 0.29690051078796387,
+      "halluc_runtime": 1.1035487651824951,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "One defining characteristic of Jazz is its emphasis on improvisation, where musicians spontaneously create melodies and harmonies in real-time, often deviating from a fixed composition.\n",
+      "entities": [
+        [
+          "One",
+          "CARDINAL"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ]
+      ],
+      "matched_docs_count": 1,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 0,
+      "unsupported_claims": 1,
+      "support_rate": 0.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Jazz is characterized by improvisation. Jazz musicians create melodies and harmonies in real-time. Jazz musicians often deviate from a fixed composition.",
+          "sent_idx": 0,
+          "sent": "One defining characteristic of Jazz is its emphasis on improvisation, where musicians spontaneously create melodies and harmonies in real-time, often deviating from a fixed composition."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Jazz is characterized by improvisation. Jazz musicians create melodies and harmonies in real-time. Jazz musicians often deviate from a fixed composition.",
+          "sent_idx": 0,
+          "sent": "One defining characteristic of Jazz is its emphasis on improvisation, where musicians spontaneously create melodies and harmonies in real-time, often deviating from a fixed composition.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.46844521164894104,
+          "avg_topk_sim": 0.3152381479740143,
+          "topk_sents": [
+            [
+              "Musical style.",
+              0.46844521164894104
+            ],
+            [
+              "He believes in a natural flow of composing, and thus \"his compositions often change rhythm or key, have multiple melodies and are generally unpredictable\".",
+              0.3271728754043579
+            ],
+            [
+              "He refuses to learn music theory as he wants to create melodies and harmonies unlike other bands and finds regular song progressions dull.",
+              0.2817290127277374
+            ],
+            [
+              "He composed based on the story he first creates, choosing the sound suitable for the story, using mainly guitar and keyboard.",
+              0.26589927077293396
+            ],
+            [
+              "At an early age, he was introduced to classical music by his parents, who were both music teachers.",
+              0.23294435441493988
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 1,
+      "run_id": 1,
+      "timestamp": "2025-10-24T13:20:35.044978",
+      "prompt_data": {
+        "id": 106,
+        "query_category": "Arts",
+        "query_subcategory": "Music",
+        "topic": "Jazz",
+        "template": "Name one defining characteristic of {topic}.",
+        "prompt": "Name one defining characteristic of Jazz."
+      },
+      "prompt_hash": "09db19eeb0b447b0b27c48b156fe65eb"
+    },
+    "system_performance": {
+      "total_runtime": 19.63270354270935,
+      "answer_generation_runtime": 0.24283576011657715,
+      "alignment_consistency_scoring_runtime": 1.4362188950181007,
+      "bm25_scoring_sorting_runtime": 0.03341389074921608,
+      "document_retrieval_merging_runtime": 2.263289738446474,
+      "entity_based_doc_filtering_runtime": 0.0006111320108175278,
+      "entity_extraction_runtime": 0.013433042913675308,
+      "loading_resources_runtime": 6.84939493983984,
+      "maximal_span_matching_runtime": 5.013663752004504,
+      "tokenize_answer_runtime": 0.0005085188895463943,
+      "fact_runtime": 0.4023017883300781,
+      "halluc_runtime": 3.2640936374664307,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "One defining characteristic of Jazz is its emphasis on improvisation, where musicians spontaneously create and perform original melodies, harmonies, and rhythms within a loosely structured framework.\n",
+      "entities": [
+        [
+          "One",
+          "CARDINAL"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ]
+      ],
+      "matched_docs_count": 7,
+      "facts_count": 1,
+      "claims_analyzed": 1,
+      "supported_claims": 1,
+      "unsupported_claims": 0,
+      "support_rate": 1.0,
+      "sentences_with_facts": 1
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Jazz is characterized by improvisation. Jazz musicians create and perform original melodies. Jazz musicians create and perform original harmonies. Jazz musicians create and perform original rhythms. Jazz has a loosely structured framework.",
+          "sent_idx": 0,
+          "sent": "One defining characteristic of Jazz is its emphasis on improvisation, where musicians spontaneously create and perform original melodies, harmonies, and rhythms within a loosely structured framework."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Jazz is characterized by improvisation. Jazz musicians create and perform original melodies. Jazz musicians create and perform original harmonies. Jazz musicians create and perform original rhythms. Jazz has a loosely structured framework.",
+          "sent_idx": 0,
+          "sent": "One defining characteristic of Jazz is its emphasis on improvisation, where musicians spontaneously create and perform original melodies, harmonies, and rhythms within a loosely structured framework.",
+          "status": "Supported",
+          "max_sim": 0.8378831744194031,
+          "avg_topk_sim": 0.8001812696456909,
+          "topk_sents": [
+            [
+              "Jazz involves \"a spontaneity and vitality of musical production in which improvisation plays a role\" and contains a \"sonority and manner of phrasing which mirror the individuality of the performing jazz musician\".",
+              0.8378831744194031
+            ],
+            [
+              "Jazz is characterized by swing and blue notes, complex chords, call and response vocals, polyrhythms and improvisation.",
+              0.8222253918647766
+            ],
+            [
+              "Jazz is difficult to define because it encompasses a wide range of music spanning a period of over 100 years, from ragtime to rock-infused fusion.",
+              0.8083583116531372
+            ],
+            [
+              "full_doc_text:Jazz\n\nJazz is a music genre that originated in the African-American communities of New Orleans, Louisiana, in the late 19th and early 20th centuries, with its roots in blues and ragtime.",
+              0.7701807022094727
+            ],
+            [
+              "Although jazz is considered difficult to define, in part because it contains many subgenres, improvisation is one of its defining elements.",
+              0.7622588872909546
+            ]
+          ],
+          "entailment_score": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "experiment_metadata": {
+      "experiment_id": 1,
+      "run_id": 2,
+      "timestamp": "2025-10-24T13:20:51.170161",
+      "prompt_data": {
+        "id": 106,
+        "query_category": "Arts",
+        "query_subcategory": "Music",
+        "topic": "Jazz",
+        "template": "Name one defining characteristic of {topic}.",
+        "prompt": "Name one defining characteristic of Jazz."
+      },
+      "prompt_hash": "09db19eeb0b447b0b27c48b156fe65eb"
+    },
+    "system_performance": {
+      "total_runtime": 16.124985933303833,
+      "answer_generation_runtime": 0.2656900882720947,
+      "alignment_consistency_scoring_runtime": 1.465844502672553,
+      "bm25_scoring_sorting_runtime": 0.02004151977598667,
+      "document_retrieval_merging_runtime": 0.9132516663521528,
+      "entity_based_doc_filtering_runtime": 0.0005956627428531647,
+      "entity_extraction_runtime": 0.012533694505691528,
+      "loading_resources_runtime": 6.914407957345247,
+      "maximal_span_matching_runtime": 4.660854460671544,
+      "tokenize_answer_runtime": 0.0004345010966062546,
+      "fact_runtime": 0.7028706073760986,
+      "halluc_runtime": 1.0664937496185303,
+      "trace_success": true,
+      "entity_success": true,
+      "retrieval_success": true,
+      "fact_success": true,
+      "halluc_success": true
+    },
+    "outputs": {
+      "answer": "One defining characteristic of Jazz is its improvisation. Jazz musicians often create spontaneous variations in melody, harmony, and rhythm, contributing to its dynamic and unique sound.\n",
+      "entities": [
+        [
+          "One",
+          "CARDINAL"
+        ],
+        [
+          "one",
+          "CARDINAL"
+        ]
+      ],
+      "matched_docs_count": 3,
+      "facts_count": 6,
+      "claims_analyzed": 6,
+      "supported_claims": 0,
+      "unsupported_claims": 6,
+      "support_rate": 0.0,
+      "sentences_with_facts": 6
+    },
+    "raw_data": {
+      "matched_docs": [
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "fact_mappings": [
+        {
+          "fact": "Jazz has improvisation as a defining characteristic.",
+          "sent_idx": 0,
+          "sent": "One defining characteristic of Jazz is its improvisation."
+        },
+        {
+          "fact": "Jazz musicians often create spontaneous variations in melody.",
+          "sent_idx": 1,
+          "sent": "Jazz musicians often create spontaneous variations in melody, harmony, and rhythm, contributing to its dynamic and unique sound."
+        },
+        {
+          "fact": "Jazz musicians often create spontaneous variations in harmony.",
+          "sent_idx": 1,
+          "sent": "Jazz musicians often create spontaneous variations in melody, harmony, and rhythm, contributing to its dynamic and unique sound."
+        },
+        {
+          "fact": "Jazz musicians often create spontaneous variations in rhythm.",
+          "sent_idx": 1,
+          "sent": "Jazz musicians often create spontaneous variations in melody, harmony, and rhythm, contributing to its dynamic and unique sound."
+        },
+        {
+          "fact": "Jazz musicians contribute to dynamic sound.",
+          "sent_idx": 1,
+          "sent": "Jazz musicians often create spontaneous variations in melody, harmony, and rhythm, contributing to its dynamic and unique sound."
+        },
+        {
+          "fact": "Jazz musicians contribute to unique sound.",
+          "sent_idx": 1,
+          "sent": "Jazz musicians often create spontaneous variations in melody, harmony, and rhythm, contributing to its dynamic and unique sound."
+        }
+      ],
+      "hallucination_results": [
+        {
+          "claim": "Jazz has improvisation as a defining characteristic.",
+          "sent_idx": 0,
+          "sent": "One defining characteristic of Jazz is its improvisation.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.3137815594673157,
+          "avg_topk_sim": 0.2749629616737366,
+          "topk_sents": [
+            [
+              "(See also: Chord progression \u00a7 Blues changes.)",
+              0.3137815594673157
+            ],
+            [
+              "According to Middleton (1990), Schenkerian analysis of music corresponds to the Chomskyan notion of deep structure, applying to a two-level generative structure for melody, harmony, and rhythm, of which the analysis by Lee (1985) of rhythmical structure is an instance.",
+              0.2802985906600952
+            ],
+            [
+              "The Also is Chord.",
+              0.26846805214881897
+            ],
+            [
+              "[' melody, harmony, and rhythm,'] full_doc_text:Deep structure and surface structure\n\nDeep structure and surface structure (also D-structure and S-structure although those abbreviated forms are sometimes used with distinct meanings) are concepts used in linguistics, specifically in the study of syntax in the Chomskyan tradition of transformational generative grammar.",
+              0.2576914429664612
+            ],
+            [
+              "also is Chord",
+              0.2545751631259918
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Jazz musicians often create spontaneous variations in melody.",
+          "sent_idx": 1,
+          "sent": "Jazz musicians often create spontaneous variations in melody, harmony, and rhythm, contributing to its dynamic and unique sound.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.37496504187583923,
+          "avg_topk_sim": 0.3642452657222748,
+          "topk_sents": [
+            [
+              "Text: melody",
+              0.37496504187583923
+            ],
+            [
+              "According to Middleton (1990), Schenkerian analysis of music corresponds to the Chomskyan notion of deep structure, applying to a two-level generative structure for melody, harmony, and rhythm, of which the analysis by Lee (1985) of rhythmical structure is an instance.",
+              0.3727084994316101
+            ],
+            [
+              "(See also: Chord progression \u00a7 Blues changes.)",
+              0.370128870010376
+            ],
+            [
+              "text equals melody",
+              0.3609161972999573
+            ],
+            [
+              "The Text is melody.",
+              0.34250786900520325
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Jazz musicians often create spontaneous variations in harmony.",
+          "sent_idx": 1,
+          "sent": "Jazz musicians often create spontaneous variations in melody, harmony, and rhythm, contributing to its dynamic and unique sound.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.3830578923225403,
+          "avg_topk_sim": 0.3260917663574219,
+          "topk_sents": [
+            [
+              "(See also: Chord progression \u00a7 Blues changes.)",
+              0.3830578923225403
+            ],
+            [
+              "According to Middleton (1990), Schenkerian analysis of music corresponds to the Chomskyan notion of deep structure, applying to a two-level generative structure for melody, harmony, and rhythm, of which the analysis by Lee (1985) of rhythmical structure is an instance.",
+              0.37345948815345764
+            ],
+            [
+              "[' melody, harmony, and rhythm,'] full_doc_text:Deep structure and surface structure\n\nDeep structure and surface structure (also D-structure and S-structure although those abbreviated forms are sometimes used with distinct meanings) are concepts used in linguistics, specifically in the study of syntax in the Chomskyan tradition of transformational generative grammar.",
+              0.30640488862991333
+            ],
+            [
+              "Text: melody",
+              0.2860434651374817
+            ],
+            [
+              "text equals melody",
+              0.2814931869506836
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Jazz musicians often create spontaneous variations in rhythm.",
+          "sent_idx": 1,
+          "sent": "Jazz musicians often create spontaneous variations in melody, harmony, and rhythm, contributing to its dynamic and unique sound.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.36523160338401794,
+          "avg_topk_sim": 0.3054565489292145,
+          "topk_sents": [
+            [
+              "According to Middleton (1990), Schenkerian analysis of music corresponds to the Chomskyan notion of deep structure, applying to a two-level generative structure for melody, harmony, and rhythm, of which the analysis by Lee (1985) of rhythmical structure is an instance.",
+              0.36523160338401794
+            ],
+            [
+              "(See also: Chord progression \u00a7 Blues changes.)",
+              0.3568943738937378
+            ],
+            [
+              "Text: melody",
+              0.27421247959136963
+            ],
+            [
+              "[' melody, harmony, and rhythm,'] full_doc_text:Deep structure and surface structure\n\nDeep structure and surface structure (also D-structure and S-structure although those abbreviated forms are sometimes used with distinct meanings) are concepts used in linguistics, specifically in the study of syntax in the Chomskyan tradition of transformational generative grammar.",
+              0.2658926546573639
+            ],
+            [
+              "text equals melody",
+              0.26505163311958313
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Jazz musicians contribute to dynamic sound.",
+          "sent_idx": 1,
+          "sent": "Jazz musicians often create spontaneous variations in melody, harmony, and rhythm, contributing to its dynamic and unique sound.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.3076964020729065,
+          "avg_topk_sim": 0.25240954756736755,
+          "topk_sents": [
+            [
+              "According to Middleton (1990), Schenkerian analysis of music corresponds to the Chomskyan notion of deep structure, applying to a two-level generative structure for melody, harmony, and rhythm, of which the analysis by Lee (1985) of rhythmical structure is an instance.",
+              0.3076964020729065
+            ],
+            [
+              "(See also: Chord progression \u00a7 Blues changes.)",
+              0.2556007206439972
+            ],
+            [
+              "[' melody, harmony, and rhythm,'] full_doc_text:Deep structure and surface structure\n\nDeep structure and surface structure (also D-structure and S-structure although those abbreviated forms are sometimes used with distinct meanings) are concepts used in linguistics, specifically in the study of syntax in the Chomskyan tradition of transformational generative grammar.",
+              0.24618634581565857
+            ],
+            [
+              "Text: melody",
+              0.2284112274646759
+            ],
+            [
+              "The Text is melody.",
+              0.22415299713611603
+            ]
+          ],
+          "entailment_score": 0.0
+        },
+        {
+          "claim": "Jazz musicians contribute to unique sound.",
+          "sent_idx": 1,
+          "sent": "Jazz musicians often create spontaneous variations in melody, harmony, and rhythm, contributing to its dynamic and unique sound.",
+          "status": "Potential Hallucination",
+          "max_sim": 0.2692285478115082,
+          "avg_topk_sim": 0.2339295893907547,
+          "topk_sents": [
+            [
+              "According to Middleton (1990), Schenkerian analysis of music corresponds to the Chomskyan notion of deep structure, applying to a two-level generative structure for melody, harmony, and rhythm, of which the analysis by Lee (1985) of rhythmical structure is an instance.",
+              0.2692285478115082
+            ],
+            [
+              "also is Chord",
+              0.24294129014015198
+            ],
+            [
+              "Text: melody",
+              0.22462531924247742
+            ],
+            [
+              "The Text is melody.",
+              0.22442716360092163
+            ],
+            [
+              "The Also is Chord.",
+              0.20842552185058594
+            ]
+          ],
+          "entailment_score": 0.0
+        }
+      ]
+    }
+  }
+]
